@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { spawnSync } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { copyFile, mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -21,19 +22,24 @@ test('rank, preload and draw a vector cutout and native portrait plate', async t
     source: 'original', license: 'original',
   };
   const rows = [row,
-    { ...row, id: 'roadster-study', title: 'A roadster study' },
-    { ...row, id: 'basket-bike', title: 'Basket bicycle', tags: ['bicycle'] },
+    { ...row, id: 'roadster-study', title: 'A roadster study', sequence: 'departure', sequence_order: 2 },
+    { ...row, id: 'basket-bike', title: 'Basket bicycle', tags: ['bicycle'], sequence: 'departure', sequence_order: 1 },
     { ...row, id: 'house', title: 'House', tags: ['home'] },
     { ...row, id: 'hills', title: 'Hills behind houses', tags: ['landscape'] },
     { ...row, id: 'close-view', title: 'Close-up of a tree', tags: ['detail'] },
-    { ...row, id: 'glass-cup', title: 'Glass', tags: ['material'] },
+    { ...row, id: 'glass-cup', title: 'Glass', tags: ['material'], artist: 'Jo Grey', accession: '1972.17' },
     { ...row, id: 'eyewear', title: 'Glasses', tags: ['spectacles'] },
     { ...row, id: 'dock', title: 'Harbour', kind: 'scene', category: 'places',
       tags: ['dock'], path: 'art/test/harbour.webp', width: 18, height: 32 },
     { ...row, id: 'unbuilt', title: 'Unbuilt plate', path: 'art/test/missing.svg' },
   ];
   await writeFile(join(dir, 'index.json'), JSON.stringify({ version: 1, assets: rows }));
-  const { searchAssets, preloadAssets, draw } = await import(pathToFileURL(join(dir, 'bank.mjs')).href);
+  const { searchAssets, sequenceAssets, preloadAssets, draw } = await import(pathToFileURL(join(dir, 'bank.mjs')).href);
+
+  assert.deepEqual(sequenceAssets('departure').map(a => a.id), ['basket-bike', 'roadster-study']);
+  assert.deepEqual(sequenceAssets('unknown'), []);
+  assert.equal(searchAssets('Jo Grey 1972.17')[0].id, 'glass-cup');
+  assert.deepEqual(sequenceAssets(), []);
 
   // These searches succeed before artwork exists.
   assert.deepEqual(searchAssets('roadster').map(r => r.id), ['roadster', 'roadster-study']);
@@ -82,4 +88,53 @@ test('rank, preload and draw a vector cutout and native portrait plate', async t
   draw(g, 'roadster', 0, 0, 64, 64); // failed replacements leave the active set intact
   await preloadAssets(['dock'], { maxEdge: 8 });
   assert.throws(() => draw(g, 'roadster', 0, 0, 32, 32), /Preload/);
+});
+
+test('credits follow the final asset list, preserve individual works and group shared sources', async t => {
+  const dir = await mkdtemp(join(here, '.test-credit-bank-'));
+  t.after(() => rm(dir, {recursive: true, force: true}));
+  for (const file of ['bank.mjs', 'credits.mjs']) await copyFile(join(here, file), join(dir, file));
+  const base = {title: 'Locator', kind: 'scene', category: 'maps', tags: ['atlas'], width: 720,
+    height: 1280, path: 'art/maps/locator.svg', source: 'Natural Earth contributors',
+    origin: 'cartographic-plate', credit_line: 'Made with Natural Earth.', license: 'Public domain',
+    source_url: 'https://example.test/maps'};
+  const museum = {...base, source: 'Cleveland Museum of Art', title: 'Railway',
+    origin: 'museum-mount', artist: 'F. Haden', date: '1864', license: 'CC0-1.0',
+    credit_line: 'Gift of the Print Club'};
+  const entries = [
+    {...base, id: 'atlas-a'}, {...base, id: 'atlas-b'},
+    {...museum, id: 'print-a', accession: 'A1', source_url: 'https://example.test/art/A1'},
+    {...museum, id: 'print-b', accession: 'A2', source_url: 'https://example.test/art/A2'},
+    {...base, id: 'eagle', title: 'Golden eagle', origin: 'historical natural-history illustration',
+      credit: 'A. Thorburn · Plate I · Public domain', changes: 'Isolated from the plate.',
+      license_url: 'https://creativecommons.org/publicdomain/mark/1.0/'},
+    {...base, id: 'studio', source: 'What10Things studio', origin: 'studio-vector', license: 'Project artwork'},
+    {...base, id: 'model', pack: 'train-kit', source: 'Kenney', origin: 'model-render', license: 'CC0-1.0'},
+  ];
+  await writeFile(join(dir, 'index.json'), JSON.stringify({version: 1, assets: entries}));
+  const {creditsForAssets} = await import(pathToFileURL(join(dir, 'bank.mjs')).href);
+  const selected = ['atlas-b', 'print-a', 'atlas-a', 'atlas-b', 'print-b', 'eagle', 'studio', 'model'];
+  const credits = creditsForAssets(selected);
+  assert.deepEqual(credits.map(c => c.assetIds), [
+    ['atlas-b', 'atlas-a'], ['print-a'], ['print-b'], ['eagle'], ['studio'], ['model'],
+  ]);
+  assert.match(credits[0].credit, /Made with Natural Earth/);
+  assert.match(credits[1].credit, /Railway · F\. Haden · 1864 · Cleveland Museum of Art · A1 · Gift of the Print Club/);
+  assert.equal(credits[1].sourceUrl, 'https://example.test/art/A1');
+  assert.equal(credits[1].licenseUrl, 'https://creativecommons.org/publicdomain/zero/1.0/');
+  assert.equal(credits[3].credit, 'Golden eagle · A. Thorburn · Plate I · Public domain · Isolated from the plate.');
+  assert.match(credits[4].credit, /What10Things studio/);
+  assert.match(credits[5].credit, /Kenney · train kit · Rendered by What10Things studio/);
+  assert.deepEqual(creditsForAssets([]), []);
+  assert.throws(() => creditsForAssets(['missing']), /Unknown asset ID/);
+  assert.throws(() => creditsForAssets('atlas-a'), TypeError);
+  const cli = (...args) => spawnSync(process.execPath, [join(dir, 'credits.mjs'), ...args], {encoding: 'utf8'});
+  const json = cli('--json', ...selected);
+  assert.equal(json.status, 0, json.stderr);
+  assert.deepEqual(JSON.parse(json.stdout), credits);
+  assert.match(cli('print-b').stdout, /A2.*https:\/\/example\.test\/art\/A2.*creativecommons\.org/);
+  assert.equal(cli('--end', 'atlas-a').stdout.trim(), credits[0].credit);
+  const bad = cli('print-a', 'unknown');
+  assert.equal(bad.status, 1);
+  assert.equal(bad.stdout, '');
 });

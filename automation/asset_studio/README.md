@@ -14,3 +14,5 @@ OPENBLAS_NUM_THREADS=1 python build_bank.py --models /path/to/models/kenney --se
 ```
 
 To export a finished bank, run `python exports/build_exports.py BANK_DIR OUTPUT_DIR` with Pillow, librsvg and Cairo available. The ZIP contains every image in the catalogue. Subject assets are still artwork. Camera moves, gestures that unfold over time, and their relationship to the spoken explanation belong in the episode’s direction.
+
+The [second collection](expansion/README.md) adds ordered visual sequences, locator maps, natural history, and credited museum works. Its separate inventory and completed artwork are included in the full rebuild by `expansion/merge.py`.

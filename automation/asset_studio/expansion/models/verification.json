@@ -1,0 +1,27 @@
+{
+  "selected": 307,
+  "source_packs": 31,
+  "baseline_meshes": 848,
+  "baseline_release_ids": 1201,
+  "matching_prior_release_ids": 0,
+  "matching_normalised_meshes": 0,
+  "alternate_existing_mesh_views": 0,
+  "thumbnail_size": 136,
+  "rendered": 307,
+  "all_rgba_margins_clear": true,
+  "thumbnail_test": "RGBA imagery on an ivory ground, 23 by 23 samples. Root mean square difference against every prior mesh and every other new mesh. Visual review included nearest neighbours and reverse-angle contact sheets.",
+  "closest_to_baseline_rms": 0.0319,
+  "category": {
+    "people": 9,
+    "home-and-interiors": 8,
+    "food-and-kitchen": 9,
+    "shops-and-leisure": 51,
+    "engineering": 45,
+    "places-and-buildings": 47,
+    "history-and-heritage": 58,
+    "outdoors-and-nature": 29,
+    "space-and-science": 35,
+    "transport": 16
+  },
+  "editorial_review": "Five toy accessories excluded after reviewing their silhouette at video size. Full-length studio illustrations replace them."
+}

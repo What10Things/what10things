@@ -1,0 +1,1166 @@
+{
+  "count": 230,
+  "types": {
+    "country": 213,
+    "region": 2,
+    "river": 9,
+    "lake": 6
+  },
+  "release": "v5.1.2",
+  "revision": "f1890d9f152c896d250a77557a5751a93d494776",
+  "archive_files_verified": 8,
+  "unique_scene_renders": 230,
+  "unique_map_crops": 230,
+  "rows": [
+    {
+      "id": "atlas-afghanistan",
+      "pixel_sha256_at_216": "d90d426ee36469155a62d22db8204324b10bf6c57aa422fa83e58af2e491b641",
+      "map_only_sha256": "6f6f1964e96bf415e9f25fcf0e9d22796ce6c026410e0bc7a08929f49ed4ae2f"
+    },
+    {
+      "id": "atlas-alaska",
+      "pixel_sha256_at_216": "fa610258f124970409d2516b3cf404fa536a8c0a1360728affbb5e51ca91bc4a",
+      "map_only_sha256": "5f05422b906608918a84e07f56b9091e38f03e32cd4627cf9ae73f0c6fc8baa6"
+    },
+    {
+      "id": "atlas-albania",
+      "pixel_sha256_at_216": "352d4952523b21cba4bf4df000454ed71fb1ba8582c7097a0045ac821f41084b",
+      "map_only_sha256": "ac0421746adcd7229ec982a6e042dd6e855912ef5ac2370fc0aed0350b9cb5a4"
+    },
+    {
+      "id": "atlas-algeria",
+      "pixel_sha256_at_216": "38a6a912dbc4e5b04f6edd856b89db7d28cfed221fe083d3efc902e72c0b53f5",
+      "map_only_sha256": "0ed3e6c039d63bcc05c85d6e4faee43c145034b236af43dda375afcf7aefa680"
+    },
+    {
+      "id": "atlas-amazon-river",
+      "pixel_sha256_at_216": "fb04f693c8e23c87ffcc56d33da552a86028138c2ed06493adefa1325d34fade",
+      "map_only_sha256": "62164ab72e185e0bf4aa8f97f33c28797fb3433ec373ed315673134681c2dd3e"
+    },
+    {
+      "id": "atlas-andorra",
+      "pixel_sha256_at_216": "2e838315f814bea0f06e2ddd3f85b70001154e08c63fe4754861285fe73358fc",
+      "map_only_sha256": "99fe43cea14a1fb7b2936e8d2daa59ab50853d8765072a6157ae0f5d23c2238d"
+    },
+    {
+      "id": "atlas-angola",
+      "pixel_sha256_at_216": "da711a2c530c1c2116607f5199d709d79fdbf41118d6d4b28012e55b380d7474",
+      "map_only_sha256": "bc9e6e4a50bd4cafc8ceb2ae4da89d7416152c0a7a7c500d8b50359e8ac52111"
+    },
+    {
+      "id": "atlas-antarctica",
+      "pixel_sha256_at_216": "6840f548145a0e505a061681e6bfa47e59d43f4a4f6c39541d2a636900dd41dd",
+      "map_only_sha256": "9e8c82fca3b5fa505878fccbe6ddde8de10ee304aa5686c49e4884735f260cc8"
+    },
+    {
+      "id": "atlas-antigua-and-barbuda",
+      "pixel_sha256_at_216": "81ff5933de9e070d23e696d6c680a6bf8c9092d916f31b63951203c65928a9fa",
+      "map_only_sha256": "c7a3260ec81f6f87d8989328c764477957df537637cc3f5b3557a5b01943bcf2"
+    },
+    {
+      "id": "atlas-argentina",
+      "pixel_sha256_at_216": "1748abb09d33310d7912e3b6bf2f9a85fcbad76a1e5b5bd519eb0678967bc05b",
+      "map_only_sha256": "e790cee7cc7ce54d83d61b62ca7c2c5e1bb3fcac044d0372963749d0f1635c6c"
+    },
+    {
+      "id": "atlas-armenia",
+      "pixel_sha256_at_216": "f1d05acc3b9ecd11def5e11d5b32bc47188a04b3c12e1041c19cf16ea36b3b36",
+      "map_only_sha256": "0d9815186025593fb76f286de897290c290f6a7b539054d00383b3db00cbc372"
+    },
+    {
+      "id": "atlas-aruba",
+      "pixel_sha256_at_216": "746838201a2de6e4fa90f10eca1d259e306eaaafd2eb4b9cd80ff29399f63e7d",
+      "map_only_sha256": "4c0ce8e8f4a2eab3d609efe0f59dd920e4f3198643075dde30914ab7318d3773"
+    },
+    {
+      "id": "atlas-australia",
+      "pixel_sha256_at_216": "dbbe1a062633a0bffc1f7ac81d6cb90199a50e4eabf45bd6a674df3a3da9cf06",
+      "map_only_sha256": "c1c442357ef1963f1cbad7981e41e01f5c7529156b3d6e57c8074c3f93d9350b"
+    },
+    {
+      "id": "atlas-austria",
+      "pixel_sha256_at_216": "869d6af4f7b53ec537a1ad6d38298d141d6edae29733e16f76dd79da8e04e39d",
+      "map_only_sha256": "1516b1f4f00ccc81ef5d110564a33944ec7653b5418f649560195ab558bfd6ef"
+    },
+    {
+      "id": "atlas-azerbaijan",
+      "pixel_sha256_at_216": "401f2221b6b4aafe1be4823dd2dbc2f553f28e644bc76bb0f3f5f382181f82db",
+      "map_only_sha256": "9888f01a7ed25c5fa36565e3da769c92f272b5930660529e7285fd9b19c1fadb"
+    },
+    {
+      "id": "atlas-bahrain",
+      "pixel_sha256_at_216": "ac11b861ccdddcbaddc31265dbc111bb6265cd39c5f5996ee45478206af38407",
+      "map_only_sha256": "8ff5a971ad91d9ea40a3810d085fffaca627a8a4df174d38b960553189553351"
+    },
+    {
+      "id": "atlas-bangladesh",
+      "pixel_sha256_at_216": "725b8244518ad9236b8ac26dc002e116d3b2b48b180613d647c57b2caff51dba",
+      "map_only_sha256": "df7839dac3b4cef16e1c49e5d4cc8392e298b0881a8bb790de54a1e108185f6e"
+    },
+    {
+      "id": "atlas-barbados",
+      "pixel_sha256_at_216": "fb736add372ca0ef02c9bc58dcbeeb85a1135b9acfdc2e27cce03819c884532e",
+      "map_only_sha256": "96a58a42834c85542652a6335faebadd666c27b076afa091aa07a39017c65d03"
+    },
+    {
+      "id": "atlas-belarus",
+      "pixel_sha256_at_216": "b9659dddc7c77375de85f5b7e30d082ae97431afd8697ae6b37407786d7e03fd",
+      "map_only_sha256": "660ea0a082032463e0c69c5abcf430e0c51b2fcad453e75203d3a53244b4d444"
+    },
+    {
+      "id": "atlas-belgium",
+      "pixel_sha256_at_216": "ecdfd4d709eab2101b7d14b0164cf23a4fcb65abce21c44023e4b73f7272a4aa",
+      "map_only_sha256": "9389b8bd8d9b800ca4c0ed893a4f801ef3dbe04b62f61974a14c671a9d457c6a"
+    },
+    {
+      "id": "atlas-belize",
+      "pixel_sha256_at_216": "7e98de038e99aee754236b526a36c41801d90b909cf2c2c68730c92c9a830605",
+      "map_only_sha256": "e70836121c64c95d14cf51386c6f8810a24740a875326ae42ed92ab62e0535bb"
+    },
+    {
+      "id": "atlas-benin",
+      "pixel_sha256_at_216": "7f8b5b9dc7af3bac6f8b366124ee2ec8a0463151d6128c32f89cb11336729997",
+      "map_only_sha256": "fdea3544a44fd1cd27cfaf2900c268cdecd9d2f38290ad921c266711eee2b3e7"
+    },
+    {
+      "id": "atlas-bermuda",
+      "pixel_sha256_at_216": "3c58ceab67d86ae8bca4bf48c620e97d730b0e367e1b049a949a88262ce1db1a",
+      "map_only_sha256": "ad1d0d387932c21bb85f0317b2da4ddd85cde23897bc045326e715addf128fcf"
+    },
+    {
+      "id": "atlas-bhutan",
+      "pixel_sha256_at_216": "c6fccb4ce30fed2f209bd6ad8f7f4c1860e59819717ce4a38a55e8e25509ee21",
+      "map_only_sha256": "ee0f8b34bb0f4c7e2e4511a35849a99151d2652a06e60ac31112d3513ba30795"
+    },
+    {
+      "id": "atlas-bolivia",
+      "pixel_sha256_at_216": "fecb5582608cd4a81b930b5602f2f35813fbac807fcb0abd0092c22be50e5b43",
+      "map_only_sha256": "9e38286ae7c2d91fb2342b61ee7253e4438e9bec85a6e7c8a9244db01876f5cb"
+    },
+    {
+      "id": "atlas-bosnia-and-herzegovina",
+      "pixel_sha256_at_216": "ef42b8d214d778a29e0608b1648b9fc30cf75c30dcabd65bdbee3d4e36214192",
+      "map_only_sha256": "7f8c6ce9113987bda95634cb058814022a2ca4a067bc33a0d534fff5cb1b2de4"
+    },
+    {
+      "id": "atlas-botswana",
+      "pixel_sha256_at_216": "f4c9fea8d31afa1de74bdd23a3d6b60385735c16de3b941ac97b9a0edb858eee",
+      "map_only_sha256": "1285d8f51b01ccf7336b2c82d023d7b791bd9e38f11f1529d2f5718fb7929681"
+    },
+    {
+      "id": "atlas-brazil",
+      "pixel_sha256_at_216": "c5d3d564e735c0834c21c78f6ad83a4a5577258626bb18ad9e87a9c33a28025f",
+      "map_only_sha256": "5889d07e9125b74bf25e34fc2ca1400e1cec67e6ac06667117eb952dc595f236"
+    },
+    {
+      "id": "atlas-brunei",
+      "pixel_sha256_at_216": "1a154063b2664ace290d07977291324519df8103c7d41ba4b478a3a6298a768f",
+      "map_only_sha256": "632ab30335c2debf80414dfeb03c597211d71695a3583a87605aba3760d1f9b2"
+    },
+    {
+      "id": "atlas-bulgaria",
+      "pixel_sha256_at_216": "7c88f8819c612346351aae24c00defc9597e004fe21f9902a8778aed3004c576",
+      "map_only_sha256": "daed7e471021c35db1005e4e469279a0b3b416a5e5b602cafb080594267ca942"
+    },
+    {
+      "id": "atlas-burkina-faso",
+      "pixel_sha256_at_216": "8194c17b11c74f6ae486557e7b5a9913e826ec7bfee8ca3970ea201a4ff256fe",
+      "map_only_sha256": "0dbc83618494ea30d0abc2effd24d0151c97af492a55e5a3da62c32cde4d1dfa"
+    },
+    {
+      "id": "atlas-burundi",
+      "pixel_sha256_at_216": "6227615bd999a222491d8a8962a66a1bc4226a856c428a2819428b1072a795db",
+      "map_only_sha256": "22564c2591fa89908e2f3bad7e5416897bfd7510cfb092f7376ae200a06cf377"
+    },
+    {
+      "id": "atlas-cabo-verde",
+      "pixel_sha256_at_216": "77993280668a0a8440f3f44bfd03689199a33a9e34ff8419d89dc82c0e4e12fe",
+      "map_only_sha256": "2a73962bc6f27ec8b799d47c6d17ec9c49a7f782097570925521161d0a9ea390"
+    },
+    {
+      "id": "atlas-cambodia",
+      "pixel_sha256_at_216": "c94a98bc5a7f0754cbf17f977ff4ddd9cfb5b15f0f2032b302f7343e3db02228",
+      "map_only_sha256": "92669a0ff4c28e53dabee07daf4582bce1626126d5903f86bd1b01de56336b88"
+    },
+    {
+      "id": "atlas-cameroon",
+      "pixel_sha256_at_216": "7ec9535148aeab84b6c190b6f6134adbaad8bef535b6d527f12eb338b7e61a37",
+      "map_only_sha256": "a47719b81c59877f2147e9eb8a374a1d34aac4ed644ea42bd07d31f8d4dbb0f6"
+    },
+    {
+      "id": "atlas-canada",
+      "pixel_sha256_at_216": "76640a7fbf8b34335ea31804d7cdc5f5396ec2a5ae9cb0f5ae9b8f18df2a5a99",
+      "map_only_sha256": "ddaa1992a34a37f5374e3f0827989c82b2e194ccaa66ac21fd80c8fc45cc35bc"
+    },
+    {
+      "id": "atlas-central-african-republic",
+      "pixel_sha256_at_216": "cd513712b54f131908ddb2942037c5750b9aeddf00e5e93e3622eea5428093e6",
+      "map_only_sha256": "8c3676f9dee41f55e5fa03ccdf22d156c1d17194b55a73368e13991389f06d47"
+    },
+    {
+      "id": "atlas-chad",
+      "pixel_sha256_at_216": "ad88dc3e127c97687546c3755af7ab0e394bb918c01df666a142508af5d3ae94",
+      "map_only_sha256": "8086c46126f42014a6cbd381f80df6c25cd4cf37c80f64d425917e427a94fcdd"
+    },
+    {
+      "id": "atlas-chile",
+      "pixel_sha256_at_216": "64081cbc6b2923c7951d6163912d0316526730fc3f70d2d15ca2dff7f556fa62",
+      "map_only_sha256": "a9f42d919490e5fe19ae3b15fedca13762ba6e15f6f7d0d1ba904c1df438016e"
+    },
+    {
+      "id": "atlas-china",
+      "pixel_sha256_at_216": "29a8cca74d28154bf23218ca3ee8f6adbff34f17dcd013cc3a9e953be26ca623",
+      "map_only_sha256": "90a64e2273fffa7d38cfe2ede2f6bb2e4ce40293792c230ba726fd3e4b2d8000"
+    },
+    {
+      "id": "atlas-colombia",
+      "pixel_sha256_at_216": "d5984176a9997c04e3731919c086f9617c0b9aa4797ab8cdbb34b542ca73f260",
+      "map_only_sha256": "4886e0031e3e07b5e89491b240b50a16e1e9a4c2c1664d4a5850e1614e87c9e4"
+    },
+    {
+      "id": "atlas-comoros",
+      "pixel_sha256_at_216": "5243495c8893f7496ee32f3756ec5ef88e9e3c09c82dd37584e46c166c89de62",
+      "map_only_sha256": "11e64e2965a68e94b6ad4a64aaeb477c46bcfd316a252d88b8d0764597032234"
+    },
+    {
+      "id": "atlas-congo-river",
+      "pixel_sha256_at_216": "681f7c8d787a0c2c3e5a916cc7c24f6787e57d3ccba3f02d43cb6f98e31380bd",
+      "map_only_sha256": "1a20d78cea2e2ec1160b9910fbbed3c348490af4ad5d8739c76126823bb3ba84"
+    },
+    {
+      "id": "atlas-cook-islands",
+      "pixel_sha256_at_216": "b78eaa45ee4c1b144c5910790195103f3bf3cb23ba8e345628ab7aac7063930f",
+      "map_only_sha256": "cc4e9cdf550ada8cc7e0be851b54f116b0dedeea624ae554c409d27fe7f96f8e"
+    },
+    {
+      "id": "atlas-costa-rica",
+      "pixel_sha256_at_216": "1a6e8ebf46a6501c2908363626fe6e115b86aa4fc3d88b4aadc1ffc7b084ee81",
+      "map_only_sha256": "c1159c5fcc2d3774aefe4c23aa9b644605a837fb9fbfa57512ddb45df6574b65"
+    },
+    {
+      "id": "atlas-cote-divoire",
+      "pixel_sha256_at_216": "2dd6ea43e62bc460111389b78844e9615d97e87806811bbf55f8b24ef3a95bc9",
+      "map_only_sha256": "30b8fdd2443eca48c168a4dfe05d83459349d241b5522609a10b85f318ad6632"
+    },
+    {
+      "id": "atlas-croatia",
+      "pixel_sha256_at_216": "c3577e90ce271b3cc9ec626210d2c6080982b1caaa3378007252557d5788cde3",
+      "map_only_sha256": "8440cfef0b6fa2d7d27929d61d1dcf474a0625316512bc2c01bdc49bc8bddba7"
+    },
+    {
+      "id": "atlas-cuba",
+      "pixel_sha256_at_216": "8d3dc842a33f2201f91cccee74b2ed39d258beeae3ab73e8f2d47c20cbfce91c",
+      "map_only_sha256": "227fec393ad9083850e577e3d2e6114330752934fe016b403fc964586a5a9f4c"
+    },
+    {
+      "id": "atlas-curacao",
+      "pixel_sha256_at_216": "38428c2c2296f171ade3358b1f72fbdb559d24d85985d42d4bb99d8f7cf1ce7e",
+      "map_only_sha256": "a7863686e5d320219ea0cc981b2d7586007f56be4b45f54960b7dcd004f6de07"
+    },
+    {
+      "id": "atlas-cyprus",
+      "pixel_sha256_at_216": "385ed8aeaa474d8b99453388d8ecca94cd8643ba9d8abfe59c986d5f94decec4",
+      "map_only_sha256": "ae5f1920f46acceb8390c58a4f7a42f24fdb6893aa29b05b605944ed8da701b3"
+    },
+    {
+      "id": "atlas-czechia",
+      "pixel_sha256_at_216": "cdb08dd057011572b06606612e1682c242c2385bc5535d1833dead0faa3fbfca",
+      "map_only_sha256": "1ebb14f1564eae7342b428688ba0bd5274327e0a74beab884822ce23c16f6d06"
+    },
+    {
+      "id": "atlas-danube",
+      "pixel_sha256_at_216": "0569855b908db0149d8524abd5f5b22cf5c7dbaa03046e05ed43f625b8c58097",
+      "map_only_sha256": "e6dd06af53d10edaa1b96167dc9541f153c4ca5fac390820bee985ca6d34e57c"
+    },
+    {
+      "id": "atlas-democratic-republic-of-the-congo",
+      "pixel_sha256_at_216": "209f861dbab9cb7683eb186c1596b9dac764300a976a9b170828f882d7dfce36",
+      "map_only_sha256": "3a52efda944a659978f06094542d15adc7d2a8c12758bb6cd3b9874bf13e02a8"
+    },
+    {
+      "id": "atlas-denmark",
+      "pixel_sha256_at_216": "76b4f6f19aff687e1cf44b8658859d5be6125064ed4a7a59ec32bcb50b1212e8",
+      "map_only_sha256": "dbb0d2976c1c7642160243b6123a6fdebc5a549bd916309f45463d43ed87d9dc"
+    },
+    {
+      "id": "atlas-djibouti",
+      "pixel_sha256_at_216": "8213b0a3a22dd489f1cc874d445503d6a3ae4fe269bf83643268dcbb22f97af0",
+      "map_only_sha256": "f63d2dc8706f5fb78090dd8c725df2ed59c244166cc44b1ca74dd1f477050b71"
+    },
+    {
+      "id": "atlas-dominica",
+      "pixel_sha256_at_216": "d69d9009bbd36d11044f6722749164a94f56a37b3d771fb3cdc7aae1d683faa5",
+      "map_only_sha256": "0444499ddfa7a31857d4f4fff7d3d7846a80d518108a4c35bc4a959ac3de0682"
+    },
+    {
+      "id": "atlas-dominican-republic",
+      "pixel_sha256_at_216": "dd1129c9bffd9cfcf4b872eaa4d8a7d2f8f535bccbc873e890f1d173d3744efa",
+      "map_only_sha256": "d4af9108f086badaaefc4255365095406d6564a9a2b4295c4ff93f22f87279d2"
+    },
+    {
+      "id": "atlas-ecuador",
+      "pixel_sha256_at_216": "f944162526cf0745418b93ca302d8e4c922c6b0ef5da55c28903f05216a154ad",
+      "map_only_sha256": "ac71c68efd63caa01cbcb14948de70b985131db9c25a1118df255de9490effc4"
+    },
+    {
+      "id": "atlas-egypt",
+      "pixel_sha256_at_216": "13c886eb7dbeb41b4e3703fc86365ae38adfa5c9800174a2118c3a27f80afb65",
+      "map_only_sha256": "b5ebd8df3899f4ca9c997495b1f182f6d2da49f856ddcba17b5b1a60ad064905"
+    },
+    {
+      "id": "atlas-el-salvador",
+      "pixel_sha256_at_216": "ec97d3e97034fa52ed0886665972b9cb66848b67eb756a7df0c2139345f464b6",
+      "map_only_sha256": "94ad5f95046dc1650dcd0b6f09893c7975cd312befa16d225571552340dc6af0"
+    },
+    {
+      "id": "atlas-equatorial-guinea",
+      "pixel_sha256_at_216": "dcc51c4cccf07dd68c1364d5aab1286b1793fb117ab852e110159b3d569cd1da",
+      "map_only_sha256": "d3179df326a8e8d26ac01bb469c365728513f9072241d2cb67196a12042f6b70"
+    },
+    {
+      "id": "atlas-eritrea",
+      "pixel_sha256_at_216": "dbb344d0e1a2766467a2756dc5dfff71aff525e7aa9dff71d92b7793399a75be",
+      "map_only_sha256": "1138ba0d80683684a850304218138a3d2e792de21764ec6a16de624f46282fc2"
+    },
+    {
+      "id": "atlas-estonia",
+      "pixel_sha256_at_216": "a9e444b0979af8310ffafe9c8e4d0d08b646354d1e7f2c9b58c622bf9c672283",
+      "map_only_sha256": "274f4c581c92272c57c4a08e27360416a54515ee8eb764d2e5c355f2d40e0735"
+    },
+    {
+      "id": "atlas-eswatini",
+      "pixel_sha256_at_216": "923875eda93b9c34e34c8ded647a247d100a9131746286480fe40582a8325efd",
+      "map_only_sha256": "0c9d047fdae240fadec2fc7c1b13d4dd5e2af589dbcc3bb88a95e95f20d1beb1"
+    },
+    {
+      "id": "atlas-ethiopia",
+      "pixel_sha256_at_216": "042825ba21a9a15553e88eb6fa48846fad48421d8064ba3dc578b346e0d3ba47",
+      "map_only_sha256": "0011443a78d8effe0845f50f9a6ebc3d5a4f19dfd5e5003b2c4858d9051cb018"
+    },
+    {
+      "id": "atlas-faroe-islands",
+      "pixel_sha256_at_216": "e61338036f49f28d99fd94c5ca708e2d976a22bbe1f2f81d53aa38ad0027e951",
+      "map_only_sha256": "a408ef64a95ddf7f6a641089e2eaeb89e7f8dd591d94a0f6a43f488b77a0da24"
+    },
+    {
+      "id": "atlas-fiji",
+      "pixel_sha256_at_216": "17a62e29403b71a4ed38dc8bfcfad94ff66b1991c727fb578cb64cd5665bb8a9",
+      "map_only_sha256": "5dacb22a9a230c84f59a156ace24788dd5e1b0e1f7b1734a8f8977b7632e57ac"
+    },
+    {
+      "id": "atlas-finland",
+      "pixel_sha256_at_216": "86b69b99ecd4a61bfe59e66f467cf86d85f90eaf2ddd0d2502e1d56778205de6",
+      "map_only_sha256": "cff84928c9319254aa83a8ee899afe42cef67f03b0658723b699ba012fd34fb6"
+    },
+    {
+      "id": "atlas-france",
+      "pixel_sha256_at_216": "1915f3687c570c1003769ca8b6c34f3ee5ccd089be784bc9c8d88db079ca9efa",
+      "map_only_sha256": "d72624a523a276715292adc71257720d982d1682d2dae2b61bea473755ebf6ca"
+    },
+    {
+      "id": "atlas-french-polynesia",
+      "pixel_sha256_at_216": "c1d1ed2c7fec36f955475fb4f20950dcb5f3fc07afbc589232de4051bc5d3775",
+      "map_only_sha256": "addb3a3ba25cfc4a8e65114a3ecce42a28aada9c45eb86c6b4c5403ce319c253"
+    },
+    {
+      "id": "atlas-gabon",
+      "pixel_sha256_at_216": "a598febcabaf3e670318317a3b60fd2f597da1825ea9af7c6a5caeac38b72f9d",
+      "map_only_sha256": "f87f438639b79d45870cf848b0d4609f120e215558df6888b53af66390f52eb0"
+    },
+    {
+      "id": "atlas-georgia",
+      "pixel_sha256_at_216": "f63bc4bebdb16a28e51c17afd078deb7b7054bdc25840df0e524a3a380febc5e",
+      "map_only_sha256": "7d13968b2379a281fcab797331a4e56b8b11e2044384b4ccda0e9332cc46017b"
+    },
+    {
+      "id": "atlas-germany",
+      "pixel_sha256_at_216": "a7b34b6e7030dc2e8d5698f9b752885d44ae5f2599fc5a40d81c3aa30b626d2b",
+      "map_only_sha256": "652261480437d8db3a606acacadf8f38f81ced182216ee5f897d00afca6ee7ff"
+    },
+    {
+      "id": "atlas-ghana",
+      "pixel_sha256_at_216": "9d8bd1778c2832ed99e914f1298cdef1b92ce541014a4af88c14276513b8f6b7",
+      "map_only_sha256": "6963cab4505e487120de9d495846ee042efac99dc8dc88da68159d44d64d439a"
+    },
+    {
+      "id": "atlas-greece",
+      "pixel_sha256_at_216": "b3c46c79793a8628fb47984e7b9d2833644d5db7d2bcd32afa78d016481c5224",
+      "map_only_sha256": "ad3e9ce594808fc9e8c7bebabdae2262aecb4d02190cd2ac3074c28658ddcc35"
+    },
+    {
+      "id": "atlas-greenland",
+      "pixel_sha256_at_216": "d2a4f7b4557c6e569c28d61941e300a90d71556d3efcafc8b9961474648fa711",
+      "map_only_sha256": "a332db64bec84c750e7b79d8681d643e94f84b8d14054fab58ff6baefbdf79c3"
+    },
+    {
+      "id": "atlas-grenada",
+      "pixel_sha256_at_216": "7682481fee2793bffde85c2db3bd0493aa15998bbb08019e4015176e72cc6272",
+      "map_only_sha256": "b2ba0c439ff58577dfaf619c3ac7a824a67cb2c32a4b2eada79ec2f195d943fb"
+    },
+    {
+      "id": "atlas-guam",
+      "pixel_sha256_at_216": "c9b6abe52afd4d42db103f8d10e6db2517ae58116ca5d66a96b956c0943406c2",
+      "map_only_sha256": "a17d4c87fd3a295a10a8e5432754f906ac322b84ec52fd945bc4a073af6651f5"
+    },
+    {
+      "id": "atlas-guatemala",
+      "pixel_sha256_at_216": "68f303d8a9cfb35fee4c856fe0c500960860c7fa5d9b426db214ce76e73b614e",
+      "map_only_sha256": "02d178ea101d175f38180dc70d881ac9a2b4faf5934ce0dffdc58708548f2bac"
+    },
+    {
+      "id": "atlas-guinea",
+      "pixel_sha256_at_216": "aef3baccaa0b2eee30492fbbd1b78c8c31d8ba2c28f23319ab8d030a4af45482",
+      "map_only_sha256": "30a5046525d9f4bfde7b208bd15de40c06d3c0e78c62a580e8c4bce44a5505c0"
+    },
+    {
+      "id": "atlas-guinea-bissau",
+      "pixel_sha256_at_216": "4abd34438bde64ce27d6ea621932fa1082b625c2e2a5ec968d8bc5a98c73b32e",
+      "map_only_sha256": "045c0651d4188ff352ec06f1adc428411e6236a8549e7e9a12e5585c0edcc7af"
+    },
+    {
+      "id": "atlas-guyana",
+      "pixel_sha256_at_216": "7184cfd222dfe56a37b930d1bbc97d664a528984d2b0c230e3a213c4ee0722cf",
+      "map_only_sha256": "c8b98989b38e1ab56caefb7357c24d4999d5232ec0e42adecd4b9cfa8d14712d"
+    },
+    {
+      "id": "atlas-haiti",
+      "pixel_sha256_at_216": "3adfca686c2cd2a7620a61a22f2865ae7c72240faa2d4817dd59c5aad180c647",
+      "map_only_sha256": "22813aeac035f99da0f75ef8d5270a8a8974cafe4bcf3d988975b6392e83d65b"
+    },
+    {
+      "id": "atlas-honduras",
+      "pixel_sha256_at_216": "986ddce0a17563406ed86672399ab5973944522d97009aeadeca9b00e3989a8b",
+      "map_only_sha256": "865cbe1d4bc68106f4a623558b4d69dcd44723120f6101c09b5549d514e45bec"
+    },
+    {
+      "id": "atlas-hong-kong",
+      "pixel_sha256_at_216": "b123369d0f08c9130c1f7b983a2a43f65145a077d4c5e8eefa6758a81a656260",
+      "map_only_sha256": "cf503a73a56101f15a9d50d9ced765e924f628c3b2e772e8db77903c7d24a01f"
+    },
+    {
+      "id": "atlas-hungary",
+      "pixel_sha256_at_216": "5cfce6a55f1b96aec933114e152e59af4391a65944d4ac8a596278239a363cd3",
+      "map_only_sha256": "1cf2dfd3ba1f0e6b9927cc195028225f0edcf0529707c1b1166d0f40ab8ef499"
+    },
+    {
+      "id": "atlas-iceland",
+      "pixel_sha256_at_216": "e9de691fad5e38afd888e729009f7757ab91d8244bab0fe3841764d68128936a",
+      "map_only_sha256": "590f4211328a5442b95d64bf69f31ad6b6c13c1c68de0f6ef4a7bcc30676ec25"
+    },
+    {
+      "id": "atlas-india",
+      "pixel_sha256_at_216": "370208c46f8265677abaa937baea8be9eb424a1f267d5db926b67ba16f0b6410",
+      "map_only_sha256": "2365317f8c44ca60a222c941f29c78d872cf0ae188c3bde78b6c3db41c93cd5f"
+    },
+    {
+      "id": "atlas-indonesia",
+      "pixel_sha256_at_216": "2d5ffb4e59fae9a07a0b510734b56f4695668b7a92ca8677958a3ac04fd35984",
+      "map_only_sha256": "51d92808c8beefd19a5464959a7c95def31c3371f703454440a29ebb4d8707d9"
+    },
+    {
+      "id": "atlas-indus-river",
+      "pixel_sha256_at_216": "0377db37d4789d8c141dbd4db3e449f9d83c568eedb1171182beea56ca4ba97c",
+      "map_only_sha256": "440b4b42ac4bacee21ca1bcef02a02af93dd7a7b61368aa312fdd1859c6cd252"
+    },
+    {
+      "id": "atlas-iran",
+      "pixel_sha256_at_216": "df3852918aab8599c0fb55eee1793e5333d0b269a8ed319045e82e79eeee23ce",
+      "map_only_sha256": "24dc215528eeec920b48257ed60308778adda85b2f031432b8d6071ea2730c01"
+    },
+    {
+      "id": "atlas-iraq",
+      "pixel_sha256_at_216": "e913f29ad693772fc71b9412fc4665b4669d0f969deb1dd51c16e96d7d8ade69",
+      "map_only_sha256": "d61fba219c61ad6cc4f118d5abdd41e33d7550ab3ac1c53b9ea156298de1cb9a"
+    },
+    {
+      "id": "atlas-ireland",
+      "pixel_sha256_at_216": "a9a1507805be892c8c588b6b757642d2c566e00b151b5582999e2c0899fc6a8b",
+      "map_only_sha256": "0e913ca78909541510daada39b8ab19e35d2397fc66ccce54069db7f606a8a68"
+    },
+    {
+      "id": "atlas-isle-of-man",
+      "pixel_sha256_at_216": "e0ec5961fe9e39f542786fbdde66eb9e9f93bf29052f3cdd6728b72cd3ddd055",
+      "map_only_sha256": "53d42047481ecdfe5bb0f08d6fc143065e77904bc86a1ccc1ca654bce3ba178d"
+    },
+    {
+      "id": "atlas-israel",
+      "pixel_sha256_at_216": "80899a469f4d540f70a7ab0b61d48a19d00e4e0c601c347a7174d972879e1569",
+      "map_only_sha256": "7f2ecc1dad43f0aa08e38d6a9ece3ea1e7ea9e65a85c998a7953f99a0b62b3fb"
+    },
+    {
+      "id": "atlas-italy",
+      "pixel_sha256_at_216": "469f93779476d012702421875ee8a40d4810fab557acb40fee5ac78e629d190a",
+      "map_only_sha256": "c70706657ac6b4f0ec8869fb48cbe715ded0ee59e0e45d0a4c49942791d86505"
+    },
+    {
+      "id": "atlas-jamaica",
+      "pixel_sha256_at_216": "0f7d3ffebf21b1d642779bb6a13651ef505eb9d64613792d6589c4efc31f0a78",
+      "map_only_sha256": "5fd0bd7fd98d92baa33e3daf3f0d31de1600d972fdcc263241319f324783a7d2"
+    },
+    {
+      "id": "atlas-japan",
+      "pixel_sha256_at_216": "3ccbca5360970fb6e816a1d5f41b080d1c245806c3ac0d75f443a97d40b1b933",
+      "map_only_sha256": "0c24d978e8834351715740d5ebd6612faab16f5fffcb54ab1bd27bce87193669"
+    },
+    {
+      "id": "atlas-jordan",
+      "pixel_sha256_at_216": "76a0096f73953b36ca63969f1839c1d50e4f71633d46c6db11c4e8046ea33e32",
+      "map_only_sha256": "1804244620df9d278509018434ebefb85b57608c62730713cd74711354c188a6"
+    },
+    {
+      "id": "atlas-kazakhstan",
+      "pixel_sha256_at_216": "b2539a5b6d588a52c38eb161ab589ef44df053754a36f2b63653d7cec0b23b33",
+      "map_only_sha256": "884380b216eef6b93f9b182778bd77b58389e9e47de505b6359d7eb2c406c3dd"
+    },
+    {
+      "id": "atlas-kenya",
+      "pixel_sha256_at_216": "da7a5369a060dfdc3647346a239a2e8b858c7d66766714cc18153b783bf27de6",
+      "map_only_sha256": "85790cd272252fd9b8327368ad0a0ff7a246237f7083138ad35cbb54003a03df"
+    },
+    {
+      "id": "atlas-kiribati",
+      "pixel_sha256_at_216": "1d0f52c6b28459e8d84a6e1ae24a5fcfda71185318ea38743cb5baf9a4d85bb2",
+      "map_only_sha256": "78e07b36025505279fcfe6f76a8be2b6a9acaf688a999847b8f8fdbf51955250"
+    },
+    {
+      "id": "atlas-kosovo",
+      "pixel_sha256_at_216": "e2451be52dc1db5f057a718e23b7bc8e4a86ceaa58d4f162b4ebddc51ff46eed",
+      "map_only_sha256": "5e569fecb9ef59e3cf17828e2f7b441ed8839853c91bc1a81ab903e71e39c14e"
+    },
+    {
+      "id": "atlas-kuwait",
+      "pixel_sha256_at_216": "54a431292bead6804ce8ded4a54625ee96bc7f2b27f1ce53bd38f84ee45de747",
+      "map_only_sha256": "b604216a964c765adf9316cb7eb655567ae9725920174572cbb8625b8e53283b"
+    },
+    {
+      "id": "atlas-kyrgyzstan",
+      "pixel_sha256_at_216": "86de68a5a77130379f7b7179b9d95ee52c679b09f3b06de10dd782e948d274a5",
+      "map_only_sha256": "e1660d3189af3c3998f065d0bec6d5e7c9a5b4e6e64dba1315ad4742467caf7c"
+    },
+    {
+      "id": "atlas-lake-baikal",
+      "pixel_sha256_at_216": "da4e2726faa3460a6e9eb95207318125e1278bed0c405566908273b24a71b2d6",
+      "map_only_sha256": "21d875877152813a51eff62e93d87fe5e02dbf1591d30740addbe49376186ee7"
+    },
+    {
+      "id": "atlas-lake-geneva",
+      "pixel_sha256_at_216": "9d263c48ef94bee5c435cfd5197c3aa2d5ff77df786f7ae796b2185eb5f8bb42",
+      "map_only_sha256": "a283c1f268ac2c13bd5cef1610ab6f3cbe6446b78a459bbde5bdfdd63fbf5168"
+    },
+    {
+      "id": "atlas-lake-malawi",
+      "pixel_sha256_at_216": "9e8979a38a8ff0a231740e726e83b89f7ef2d09070856d70c33cd331af4245e6",
+      "map_only_sha256": "c721325fa5a5fc18e75a92dd595de2698d3333f24a95a483f8543b407a101a3b"
+    },
+    {
+      "id": "atlas-lake-superior",
+      "pixel_sha256_at_216": "88dc35b20b770a4209c4592ca5f9f7f392b7feee39a626734105f720bb849a79",
+      "map_only_sha256": "d3ca1b0ef7b329ed64f25609307ca4d0c5c8b4dd82ed2c9b70649be0e2aa4256"
+    },
+    {
+      "id": "atlas-lake-titicaca",
+      "pixel_sha256_at_216": "ae3e6219889d3f3e39cff97d124e1eb93ccf9bd20fd6ddaaed5fec5bf28d2896",
+      "map_only_sha256": "ab5b8430bfd64dcd3b1d412aa8a4188c6615f3299772b55da04ba9da09835429"
+    },
+    {
+      "id": "atlas-lake-victoria",
+      "pixel_sha256_at_216": "6ccc3ff6fbf1234024fa53af0093da1f531ca9c28c0ead6da7ca248f5674e0d4",
+      "map_only_sha256": "47043965b09451cdf792450a289e2368056d98943e300bce0c6f4fe28d7a97e7"
+    },
+    {
+      "id": "atlas-laos",
+      "pixel_sha256_at_216": "217ef5b7033cb0f50f4776b006867ec92a2ff2d11230041c571cc553c29d3340",
+      "map_only_sha256": "9eeb69162727fc709ecb224e1148ed7ecf3a9b71fdf271bcc66a259c9e90b3d2"
+    },
+    {
+      "id": "atlas-latvia",
+      "pixel_sha256_at_216": "38fc026c039812ad68af61306c765a9f41f2349a6312809322e64ddf93040b89",
+      "map_only_sha256": "afc2d4aceffacff8789b8e4c376bd9084079eeb5ba9fed728a5289bb494a0380"
+    },
+    {
+      "id": "atlas-lebanon",
+      "pixel_sha256_at_216": "5caa7d784ff96bbca3c53e7d057e68062701c70117b4f6c1fe2cd316e1346335",
+      "map_only_sha256": "1fd0bd683972bb61077e0a3b0c49a0632bb46f02d07f3d44a1d7869e9a6cdcf6"
+    },
+    {
+      "id": "atlas-lesotho",
+      "pixel_sha256_at_216": "639c149641a2a972b6665b93bbe52a2f00d5e315dcbde73d48109cb92b5aac87",
+      "map_only_sha256": "c28cdb350d258833c1dc47f34fc7770640025409901fc14c1dad8d0fca4814ef"
+    },
+    {
+      "id": "atlas-liberia",
+      "pixel_sha256_at_216": "be1e4bdd7009406794234acc18eb527c1d46c03260beb03f9d2475c248a33a21",
+      "map_only_sha256": "025b1770483a7ab6d412c8d7df0e0b1f1570754ecc9117d2dad1d36b830402c1"
+    },
+    {
+      "id": "atlas-libya",
+      "pixel_sha256_at_216": "5f397cd08db92a6f209326f0754cac311fa121e4fa1c9018002297df1d2220be",
+      "map_only_sha256": "2a19c66d08444ab776306df374ba3137bd56bb6707644f1cd6e191dc3c01e283"
+    },
+    {
+      "id": "atlas-liechtenstein",
+      "pixel_sha256_at_216": "8c0e7aa3bf330e6521c6c78088c13d65cf929a69f76e5eb3076a81f650af21a3",
+      "map_only_sha256": "bea9d9b7650c46cd6106ffcf0059f7244a2d0c6f931d06d0bccc3e00ae5e01f9"
+    },
+    {
+      "id": "atlas-lithuania",
+      "pixel_sha256_at_216": "0abcf36eef6c6c9b9308e1b795441f11d92343a29ce6ebd9d966526f36812f9b",
+      "map_only_sha256": "aef8ef2447fe5e6d0f01c4dd867ee2c86c6f1e92e5edbf10892b834a01ec5741"
+    },
+    {
+      "id": "atlas-luxembourg",
+      "pixel_sha256_at_216": "6dc482c4db22dc820c6ac67a899bb31fae219c663371b6a16416deaac79b4e29",
+      "map_only_sha256": "26556cb4941bc7448a6a1b4dbf8eaa6af06033914239e8e1d1e044654e51dfa6"
+    },
+    {
+      "id": "atlas-macau",
+      "pixel_sha256_at_216": "d1ab25899f6f2762128d2d9a3bc8cf09238911a394633eb9c519af0f462a40bb",
+      "map_only_sha256": "52d8a0dc377d02b27ee7c96dad0b264cf3df6ffb94adc7f1dd462d3960986946"
+    },
+    {
+      "id": "atlas-madagascar",
+      "pixel_sha256_at_216": "d70701eaf259b32210baefeb4d6eae6890c525726989c9554f0ceb23ea359165",
+      "map_only_sha256": "46a3b115204610cd8a4017f3d1118af435d383d3b89ffcdab00535c75ad43b2a"
+    },
+    {
+      "id": "atlas-main-hawaiian-islands",
+      "pixel_sha256_at_216": "d319c7f220f1ae3a944940b94b09b62f2e7c3a608196d2602a4f00aa444929d9",
+      "map_only_sha256": "b0099c60e299d0389f6657755759e28d87cc32c4d6401d59399b15300071486d"
+    },
+    {
+      "id": "atlas-malawi",
+      "pixel_sha256_at_216": "f4768f71d3c2962b569c27757fc2cea2abf7a473935449e991aba5ed78b590a0",
+      "map_only_sha256": "f39425d6674eb7e9d083c2a9e6bf9d2237991a138ba4024409b8f214bbe66b1a"
+    },
+    {
+      "id": "atlas-malaysia",
+      "pixel_sha256_at_216": "15505253bf77d2708a663ea47d6e36934b8b3e99e9db568133e7155849123bb1",
+      "map_only_sha256": "ebb2567ff058e03b6eed7a453ac147e9e8e150e4f6e0d5b8c30adad34c3edda9"
+    },
+    {
+      "id": "atlas-maldives",
+      "pixel_sha256_at_216": "4c6c5d6ed44b55bc5b53c67c3ebf3b9cdf535d919d9bbe4a28be0cab2506aad8",
+      "map_only_sha256": "c1fa62ed236157e6acdb5c98f49b323367b994b28648c32a4f20cfc53be171bc"
+    },
+    {
+      "id": "atlas-mali",
+      "pixel_sha256_at_216": "3ebb6dca0d6f24bb565d46f08323899739935aede8639ce1f909cc456c2cb2b0",
+      "map_only_sha256": "e73458234dd7f475fad3e4e42fd14d1f6fb84c3fcd1cadfa37a487b767424074"
+    },
+    {
+      "id": "atlas-malta",
+      "pixel_sha256_at_216": "19483310dd09aa2031709b0d8ed159c25b25bb2c635cc19eb45db99d92e684ce",
+      "map_only_sha256": "e34b639c6e1b191c71a1c306ea72941b05ab4b3796610b42da719c42d875280f"
+    },
+    {
+      "id": "atlas-marshall-islands",
+      "pixel_sha256_at_216": "634f8e6e9692939270ff1e9cabd680bc5365556940861bf3c3b271d697860ee6",
+      "map_only_sha256": "95d8e9182a4950e7697976592722942cda311df0d57780e356813b2d0f9278bf"
+    },
+    {
+      "id": "atlas-mauritania",
+      "pixel_sha256_at_216": "450c854b268df70b0c7f7448bc44ed489841ae2edd6dce1b466cf46854cadb25",
+      "map_only_sha256": "759115e703a893211a9e855a275d863a77674140522fe368f85a6fc052205119"
+    },
+    {
+      "id": "atlas-mauritius",
+      "pixel_sha256_at_216": "9b48f57ee913ec8d07e287e51804c748fd7aeda9deadaa83c82b61814a2dfa49",
+      "map_only_sha256": "567746afffd923d763c5bd7aae128cc681535cca1f38a565a4c20c8cdcbb74a8"
+    },
+    {
+      "id": "atlas-mekong",
+      "pixel_sha256_at_216": "cf717c9b455329d0a9e327739fdfaa7b89d08a9e562c45e72974d6851d5e71e7",
+      "map_only_sha256": "2ce4658a93550430990df60911ceafaad9e9723f470b3c00ded5203dd9542602"
+    },
+    {
+      "id": "atlas-mexico",
+      "pixel_sha256_at_216": "acdb5db884025260822edb22a2e66eefd316dab3d1c290e5408b9a0ded8037c3",
+      "map_only_sha256": "858ebce367b7eb86acd7b0494a85031c3a40b25826a691f8aa2f82f09a8b6481"
+    },
+    {
+      "id": "atlas-micronesia",
+      "pixel_sha256_at_216": "9120de646bda4afc6f7b484d68071bb3dc49c239d41db21d8d4b571d20710ea3",
+      "map_only_sha256": "eece2167209c1861f073ff1196de0a65df9f619a82bebfa91c125a27ef4620f4"
+    },
+    {
+      "id": "atlas-mississippi-river",
+      "pixel_sha256_at_216": "1489bcdf18ee3e5b3d19d88ebccc09a3542b1372bb2722be2085007b7dc63f29",
+      "map_only_sha256": "deb6febbcec1325812ddb5405077af42f761562fdaf553703c4b78886ed07213"
+    },
+    {
+      "id": "atlas-moldova",
+      "pixel_sha256_at_216": "32cf024eec73cb28ff90d022d65fcd87af73179b7704bb1ad86e5dae267a30d7",
+      "map_only_sha256": "17821be0c8ae8e02148a4429ad3bbdf938c7f2ce7ff7b01cf5c890853c95a09b"
+    },
+    {
+      "id": "atlas-monaco",
+      "pixel_sha256_at_216": "46d8cdd5c006a8b8db4b4073e36494a1d09e65c8000598c94feba0fc7bfc968c",
+      "map_only_sha256": "9802c151de60cc72681e90bdefd53b99e4253b1f45a1ff43bc38bc9945113ac8"
+    },
+    {
+      "id": "atlas-mongolia",
+      "pixel_sha256_at_216": "799ee40ca32ca990c81d2adc78fe77b412a6f6b3cc8061b6f4f79cb0c7195e3e",
+      "map_only_sha256": "fd9a879324ef62ef7388e0d2a2d59692590bcef50463714258b330445abf0877"
+    },
+    {
+      "id": "atlas-montenegro",
+      "pixel_sha256_at_216": "5119362b65d6c36f34cc028c24271b3d5e5b6327ec9d29224219fe103148c9cd",
+      "map_only_sha256": "7f94f4397a0740e5dbff7275767262e9b29e8add7ad09d70052a3319c5825bac"
+    },
+    {
+      "id": "atlas-morocco",
+      "pixel_sha256_at_216": "48b680c5c926b60abe09ea38e244bec5ac0f2e3dea6f5577c06b9b169b1dea5e",
+      "map_only_sha256": "b69541b8eeac0ae5acb6405a7ae7be932a6d4f55cb7cdc722b262b4c44da5c00"
+    },
+    {
+      "id": "atlas-mozambique",
+      "pixel_sha256_at_216": "e5c3d89e194363858de27d4ed9aab8f9f5d6387d377e7ae821d5d96fe744d9d1",
+      "map_only_sha256": "c778bc349390cd6f5b4dc303d7b810fa5e3d4af8c05c8324fcef1a09c133efb4"
+    },
+    {
+      "id": "atlas-myanmar",
+      "pixel_sha256_at_216": "4d3a104157540f67c73ed7b36728f8a4bdbf3fb01694b11f53be77ee4aa52a1c",
+      "map_only_sha256": "272633d4ac4801ecfb5d0971e3f91ae87de0c81b41e3f12bbf60e65ca9845dbe"
+    },
+    {
+      "id": "atlas-namibia",
+      "pixel_sha256_at_216": "54bb0800b627e54d6052b5439dac1ac62cb25b40bfd8b18e56950e7b039304aa",
+      "map_only_sha256": "ff9b0a3992a8f8e0b7568efe8dddb4ea30e498f134d838ec4849caf4c8b4f2f2"
+    },
+    {
+      "id": "atlas-nauru",
+      "pixel_sha256_at_216": "0fd70bb7568ace11d9072875cd178feae19d05b7040f8488aad097ed678d8f26",
+      "map_only_sha256": "bf4c51ac51987c006a1ee0520d375424159c1fef44fd15d517886ebfc1ba4a3a"
+    },
+    {
+      "id": "atlas-nepal",
+      "pixel_sha256_at_216": "590f02dba3cc02e9f901126997324da39a5f9df0d1466275d529bec8ec9d1602",
+      "map_only_sha256": "18024de2dab0c1eaf7aaeb7e23120e7e24aaf1b53ac5c7323b33b62d62ca0d7d"
+    },
+    {
+      "id": "atlas-netherlands",
+      "pixel_sha256_at_216": "ac0a3ad6177b66b715ba7430213edee1bfc51ec9b74f15eb2b246e8f01449d3d",
+      "map_only_sha256": "6830e5e369e42b3b4cdbdbbfc74ac3d8f9f671bc0d94b9e375b11e3736cafdaf"
+    },
+    {
+      "id": "atlas-new-caledonia",
+      "pixel_sha256_at_216": "3f3c480f9f5eb6084587ee82c331eb5d82f8497116f1d05144068c9c95635460",
+      "map_only_sha256": "20e9b9a9ceabe900bb530fde774198772770483ffd4566d6352f6c43392623e0"
+    },
+    {
+      "id": "atlas-new-zealand",
+      "pixel_sha256_at_216": "f5e690d51d286d3b9bfa64f4d8d37f323dc32b23bf41b87562b1c4d249478a25",
+      "map_only_sha256": "d029d6888ca8a5948d6896f40a036da45976ed345ca669f8538a46aa1d562d52"
+    },
+    {
+      "id": "atlas-nicaragua",
+      "pixel_sha256_at_216": "f6016145f03fea7181f5e8192211aa34de30e5bfdf7ec654359b927b7955300b",
+      "map_only_sha256": "02c1b7b819a36d926bbfebce8afd55602abf13e24d4b9095531283a95922b96f"
+    },
+    {
+      "id": "atlas-niger",
+      "pixel_sha256_at_216": "77f7b5a66568ac907385569a810dae0abf446fa379fa03cf99cd46229dfa2275",
+      "map_only_sha256": "f2d18c4ce87536b46eedac2c958b74c78156b338719a752639358cb9e23ebc0a"
+    },
+    {
+      "id": "atlas-niger-river",
+      "pixel_sha256_at_216": "5f794417cd09d723908e91b6304c7db87c512b1462d306a9d9b4824651093816",
+      "map_only_sha256": "55766424918904df7150f9d3e0a7c463ff6cec8b3af442ffb16a045ae750408f"
+    },
+    {
+      "id": "atlas-nigeria",
+      "pixel_sha256_at_216": "e2b83be71a20b898cf8cd30ad9a4bb204926fffcd2b6a4e31e01fa092d696967",
+      "map_only_sha256": "37de9bac16d2ba01d96b07071f5b00836387ed876eaef4fb92a822995e6aae66"
+    },
+    {
+      "id": "atlas-niue",
+      "pixel_sha256_at_216": "b3ca07421d8bd5ecc7b9e7105facd1ea4f4a09db2660573b08ad1cbb4368efd6",
+      "map_only_sha256": "90e3766b51182e6578d44e430cffce9e5472ed2dfb11c0c410b935e80505e5eb"
+    },
+    {
+      "id": "atlas-north-korea",
+      "pixel_sha256_at_216": "1119b6c52acde9fb15adfd1f4f61025b0612ed2bce9d71d80ad076562757738e",
+      "map_only_sha256": "7e2dfc4b7ca68712bb0004ffc982c37a4cf20339a3f02f4b107b6ecd44ac12f0"
+    },
+    {
+      "id": "atlas-north-macedonia",
+      "pixel_sha256_at_216": "335b9b3aec49191fc8f4d4930463ee14c82c511b17d05bdbafb8ae46358f4af9",
+      "map_only_sha256": "a4561821879421bb510979c4face81a7bd283663da58fa564a62c1783869d821"
+    },
+    {
+      "id": "atlas-norway",
+      "pixel_sha256_at_216": "c01c9e6478dc942ed788c4cd3bb5ecf70ee9866a69c2949a4bda4cfe9efbfdd6",
+      "map_only_sha256": "5768f156b9bdd2ee9defed98abd47435101e9641c18e2413f323654dd13b47bf"
+    },
+    {
+      "id": "atlas-oman",
+      "pixel_sha256_at_216": "db17ed6fa3d819d84d0abfc56acdb21dfbddefed1549db6f8ad7397ded3da625",
+      "map_only_sha256": "dd3ece96ce2790cae3b4d0d848f99c8ce3c5795ce0435c0f5615e1fbab35df41"
+    },
+    {
+      "id": "atlas-pakistan",
+      "pixel_sha256_at_216": "aab672724e94280f061f3e69acab5d62dbf040e9a02281b6136ea0b900d9e267",
+      "map_only_sha256": "d79729ab6bcbecb6af9408a0d08235fe21e5e8037a362b4211fbb3d8f28bbce3"
+    },
+    {
+      "id": "atlas-palau",
+      "pixel_sha256_at_216": "3e6085c8c42ec80674ed8c2b36849db1469c5aa469f9eb8a52ea4a11c4bc06ff",
+      "map_only_sha256": "f9be8945d73d511cd0edf470d5bae830af799219db1208105d6c8e39ddf81c82"
+    },
+    {
+      "id": "atlas-palestine",
+      "pixel_sha256_at_216": "e71825875a1dc92a51f904b806b43eee3790da05329e8fba030244fa65620e57",
+      "map_only_sha256": "61710072ac112062e0e32f24974feef265b7913568ff02a85558846a1f98db12"
+    },
+    {
+      "id": "atlas-panama",
+      "pixel_sha256_at_216": "7cde7aa1346b262890ae95a8734ceedd62229ab374efb0a42781e7197d69cd8a",
+      "map_only_sha256": "4444d331539a7e7ff9965017c1a84608eee371fdb2613bcb08719c2ee2292eda"
+    },
+    {
+      "id": "atlas-papua-new-guinea",
+      "pixel_sha256_at_216": "1705f724b6dbbdf4a9c35826fb29d080552def2beba8aff5765e8282d877e0c5",
+      "map_only_sha256": "2bfce982de9c3b81e40d440941a87ba4412a94e281c4adf1ef657c20db07e010"
+    },
+    {
+      "id": "atlas-paraguay",
+      "pixel_sha256_at_216": "2d1de148aefcece5516f3569061a279fe59382f286fc615b550f45375ab74e1d",
+      "map_only_sha256": "4c0e01b15370dae190bec85db473d726cd3f9d569181153da92d025d89b7f754"
+    },
+    {
+      "id": "atlas-peru",
+      "pixel_sha256_at_216": "0952c736584a01422a7a808980ac15857f0921d9b1f780305b7d234d04928bb0",
+      "map_only_sha256": "5f1c50bb4ebf357f3973667e3a2fe3a0d208e53053ea4a9ba726ad64d9987bdc"
+    },
+    {
+      "id": "atlas-philippines",
+      "pixel_sha256_at_216": "32496caa58f223a203b06c6dfe983a24e7271973eaf352030f5c25916e258505",
+      "map_only_sha256": "c0161ed66d27dade4603a9c9f64ef5e135b48d3b18fa25f680aa6aea8fa7eb91"
+    },
+    {
+      "id": "atlas-poland",
+      "pixel_sha256_at_216": "b46679d51dfc781192233931c5887fe5c49d1fbc01bc0c688244a41d7256e8a2",
+      "map_only_sha256": "9148a4f74163a08ab8c67b96d06d40021a8642058fe389e3a1e321439cf3e36e"
+    },
+    {
+      "id": "atlas-portugal",
+      "pixel_sha256_at_216": "96ac14a25dadb00a4386e7fce030b028ac708b9310cd20e0f6234b4772f53de4",
+      "map_only_sha256": "7f052842669eaacaeddef209ba5d0704b1c7e2aa6a8413bb416816d87f2543fd"
+    },
+    {
+      "id": "atlas-puerto-rico",
+      "pixel_sha256_at_216": "ae049d9c05eae9b59aaccc6324fb228835fe8a6d43f747463543291b165ee87f",
+      "map_only_sha256": "c6d1bac76538af17daecec9b90472537ea06e0f0cd55f68ff8556070c928ba79"
+    },
+    {
+      "id": "atlas-qatar",
+      "pixel_sha256_at_216": "52414bef2c04bd3b07c482a8323aa802e319cfb84c363bf55fd496ff6de91602",
+      "map_only_sha256": "32ef0b31f9666e43017b133732441a4864af528d5c14ea9f6e698a8ab5793abf"
+    },
+    {
+      "id": "atlas-republic-of-the-congo",
+      "pixel_sha256_at_216": "d89a8a590b49b180b22856e10f212d2d60da6a6c76f989e0a16cfb5c0c2aa9eb",
+      "map_only_sha256": "a5c25c8245765fe7098b7b2a653aa1475f9324315777d7552834dc7b31053d9e"
+    },
+    {
+      "id": "atlas-river-thames",
+      "pixel_sha256_at_216": "6df20da4615a0c31aad237c29bdab0847a6bbdbc13062a2dde48e570ac9677dd",
+      "map_only_sha256": "d756a08b3a75e199185140fd173d9ab24a5fee5a063cdcc25938147b0e018e2f"
+    },
+    {
+      "id": "atlas-romania",
+      "pixel_sha256_at_216": "90302bc887a543a17c54437386b08b9fcd8dbf70a08349872334fa48a3306f4d",
+      "map_only_sha256": "deceb850a14ac4077d78cc1d9174d25f5d2ed8472c74d6d23c2fc98350603e24"
+    },
+    {
+      "id": "atlas-russia",
+      "pixel_sha256_at_216": "2942027f7e43617b75fcf8ba788bdd945ff29e97af86efcef67bb082d8b09928",
+      "map_only_sha256": "6afac2986436813307cefa40481b5897099e4d16cd7a7bb5074184dc4fc74500"
+    },
+    {
+      "id": "atlas-rwanda",
+      "pixel_sha256_at_216": "252faad31dfe8307b27dc2cf20f3db61af1b7c64984eef39d26d0c5bd8509c46",
+      "map_only_sha256": "63903c0cd764e8f7d7b6d7211b024d61b43e89f3ff5916baa160d6b3d26999cd"
+    },
+    {
+      "id": "atlas-saint-kitts-and-nevis",
+      "pixel_sha256_at_216": "36d82878d2e2258524865dcc9e541675387f5d1b992dd69f8be1fadee4b6c73a",
+      "map_only_sha256": "63cdf70a70be8c231b928add28215bfff4ee444c6c5093e571cd383fc8c171c9"
+    },
+    {
+      "id": "atlas-saint-lucia",
+      "pixel_sha256_at_216": "321a13c904a32de9e5b978771bd281ddcb951bb953de3448c4dd7face92764b5",
+      "map_only_sha256": "a9e9e4c324bea386dbc629658fb6e96e7640eb5940a1b5ddac06363bad6d303a"
+    },
+    {
+      "id": "atlas-saint-vincent-and-the-grenadines",
+      "pixel_sha256_at_216": "52a963a0b8d98d49ffe8dbbd675cb4450cd9b727232e9b9486540fc1ee23ac4d",
+      "map_only_sha256": "a9efb9300c5ae98b4d69cd56744fc91f1e2ec36e70b2a8b4ed6144425805338d"
+    },
+    {
+      "id": "atlas-samoa",
+      "pixel_sha256_at_216": "86b72e5f79793898d144c53f8a3e4ec3718bf95677a1fe473136db6c144a5236",
+      "map_only_sha256": "d8f950feb1b79cef42aea9d7aaa08d93fdff1a940a5fb87a36c0cf2af6d07ec3"
+    },
+    {
+      "id": "atlas-san-marino",
+      "pixel_sha256_at_216": "77bee484d6208660e03931e1e0326e0da14ef0f3248e6c6bc23e0a4c643aaf84",
+      "map_only_sha256": "5636f1c97253ae3885e4a61d58bb17e19a81f21bb2e4f3db4d71b1e6d9f68cfc"
+    },
+    {
+      "id": "atlas-sao-tome-and-principe",
+      "pixel_sha256_at_216": "22182806fb22871ca99fe46f80829d7876a9b4f7164d1fe4af60f9670add9270",
+      "map_only_sha256": "684c692d34282da416fe6039888fa523d69b301e41a33d5bcc500dee9fe3d88a"
+    },
+    {
+      "id": "atlas-saudi-arabia",
+      "pixel_sha256_at_216": "f188259d04801c9aa21db3d36f82281ea99e33c99b8bb387b79c849546e1bc7d",
+      "map_only_sha256": "2356879ef2f8b19129e550ea371b9e884937451a293961649b6763e6e62baf22"
+    },
+    {
+      "id": "atlas-senegal",
+      "pixel_sha256_at_216": "566f4718b3598855b17082b8da2867c6f3b2d1e775a68076be3fd56f4d9cc1a8",
+      "map_only_sha256": "6da391ea8ccee1b4bb86b35d30c6383bafa0a34452abbc425495561a79f6305b"
+    },
+    {
+      "id": "atlas-serbia",
+      "pixel_sha256_at_216": "c8bd64038ac2060ae0aaa8b703f6fdb5a411c08c99ce26505d70ac3bd8f2862a",
+      "map_only_sha256": "c7c291a25dd6d7369c8b6851e1952e3774c8af322d273162e8536ee462566ce7"
+    },
+    {
+      "id": "atlas-seychelles",
+      "pixel_sha256_at_216": "1159a91c641e50f623a28e74985946a478422cd97c82b09907c7376ec536229e",
+      "map_only_sha256": "677dacbd6d2ac027468c2b6ca9037b175920de40827464709baeab3445e90084"
+    },
+    {
+      "id": "atlas-sierra-leone",
+      "pixel_sha256_at_216": "c5dc57a7b5bf714a3e47ef7ce7768c62251dda302f4f3502ef3d3f0c823ac4fc",
+      "map_only_sha256": "04b5a00e2dd178b4d8171b36e3cee075fbe934052c44acacf5521d3135a4f400"
+    },
+    {
+      "id": "atlas-singapore",
+      "pixel_sha256_at_216": "170bac9942141fded7811ec160249d9e8eddb1e514b0d77f71906a3e37a83545",
+      "map_only_sha256": "8769f9afa073a4752b85178f7b5ba3fc06b37b5460923b3866a1acd42b97b9a4"
+    },
+    {
+      "id": "atlas-slovakia",
+      "pixel_sha256_at_216": "af5cd7459426c4da1f40bf32456f2ebd6b45aac1b822b7bb010556ef04ab6eeb",
+      "map_only_sha256": "6288adfa52da0fecd62c319d539903b3ca29ebd9048ee41a90b02b80f26c0e5a"
+    },
+    {
+      "id": "atlas-slovenia",
+      "pixel_sha256_at_216": "676e62cfecff0ce703dff4660c6725b589d596ad5586c1125d3f6c034235b9f0",
+      "map_only_sha256": "b3b72e7f4eb140c4445fe418eb2ede19c46fb0af9b868405b728acbf33351cc0"
+    },
+    {
+      "id": "atlas-solomon-islands",
+      "pixel_sha256_at_216": "4884a381f12c3eb389521a88ce8b642920e3c07c29322278cad1bc7babdadab1",
+      "map_only_sha256": "f3c082423f96e372c95d0e44eb030c0ea685e79c5dc73ed44575f6a163332aa9"
+    },
+    {
+      "id": "atlas-somalia",
+      "pixel_sha256_at_216": "c8c2e7bbe0768c66d89f42ead328d3a833eeb4229f998676d9a5f7ebe57a7157",
+      "map_only_sha256": "81d3866de0b69a21075ac1a29ae1220710bea3c776b774a69135f6c56ff51945"
+    },
+    {
+      "id": "atlas-south-africa",
+      "pixel_sha256_at_216": "0a12506291ccc78518d8d9809182326480bc79ba833695771f749bf88c1713b2",
+      "map_only_sha256": "e96a5ed9760a78e80720efc267061ef92511f7f19f958432b8911df5e3e37daa"
+    },
+    {
+      "id": "atlas-south-korea",
+      "pixel_sha256_at_216": "c388fa07ad0a0d9a58a11f7d8d5b8b574e4289a7e15e11a858ce10992014b8b5",
+      "map_only_sha256": "b2643be709f2108b690d927536380e3e971a107479cf561ae72b70aad93022a8"
+    },
+    {
+      "id": "atlas-south-sudan",
+      "pixel_sha256_at_216": "ab1de97dfbbbb20ab165a49269d223ad08d978f08628327770a410efa48780fc",
+      "map_only_sha256": "cbd15d09d548ce09262bc49c4c7d35f7c0608ded2a544e73d68e375a5e7db21b"
+    },
+    {
+      "id": "atlas-spain",
+      "pixel_sha256_at_216": "3ab3509f3be2d89d466679cfcc7efb99ed5517da143a05c8d1e6696e8a54835a",
+      "map_only_sha256": "4d619690078c35305ac2f1096640128fb2f30d43f5d4e3ff707fbc1f951a6f21"
+    },
+    {
+      "id": "atlas-sri-lanka",
+      "pixel_sha256_at_216": "22bb26e1d7b208292d70d67806285ff98b7fc1bae6fa02af9dd4d29422cc4388",
+      "map_only_sha256": "a0bb4452b4604e1ce2d6e8d971fff474c0c1ed2e909b0c267b65c4d055753a73"
+    },
+    {
+      "id": "atlas-sudan",
+      "pixel_sha256_at_216": "429a84e3ccac2e27dcd1ec1d615a34181e2a1f012de863897b329e7bb2e308f7",
+      "map_only_sha256": "54b8de9f2138165532fc4be98ca21f1ec1ac5bde444141d0a9eb068518d8e0e2"
+    },
+    {
+      "id": "atlas-suriname",
+      "pixel_sha256_at_216": "d47d7e26f2fabb6acbf85872643b7a4d8946a9f9d83f76d4740c5d4201095f92",
+      "map_only_sha256": "6fa0b906b1d6d5e05284be948ea922d3e2da65df9f74e90e8efdb4418742f298"
+    },
+    {
+      "id": "atlas-sweden",
+      "pixel_sha256_at_216": "33428b11a282f02268607049e1c5006d0e9180deb2c5718fabdb06346a841c7e",
+      "map_only_sha256": "53b06248a5807a531de17d4034359c359e58a0833f9612b146899158051b9cc3"
+    },
+    {
+      "id": "atlas-switzerland",
+      "pixel_sha256_at_216": "9b5e8c8bef5074849e980cd7fafbd11e04fd994dccd71ca0e507f10c267e02a3",
+      "map_only_sha256": "060cc0f9c15fe4c529e29f358e62792bf27b67918282051104f6ee6eb5449af3"
+    },
+    {
+      "id": "atlas-syria",
+      "pixel_sha256_at_216": "fb8b28dff219179eada77e07d33dcc67588e1b821b787a462646c6f3e3868c22",
+      "map_only_sha256": "c3ac4ceb78eb49c403da1193a56e1940c541ffba08cd9f68ee60e8e9a48d7bfa"
+    },
+    {
+      "id": "atlas-taiwan",
+      "pixel_sha256_at_216": "9b46b660ac7cbf33eb59c7512b9df833b48f558a8df99bcb74f27d22b7dfbbe2",
+      "map_only_sha256": "a89681bc0bf76c390093c44c61182943d316506d28af020bbc1b2f2fd9698e50"
+    },
+    {
+      "id": "atlas-tajikistan",
+      "pixel_sha256_at_216": "0c46cc75b1117e219df64ef5e74a40fe2fd6e763e570ed4b4b20aa5b9e6c161b",
+      "map_only_sha256": "798ade8420c8bff9b943191132f9c4ccab03593bc6ec3754e0035cb3cde6e9a1"
+    },
+    {
+      "id": "atlas-tanzania",
+      "pixel_sha256_at_216": "c46bb60b0ce2732d27c44a4ca00f76103e667d87df7021ece8b6e47daf044121",
+      "map_only_sha256": "560cb188dedcd68647c267514863736b2cf081b29895374bed6ce0093387a744"
+    },
+    {
+      "id": "atlas-thailand",
+      "pixel_sha256_at_216": "03ca11d1c9fa9882928e492b1362ff4d9fb436acf6b8a0e7b527a747df2c5dc6",
+      "map_only_sha256": "1b4757ca16b345a217c10d1a2b4d9d7de1b5042cf3c8cea1145a930dc48b1e80"
+    },
+    {
+      "id": "atlas-the-bahamas",
+      "pixel_sha256_at_216": "6f82755ef9d58eeba845aacb6b1851b20fa911fa107af6c86bef464fac813f72",
+      "map_only_sha256": "8874b3b94648656a8f16f4dc0737fd0cf8d7b0a15f8f06af7490226fc88be2b1"
+    },
+    {
+      "id": "atlas-the-gambia",
+      "pixel_sha256_at_216": "4db12a559dea4cfc572ae5a8a14bcd48aa8b33b1776847462137d7aa277e2658",
+      "map_only_sha256": "6a08a79858df8fa7e08c567e184e2d911d7aaf4754b9ccbba0370a019b8d2757"
+    },
+    {
+      "id": "atlas-timor-leste",
+      "pixel_sha256_at_216": "a94058e518583c3604a9298d1d2132dfba3ab627bb02cefe708e28fb33a454e1",
+      "map_only_sha256": "5e33586aeccdc99d6ebc468ec8b9e3e69f1690b3a99817f3dbd5219b355cbf22"
+    },
+    {
+      "id": "atlas-togo",
+      "pixel_sha256_at_216": "5adb17198a25a731de121427e58eb2daf990470e283012d6006031cac837fbc8",
+      "map_only_sha256": "87c497e23c9c3ad2bbde94da5e90f91c7d9d7e39ad5ad9db9fe61ac3ec20b30f"
+    },
+    {
+      "id": "atlas-tonga",
+      "pixel_sha256_at_216": "ad6b06c7d7e00899cfab5379a69b4397b18af0775abb4631a4914112745fc7d0",
+      "map_only_sha256": "8761f4e1e24a281d2c4ec66b10e39b83b283145f4db3248f8b4273403bfe38d7"
+    },
+    {
+      "id": "atlas-trinidad-and-tobago",
+      "pixel_sha256_at_216": "c8a46dce6104040c36c8f43a6f380634c4079ec3c92c55b08a509111aeff4d10",
+      "map_only_sha256": "c04e52f37f90341f2da61bf577b6c74ef7c61eb58d6d0c98959fb64e31e954f0"
+    },
+    {
+      "id": "atlas-tunisia",
+      "pixel_sha256_at_216": "24081a122d6da411643fd5ca3b571f6bd99c8871423df6ea5629b59cfe0d81d2",
+      "map_only_sha256": "da565628e4f8174c76264c1c755cc4d0f5bf71cb2ba8a3011b1a0e6b078025d4"
+    },
+    {
+      "id": "atlas-turkiye",
+      "pixel_sha256_at_216": "52892c6dbb76142ee30a06f2fa30adae243b9d0edd95fcc0bca187eb6f3faae0",
+      "map_only_sha256": "f6ad3595ba85aaff970edde1f76c62df61328babc71daa1a009104356e61db4d"
+    },
+    {
+      "id": "atlas-turkmenistan",
+      "pixel_sha256_at_216": "fd326085e592e06f02c2ae5a3b04cc0576735222b419bdfda48de1683c3d951d",
+      "map_only_sha256": "3faa5702e3679e0d4d2fa9ef26ea06742368687038bd520192e9c74e40c1d5b6"
+    },
+    {
+      "id": "atlas-tuvalu",
+      "pixel_sha256_at_216": "217ffbae51c01d8fe13965d3d623de1e9ae6bff66c70697c1b0daf7e77416565",
+      "map_only_sha256": "c3c90c82114ec0b99845d8fe08874c093994a476677f25931aeaef1d7a0f6166"
+    },
+    {
+      "id": "atlas-uganda",
+      "pixel_sha256_at_216": "bf64969c415a2576bdf369ef4d376618b54bfc1063035053687c5e76d21fc939",
+      "map_only_sha256": "97df1dc2c6edf532865abd6746ba161690a9c49b18431c3fbd3990597a010067"
+    },
+    {
+      "id": "atlas-ukraine",
+      "pixel_sha256_at_216": "9fda43420185323bdec983e1d939e85ca071eb174622ff98acba01cac11479d5",
+      "map_only_sha256": "96d1876afbc0f7f30d0754d257e636fdcb5251bd524b9da6fc30fcacfaff517b"
+    },
+    {
+      "id": "atlas-united-arab-emirates",
+      "pixel_sha256_at_216": "955d85349b2d1a1ba74ad754685fbd8bb7c7d84f86a2acb93c22ff1c7c020cdc",
+      "map_only_sha256": "5c8e84b31f2e22fb63df41ec74f491bf0d4cf9a568de72540fe3d041c2196b04"
+    },
+    {
+      "id": "atlas-united-kingdom",
+      "pixel_sha256_at_216": "c3387f47fd1af48b5fda30e79a25a275a9fc4e8658a63149ad832ad09d9d4702",
+      "map_only_sha256": "40839685be6216376c32e7e231382f6094726439b6cfe881d9214bf1d7766b83"
+    },
+    {
+      "id": "atlas-united-states",
+      "pixel_sha256_at_216": "cc4c00d9e052f9ef60376b8e5cacf8a0dc2220cc26c124e55453cd02c1a8295a",
+      "map_only_sha256": "16d13d1113dc53c9406f763275f701996464045a018be22d84189559360400da"
+    },
+    {
+      "id": "atlas-uruguay",
+      "pixel_sha256_at_216": "0e3f34445b4e9f056e4e8f1ed06bac45fffff71c5cc9f9ca3c6c856fe13798c0",
+      "map_only_sha256": "c2312c39ccb8d56defc9cd0fe58362b1e808ee36803ae046fc78e50f8b56022b"
+    },
+    {
+      "id": "atlas-uzbekistan",
+      "pixel_sha256_at_216": "ac1210d4257d0cc079a3bdfde0e0554ba01e57740550edac9b3494d5098a9d4a",
+      "map_only_sha256": "56db262473feab4ac16b383f1c59f76dae5ed668e77ba7086f261cf8d4fd0be9"
+    },
+    {
+      "id": "atlas-vanuatu",
+      "pixel_sha256_at_216": "69e20da0169396d4756985970d988d79c6ee35940c4135ce5f68485d8b535a1a",
+      "map_only_sha256": "b8bacb6ccd35af1d8aa63094b8380b26f71306f9a167019de0742ed7278f649e"
+    },
+    {
+      "id": "atlas-vatican-city",
+      "pixel_sha256_at_216": "0a7a842dcda260553afc6a83bc6796a0a344e18085a623f5b9dc109beccddd2c",
+      "map_only_sha256": "6f3470929943cd836574181d67b1982f564228512d2cebd77bd1a01858793f8a"
+    },
+    {
+      "id": "atlas-venezuela",
+      "pixel_sha256_at_216": "edb8b2c37e3bf1fd801e1434e18e259e1eca7ad3eb0a33782b58bb1beb5ba017",
+      "map_only_sha256": "3a0f828bc1d399cec712dc98d287addb842433bafd56c95fbb7d43042208a659"
+    },
+    {
+      "id": "atlas-vietnam",
+      "pixel_sha256_at_216": "a7c3b1a944ccaa69cb5cea402f92e3ed05adde3c00d45dce32fec648c4cfbddc",
+      "map_only_sha256": "c1870cff7b775787877df0ec32f496d7c06b85e3b96bbcd2e89323151f03a7ca"
+    },
+    {
+      "id": "atlas-western-sahara",
+      "pixel_sha256_at_216": "5edc58f79f8e5e9a24ace2a808b8e2ffb8208a5d212e9389deda768edef7dd86",
+      "map_only_sha256": "5bb8ea1a087db96c5ebec8cded40c6b783bbe7f6d76b9c79a6064703ca2c1524"
+    },
+    {
+      "id": "atlas-yangtze",
+      "pixel_sha256_at_216": "e2dc55fb0ca14f4441e99f4dc3032f481826e206c64904e4938c8c879c969bb0",
+      "map_only_sha256": "7bf83830518819cfd351174d4913ca3ce941d333eb7bf842388257499cbb6f9c"
+    },
+    {
+      "id": "atlas-yemen",
+      "pixel_sha256_at_216": "5359b868a0c69ba2457458962a48d97d318e9fe7f1d1f2e719f52ba5c769e3f0",
+      "map_only_sha256": "95a52ca4030b2aedb33f59f0b20008cc6cd438b1e9270d6873f9d44ab0d0ffc7"
+    },
+    {
+      "id": "atlas-zambia",
+      "pixel_sha256_at_216": "ec9894130b2dcd52e0d8e578dfec4b1120dc9f18b8ec23cc5f99a3b9af257d34",
+      "map_only_sha256": "3e72a02e65517d56cb50d5fe445b689f1f03489325056c9092fecaaf7c61a1d0"
+    },
+    {
+      "id": "atlas-zimbabwe",
+      "pixel_sha256_at_216": "121fcf47834763a940333a8d2f634b3bffc370a76343bf621c4e0eb4330db671",
+      "map_only_sha256": "255f3717e29626a86f8c34146d10c05285f5de7f0144e0fd0fc3efb22c15f391"
+    }
+  ]
+}

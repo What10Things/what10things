@@ -38,3 +38,14 @@ Kenney created the original low-poly models. What10Things selected the objects, 
 | Kenney | [Watercraft Kit](https://kenney.nl/assets/watercraft-kit) |
 
 Each model entry records its original pack, filename, SHA-256 and upstream revision. The source mirror preserves the author’s notices. [Pinned source collection](https://github.com/Mcamento8/omnimod-3d-library/tree/ecbc7387232c26e203f71495ba85751ba43252cc/models/kenney).
+
+## Second collection
+
+| Collection | Credit and item records |
+| --- | --- |
+| Locator maps | Made with Natural Earth. The catalogue records the source revision for every map. The credit is visible on each plate. [Public-domain terms](https://www.naturalearthdata.com/about/terms-of-use/) · [Map source manifest](../../../../asset_studio/expansion/atlas/sources/provenance.json) |
+| Museum works | Cleveland Museum of Art, Open Access. Each selected work had an individual CC0 designation. The mount shows its title, maker, date and museum. Use the catalogue's accession, artist, credit line and item URL for full end credits or a description. [Open Access programme](https://www.clevelandart.org/open-access) |
+| Wildlife | The individual entries identify the illustrator or publication, exact source image or filename, licence, source link and cropping or background removal. [Wildlife credits](../../../../asset_studio/expansion/wildlife/CREDITS.md) |
+| Engineering mechanisms, scientific diagrams, production props and people in action | Original editorial illustrations by What10Things studio. Sequence metadata identifies matched shots. [Evidence for the science illustrations](../../../../asset_studio/expansion/earthscience/SOURCES.md) |
+| Cinema booth, winter street lights, harbour tide and observatory settings | What10Things studio. Generated editorial paintings of generic settings, in two states per scene. |
+| Additional rendered objects | Kenney, CC0. The catalogue links each object to the originating pack, pinned revision and model hash and records the chosen camera angles. |
