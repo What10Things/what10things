@@ -1,0 +1,42 @@
+name: What10Things paper shorts
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['automation/paper_shorts/**', '.github/workflows/paper-shorts.yml']
+  schedule:
+    - cron: '17 9 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: what10things-paper-shorts
+  cancel-in-progress: false
+jobs:
+  produce:
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Produce one verified episode or drain a pending TikTok release
+        working-directory: automation/paper_shorts
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '2'
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+          BUFFER_TIKTOK_CHANNEL_ID: ${{ secrets.BUFFER_TIKTOK_CHANNEL_ID }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          state="${XDG_DATA_HOME:-$HOME/.local/share}/what10things-shorts"
+          mkdir -p "$state"
+          command -v ffmpeg
+          command -v ffprobe
+          if [[ ! -x "$state/venv/bin/python" ]]; then python3 -m venv "$state/venv"; fi
+          "$state/venv/bin/python" -m pip install --disable-pip-version-check -q -r requirements.txt
+          "$state/venv/bin/python" regression.py
+          "$state/venv/bin/python" worker.py --root "$state" --publish | tee "$state/last-run.txt"
+          cat "$state/last-run.txt" >> "$GITHUB_STEP_SUMMARY"

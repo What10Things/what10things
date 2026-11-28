@@ -1,0 +1,62 @@
+"""Run from cron, n8n, or the ARM runner. All modes use the same local ledger."""
+import argparse, fcntl, json, os, re, time
+from pathlib import Path
+from plan import SEEDS,ideas,write
+from release import save,submit
+from archive import illustrate
+
+def run(root, publish):
+    import studio
+    from sound import record
+    spool=root/"jobs";spool.mkdir(parents=True,exist_ok=True)
+    with (root/"worker.lock").open("a") as lock:
+        try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        except BlockingIOError:return "Another worker owns this cycle"
+        backlog=[]
+        for folder in sorted(spool.iterdir()):
+            if (folder/"checks.json").exists():
+                if not (folder/"buffer.json").exists():backlog.append(folder)
+                elif json.loads((folder/"buffer.json").read_text())["status"]=="confirm_remote":
+                    print(f"Reconcile uncertain Buffer receipt: {folder.name}")
+        can_post=publish and all(os.getenv(k) for k in ("BUFFER_ACCESS_TOKEN","BUFFER_TIKTOK_CHANNEL_ID","FTP_USERNAME","FTP_PASSWORD"))
+        if backlog and can_post:
+            folder=backlog[0]
+        else:
+            if len(backlog)>=5:return "Five verified episodes await TikTok connection"
+            # The authored premiere can be produced even during a website outage.
+            candidates=SEEDS if not (spool/"canal-locks"/"checks.json").exists() else ideas()
+            save(root/"ideas.json",candidates)
+            folder=None
+            for slug in candidates:
+                if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",slug):continue
+                job=spool/slug
+                if (job/"checks.json").exists():continue
+                hold=job/"retry.json"
+                if hold.exists() and json.loads(hold.read_text())["after"]>time.time():continue
+                job.mkdir(exist_ok=True)
+                try:
+                    if not (job/"script.json").exists():
+                        script=write(slug);illustrate(script,job);save(job/"script.json",script)
+                    script=json.loads((job/"script.json").read_text())
+                    if not (job/"timed.json").exists():
+                        record(script,job,root/"models");save(job/"timed.json",script)
+                    script=json.loads((job/"timed.json").read_text())
+                    studio.render(script,job)
+                    save(job/"checks.json",studio.check(script,job))
+                except ValueError as exc:
+                    save(hold,{"after":time.time()+7*86400,"reason":str(exc)})
+                    print(f"Held {slug}: {exc}");continue
+                except OSError as exc:
+                    save(hold,{"after":time.time()+3600,"reason":str(exc)})
+                    raise
+                folder=job;break
+            if folder is None:return "No eligible episode"
+        if can_post:
+            status=submit(folder,json.loads((folder/"script.json").read_text()),os.environ["BUFFER_TIKTOK_CHANNEL_ID"])
+            return f"{folder.name}: {status}"
+        return f"{folder.name}: verified MP4, awaiting TikTok publishing configuration"
+
+if __name__=="__main__":
+    ap=argparse.ArgumentParser();ap.add_argument("--root",type=Path,default=Path.home()/".local/share/what10things-shorts")
+    ap.add_argument("--publish",action="store_true");ap.add_argument("--ideas",action="store_true");args=ap.parse_args()
+    print(json.dumps(ideas(),indent=2) if args.ideas else run(args.root,args.publish))

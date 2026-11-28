@@ -1,0 +1,102 @@
+{
+  "beats": [
+    [
+      "Drift",
+      [
+        "Hang on. The Moon\u2019s getting away from us?",
+        "Slowly. About four centimetres a year."
+      ],
+      "https://nightsky.jpl.nasa.gov/media/documents/attachments/Fun_Facts_About_the_Moon.pdf"
+    ],
+    [
+      "Laser",
+      [
+        "Who\u2019s got a tape measure that long?",
+        "Nobody. Bounce a laser off a lunar reflector and time its return."
+      ],
+      "https://ilrs.gsfc.nasa.gov/missions/satellite_missions/current_missions/ap11_reflector.html"
+    ],
+    [
+      "Rotation",
+      [
+        "But I always see the same face. Does it ever spin?",
+        "Watch the dot. One turn per orbit keeps it facing us."
+      ],
+      "https://science.nasa.gov/moon/top-moon-questions/"
+    ],
+    [
+      "Sunrise",
+      [
+        "So the back\u2019s always dark?",
+        "Hidden from us, yes. But stand there and you\u2019d see sunrise."
+      ],
+      "https://science.nasa.gov/moon/top-moon-questions/"
+    ],
+    [
+      "Month",
+      [
+        "Every month, then?",
+        "Roughly. An orbit takes twenty-seven days. Full moon to full moon takes twenty-nine and a half."
+      ],
+      "https://science.nasa.gov/moon/top-moon-questions/"
+    ],
+    [
+      "Shadow",
+      [
+        "That crescent bit. Is that Earth\u2019s shadow?",
+        "You\u2019re seeing the sunlit edge. Earth\u2019s shadow means a lunar eclipse."
+      ],
+      "https://science.nasa.gov/moon/top-moon-questions/"
+    ],
+    [
+      "Lava",
+      [
+        "And those dark seas? Could we swim there?",
+        "You\u2019d need walking boots. Those plains are hardened lava."
+      ],
+      "https://science.nasa.gov/moon/facts/"
+    ],
+    [
+      "Ice",
+      [
+        "So where\u2019s the water?",
+        "Try the poles. Ice survives on crater floors that sunlight never reaches."
+      ],
+      "https://science.nasa.gov/moon/facts/"
+    ],
+    [
+      "Gravity",
+      [
+        "What if I dropped a ball down there?",
+        "It\u2019d fall more slowly. Gravity\u2019s about a sixth of Earth\u2019s."
+      ],
+      "https://science.nasa.gov/moon/facts/"
+    ],
+    [
+      "Quake",
+      [
+        "At least the ground stays still.",
+        "Sometimes it shakes. Apollo astronauts left instruments that recorded moonquakes."
+      ],
+      "https://science.nasa.gov/moon/moonquakes/"
+    ]
+  ],
+  "assets": {
+    "near.jpg": [
+      "https://images-assets.nasa.gov/image/PIA00405/PIA00405~medium.jpg",
+      "d5c9dad5406471cef07fa5f4803eda951b4385b96dd54b789d295e0f68183666"
+    ],
+    "as17-148-22727.jpg": [
+      "https://images-assets.nasa.gov/image/as17-148-22727/as17-148-22727~medium.jpg",
+      "a68408d781f529434e210cf261c43fb529754659e300bbc9385a71441ecc0a83"
+    ],
+    "as11-44-6550.jpg": [
+      "https://images-assets.nasa.gov/image/as11-44-6550/as11-44-6550~medium.jpg",
+      "0a6e16489aa396df9672f9479761393cd545a0c1912785c7cb6a6393ee069ded"
+    ],
+    "astro.jpg": [
+      "https://images-assets.nasa.gov/image/as11-40-5903/as11-40-5903~medium.jpg",
+      "24bf4ce093822101801f5ba3cad3f84525a5c6a42927b0a29579581c13c691ce"
+    ]
+  }
+}
