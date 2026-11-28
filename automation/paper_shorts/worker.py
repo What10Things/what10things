@@ -6,6 +6,7 @@ from plan import SEEDS,ideas,write
 from release import save,submit,refresh
 from archive import illustrate
 from evidence import retain
+from trend_batch import candidates as daily_candidates
 
 def run(root, publish, *, locked=False, reconcile=True):
     import studio
@@ -31,9 +32,8 @@ def run(root, publish, *, locked=False, reconcile=True):
             folder=backlog[0]
         else:
             if len(backlog)>=5:return "Five verified episodes await TikTok connection"
-            # The authored premiere can be produced even during a website outage.
-            candidates=SEEDS if not (spool/"canal-locks"/"checks.json").exists() else ideas()
-            save(root/"ideas.json",candidates)
+            candidates=daily_candidates(spool)
+            save(root/"ideas.json",list(candidates))
             folder=None
             for slug in candidates:
                 if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*",slug):continue
@@ -44,7 +44,11 @@ def run(root, publish, *, locked=False, reconcile=True):
                 job.mkdir(exist_ok=True)
                 try:
                     if not (job/"script.json").exists():
-                        script=write(slug);retain(script);illustrate(script,job);save(job/"script.json",script)
+                        script=candidates[slug]
+                        retain(script)
+                        if any(scene["kind"]=="paper" for scene in script["scenes"]):
+                            illustrate(script,job)
+                        save(job/"script.json",script)
                     script=json.loads((job/"script.json").read_text())
                     if not (job/"timed.json").exists():
                         record(script,job,root/"models");save(job/"timed.json",script)

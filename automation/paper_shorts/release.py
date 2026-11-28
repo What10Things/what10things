@@ -1,6 +1,7 @@
 """Persist each release step; ambiguous remote acceptance is never replayed."""
 import hashlib,json,os
 from pathlib import Path
+from datetime import datetime, timezone
 from urllib.request import Request,urlopen
 from urllib.error import HTTPError
 
@@ -43,14 +44,14 @@ def submit(folder,plan,channel):
     if not hosted.exists():save(hosted,{"url":host(folder,plan["slug"])})
     body={"channelId":channel,"text":plan["hook"]+" #What10Things","schedulingType":"automatic","mode":"addToQueue",
           "metadata":{"tiktok":{"isAiGenerated":True}},"assets":[{"video":{"url":json.loads(hosted.read_text())["url"]}}]}
-    query="mutation($input:CreatePostInput!){createPost(input:$input){... on PostActionSuccess{post{id}} ... on MutationError{message}}}"
+    query="mutation($input:CreatePostInput!){createPost(input:$input){... on PostActionSuccess{post{id dueAt status}} ... on MutationError{message}}}"
     req=Request("https://api.buffer.com",data=json.dumps({"query":query,"variables":{"input":body}}).encode(),
                 headers={"Content-Type":"application/json","Authorization":"Bearer "+os.environ["BUFFER_ACCESS_TOKEN"]})
     save(receipt,{"status":"confirm_remote","channel":channel,"media":body["assets"][0]["video"]["url"]})
     with urlopen(req,timeout=40) as response:payload=json.load(response)
     result=(payload.get("data") or {}).get("createPost") or {}
     if result.get("post",{}).get("id"):
-        save(receipt,{"status":"queued","post_id":result["post"]["id"],"channel":channel})
+        save(receipt,{"status":"queued","post_id":result["post"]["id"],"channel":channel,"due_at":result["post"].get("dueAt"),"remote_status":result["post"].get("status")})
     elif result.get("message"):
         receipt.unlink()
         raise RuntimeError("Buffer declined submission: "+result["message"])
@@ -62,7 +63,10 @@ def refresh(folder):
     receipt=folder/"buffer.json"
     record=json.loads(receipt.read_text())
     if record.get("status")!="queued" or not os.getenv("BUFFER_ACCESS_TOKEN"):return
-    query="query($input:PostInput!){post(input:$input){id status}}"
+    if record.get("due_at") and record.get("remote_status")=="scheduled":
+        if datetime.fromisoformat(record["due_at"].replace("Z","+00:00")) > datetime.now(timezone.utc):
+            return
+    query="query($input:PostInput!){post(input:$input){id status dueAt}}"
     body={"query":query,"variables":{"input":{"id":record["post_id"]}}}
     req=Request("https://api.buffer.com",data=json.dumps(body).encode(),
                 headers={"Content-Type":"application/json","Authorization":"Bearer "+os.environ["BUFFER_ACCESS_TOKEN"]})
@@ -70,6 +74,7 @@ def refresh(folder):
     post=(payload.get("data") or {}).get("post") or {}
     if post.get("id")!=record["post_id"]:raise ValueError("Buffer receipt could not be verified")
     record["remote_status"]=post["status"]
+    record["due_at"]=post.get("dueAt")
     if post["status"]=="sent":record["status"]="sent"
     if post["status"]=="error":record["status"]="delivery_failed"
     save(receipt,record)
