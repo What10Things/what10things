@@ -17,6 +17,7 @@ def api(host,**params):
     return json.loads(fetch("https://"+host+"/w/api.php?"+urlencode(dict(action="query",format="json",**params)),3_000_000))
 
 def illustrate(plan,folder):
+    if plan.get("measurements"):return
     if plan["slug"]=="lunar-field-notes":return
     if all(s["kind"] in ("lock","orbit") for s in plan["scenes"]):return
     wiki_sources=[urlparse(s["source"]) for s in plan["scenes"]]

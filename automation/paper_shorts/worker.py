@@ -2,8 +2,9 @@
 import argparse, fcntl, json, os, re, time
 from pathlib import Path
 from plan import SEEDS,ideas,write
-from release import save,submit
+from release import save,submit,refresh
 from archive import illustrate
+from evidence import retain
 
 def run(root, publish):
     import studio
@@ -16,8 +17,12 @@ def run(root, publish):
         for folder in sorted(spool.iterdir()):
             if (folder/"checks.json").exists():
                 if not (folder/"buffer.json").exists():backlog.append(folder)
-                elif json.loads((folder/"buffer.json").read_text())["status"]=="confirm_remote":
-                    print(f"Reconcile uncertain Buffer receipt: {folder.name}")
+                else:
+                    try:refresh(folder)
+                    except (OSError,ValueError) as exc:print(f"Could not reconcile {folder.name}: {exc}")
+                    status=json.loads((folder/"buffer.json").read_text())["status"]
+                    if status in ("confirm_remote","delivery_failed"):
+                        print(f"Check {status} Buffer receipt: {folder.name}")
         can_post=publish and all(os.getenv(k) for k in ("BUFFER_ACCESS_TOKEN","BUFFER_TIKTOK_CHANNEL_ID","FTP_USERNAME","FTP_PASSWORD"))
         if backlog and can_post:
             folder=backlog[0]
@@ -36,7 +41,7 @@ def run(root, publish):
                 job.mkdir(exist_ok=True)
                 try:
                     if not (job/"script.json").exists():
-                        script=write(slug);illustrate(script,job);save(job/"script.json",script)
+                        script=write(slug);retain(script);illustrate(script,job);save(job/"script.json",script)
                     script=json.loads((job/"script.json").read_text())
                     if not (job/"timed.json").exists():
                         record(script,job,root/"models");save(job/"timed.json",script)
@@ -48,7 +53,10 @@ def run(root, publish):
                     print(f"Held {slug}: {exc}");continue
                 except OSError as exc:
                     save(hold,{"after":time.time()+3600,"reason":str(exc)})
-                    raise
+                    print(f"Temporary failure for {slug}: {exc}")
+                    # Preserve retries without letting a single source block other topics.
+                    if (job/"script.json").exists():raise
+                    continue
                 folder=job;break
             if folder is None:return "No eligible episode"
         if can_post:

@@ -25,7 +25,11 @@ def sheet(w,h,col,seed=0):
 @functools.lru_cache(200)
 def font(s,style):
  name={'B':'/usr/share/fonts/opentype/urw-base35/NimbusSansNarrow-Bold.otf','I':'/usr/share/fonts/opentype/urw-base35/P052-Italic.otf','M':'/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf','C':'/usr/share/fonts/truetype/open-sans/OpenSans-Semibold.ttf'}[style]
- return F.truetype(name,s)
+ try:return F.truetype(name,s)
+ except OSError:
+  if style=="M":return F.truetype("DejaVuSansMono.ttf",s)
+  from studio import font as fallback
+  return fallback(s,{"B":"display","C":"caption","I":"italic"}[style])
 def write(pos,text,s,col=black,style='B',anchor='la'):d.text(pos,text,font=font(s,style),fill=col,anchor=anchor)
 def paste(a,x,y):
  im.paste(a,(round(x),round(y)),a)

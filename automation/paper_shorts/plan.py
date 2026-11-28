@@ -43,6 +43,8 @@ def question(title, index):
             "What else would I notice?", "How does that fit into the bigger picture?"][index%5]
 
 def write(slug):
+    from planets import NAMES,script as planetary_script
+    if slug in NAMES:return planetary_script(slug)
     if slug=="lunar-field-notes":
         from moon import script
         return script()

@@ -98,6 +98,21 @@ def draw(plan,i,t,audio,folder):
     paper(frame,-8,341,736,502,[BLUE,INK,"#98553a"][i%3])
     if s["kind"]=="lock":lock(frame,s["value"],p)
     elif s["kind"]=="orbit":lunar(frame,p)
+    elif s["kind"]=="transit":
+        # Illustrative geometry; the light aperture samples the actual visible stellar disc.
+        g.ellipse((241,441,435,635),fill="#f6cc6c")
+        x=round(168+340*p);g.ellipse((x-25,513,x+25,563),fill=INK)
+        disc=np.array(frame.crop((238,438,438,638)))
+        lit=np.sum(np.max(abs(disc.astype(int)-[246,204,108]),axis=2)<8)
+        fraction=min(1,lit/29820)
+        g.rectangle((91,715,590,748),fill=CREAM)
+        g.rectangle((91,715,91+round(499*fraction),748),fill=WATER)
+        g.text((90,763),"Received starlight   /   illustration",font=font(24,"italic"),fill=CREAM)
+    elif s["kind"]=="radius":
+        g.ellipse((240,499,442,701),fill=CREAM)
+        g.line((341,600,442,600),fill=ORANGE,width=7)
+        if p>.5:g.line((240,600,341,600),fill=ORANGE,width=7)
+        g.text((90,760),"Centre to edge",font=font(29,"italic"),fill=CREAM)
     elif s["kind"]=="parallel":
         for y in [499,662]:
             g.rectangle((65,y,617,y+53),fill=CREAM)
@@ -110,7 +125,7 @@ def draw(plan,i,t,audio,folder):
     else:
         offset=round(36*(1-min(1,p*4))**2)
         paper(frame,61+offset,430,557,294,"#ead8ab")
-        if s["kind"]=="year":
+        if s["kind"] in ("year","metric"):
             words(g,(89+offset,480,486,150),s["value"],"display",118,INK)
             g.line((90,665,round(90+450*min(1,p*2)),665),fill=ORANGE,width=5)
         else:
@@ -158,12 +173,16 @@ def check(plan,folder):
     probe=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_format","-show_streams","-of","json",str(video)]))
     if not 60<float(probe["format"]["duration"])<=181 or not any(s["codec_name"]=="aac" and s["channels"]==2 for s in probe["streams"]):
         raise ValueError("Invalid audio or duration")
+    audible=np.frombuffer(subprocess.check_output(["ffmpeg","-v","error","-i",str(video),"-map","0:a:0","-ac","1","-ar","8000","-f","f32le","-"]),dtype="<f4")
     for scene in plan["scenes"]:
+        for a,b in [(scene["question_start"],scene["answer_start"]),(scene["answer_start"],scene["end"])]:
+            signal=audible[round(a*8000):round(b*8000)]
+            if not len(signal) or np.sqrt(np.mean(signal**2))<.008:raise ValueError("Silent speaker turn")
         kind=scene["kind"];positions=[];lunar_patterns=[]
         if scene["answer"] not in scene["evidence"] or not scene["source"].startswith("https://"):
             raise ValueError("Untraceable answer")
         if kind=="year" and scene["value"] not in scene["answer"]:raise ValueError("Date mismatch")
-        if kind=="paper" and scene["value"]!=scene["title"]:raise ValueError("Incorrect fact card")
+        if kind=="paper" and scene["value"]!=scene["title"] and not (plan.get("measurements") and scene["value"] in plan["measurements"].values()):raise ValueError("Incorrect fact card")
         for p in (.15,.5,.85):
             t=scene["question_start"]+(scene["end"]-scene["question_start"])*p
             raw=subprocess.check_output(["ffmpeg","-v","error","-ss",str(t),"-i",str(video),"-frames:v","1","-pix_fmt","rgb24","-f","rawvideo","-"])
@@ -186,8 +205,42 @@ def check(plan,folder):
                 expected=[336+108*math.cos(angle),610-108*math.sin(angle)]
                 if np.linalg.norm(np.array([x.mean(),y.mean()+352])-expected)>9:raise ValueError("Lunar face detached from orbit")
             elif kind=="parallel":
-                mask=np.max(abs(pic[400:770,78]-ImageColor.getrgb(CREAM)),axis=1)<28
-                if len(np.where(np.diff(np.r_[False,mask].astype(int))==1)[0])!=2:raise ValueError("Runway count mismatch")
+                boundaries=[]
+                for column in (78,300,603):
+                    mask=np.max(abs(pic[400:770,column]-ImageColor.getrgb(CREAM)),axis=1)<28
+                    # Sample only the uninterrupted top edge of each paper runway.
+                    hits=[y for y in (99,262) if mask[y+4] and not mask[y-5]]
+                    boundaries.append(hits)
+                if boundaries!=[[99,262]]*3:raise ValueError("Runway edges are missing or not parallel")
+            elif kind=="radius":
+                right=pic[600,412];left=pic[600,270]
+                orange=np.array(ImageColor.getrgb(ORANGE))
+                if max(abs(right-orange))>35 or (p!=.5 and (max(abs(left-orange))<35)!=(p>.5)):
+                    raise ValueError("Radius/diameter diagram has the wrong span")
+            elif kind=="transit":
+                lit=np.sum(np.max(abs(pic[438:638,238:438]-[246,204,108]),axis=2)<25)
+                positions.append(int(lit))
+            elif kind in ("year","metric","paper"):
+                # Read independent evidence against the finished artwork. A frozen or
+                # misassigned frame cannot pass merely because its storyboard was correct.
+                if kind=="paper" and scene.get("photo"):
+                    offset=65+round(20*(1-p)**3)
+                    actual=pic[438:647,offset+25:offset+524].mean(axis=2)
+                    expected=np.array(photo(folder/scene["photo"]["file"]))[10:219,10:509].mean(axis=2)
+                    if np.corrcoef(actual.ravel(),expected.ravel())[0,1]<.82:raise ValueError("Wrong archive photograph")
+                else:
+                    # At the last two samples the card is stationary. Compare the
+                    # visible printed ink against a fresh layout of the supported claim.
+                    if p<.4:continue
+                    reference=Image.new("RGB",(W,H),"white")
+                    expected=scene["value"]
+                    if kind in ("year","metric"):words(ImageDraw.Draw(reference),(89,480,486,150),expected,"display",118,INK)
+                    else:words(ImageDraw.Draw(reference),(88,467,481,215),expected,"italic",51,INK)
+                    ink=np.array(reference)[450:680,85:580,0]<75
+                    actual=pic[450:680,85:580,0]<100
+                    if not np.any(ink) or np.count_nonzero(ink&actual)/np.count_nonzero(ink|actual)<.76:
+                        raise ValueError("Encoded fact label differs from the supported claim")
+        if kind=="transit" and not (positions[1]+700<min(positions[0],positions[2])):raise ValueError("Transit fails to dim the star")
         if kind=="lunar-orbit" and min(np.corrcoef(lunar_patterns)[0,1:])<.77:
             raise ValueError("Lunar texture is rotating independently of its marker")
         if kind=="lock":

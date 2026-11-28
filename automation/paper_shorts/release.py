@@ -44,3 +44,21 @@ def submit(folder,plan,channel):
         raise RuntimeError("Buffer declined submission: "+result["message"])
     else:raise RuntimeError("Check Buffer submission before retrying")
     return json.loads(receipt.read_text())
+
+def refresh(folder):
+    """Follow Buffer's receipt until the platform reports sent or error."""
+    receipt=folder/"buffer.json"
+    record=json.loads(receipt.read_text())
+    if record.get("status")!="queued" or not os.getenv("BUFFER_ACCESS_TOKEN"):return
+    query="query($input:PostInput!){post(input:$input){id status}}"
+    body={"query":query,"variables":{"input":{"id":record["post_id"]}}}
+    req=Request("https://api.buffer.com",data=json.dumps(body).encode(),
+                headers={"Content-Type":"application/json","Authorization":"Bearer "+os.environ["BUFFER_ACCESS_TOKEN"]})
+    with urlopen(req,timeout=30) as response:payload=json.load(response)
+    post=(payload.get("data") or {}).get("post") or {}
+    if post.get("id")!=record["post_id"]:raise ValueError("Buffer receipt could not be verified")
+    record["remote_status"]=post["status"]
+    if post["status"]=="sent":record["status"]="sent"
+    if post["status"]=="error":record["status"]="delivery_failed"
+    save(receipt,record)
+    print(f"{folder.name}: Buffer reports {post['status']}")
