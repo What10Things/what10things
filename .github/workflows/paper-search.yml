@@ -1,0 +1,31 @@
+name: TikTok daily search terms
+on:
+  schedule:
+    - cron: '1 0,23 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  discover:
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 5
+    steps:
+      - name: Read non-personalised TikTok discovery terms
+        env:
+          TIKTOK_TOKEN: ${{ secrets.TIKTOK_DISCOVERY_ACCESS_TOKEN }}
+          TIKTOK_ID: ${{ secrets.TIKTOK_DISCOVERY_BUSINESS_ID }}
+        shell: python3 {0}
+        run: |
+          import datetime, json, os, urllib.parse, urllib.request
+          token, account = os.environ["TIKTOK_TOKEN"], os.environ["TIKTOK_ID"]
+          if not token or not account:
+              print("TikTok Discovery account authorisation unavailable")
+              raise SystemExit(0)
+          query = urllib.parse.urlencode({"business_id": account, "is_personalized": "false"})
+          request = urllib.request.Request("https://business-api.tiktok.com/open_api/v1.3/discovery/trending/search/?" + query, headers={"Access-Token": token})
+          with urllib.request.urlopen(request, timeout=30) as response:
+              data = json.load(response)
+          terms = data.get("data", {}).get("search_keywords")
+          if data.get("code") != 0 or not isinstance(terms, list) or not terms:
+              raise ValueError("TikTok returned no search terms, API code " + str(data.get("code")))
+          print(json.dumps({"retrieved": datetime.datetime.now(datetime.timezone.utc).isoformat(), "market": "unspecified", "trending_search_terms": [t for t in terms if isinstance(t, str)]}, ensure_ascii=True))
