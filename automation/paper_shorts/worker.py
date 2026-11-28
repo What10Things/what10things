@@ -26,7 +26,7 @@ def run(root, publish, *, locked=False, reconcile=True):
                     status=json.loads((folder/"buffer.json").read_text())["status"]
                     if status in ("confirm_remote","delivery_failed"):
                         print(f"Check {status} Buffer receipt: {folder.name}")
-        can_post=publish and all(os.getenv(k) for k in ("BUFFER_ACCESS_TOKEN","BUFFER_TIKTOK_CHANNEL_ID","FTP_USERNAME","FTP_PASSWORD"))
+        can_post=publish and all(os.getenv(k) for k in ("BUFFER_ACCESS_TOKEN","BUFFER_TIKTOK_CHANNEL_ID","GH_MEDIA_TOKEN"))
         if backlog and can_post:
             folder=backlog[0]
         else:
@@ -69,7 +69,7 @@ def run(root, publish, *, locked=False, reconcile=True):
 
 def refill(root, target=5):
     """Maintain the next five channel slots; the Buffer schedule handles UK daylight saving."""
-    required=("BUFFER_ACCESS_TOKEN","BUFFER_TIKTOK_CHANNEL_ID","FTP_USERNAME","FTP_PASSWORD")
+    required=("BUFFER_ACCESS_TOKEN","BUFFER_TIKTOK_CHANNEL_ID","GH_MEDIA_TOKEN")
     missing=[key for key in required if not os.getenv(key)]
     if missing:raise RuntimeError("Missing configuration: "+", ".join(missing))
     if os.environ["BUFFER_TIKTOK_CHANNEL_ID"]!="6b0b52da8541f09ecbda429f":

@@ -1,7 +1,8 @@
 """Persist each release step; ambiguous remote acceptance is never replayed."""
-import ftplib,hashlib,json,os,ssl
+import hashlib,json,os
 from pathlib import Path
 from urllib.request import Request,urlopen
+from urllib.error import HTTPError
 
 BASE="https://what10things.co.uk/what10things-video/"
 def save(path,value):
@@ -9,19 +10,30 @@ def save(path,value):
     os.replace(tmp,path)
 
 def host(folder,slug):
+    """Upload a content-addressed MP4 to the project's public media release."""
     path=folder/"episode.mp4"
-    digest=hashlib.sha256(path.read_bytes()).hexdigest()
-    name=f"{slug}-{digest[:12]}.mp4"
-    with ftplib.FTP_TLS(context=ssl.create_default_context(),timeout=45) as ftp:
-        ftp.connect("mainbuyer.com");ftp.login(os.environ["FTP_USERNAME"],os.environ["FTP_PASSWORD"]);ftp.prot_p()
-        try:ftp.cwd("what10things-video")
-        except ftplib.error_perm:ftp.mkd("what10things-video");ftp.cwd("what10things-video")
-        if name not in ftp.nlst():
-            with path.open("rb") as f:ftp.storbinary("STOR "+name+".part",f)
-            ftp.rename(name+".part",name)
-    url=BASE+name
-    with urlopen(url,timeout=60) as response:
-        if hashlib.sha256(response.read(path.stat().st_size+1)).hexdigest()!=digest:raise ValueError("Hosted bytes differ from verified MP4")
+    data=path.read_bytes()
+    digest=hashlib.sha256(data).hexdigest()
+    name=f"{slug}-{digest[:16]}.mp4"
+    repo="What10Things/what10things"
+    tag="paper-shorts-media-"+digest[:2]
+    api="https://api.github.com/repos/"+repo
+    headers={"Authorization":"Bearer "+os.environ["GH_MEDIA_TOKEN"],"Accept":"application/vnd.github+json"}
+    def request(url,payload=None,content_type="application/json"):
+        with urlopen(Request(url,data=payload,headers={**headers,"Content-Type":content_type}),timeout=120) as response:
+            return json.load(response)
+    try:release=request(api+"/releases/tags/"+tag)
+    except HTTPError as exc:
+        if exc.code!=404:raise
+        release=request(api+"/releases",json.dumps({"tag_name":tag,"name":"What10Things video archive "+digest[:2],
+                      "body":"Verified video files for social publishing.","make_latest":"false"}).encode())
+    asset=next((a for a in release["assets"] if a["name"]==name),None)
+    if not asset:
+        asset=request(release["upload_url"].split("{")[0]+"?name="+name,data,"video/mp4")
+    url=asset["browser_download_url"]
+    with urlopen(Request(url,headers={"User-Agent":"What10Things-Media/1.0"}),timeout=90) as response:
+        if hashlib.sha256(response.read(len(data)+1)).hexdigest()!=digest:
+            raise ValueError("Public video bytes differ from the verified MP4")
     return url
 
 def submit(folder,plan,channel):
