@@ -15,7 +15,26 @@ HISTORY = {
 
 def key(value):
     plain = unicodedata.normalize("NFKD", value.casefold())
-    return " ".join(re.findall(r"[a-z0-9]+", plain))
+    plain = "".join(char for char in plain if not unicodedata.combining(char))
+    words = re.findall(r"[a-z0-9]+", plain)
+    return " ".join(words)
+
+
+def content_words(value):
+    common = {"a", "an", "of", "the", "in", "do", "does", "we", "is", "how", "why", "what", "things", "about"}
+    return {word.removesuffix("s") if len(word) > 4 and not word.endswith("ss") else word
+            for word in value.split() if word not in common}
+
+
+def repeated(ids, used):
+    if ids & used:
+        return True
+    for current in map(content_words, ids):
+        for prior in map(content_words, used):
+            shared = len(current & prior)
+            if shared >= 2 and shared / max(len(current), len(prior)) >= 0.8:
+                return True
+    return False
 
 
 def identities(plan):
@@ -39,7 +58,7 @@ def candidates(spool):
     selected = {}
     for item in entries:
         ids = identities(item)
-        if ids & used or not item.get("trends") or len(item.get("scenes", [])) != 10:
+        if repeated(ids, used) or not item.get("trends") or len(item.get("scenes", [])) != 10:
             continue
         if not all(s.get("kind") in ("year","metric","paper") and s.get("value") and
                    s["value"].casefold() in (s["answer"] + " " + s["title"]).casefold()
