@@ -10,7 +10,7 @@ permissions:
   contents: write
 concurrency:
   group: what10things-paper-shorts
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event.head_commit.message == 'Switch production to the verified daily batch' }}
 jobs:
   produce:
     runs-on: [self-hosted, Linux, ARM64]
