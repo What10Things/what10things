@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths: ['automation/paper_shorts/**', '.github/workflows/paper-shorts.yml']
   schedule:
-    - cron: '17 9 * * *'
+    - cron: '17 */3 * * *'
 permissions:
   contents: read
 concurrency:
@@ -14,12 +14,12 @@ concurrency:
 jobs:
   produce:
     runs-on: [self-hosted, Linux, ARM64]
-    timeout-minutes: 90
+    timeout-minutes: 160
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Produce one verified episode or drain a pending TikTok release
+      - name: Refill five automatic TikTok posting slots
         working-directory: automation/paper_shorts
         shell: bash
         env:
@@ -38,5 +38,5 @@ jobs:
           if [[ ! -x "$state/venv/bin/python" ]]; then python3 -m venv "$state/venv"; fi
           "$state/venv/bin/python" -m pip install --disable-pip-version-check -q -r requirements.txt
           "$state/venv/bin/python" regression.py
-          "$state/venv/bin/python" worker.py --root "$state" --publish | tee "$state/last-run.txt"
+          "$state/venv/bin/python" -u worker.py --root "$state" --refill | tee "$state/last-run.txt"
           cat "$state/last-run.txt" >> "$GITHUB_STEP_SUMMARY"

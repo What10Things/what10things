@@ -1,6 +1,6 @@
 # What10Things paper shorts
 
-The ARM runner checks the production queue daily at 09:17 UTC. Each run produces one episode or submits one waiting release. The original n8n research workflow supplies published ten-fact topics through the site API. Bootstrap topics and their hooks are in topics.json. The canal-lock and lunar episodes have authored source packs and bespoke animation. Three more episodes use measured planet properties from the NASA Exoplanet Archive. The remaining ideas draw on published site evidence and, where available, public-domain archive photographs. Unusable source packs or unillustrated topics are held.
+The ARM runner checks every three hours at minute 17 UTC and fills a rolling reserve of five verified videos. Buffer publishes them on the five existing What10Things slots per UK calendar day. Each batch drains completed episodes first, reconciles receipts, then renders more if needed. The original n8n research workflow supplies published ten-fact topics through the site API. Bootstrap topics and their hooks are in topics.json. The canal-lock and lunar episodes have authored source packs and bespoke animation. Three more episodes use measured planet properties from the NASA Exoplanet Archive. The remaining ideas draw on published site evidence and, where available, public-domain archive photographs. Unusable source packs or unillustrated topics are held.
 
 The dialogue uses local Kokoro af_heart and bm_george on CPU. Complete turns are synthesized at conversational speed. Extra silence is inserted at identified full stops without stretching words. Speaker cutouts animate from the speech waveform. Renderer and source pack, timed script, WAV, MP4, and verification report are separate stages. Sampled encoded frames are checked for supported visual rules. For site-derived episodes the worker retains upstream text matches and checks numerical support before generating speech. This is a conservative lexical check, not a general semantic fact-checker. Custom science scenes add physical invariants. Uncertain cases stay out of the publishing queue.
 
@@ -11,7 +11,7 @@ Use the existing self-hosted ARM64 runner with Python 3.10+, FFmpeg/ffprobe with
     python -m pip install -r requirements.txt
     python worker.py --ideas
     python worker.py
-    python worker.py --publish
+    python worker.py --refill
 
 One-time TikTok setup: connect the intended What10Things TikTok channel to Buffer and store BUFFER_ACCESS_TOKEN and BUFFER_TIKTOK_CHANNEL_ID in repository Actions secrets. The release job reuses FTP_USERNAME and FTP_PASSWORD from the existing website deployment. The media file is held on the website under its content hash. Buffer fetches it and queues an automatic TikTok video with AI disclosure. A queued receipt records acceptance by Buffer. Subsequent cycles query that receipt for the remote sent or error status. Ambiguous submissions retain confirm_remote to prevent duplicates. Reconcile these in Buffer before changing a receipt. Other social channels require their own destination mapping.
 
