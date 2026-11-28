@@ -2,7 +2,6 @@
 import argparse, fcntl, json, os, re, time
 from pathlib import Path
 from contextlib import nullcontext
-from plan import SEEDS,ideas,write
 from release import save,submit,refresh
 from archive import illustrate
 from evidence import retain
@@ -100,4 +99,4 @@ def refill(root, target=5):
 if __name__=="__main__":
     ap=argparse.ArgumentParser();ap.add_argument("--root",type=Path,default=Path.home()/".local/share/what10things-shorts")
     ap.add_argument("--refill",action="store_true");ap.add_argument("--publish",action="store_true");ap.add_argument("--ideas",action="store_true");args=ap.parse_args()
-    print(json.dumps(ideas(),indent=2) if args.ideas else refill(args.root) if args.refill else run(args.root,args.publish))
+    print(json.dumps(list(daily_candidates(args.root/"jobs")),indent=2) if args.ideas else refill(args.root) if args.refill else run(args.root,args.publish))
