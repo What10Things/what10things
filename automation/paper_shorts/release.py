@@ -51,12 +51,12 @@ def caption(plan):
                           capture_output=True, text=True, timeout=10, check=True).stdout
 
 
-def submit(folder,plan,channel):
+def submit(folder,plan,channel, *, immediate=False):
     receipt=folder/"buffer.json"
     if receipt.exists():return json.loads(receipt.read_text())
     hosted=folder/"host.json"
     if not hosted.exists():save(hosted,{"url":host(folder,plan["slug"])})
-    body={"channelId":channel,"text":caption(plan),"schedulingType":"automatic","mode":"addToQueue",
+    body={"channelId":channel,"text":caption(plan),"schedulingType":"automatic","mode":"shareNow" if immediate else "addToQueue",
           "metadata":{"tiktok":{"isAiGenerated":True}},"assets":[{"video":{"url":json.loads(hosted.read_text())["url"]}}]}
     query="mutation($input:CreatePostInput!){createPost(input:$input){... on PostActionSuccess{post{id dueAt status}} ... on MutationError{message}}}"
     req=Request("https://api.buffer.com",data=json.dumps({"query":query,"variables":{"input":body}}).encode(),
