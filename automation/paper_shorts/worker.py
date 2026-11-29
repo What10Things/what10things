@@ -7,9 +7,34 @@ from archive import illustrate
 from evidence import retain
 from trend_batch import candidates as daily_candidates
 
-def run(root, publish, *, locked=False, reconcile=True):
+def produce(plan, job, root):
     import studio
     from sound import record
+    if not (job/"script.json").exists():
+        script=plan
+        retain(script)
+        if any(scene["kind"]=="paper" for scene in script["scenes"]):
+            illustrate(script,job)
+        save(job/"script.json",script)
+    script=json.loads((job/"script.json").read_text())
+    if not (job/"timed.json").exists():
+        record(script,job,root/"models");save(job/"timed.json",script)
+    script=json.loads((job/"timed.json").read_text())
+    if script.get("autonomous") and not 65 <= script["scenes"][-1]["end"] <= 100:
+        from autonomous import fit_dialogue
+        script = fit_dialogue(script, script["scenes"][-1]["end"])
+        if any(s["kind"] == "paper" for s in script["scenes"]):
+            illustrate(script,job)
+        (job/"timed.json").unlink()
+        save(job/"script.json",script)
+        record(script,job,root/"models")
+        save(job/"timed.json",script)
+        if not 65 <= script["scenes"][-1]["end"] <= 100:
+            raise ValueError("Revised dialogue outside 65–100 seconds")
+    studio.render(script,job)
+    save(job/"checks.json",studio.check(script,job))
+
+def run(root, publish, *, locked=False, reconcile=True):
     spool=root/"jobs";spool.mkdir(parents=True,exist_ok=True)
     with (nullcontext(None) if locked else (root/"worker.lock").open("a")) as lock:
         try:
@@ -49,23 +74,13 @@ def run(root, publish, *, locked=False, reconcile=True):
                 job=spool/slug
                 if (job/"checks.json").exists():continue
                 hold=job/"retry.json"
-                if hold.exists() and json.loads(hold.read_text())["after"]>time.time():continue
+                if hold.exists():
+                    retry = json.loads(hold.read_text())
+                    if retry["after"] > time.time() and retry["reason"] != "Autonomous episode outside 65–100 seconds":
+                        continue
                 job.mkdir(exist_ok=True)
                 try:
-                    if not (job/"script.json").exists():
-                        script=candidates[slug]
-                        retain(script)
-                        if any(scene["kind"]=="paper" for scene in script["scenes"]):
-                            illustrate(script,job)
-                        save(job/"script.json",script)
-                    script=json.loads((job/"script.json").read_text())
-                    if not (job/"timed.json").exists():
-                        record(script,job,root/"models");save(job/"timed.json",script)
-                    script=json.loads((job/"timed.json").read_text())
-                    if script.get("autonomous") and not 65 <= script["scenes"][-1]["end"] <= 100:
-                        raise ValueError("Autonomous episode outside 65–100 seconds")
-                    studio.render(script,job)
-                    save(job/"checks.json",studio.check(script,job))
+                    produce(candidates[slug], job, root)
                 except ValueError as exc:
                     save(hold,{"after":time.time()+7*86400,"reason":str(exc)})
                     print(f"Held {slug}: {exc}");continue
