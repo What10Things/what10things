@@ -1,0 +1,21 @@
+name: Inspect TikTok callback
+on:
+  push:
+    branches: [diagnostics/tiktok-callback-20261129]
+    paths: [.github/workflows/inspect-tiktok-callback.yml]
+permissions: {}
+jobs:
+  inspect:
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 3
+    steps:
+      - name: Summarise callback errors without logging request data
+        shell: bash
+        run: |
+          set -eu
+          echo "Runner $RUNNER_NAME"
+          docker ps --format '{{.Image}} {{.Names}}' | awk 'tolower($1) ~ /n8n/ {print $2}' | while read -r target; do
+            echo "Service $target"
+            docker logs --timestamps --since 3h "$target" 2>&1 | python3 -c 'import sys,re; from collections import Counter; matches=Counter((line[:16], m.upper()) for line in sys.stdin for m in re.findall(r"ECONNRESET|ETIMEDOUT|ENOTFOUND|EAI_AGAIN|invalid_grant|invalid_client|socket hang up|Invalid OAuth state",line,re.I)); print(dict(matches))'
+            docker exec "$target" node -e 'const h=require("https"); const r=h.get("https://business-api.tiktok.com/.well-known/oauth-authorization-server",{timeout:8000},s=>{console.log("TikTok HTTPS",s.statusCode);s.resume()});r.on("error",e=>console.log("TikTok connection error",e.code));r.on("timeout",()=>r.destroy())'
+          done
