@@ -1,7 +1,6 @@
 """Persist each release step; ambiguous remote acceptance is never replayed."""
 import hashlib,json,os
-import re
-import unicodedata
+import subprocess
 from pathlib import Path
 from datetime import datetime, timezone
 from urllib.request import Request,urlopen
@@ -41,25 +40,15 @@ def host(folder,slug):
 
 def caption(plan):
     """Build visible TikTok hashtags from the verified episode subject and script."""
-    subject = unicodedata.normalize("NFKD", plan["subject"]).encode("ascii", "ignore").decode()
-    words = re.findall(r"[A-Za-z0-9]+", subject)
-    topic = "".join(word[:1].upper() + word[1:] for word in words)
-    tags = ["What10Things"]
-    if len(words) > 5:
-        topic = re.split(r"\s+(?:and|in|at|of)\s+", subject, maxsplit=1, flags=re.I)[0].replace(" ", "")
-    if topic.isalnum() and len(topic) <= 40:
-        tags.append(topic)
-    evidence = " ".join([plan["subject"], plan["hook"]] + [scene["answer"] for scene in plan["scenes"]]).casefold()
-    for pattern, tag in [(r"uefa cup", "UEFACup"), (r"\bfa cup", "FACup"),
-                         (r"association football|wembley|old trafford|uefa cup|ibrox", "FootballHistory"),
-                         (r"wrestling|wwe", "ProWrestling"), (r"rugby union", "RugbyUnion"),
-                         (r"exoplanet|planet|orbit", "Astronomy"), (r"canal|narrowboat", "Waterways"),
-                         (r"catwalk|fashion", "Fashion"), (r"sitcom|television", "Television")]:
-        if re.search(pattern, evidence) and tag.casefold() not in {t.casefold() for t in tags}:
-            tags.append(tag)
-        if len(tags) == 4:
-            break
-    return plan["hook"] + " " + " ".join("#" + tag for tag in tags)
+    workflow = Path(__file__).resolve().parents[1] / "n8n/W10-V01-tiktok-captions.json"
+    nodes = json.loads(workflow.read_text())[0]["nodes"]
+    logic = next(n["parameters"]["jsCode"] for n in nodes if n["name"] == "Build TikTok captions")
+    # The ARM publisher runs the same trusted n8n Code node for every submission.
+    # Provide only episode data over stdin and keep publishing credentials out of Node.
+    adapter = "const p=JSON.parse(require('fs').readFileSync(0,'utf8')); const $input={all:()=>[{json:p}]};"
+    program = adapter + "const rows=(()=>{" + logic + "})();process.stdout.write(rows[0].json.caption);"
+    return subprocess.run(["node", "-e", program], input=json.dumps(plan), env={"PATH":os.environ["PATH"]},
+                          capture_output=True, text=True, timeout=10, check=True).stdout
 
 
 def submit(folder,plan,channel):

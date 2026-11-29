@@ -1,0 +1,48 @@
+[
+  {
+    "id": "W10V01TikTokCaptions",
+    "name": "What10Things TikTok captions",
+    "active": false,
+    "nodes": [
+      {
+        "id": "input",
+        "name": "Episode scripts",
+        "type": "n8n-nodes-base.executeWorkflowTrigger",
+        "typeVersion": 1.1,
+        "position": [
+          0,
+          0
+        ],
+        "parameters": {
+          "inputSource": "passthrough"
+        }
+      },
+      {
+        "id": "captions",
+        "name": "Build TikTok captions",
+        "type": "n8n-nodes-base.code",
+        "typeVersion": 2,
+        "position": [
+          240,
+          0
+        ],
+        "parameters": {
+          "jsCode": "return $input.all().map(({json: plan}) => {\n  const clean = s => s.normalize('NFKD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');\n  const subject = plan.subject.trim();\n  const hook = plan.hook.trim();\n  const script = [subject, hook, ...plan.scenes.map(s => s.answer)].join(' ');\n  const short = subject.split(/\\s+(?:and|in|at|of)\\s+/i)[0];\n  const entity = (subject.split(/\\s+/).length > 5 ? short : subject).replace(/[^\\p{L}\\p{N}]+(.)?/gu, (_,c) => c ? c.toUpperCase() : '');\n  const tags = ['What10Things'];\n  const add = s => {\n    if (typeof s !== 'string') return;\n    const t = s.replace(/^#/, '');\n    if (tags.length < 4 && /^[\\p{L}\\p{N}]{2,32}$/u.test(t) && !/^(fyp|foryou(page)?|viral|trending)$/i.test(t) && !tags.some(x => clean(x) === clean(t))) tags.push(t);\n  };\n  for (const t of (Array.isArray(plan.hashtags) ? plan.hashtags : [])) {\n    if (typeof t === 'string' && clean(script).includes(clean(t))) add(t);\n  }\n  add(entity);\n  for (const [re, tag] of [[/\\bUEFA Cup/i,'UEFACup'],[/\\bFA Cup/i,'FACup'],[/Ibrox|Old Trafford|Wembley/i,'FootballHistory'],[/wrestl|WWE/i,'ProWrestling'],[/rugby union/i,'RugbyUnion'],[/exoplanet|planet|orbit/i,'Astronomy'],[/narrowboat|canal/i,'Waterways'],[/fashion|catwalk/i,'Fashion'],[/sitcom|television/i,'Television']]) {\n    if (re.test(script)) add(tag);\n  }\n  const phrase = typeof plan.search_phrase === 'string' && plan.search_phrase.length <= 64 && clean(plan.search_phrase) && clean(script).includes(clean(plan.search_phrase)) ? plan.search_phrase.trim() : subject;\n  const lead = clean(hook).includes(clean(phrase)) ? hook : phrase + ' \u2014 ' + hook;\n  return {json:{slug:plan.slug, caption:lead + ' ' + tags.map(t=>'#'+t).join(' ')}};\n});\n"
+        }
+      }
+    ],
+    "connections": {
+      "Episode scripts": {
+        "main": [
+          [
+            {
+              "node": "Build TikTok captions",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    }
+  }
+]
