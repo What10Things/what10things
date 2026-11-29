@@ -1,28 +1,57 @@
-name: Verify autonomous n8n research on Mainbuyer2
+name: Verify one unattended n8n and Buffer run
 on:
+  workflow_dispatch:
   push:
-    branches: [automation/n8n-buffer-research]
-    paths: ['.github/workflows/verify-n8n-shorts.yml', 'automation/paper_shorts/autonomous.py']
+    branches: [automation/n8n-timing-recovery]
+    paths: ['.github/workflows/verify-n8n-shorts.yml']
 permissions:
-  contents: read
+  contents: write
 jobs:
   research:
     runs-on: [self-hosted, Linux, ARM64]
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Research one new episode with the production n8n credential and writer
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Finish one n8n episode and publish through Buffer
         working-directory: automation/paper_shorts
+        env:
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+          BUFFER_TIKTOK_CHANNEL_ID: ${{ secrets.BUFFER_TIKTOK_CHANNEL_ID }}
+          GH_MEDIA_TOKEN: ${{ github.token }}
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '2'
         run: |
           set -eu
           state="${XDG_DATA_HOME:-$HOME/.local/share}/what10things-shorts"
-          export OPENBLAS_NUM_THREADS=1
-          flock "$state/worker.lock" "$state/venv/bin/python" -u - "$state" <<'PYTHON'
+          flock "$state/worker.lock" "$state/venv/bin/python" -u - "$state" <<'PY'
+          from datetime import datetime
           from pathlib import Path
+          from zoneinfo import ZoneInfo
+          import json, os, sys
           from autonomous import generate
-          import sys
-          plan=generate(Path(sys.argv[1]))
-          print('Verified', plan['slug'], len(plan['scenes']), 'sourced scenes')
-          PYTHON
+          from worker import produce
+          from release import save,submit
+          root=Path(sys.argv[1])
+          channel=os.environ["BUFFER_TIKTOK_CHANNEL_ID"]
+          assert channel=="6b0b52da8541f09ecbda429f"
+          day=datetime.now(ZoneInfo("Europe/London")).date().isoformat()
+          proof=root/"autonomous"/("proof-"+day+".json")
+          # Each run resumes the same selection until the final receipt exists.
+          if proof.exists():
+              plan=json.loads(proof.read_text())
+          else:
+              plan=generate(root)
+              save(proof,plan)
+          folder=root/"jobs"/plan["slug"]
+          folder.mkdir(exist_ok=True)
+          if not (folder/"checks.json").exists():
+              produce(plan,folder,root)
+          timed=json.loads((folder/"timed.json").read_text())
+          print("Verified",plan["slug"],len(timed["scenes"]),"scenes",timed["scenes"][-1]["end"],"seconds")
+          print("Buffer receipt",submit(folder,timed,channel,immediate=True))
+          PY
