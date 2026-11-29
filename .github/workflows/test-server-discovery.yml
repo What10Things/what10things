@@ -1,0 +1,23 @@
+name: Read trends on Mainbuyer2
+on:
+  push:
+    branches: [production-test/christmas-tree-lights-20261129]
+    paths: [.github/workflows/test-server-discovery.yml]
+permissions: {}
+jobs:
+  discover:
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 4
+    steps:
+      - name: Run TikTok Discovery with the saved n8n credential
+        shell: bash
+        run: |
+          set -eu
+          container=mainbuyer-automation-n8n-1
+          file=/tmp/w10-discovery-$GITHUB_RUN_ID.json
+          trap 'docker exec "$container" rm -f "$file"' EXIT
+          docker exec -i "$container" sh -c 'cat > "$1"' sh "$file" <<'JSON'
+          {"id":"w10McpSearchTest1","name":"What10Things - Read TikTok search trends","active":false,"nodes":[{"name":"Manual Trigger","type":"n8n-nodes-base.manualTrigger","typeVersion":1,"position":[0,0],"parameters":{}},{"name":"Read TikTok search terms","type":"@n8n/n8n-nodes-langchain.mcpClient","typeVersion":1,"position":[220,0],"credentials":{"mcpOAuth2Api":{"id":"w10TikTokMcpDisc1","name":"What10Things - TikTok Social MCP Discovery"}},"parameters":{"serverTransport":"httpStreamable","endpointUrl":"https://business-api.tiktok.com/open_mcp/tt-ads-mcp-organic-social","authentication":"mcpOAuth2Api","tool":{"__rl":true,"mode":"id","value":"discovery_search"},"inputMode":"json","jsonInput":"{\"is_personalized\":false}","options":{}}}],"connections":{"Manual Trigger":{"main":[[{"node":"Read TikTok search terms","type":"main","index":0}]]}},"settings":{"executionOrder":"v1"}}
+          JSON
+          docker exec "$container" n8n import:workflow --input="$file"
+          docker exec -e N8N_RUNNERS_BROKER_PORT=5689 "$container" n8n execute --id=w10McpSearchTest1 --rawOutput 2>&1 | python3 -c 'import sys,re,json;raw=sys.stdin.read();s=raw.replace(chr(92)+chr(34),chr(34));m=re.search(r"\x22search_keywords\x22\s*:\s*(\[[^\]]+\])",s);print("trending_search_terms",m.group(1) if m else "unavailable");print("Diagnostics:",[k for k in ("Unknown tool","not found","Unrecognized node type","ECONNRESET","invalid_grant","port","unauthorized","Could not connect") if k.lower() in raw.lower()]);sys.exit(0 if m else 1)'
