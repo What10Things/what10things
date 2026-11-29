@@ -1,0 +1,884 @@
+[
+  {
+    "slug": "old-trafford",
+    "subject": "Old Trafford",
+    "hook": "How did Manchester United end up playing home games at City's ground?",
+    "aliases": [
+      "Theatre of Dreams",
+      "Old_Trafford",
+      "Q83457"
+    ],
+    "trends": [
+      {
+        "query": "man utd vs brentford",
+        "source": "https://trends.google.com/trending?geo=GB&hours=24",
+        "region": "GB",
+        "volume": "500000+",
+        "date": "2026-11-29",
+        "trend_started": "2026-11-28T12:30:00+00:00",
+        "window_hours": 24
+      }
+    ],
+    "scenes": [
+      {
+        "title": "Clayton",
+        "kind": "metric",
+        "value": "Bank Street",
+        "question": "Where did United actually play before Old Trafford?",
+        "answer": "Their old ground was Bank Street in Clayton, close to factories whose fumes drifted over the pitch.",
+        "source": "https://en.wikipedia.org/wiki/Old_Trafford",
+        "evidence": "Their old ground was Bank Street in Clayton, close to factories whose fumes drifted over the pitch.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Old_Trafford#:~:text=Before%201902%2C%20Manchester%20United%20were"
+      },
+      {
+        "title": "A new ground",
+        "kind": "metric",
+        "value": "Bridgewater Canal",
+        "question": "How did they pick the new spot?",
+        "answer": "Chairman John Henry Davies settled on land beside the Bridgewater Canal and helped pay for the ground.",
+        "source": "https://en.wikipedia.org/wiki/Old_Trafford",
+        "evidence": "Chairman John Henry Davies settled on land beside the Bridgewater Canal and helped pay for the ground.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Old_Trafford#:~:text=Before%201902%2C%20Manchester%20United%20were"
+      },
+      {
+        "title": "The architect",
+        "kind": "metric",
+        "value": "Archibald Leitch",
+        "question": "Who drew up the plans?",
+        "answer": "Archibald Leitch, a Scottish architect who designed football grounds, drew up the original stadium.",
+        "source": "https://en.wikipedia.org/wiki/Old_Trafford",
+        "evidence": "Archibald Leitch, a Scottish architect who designed football grounds, drew up the original stadium.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Old_Trafford#:~:text=Designed%20by%20Scottish%20architect%20Archibald"
+      },
+      {
+        "title": "1910",
+        "kind": "year",
+        "value": "1910",
+        "question": "When could fans finally go inside?",
+        "answer": "United opened Old Trafford in 1910 with a home match against Liverpool.",
+        "source": "https://en.wikipedia.org/wiki/Old_Trafford",
+        "evidence": "United opened Old Trafford in 1910 with a home match against Liverpool.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Old_Trafford#:~:text=Construction%20was%20carried%20out%20by"
+      },
+      {
+        "title": "Theatre of Dreams",
+        "kind": "metric",
+        "value": "Bobby Charlton",
+        "question": "Was it called the Theatre of Dreams from day one?",
+        "answer": "Bobby Charlton nicknamed United's home ground the Theatre of Dreams.",
+        "source": "https://en.wikipedia.org/wiki/Old_Trafford",
+        "evidence": "Bobby Charlton nicknamed United's home ground the Theatre of Dreams.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Old_Trafford#:~:text=Nicknamed%20the%20%22Theatre%20of%20Dreams%22"
+      },
+      {
+        "title": "Record attendance",
+        "kind": "year",
+        "value": "1939",
+        "question": "Were United playing when the biggest crowd turned up?",
+        "answer": "In 1939 Wolves faced Grimsby Town there in an FA Cup semi-final.",
+        "source": "https://en.wikipedia.org/wiki/Old_Trafford",
+        "evidence": "In 1939 Wolves faced Grimsby Town there in an FA Cup semi-final.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Old_Trafford#:~:text=The%20highest%20attendance%20recorded%20at"
+      },
+      {
+        "title": "Maine Road",
+        "kind": "metric",
+        "value": "Maine Road",
+        "question": "Then why would a United ticket take you to City's ground?",
+        "answer": "Wartime bombing damaged Old Trafford, so United shared Maine Road with Manchester City.",
+        "source": "https://en.wikipedia.org/wiki/Old_Trafford",
+        "evidence": "Wartime bombing damaged Old Trafford, so United shared Maine Road with Manchester City.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Old_Trafford#:~:text=In%201936%2C%20as%20part%20of"
+      },
+      {
+        "title": "1949",
+        "kind": "year",
+        "value": "1949",
+        "question": "How long did that arrangement last?",
+        "answer": "United shared Maine Road with local rivals Manchester City until their return in 1949.",
+        "source": "https://en.wikipedia.org/wiki/Old_Trafford",
+        "evidence": "United shared Maine Road with local rivals Manchester City until their return in 1949.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Old_Trafford#:~:text=Nicknamed%20the%20%22Theatre%20of%20Dreams%22"
+      },
+      {
+        "title": "World Cup",
+        "kind": "year",
+        "value": "1966",
+        "question": "Has England used the ground for international tournaments?",
+        "answer": "Yes, Old Trafford hosted matches during the World Cup in 1966.",
+        "source": "https://en.wikipedia.org/wiki/Old_Trafford",
+        "evidence": "Yes, Old Trafford hosted matches during the World Cup in 1966.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Old_Trafford#:~:text=Old%20Trafford%20has%20hosted%20an"
+      },
+      {
+        "title": "Grand Final",
+        "kind": "metric",
+        "value": "rugby league",
+        "question": "So a ball there always has to be round?",
+        "answer": "Old Trafford also hosts rugby league, including the Super League Grand Final.",
+        "source": "https://en.wikipedia.org/wiki/Old_Trafford",
+        "evidence": "Old Trafford also hosts rugby league, including the Super League Grand Final.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Old_Trafford#:~:text=Old%20Trafford%20has%20played%20host"
+      }
+    ],
+    "additional_source": "https://ir.manutd.com/company-information/history.aspx",
+    "selection": "primary",
+    "verified_audio_seconds": 90.713
+  },
+  {
+    "slug": "bronson-reed",
+    "subject": "Bronson Reed",
+    "hook": "Why will wrestling fans recognise the same man under three different names?",
+    "aliases": [
+      "Jermaine Haley",
+      "Bronson_Reed",
+      "Q21642629"
+    ],
+    "trends": [
+      {
+        "query": "bronson reed",
+        "source": "https://trends.google.com/trending?geo=GB&hours=24",
+        "region": "GB",
+        "volume": "100000+",
+        "date": "2026-11-29",
+        "trend_started": "2026-11-28T00:10:00+00:00",
+        "window_hours": 24
+      }
+    ],
+    "scenes": [
+      {
+        "title": "South Australia",
+        "kind": "metric",
+        "value": "Adelaide",
+        "question": "Was Bronson Reed an American wrestler because he wrestled for WWE?",
+        "answer": "He was born in Adelaide in South Australia and played rugby and basketball growing up.",
+        "source": "https://en.wikipedia.org/wiki/Bronson_Reed",
+        "evidence": "He was born in Adelaide in South Australia and played rugby and basketball growing up.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Bronson_Reed#:~:text=Jermaine%20Haley%20was%20born%20on"
+      },
+      {
+        "title": "Ring name",
+        "kind": "metric",
+        "value": "Jermaine Haley",
+        "question": "Was Bronson the name he grew up with?",
+        "answer": "Jermaine Haley was the Australian professional wrestler who became known by the ring name Bronson Reed.",
+        "source": "https://en.wikipedia.org/wiki/Bronson_Reed",
+        "evidence": "Jermaine Haley was the Australian professional wrestler who became known by the ring name Bronson Reed.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Bronson_Reed#:~:text=Jermaine%20Haley%20%2825%20August%201988"
+      },
+      {
+        "title": "Independent circuit",
+        "kind": "metric",
+        "value": "Jonah Rock",
+        "question": "Which name would I find on an early Australian bill?",
+        "answer": "Look for Jonah Rock or J-Rock on the Australian independent circuit.",
+        "source": "https://en.wikipedia.org/wiki/Bronson_Reed",
+        "evidence": "Look for Jonah Rock or J-Rock on the Australian independent circuit.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Bronson_Reed#:~:text=Haley%20began%20his%20career%20in"
+      },
+      {
+        "title": "2007",
+        "kind": "year",
+        "value": "2007",
+        "question": "How far back would I have to look?",
+        "answer": "He began his career in 2007 on the Australian independent circuit, wrestling as Jonah Rock.",
+        "source": "https://en.wikipedia.org/wiki/Bronson_Reed",
+        "evidence": "He began his career in 2007 on the Australian independent circuit, wrestling as Jonah Rock.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Bronson_Reed#:~:text=Haley%20began%20his%20career%20in"
+      },
+      {
+        "title": "NXT",
+        "kind": "year",
+        "value": "2019",
+        "question": "So when did he sign that first WWE contract?",
+        "answer": "WWE signed Haley in January 2019 and assigned him to its NXT brand.",
+        "source": "https://en.wikipedia.org/wiki/Bronson_Reed",
+        "evidence": "WWE signed Haley in January 2019 and assigned him to its NXT brand.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Bronson_Reed#:~:text=In%20January%202019%2C%20Haley%20was"
+      },
+      {
+        "title": "First match",
+        "kind": "metric",
+        "value": "Riddick Moss",
+        "question": "Did he use the name Bronson Reed for his very first match there?",
+        "answer": "He wrestled Riddick Moss under his real name at an NXT house show.",
+        "source": "https://en.wikipedia.org/wiki/Bronson_Reed",
+        "evidence": "He wrestled Riddick Moss under his real name at an NXT house show.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Bronson_Reed#:~:text=In%20January%202019%2C%20Haley%20was"
+      },
+      {
+        "title": "Breakout Tournament",
+        "kind": "metric",
+        "value": "Dexter Lumis",
+        "question": "Who did he face when he appeared on television as Reed?",
+        "answer": "Reed defeated Dexter Lumis in the first round of the NXT Breakout Tournament.",
+        "source": "https://en.wikipedia.org/wiki/Bronson_Reed",
+        "evidence": "Reed defeated Dexter Lumis in the first round of the NXT Breakout Tournament.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Bronson_Reed#:~:text=In%20January%202019%2C%20Haley%20was"
+      },
+      {
+        "title": "North American Championship",
+        "kind": "metric",
+        "value": "Johnny Gargano",
+        "question": "What put a championship belt around his waist?",
+        "answer": "Reed defeated Johnny Gargano to win the NXT North American Championship.",
+        "source": "https://en.wikipedia.org/wiki/Bronson_Reed",
+        "evidence": "Reed defeated Johnny Gargano to win the NXT North American Championship.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Bronson_Reed#:~:text=In%20April%202021%20at%20NXT"
+      },
+      {
+        "title": "New Japan Pro-Wrestling",
+        "kind": "metric",
+        "value": "Jonah",
+        "question": "If I see Jonah on a Japanese wrestling card, is that someone else?",
+        "answer": "He performed as Jonah in New Japan Pro-Wrestling after his first spell with WWE.",
+        "source": "https://en.wikipedia.org/wiki/Bronson_Reed",
+        "evidence": "He performed as Jonah in New Japan Pro-Wrestling after his first spell with WWE.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Bronson_Reed#:~:text=Haley%20began%20his%20career%20in"
+      },
+      {
+        "title": "Battle Royal",
+        "kind": "year",
+        "value": "2024",
+        "question": "What did he win after coming back to WWE?",
+        "answer": "In 2024 he won the André the Giant Memorial Battle Royal as Bronson Reed.",
+        "source": "https://en.wikipedia.org/wiki/Bronson_Reed",
+        "evidence": "In 2024 he won the André the Giant Memorial Battle Royal as Bronson Reed.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Bronson_Reed#:~:text=On%20the%20WrestleMania%20edition%20of"
+      }
+    ],
+    "additional_source": "https://www.wwe.com/superstars/bronson-reed",
+    "selection": "primary",
+    "verified_audio_seconds": 96.046
+  },
+  {
+    "slug": "alaves-liverpool-golden-goal",
+    "subject": "Alavés and Liverpool in the 2001 UEFA Cup final",
+    "hook": "Why did one own goal end a European final before the clock ran out?",
+    "aliases": [
+      "Liverpool versus Alavés Dortmund",
+      "2001_UEFA_Cup_final",
+      "Q786691"
+    ],
+    "trends": [
+      {
+        "query": "real madrid vs alavés",
+        "source": "https://trends.google.com/trending?geo=GB&hours=24",
+        "region": "GB",
+        "volume": "100000+",
+        "date": "2026-11-29",
+        "trend_started": "2026-11-28T19:10:00+00:00",
+        "window_hours": 24
+      }
+    ],
+    "scenes": [
+      {
+        "title": "First European final",
+        "kind": "metric",
+        "value": "Dortmund",
+        "question": "When Alavés first reached a European final, where did they end up?",
+        "answer": "It was Dortmund in Germany, facing Liverpool for the UEFA Cup in 2001.",
+        "source": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final",
+        "evidence": "It was Dortmund in Germany, facing Liverpool for the UEFA Cup in 2001.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final#:~:text=The%202001%20UEFA%20Cup%20final"
+      },
+      {
+        "title": "Knockout rounds",
+        "kind": "metric",
+        "value": "six",
+        "question": "Was it a short route to get there?",
+        "answer": "Both clubs came through six knockout rounds, with each tie played over two legs.",
+        "source": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final",
+        "evidence": "Both clubs came through six knockout rounds, with each tie played over two legs.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final#:~:text=Each%20team%20had%20to%20progress"
+      },
+      {
+        "title": "Early lead",
+        "kind": "metric",
+        "value": "Markus Babbel",
+        "question": "Who made the first dent in the scoreline?",
+        "answer": "Markus Babbel put Liverpool in front early in the first half.",
+        "source": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final",
+        "evidence": "Markus Babbel put Liverpool in front early in the first half.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final#:~:text=Watched%20by%20a%20crowd%20of"
+      },
+      {
+        "title": "Second goal",
+        "kind": "metric",
+        "value": "Steven Gerrard",
+        "question": "Could Alavés settle down after that?",
+        "answer": "Steven Gerrard scored Liverpool's second before Alavés had even got on the scoresheet.",
+        "source": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final",
+        "evidence": "Steven Gerrard scored Liverpool's second before Alavés had even got on the scoresheet.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final#:~:text=Watched%20by%20a%20crowd%20of"
+      },
+      {
+        "title": "Iván Alonso",
+        "kind": "metric",
+        "value": "Iván Alonso",
+        "question": "Who got the Spanish side back into it?",
+        "answer": "Iván Alonso scored for Alavés, cutting Liverpool's lead to a single goal.",
+        "source": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final",
+        "evidence": "Iván Alonso scored for Alavés, cutting Liverpool's lead to a single goal.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final#:~:text=Watched%20by%20a%20crowd%20of"
+      },
+      {
+        "title": "Half-time",
+        "kind": "metric",
+        "value": "penalty",
+        "question": "Did they go in at half-time just one behind?",
+        "answer": "Gary McAllister scored a penalty before the break to restore Liverpool's two-goal lead.",
+        "source": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final",
+        "evidence": "Gary McAllister scored a penalty before the break to restore Liverpool's two-goal lead.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final#:~:text=Watched%20by%20a%20crowd%20of"
+      },
+      {
+        "title": "Level scores",
+        "kind": "metric",
+        "value": "Javi Moreno",
+        "question": "How did Alavés possibly catch up?",
+        "answer": "Javi Moreno scored twice shortly after half-time to bring the sides level.",
+        "source": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final",
+        "evidence": "Javi Moreno scored twice shortly after half-time to bring the sides level.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final#:~:text=Watched%20by%20a%20crowd%20of"
+      },
+      {
+        "title": "Robbie Fowler",
+        "kind": "metric",
+        "value": "Robbie Fowler",
+        "question": "Did Liverpool have another answer?",
+        "answer": "Robbie Fowler put Liverpool back in front during the second half.",
+        "source": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final",
+        "evidence": "Robbie Fowler put Liverpool back in front during the second half.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final#:~:text=Watched%20by%20a%20crowd%20of"
+      },
+      {
+        "title": "Extra time",
+        "kind": "metric",
+        "value": "Jordi Cruyff",
+        "question": "So was that the winner?",
+        "answer": "Jordi Cruyff equalised just before the end, taking the match into extra time.",
+        "source": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final",
+        "evidence": "Jordi Cruyff equalised just before the end, taking the match into extra time.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final#:~:text=Watched%20by%20a%20crowd%20of"
+      },
+      {
+        "title": "golden goal",
+        "kind": "metric",
+        "value": "golden goal",
+        "question": "Why didn't anyone take a kick-off after the final goal?",
+        "answer": "Delfí Geli headed into his own net and the golden goal rule ended the match immediately.",
+        "source": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final",
+        "evidence": "Delfí Geli headed into his own net and the golden goal rule ended the match immediately.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/2001_UEFA_Cup_final#:~:text=Watched%20by%20a%20crowd%20of"
+      }
+    ],
+    "additional_source": "https://www.uefa.com/uefaeuropaleague/match/67741--liverpool-vs-alaves/",
+    "selection": "primary",
+    "verified_audio_seconds": 78.582
+  },
+  {
+    "slug": "ipswich-az-two-legged-final",
+    "subject": "Ipswich and AZ in the 1981 UEFA Cup final",
+    "hook": "How could Ipswich lose the last game and still lift the UEFA Cup?",
+    "aliases": [
+      "Ipswich versus AZ Alkmaar",
+      "1981_UEFA_Cup_final",
+      "Q840257"
+    ],
+    "trends": [
+      {
+        "query": "ipswich town vs aston villa",
+        "source": "https://trends.google.com/trending?geo=GB&hours=24",
+        "region": "GB",
+        "volume": "100000+",
+        "date": "2026-11-29",
+        "trend_started": "2026-11-28T16:40:00+00:00",
+        "window_hours": 24
+      }
+    ],
+    "scenes": [
+      {
+        "title": "The UEFA Cup",
+        "kind": "metric",
+        "value": "two legs",
+        "question": "How can losing a final possibly win you a trophy?",
+        "answer": "The 1981 UEFA Cup final was played over two legs, with the scores added together.",
+        "source": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final",
+        "evidence": "The 1981 UEFA Cup final was played over two legs, with the scores added together.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final#:~:text=The%201981%20UEFA%20Cup%20final"
+      },
+      {
+        "title": "First European final",
+        "kind": "metric",
+        "value": "Netherlands",
+        "question": "Who were Ipswich playing across those two matches?",
+        "answer": "The other finalists were AZ from the Netherlands, also appearing in their first European final.",
+        "source": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final",
+        "evidence": "The other finalists were AZ from the Netherlands, also appearing in their first European final.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final#:~:text=The%201981%20UEFA%20Cup%20final"
+      },
+      {
+        "title": "First leg",
+        "kind": "metric",
+        "value": "Portman Road",
+        "question": "Where did they start building that lead?",
+        "answer": "The first leg took place at Portman Road, Ipswich Town's home ground.",
+        "source": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final",
+        "evidence": "The first leg took place at Portman Road, Ipswich Town's home ground.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final#:~:text=The%20first%20leg%20took%20place"
+      },
+      {
+        "title": "Penalty spot",
+        "kind": "metric",
+        "value": "John Wark",
+        "question": "Who made the first goal count?",
+        "answer": "John Wark scored from the penalty spot to put Ipswich ahead in the first leg.",
+        "source": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final",
+        "evidence": "John Wark scored from the penalty spot to put Ipswich ahead in the first leg.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final#:~:text=Watched%20by%20a%20crowd%20of"
+      },
+      {
+        "title": "Second half",
+        "kind": "metric",
+        "value": "Paul Mariner",
+        "question": "Was one goal enough to take to Amsterdam?",
+        "answer": "Frans Thijssen and Paul Mariner added second-half goals, giving Ipswich a three-goal lead.",
+        "source": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final",
+        "evidence": "Frans Thijssen and Paul Mariner added second-half goals, giving Ipswich a three-goal lead.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final#:~:text=Watched%20by%20a%20crowd%20of"
+      },
+      {
+        "title": "Second leg",
+        "kind": "metric",
+        "value": "Olympic Stadium",
+        "question": "Where did the second leg take place?",
+        "answer": "The teams met again at the Olympic Stadium in Amsterdam to decide the final.",
+        "source": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final",
+        "evidence": "The teams met again at the Olympic Stadium in Amsterdam to decide the final.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final#:~:text=Watched%20by%20a%20crowd%20of"
+      },
+      {
+        "title": "Early lead",
+        "kind": "metric",
+        "value": "Thijssen",
+        "question": "Did AZ start eating into the lead straight away?",
+        "answer": "Ipswich took the lead in Amsterdam with an early goal from Thijssen.",
+        "source": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final",
+        "evidence": "Ipswich took the lead in Amsterdam with an early goal from Thijssen.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final#:~:text=Watched%20by%20a%20crowd%20of"
+      },
+      {
+        "title": "Kurt Welzl",
+        "kind": "metric",
+        "value": "Kurt Welzl",
+        "question": "Who got the Dutch side moving again?",
+        "answer": "Kurt Welzl equalised on the night before Johnny Metgod put AZ in front.",
+        "source": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final",
+        "evidence": "Kurt Welzl equalised on the night before Johnny Metgod put AZ in front.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final#:~:text=Watched%20by%20a%20crowd%20of"
+      },
+      {
+        "title": "Jos Jonker",
+        "kind": "metric",
+        "value": "Jos Jonker",
+        "question": "Did the comeback stop when Wark equalised?",
+        "answer": "AZ scored again through Pier Tol and Jos Jonker to win the second leg.",
+        "source": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final",
+        "evidence": "AZ scored again through Pier Tol and Jos Jonker to win the second leg.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final#:~:text=Watched%20by%20a%20crowd%20of"
+      },
+      {
+        "title": "The trophy",
+        "kind": "metric",
+        "value": "aggregate",
+        "question": "So which score went on the trophy record?",
+        "answer": "Ipswich won on aggregate, five goals to four across the two matches.",
+        "source": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final",
+        "evidence": "Ipswich won on aggregate, five goals to four across the two matches.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1981_UEFA_Cup_final#:~:text=Each%20club%20needed%20to%20progress"
+      }
+    ],
+    "additional_source": "https://www.uefa.com/uefaeuropaleague/news/008a-0e6a0a02d996-129ab95150db-1000--1980-81-ipswich-thankful-for-thijssen/",
+    "selection": "primary",
+    "verified_audio_seconds": 80.813
+  },
+  {
+    "slug": "1987-fa-cup-final",
+    "subject": "1987 FA Cup final",
+    "hook": "What happened after Coventry beat Leeds to reach their first FA Cup final?",
+    "aliases": [
+      "Coventry Tottenham Wembley",
+      "1987_FA_Cup_final",
+      "Q4120865"
+    ],
+    "trends": [
+      {
+        "query": "leeds vs coventry",
+        "source": "https://trends.google.com/trending?geo=GB&hours=24",
+        "region": "GB",
+        "volume": "100000+",
+        "date": "2026-11-29",
+        "trend_started": "2026-11-28T14:00:00+00:00",
+        "window_hours": 24
+      }
+    ],
+    "scenes": [
+      {
+        "title": "The semi-final",
+        "kind": "metric",
+        "value": "Leeds United",
+        "question": "What did beating Leeds mean for Coventry in 1987?",
+        "answer": "Coventry City beat Leeds United in the semi-final to earn their first FA Cup final appearance.",
+        "source": "https://en.wikipedia.org/wiki/1987_FA_Cup_final",
+        "evidence": "Coventry City beat Leeds United in the semi-final to earn their first FA Cup final appearance.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1987_FA_Cup_final#:~:text=The%201987%20FA%20Cup%20final"
+      },
+      {
+        "title": "First final",
+        "kind": "metric",
+        "value": "Wembley",
+        "question": "Who was waiting for them at the other end?",
+        "answer": "Tottenham Hotspur were their opponents at Wembley, having already won the trophy twice that decade.",
+        "source": "https://en.wikipedia.org/wiki/1987_FA_Cup_final",
+        "evidence": "Tottenham Hotspur were their opponents at Wembley, having already won the trophy twice that decade.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1987_FA_Cup_final#:~:text=The%201987%20FA%20Cup%20final"
+      },
+      {
+        "title": "The opening goal",
+        "kind": "metric",
+        "value": "Clive Allen",
+        "question": "How much time did Coventry get to settle in?",
+        "answer": "Clive Allen headed Tottenham ahead within two minutes, getting to Chris Waddle's cross first.",
+        "source": "https://en.wikipedia.org/wiki/1987_FA_Cup_final",
+        "evidence": "Clive Allen headed Tottenham ahead within two minutes, getting to Chris Waddle's cross first.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1987_FA_Cup_final#:~:text=Neil%20Midgley%20refereed%20the%20match"
+      },
+      {
+        "title": "Level again",
+        "kind": "metric",
+        "value": "Dave Bennett",
+        "question": "What did Coventry do with their first big chance?",
+        "answer": "Dave Bennett took the ball round Ray Clemence and scored to level the match.",
+        "source": "https://en.wikipedia.org/wiki/1987_FA_Cup_final",
+        "evidence": "Dave Bennett took the ball round Ray Clemence and scored to level the match.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1987_FA_Cup_final#:~:text=Neil%20Midgley%20refereed%20the%20match"
+      },
+      {
+        "title": "Disallowed goal",
+        "kind": "metric",
+        "value": "Cyrille Regis",
+        "question": "Did Coventry manage to get their noses in front?",
+        "answer": "Cyrille Regis had a goal disallowed before Tottenham regained the lead.",
+        "source": "https://en.wikipedia.org/wiki/1987_FA_Cup_final",
+        "evidence": "Cyrille Regis had a goal disallowed before Tottenham regained the lead.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1987_FA_Cup_final#:~:text=Neil%20Midgley%20refereed%20the%20match"
+      },
+      {
+        "title": "The free kick",
+        "kind": "metric",
+        "value": "Gary Mabbutt",
+        "question": "Who put Spurs ahead again?",
+        "answer": "Gary Mabbutt got a touch to a free kick and the ball bounced into the Coventry goal.",
+        "source": "https://en.wikipedia.org/wiki/1987_FA_Cup_final",
+        "evidence": "Gary Mabbutt got a touch to a free kick and the ball bounced into the Coventry goal.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1987_FA_Cup_final#:~:text=In%20the%2035th%20minute%2C%20a"
+      },
+      {
+        "title": "Diving header",
+        "kind": "metric",
+        "value": "Keith Houchen",
+        "question": "Why do people still talk about one particular header?",
+        "answer": "Keith Houchen dived to meet a cross from Bennett and pulled Coventry level again.",
+        "source": "https://en.wikipedia.org/wiki/1987_FA_Cup_final",
+        "evidence": "Keith Houchen dived to meet a cross from Bennett and pulled Coventry level again.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1987_FA_Cup_final#:~:text=Neil%20Midgley%20refereed%20the%20match"
+      },
+      {
+        "title": "Full time",
+        "kind": "metric",
+        "value": "extra time",
+        "question": "Was there a replay with the scores level?",
+        "answer": "With Coventry and Tottenham level at full time, extra time was needed to decide the match.",
+        "source": "https://en.wikipedia.org/wiki/1987_FA_Cup_final",
+        "evidence": "With Coventry and Tottenham level at full time, extra time was needed to decide the match.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1987_FA_Cup_final#:~:text=Neil%20Midgley%20refereed%20the%20match"
+      },
+      {
+        "title": "Own goal",
+        "kind": "metric",
+        "value": "left knee",
+        "question": "Did the winner come from another diving header?",
+        "answer": "Lloyd McGrath's cross hit Mabbutt's left knee and looped over his own goalkeeper.",
+        "source": "https://en.wikipedia.org/wiki/1987_FA_Cup_final",
+        "evidence": "Lloyd McGrath's cross hit Mabbutt's left knee and looped over his own goalkeeper.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1987_FA_Cup_final#:~:text=Neil%20Midgley%20refereed%20the%20match"
+      },
+      {
+        "title": "The winners",
+        "kind": "metric",
+        "value": "Coventry",
+        "question": "So which end of Wembley got to celebrate?",
+        "answer": "Coventry won the FA Cup by three goals to two after twice coming from behind.",
+        "source": "https://en.wikipedia.org/wiki/1987_FA_Cup_final",
+        "evidence": "Coventry won the FA Cup by three goals to two after twice coming from behind.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/1987_FA_Cup_final#:~:text=In%20the%20two%20league%20matches"
+      }
+    ],
+    "additional_source": "https://www.thefa.com/news/2014/may/16/keith-houchen-illustration-match-programme",
+    "selection": "primary",
+    "verified_audio_seconds": 85.723
+  },
+  {
+    "slug": "twickenham-stadium",
+    "subject": "Twickenham Stadium",
+    "hook": "Why is England’s rugby ground nicknamed the Cabbage Patch?",
+    "aliases": [
+      "Allianz Stadium Twickenham",
+      "Twickenham_Stadium",
+      "Q209725"
+    ],
+    "trends": [
+      {
+        "query": "allianz stadium",
+        "source": "https://trends.google.com/trending?geo=GB&hours=24",
+        "region": "GB",
+        "volume": "100000+",
+        "date": "2026-11-29",
+        "trend_started": "2026-11-28T13:00:00+00:00",
+        "window_hours": 24
+      }
+    ],
+    "scenes": [
+      {
+        "title": "England Tests",
+        "kind": "metric",
+        "value": "Crystal Palace",
+        "question": "Why did English rugby want a ground of its own?",
+        "answer": "Sold-out Tests against New Zealand and South Africa at Crystal Palace convinced the union to buy its own ground.",
+        "source": "https://en.wikipedia.org/wiki/Twickenham_Stadium",
+        "evidence": "Sold-out Tests against New Zealand and South Africa at Crystal Palace convinced the union to buy its own ground.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Twickenham_Stadium#:~:text=Sold-out%20Tests%20against%20New%20Zealand"
+      },
+      {
+        "title": "Market garden",
+        "kind": "year",
+        "value": "1907",
+        "question": "What sort of land did they buy?",
+        "answer": "In 1907 the union bought a market garden in Twickenham to build its own ground.",
+        "source": "https://en.wikipedia.org/wiki/Twickenham_Stadium",
+        "evidence": "In 1907 the union bought a market garden in Twickenham to build its own ground.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Twickenham_Stadium#:~:text=Sold-out%20Tests%20against%20New%20Zealand"
+      },
+      {
+        "title": "Cabbage Patch",
+        "kind": "metric",
+        "value": "cabbages",
+        "question": "Does that Cabbage Patch nickname actually mean anything?",
+        "answer": "It was a market garden used to grow cabbages and other vegetables before it became a rugby ground.",
+        "source": "https://en.wikipedia.org/wiki/Twickenham_Stadium",
+        "evidence": "It was a market garden used to grow cabbages and other vegetables before it became a rugby ground.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Twickenham_Stadium#:~:text=Sold-out%20Tests%20against%20New%20Zealand"
+      },
+      {
+        "title": "The first game",
+        "kind": "metric",
+        "value": "Harlequins",
+        "question": "Did England get to play the opening game?",
+        "answer": "Harlequins played Richmond in the first game at the new ground in October 1909.",
+        "source": "https://en.wikipedia.org/wiki/Twickenham_Stadium",
+        "evidence": "Harlequins played Richmond in the first game at the new ground in October 1909.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Twickenham_Stadium#:~:text=Sold-out%20Tests%20against%20New%20Zealand"
+      },
+      {
+        "title": "First international",
+        "kind": "metric",
+        "value": "Wales",
+        "question": "Then who faced England in its first international?",
+        "answer": "Wales came to Twickenham in January 1910 for the ground's first international match.",
+        "source": "https://en.wikipedia.org/wiki/Twickenham_Stadium",
+        "evidence": "Wales came to Twickenham in January 1910 for the ground's first international match.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Twickenham_Stadium#:~:text=Sold-out%20Tests%20against%20New%20Zealand"
+      },
+      {
+        "title": "Capacity",
+        "kind": "metric",
+        "value": "20,000",
+        "question": "Would that first crowd have filled today's ground?",
+        "answer": "The stadium could hold 20,000 spectators at the time of the England and Wales match.",
+        "source": "https://en.wikipedia.org/wiki/Twickenham_Stadium",
+        "evidence": "The stadium could hold 20,000 spectators at the time of the England and Wales match.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Twickenham_Stadium#:~:text=Sold-out%20Tests%20against%20New%20Zealand"
+      },
+      {
+        "title": "Home matches",
+        "kind": "metric",
+        "value": "Six Nations",
+        "question": "Which tournament brings England back here each season?",
+        "answer": "Twickenham hosts England's home matches in the Six Nations rugby union championship.",
+        "source": "https://en.wikipedia.org/wiki/Twickenham_Stadium",
+        "evidence": "Twickenham hosts England's home matches in the Six Nations rugby union championship.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Twickenham_Stadium#:~:text=Twickenham%20hosts%20England%27s%20home%20Six"
+      },
+      {
+        "title": "Varsity Match",
+        "kind": "metric",
+        "value": "Oxford",
+        "question": "Could university players get a game on that pitch?",
+        "answer": "Oxford and Cambridge played their Varsity Match at Twickenham for more than a century.",
+        "source": "https://en.wikipedia.org/wiki/Twickenham_Stadium",
+        "evidence": "Oxford and Cambridge played their Varsity Match at Twickenham for more than a century.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Twickenham_Stadium#:~:text=Twickenham%20is%20the%20second%20largest"
+      },
+      {
+        "title": "Rugby league",
+        "kind": "metric",
+        "value": "Challenge Cup",
+        "question": "Is every rugby ball there being used for rugby union?",
+        "answer": "Rugby league brought its Challenge Cup final to the stadium in 2001 and 2006.",
+        "source": "https://en.wikipedia.org/wiki/Twickenham_Stadium",
+        "evidence": "Rugby league brought its Challenge Cup final to the stadium in 2001 and 2006.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Twickenham_Stadium#:~:text=Twickenham%20is%20the%20second%20largest"
+      },
+      {
+        "title": "American football",
+        "kind": "metric",
+        "value": "NFL",
+        "question": "Has an entirely different kind of football been played there?",
+        "answer": "The NFL brought American football to Twickenham for London Games in 2016 and 2017.",
+        "source": "https://en.wikipedia.org/wiki/Twickenham_Stadium",
+        "evidence": "The NFL brought American football to Twickenham for London Games in 2016 and 2017.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Twickenham_Stadium#:~:text=Twickenham%20is%20the%20second%20largest"
+      }
+    ],
+    "additional_source": "https://allianzstadiumtwickenham.com/news/stadium/the-history-of-twickenham-stadium",
+    "selection": "alternate",
+    "verified_audio_seconds": 97.351
+  },
+  {
+    "slug": "ibrox-stadium",
+    "subject": "Ibrox Stadium",
+    "hook": "Why does today’s Ibrox look so different from the ground Rangers opened?",
+    "aliases": [
+      "Ibrox Park Glasgow",
+      "Ibrox_Stadium",
+      "Q208709"
+    ],
+    "trends": [
+      {
+        "query": "rangers vs falkirk",
+        "source": "https://trends.google.com/trending?geo=GB&hours=24",
+        "region": "GB",
+        "volume": "100000+",
+        "date": "2026-11-29",
+        "trend_started": "2026-11-28T14:00:00+00:00",
+        "window_hours": 24
+      }
+    ],
+    "scenes": [
+      {
+        "title": "South side",
+        "kind": "metric",
+        "value": "River Clyde",
+        "question": "Where would I find Rangers' home ground in Glasgow?",
+        "answer": "Ibrox stands on the south side of the River Clyde in Glasgow.",
+        "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium",
+        "evidence": "Ibrox stands on the south side of the River Clyde in Glasgow.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Ibrox_Stadium#:~:text=Ibrox%20Stadium%20is%20a%20football"
+      },
+      {
+        "title": "First match",
+        "kind": "metric",
+        "value": "Glasgow Green",
+        "question": "Did Rangers play there from the very beginning?",
+        "answer": "Their first match took place on Glasgow Green before the club found a regular home ground.",
+        "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium",
+        "evidence": "Their first match took place on Glasgow Green before the club found a regular home ground.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Ibrox_Stadium#:~:text=Rangers%20played%20its%20first%20match"
+      },
+      {
+        "title": "The first Ibrox",
+        "kind": "year",
+        "value": "1887",
+        "question": "When did the club first move into the Ibrox area?",
+        "answer": "Rangers moved there in 1887, to a site immediately east of today's stadium.",
+        "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium",
+        "evidence": "Rangers moved there in 1887, to a site immediately east of today's stadium.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Ibrox_Stadium#:~:text=Rangers%20first%20moved%20to%20the"
+      },
+      {
+        "title": "Hearts",
+        "kind": "metric",
+        "value": "Hearts",
+        "question": "Who came to play when the new ground opened?",
+        "answer": "Hearts were the visitors when the new Ibrox Park formally opened in December 1899.",
+        "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium",
+        "evidence": "Hearts were the visitors when the new Ibrox Park formally opened in December 1899.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Ibrox_Stadium#:~:text=Rangers%20first%20moved%20to%20the"
+      },
+      {
+        "title": "The original ground",
+        "kind": "metric",
+        "value": "oval track",
+        "question": "Would the original ground look familiar from above?",
+        "answer": "An oval track ran round the pitch, with a pavilion and a stand along one side.",
+        "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium",
+        "evidence": "An oval track ran round the pitch, with a pavilion and a stand along one side.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Ibrox_Stadium#:~:text=Ibrox%20Park%2C%20as%20it%20was"
+      },
+      {
+        "title": "Listed building",
+        "kind": "metric",
+        "value": "main stand",
+        "question": "Which part of the ground has special architectural protection?",
+        "answer": "The main stand at Ibrox is a listed building, still part of the stadium today.",
+        "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium",
+        "evidence": "The main stand at Ibrox is a listed building, still part of the stadium today.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Ibrox_Stadium#:~:text=The%20next%20major%20redevelopment%20occurred"
+      },
+      {
+        "title": "Record crowd",
+        "kind": "metric",
+        "value": "Celtic",
+        "question": "Which game brought in the record crowd?",
+        "answer": "A league match against Celtic in January 1939 drew more than a hundred thousand spectators.",
+        "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium",
+        "evidence": "A league match against Celtic in January 1939 drew more than a hundred thousand spectators.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Ibrox_Stadium#:~:text=The%20banking%20of%20the%20terracing"
+      },
+      {
+        "title": "All-seated stands",
+        "kind": "metric",
+        "value": "rectangular",
+        "question": "Where did the old bowl of terracing go?",
+        "answer": "Three rectangular stands with seats replaced the bowl-shaped terraces during the rebuilding.",
+        "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium",
+        "evidence": "Three rectangular stands with seats replaced the bowl-shaped terraces during the rebuilding.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Ibrox_Stadium#:~:text=Opened%20as%20Ibrox%20Park%20in"
+      },
+      {
+        "title": "New name",
+        "kind": "year",
+        "value": "1997",
+        "question": "When did the old Ibrox Park name change?",
+        "answer": "After renovations finished in 1997 the ground was renamed Ibrox Stadium.",
+        "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium",
+        "evidence": "After renovations finished in 1997 the ground was renamed Ibrox Stadium.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Ibrox_Stadium#:~:text=The%20two%20spaces%20between%20the"
+      },
+      {
+        "title": "Commonwealth Games",
+        "kind": "metric",
+        "value": "rugby sevens",
+        "question": "Do you have to be a footballer to play there?",
+        "answer": "In 2014 Ibrox hosted rugby sevens during the Commonwealth Games in Glasgow.",
+        "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium",
+        "evidence": "In 2014 Ibrox hosted rugby sevens during the Commonwealth Games in Glasgow.",
+        "evidence_quote_reference": "https://en.wikipedia.org/wiki/Ibrox_Stadium#:~:text=In%201980%2C%20Ibrox%20hosted%20a"
+      }
+    ],
+    "additional_source": "https://portal.historicenvironment.scot/designation/LB33338",
+    "selection": "alternate",
+    "verified_audio_seconds": 92.12
+  }
+]
