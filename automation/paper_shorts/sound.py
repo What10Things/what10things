@@ -34,8 +34,12 @@ def narrator(cache):
 
 def record(plan, folder, cache):
     model=narrator(cache);chunks=[];clock=0
-    for scene in plan["scenes"]:
-        for person,key in enumerate(("question","answer")):
+    for index, scene in enumerate(plan["scenes"]):
+        turns = [(0, "question"), (1, "answer")]
+        if index == len(plan["scenes"]) - 1 and (plan.get("trends") or plan.get("closing_question")):
+            scene["closing_question"] = plan.get("closing_question") or "What would you like us to explain next?"
+            turns.append((0, "closing_question"))
+        for person, key in turns:
             scene[key+"_start"]=clock/RATE
             line=scene[key].replace("’","'")
             options=dict(voice=("af_heart","bm_george")[person],lang=("en-us","en-gb")[person],speed=(1.03,1.01)[person])

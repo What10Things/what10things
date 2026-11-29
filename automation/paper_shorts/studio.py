@@ -131,12 +131,16 @@ def draw(plan,i,t,audio,folder):
         else:
             words(g,(88+offset,467,481,215),s["value"],"italic",51,INK)
     person=int(t>=s["answer_start"]);line=s["answer"] if person else s["question"]
+    begin=s["answer_start"] if person else s["question_start"]
+    end=s.get("closing_question_start", s["end"]) if person else s["answer_start"]
+    if "closing_question_start" in s and t >= s["closing_question_start"]:
+        person, line = 0, s["closing_question"]
+        begin, end = s["closing_question_start"], s["end"]
     pos=int(t*24000);sample=audio[pos:pos+700]
     level=np.sqrt(np.mean(sample**2)) if len(sample) else 0
     puppet=face(person,min(3,int(level*22)),t%3.37<.10)
     frame.paste(puppet,(20,913),puppet)
     # Paginate longer excerpts so spoken captions stay legible.
-    end=s["end"] if person else s["answer_start"];begin=s["answer_start"] if person else s["question_start"]
     rows=wrap(line,font(32,"caption"),437);pages=[rows[j:j+4] for j in range(0,len(rows),4)]
     page=min(len(pages)-1,int(max(0,t-begin)/(end-begin)*len(pages)))
     words(g,(185,925,441,165)," ".join(pages[page]),"caption",32,INK)
@@ -175,7 +179,11 @@ def check(plan,folder):
         raise ValueError("Invalid audio or duration")
     audible=np.frombuffer(subprocess.check_output(["ffmpeg","-v","error","-i",str(video),"-map","0:a:0","-ac","1","-ar","8000","-f","f32le","-"]),dtype="<f4")
     for scene in plan["scenes"]:
-        for a,b in [(scene["question_start"],scene["answer_start"]),(scene["answer_start"],scene["end"])]:
+        boundaries = [scene["question_start"], scene["answer_start"]]
+        if "closing_question_start" in scene:
+            boundaries.append(scene["closing_question_start"])
+        boundaries.append(scene["end"])
+        for a, b in zip(boundaries, boundaries[1:]):
             signal=audible[round(a*8000):round(b*8000)]
             if not len(signal) or np.sqrt(np.mean(signal**2))<.008:raise ValueError("Silent speaker turn")
         kind=scene["kind"];positions=[];lunar_patterns=[]
