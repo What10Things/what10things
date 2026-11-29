@@ -75,3 +75,11 @@ Use this recipe when a visual demonstration, character reaction or product compa
 Example café beat: Karen asks for the manager. Stay on the waitress as she turns her badge towards Karen. Reveal “Manager” on the turn, then hold the reaction before the next line. Reuse the café master, waitress and Karen assets across episodes.
 
 Source: [Ersin Koç, AI Video Factory v0.6.0](https://github.com/ersinkoc/AI-Video-Factory/tree/v0.6.0). The bundled references describe the upstream Studio. Use the existing local audio and FFmpeg workflows for everyday production.
+
+### Directing dialogue and reactions
+
+For each exchange, write a short performance beat for each visible actor. Give the speaker an intention, a gesture tied to a word or object, and a resting pose. Give the listener a specific cue to register, a change of gaze or expression, and time to react before answering. A deliberate still hold can carry the punchline.
+
+Stage motion from the support leg through the hips, torso and shoulders to the hand. Use different timing for the two arms. A hand carrying a bag or resting on a counter keeps its contact and follows its load. Let the eyes lead a head turn, the wrist follow a reach, and the gesture settle after the line. Choose a blink, brow change, lean or weight transfer when it serves the beat. Avoid cycling these motions on every line.
+
+Show the stance when a weight change matters. Keep planted shoes fixed. When legs are hidden, communicate the transfer through shoulders and torso and preserve the foreground counter. At cuts, match hand position, eyeline and the direction of motion. Review the encoded exchange muted for readable acting, then with the actual voice track for emphasis and reaction timing.
