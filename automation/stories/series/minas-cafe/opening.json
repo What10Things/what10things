@@ -1,9 +1,9 @@
 {
  "set":"set-v1.json","title":"Karen sold tickets to my café","audio_model":"eleven_v4",
  "beats":[
- {"id":"till-01","speaker":"Karen","text":"Morning. Could you move the till?","intention":"brightly, expecting agreement","shot":"two-shot","reason":"Establish the till and the wall Karen actually wants.","poses":{"Karen":"point-wall","Mina":"watch"},"cue":0.34,"reaction":"look-wall"},
- {"id":"till-02","speaker":"Mina","text":"Morning. Why?","intention":"caught off guard, then puzzled","shot":"two-shot","reason":"Show Mina following the point and then turning back to Karen.","poses":{"Karen":"hold-point","Mina":"puzzled"},"cue":0.58,"reaction":"expectant"},
- {"id":"till-03","speaker":"Karen","text":"I need that wall behind me. Otherwise all the photos will have a till in them.","intention":"slightly impatient","shot":"two-shot","reason":"Show the phone framing the wall; Mina notices the till in its path.","poses":{"Karen":"frame-phone","Mina":"watch"},"cue":0.57,"reaction":"look-till"},
+ {"id":"till-01","speaker":"Karen","text":"Morning. Could you move the till?","intention":"brightly, expecting agreement","shot":"two-shot","reason":"Karen points to the till on the request and lowers her arm.","poses":{"Karen":"point-till","Mina":"watch"},"cue":0.34,"reaction":"look-till"},
+ {"id":"till-02","speaker":"Mina","text":"Morning. Why?","intention":"caught off guard, then puzzled","shot":"two-shot","reason":"Show Mina following the point and then turning back to Karen.","poses":{"Karen":"rest","Mina":"puzzled"},"cue":0.58,"reaction":"rest"},
+ {"id":"till-03","speaker":"Karen","text":"I need that wall behind me. Otherwise all the photos will have a till in them.","intention":"slightly impatient","shot":"two-shot","reason":"Show the phone framing the wall; Mina notices the till in its path.","poses":{"Karen":"draw-phone","Mina":"watch"},"cue":0.57,"reaction":"look-till"},
  {"id":"till-04","speaker":"Mina","text":"They will, yeah. It’s where people pay.","intention":"deadpan, with a beat before the explanation","shot":"two-shot","reason":"Let Mina indicate the till while Karen waits for her to move it.","poses":{"Karen":"hold-phone","Mina":"indicate-till"},"cue":0.66,"reaction":"unimpressed"}
  ]
 }

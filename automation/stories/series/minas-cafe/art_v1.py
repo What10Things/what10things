@@ -56,7 +56,7 @@ def counter(d):
     rect(d,(49,550,109,587),'#485755',r=5)
     rect(d,(55,556,102,575),'#a5c3ae',r=1)
     rect(d,(69,587,95,591),'#3b403d')
-def person(d,x,y,side,who,theme,t,speaking,gesture,amp):
+def person(d,x,y,side,who,theme,t,speaking,gesture,amp,progress=0):
     flip=1 if side==0 else -1
     def P(u,v):return (round(x+u*flip),round(y+v))
     def B(a,b,c,e):
@@ -75,21 +75,40 @@ def person(d,x,y,side,who,theme,t,speaking,gesture,amp):
         line(d,[P(-15,111),P(16,111)],ink,2)
     elif theme=='orbit':
         rect(d,B(2,66,16,75),'#e8b953',r=2)
-    # Arm endpoints are local to the actor, so a held pose survives reverse-facing cast.
-    arms = {
-        'point-wall': ((-19,119),(117,-48)), 'hold-point': ((-20,119),(105,-39)),
-        'frame-phone': ((29,15),(61,15)), 'hold-phone': ((26,37),(58,37)),
-        'unimpressed': ((26,41),(58,41)), 'expectant': ((-17,118),(68,57)),
-        'puzzled': ((-27,99),(40,48)), 'indicate-till': ((-64,90),(-12,118))
-    }
-    left,right=arms.get(gesture,((-18,120),(19,119)))
-    for shoulder,elbow,hand in [((-16,62),(-36,93),left),((18,62),(40,87),right)]:
+    if side == 1:
+        # Joint rotations in actor-local space. Both bones keep their length in every frame.
+        def ease(start, end):
+            v = min(1, max(0, (progress-start)/(end-start)))
+            return v*v*(3-2*v)
+        point = 0
+        phone = 0
+        if gesture == 'point-till':
+            point = ease(.22,.45) * (1-ease(.81,1))
+        if gesture == 'draw-phone':
+            phone = ease(.08,.36)
+        elif gesture in ('hold-phone','unimpressed'):
+            phone = 1
+        shoulder = (18,62)
+        upper = math.radians(100 - 88*point - 23*phone)
+        lower = math.radians(64 - 61*point - 126*phone)
+        elbow = (shoulder[0]+30*math.cos(upper), shoulder[1]+30*math.sin(upper))
+        hand = (elbow[0]+29*math.cos(lower), elbow[1]+29*math.sin(lower))
+        arm([(-16,62),(-24,91),(-20,119)])
         arm([shoulder,elbow,hand])
-        oval(d,B(hand[0]-4,hand[1]-4,hand[0]+4,hand[1]+4),skin)
-    if gesture in ('frame-phone','hold-phone','unimpressed'):
-        h=left[1]
-        rect(d,B(25,h-13,65,h+10),'#303640',r=3)
-        oval(d,B(55,h-9,61,h-3),'#abaeb5',None)
+        u,v = hand
+        if phone > .012:
+            rect(d,B(u-5,v-18,u+7,v+3),'#303640',r=2)
+            oval(d,B(u+2,v-16,u+5,v-13),'#abc0cd',None)
+        oval(d,B(u-3,v-3,u+3,v+3),skin)
+        if point > .4:
+            length = 7*point
+            line(d,[P(u,v),P(u+length*math.cos(lower),v+length*math.sin(lower))],skin,3)
+    else:
+        poses={'puzzled':((-27,99),(40,48)), 'indicate-till':((-64,90),(-12,118))}
+        left,right=poses.get(gesture,((-18,120),(19,119)))
+        for shoulder,elbow,hand in [((-16,62),(-36,93),left),((18,62),(40,87),right)]:
+            arm([shoulder,elbow,hand])
+            oval(d,B(hand[0]-4,hand[1]-4,hand[0]+4,hand[1]+4),skin)
     # Hair silhouette with a distinct profile on each performer.
     if side==0:oval(d,B(-62,-76,-23,-41),'#473f40',w=3)
     if side==1:oval(d,B(-61,-41,-22,3),'#593c36',w=3)

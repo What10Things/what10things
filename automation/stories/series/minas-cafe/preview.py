@@ -54,7 +54,7 @@ def render(audio_dir, output):
                         speaking=name==beat['speaker']
                         pose=beat['poses'][name]
                         if not speaking and progress>=beat['cue']: pose=beat['reaction']
-                        art.person(draw,actor['x'],actor['y'],actor['side'],actor['side'],'cafe',(elapsed+f)/24,speaking,pose,amplitude)
+                        art.person(draw,actor['x'],actor['y'],actor['side'],actor['side'],'cafe',(elapsed+f)/24,speaking,pose,amplitude,progress)
                     art.titles(draw,scene['title'],'Could you move the till?')
                     art.caps(draw,words,int(np.searchsorted(boundaries,progress*boundaries[-1])))
                     proc.stdin.write(image.tobytes())
