@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Render verify and publish one TikTok
+      - name: Render the shortened dialogue, verify and publish one TikTok
         working-directory: automation/paper_shorts
         env:
           OPENBLAS_NUM_THREADS: '1'
