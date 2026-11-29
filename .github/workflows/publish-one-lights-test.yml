@@ -36,4 +36,15 @@ jobs:
           assert s.count('"mode":"addToQueue"')==1
           p.write_text(s.replace('"mode":"addToQueue"','"mode":"shareNow"'))
           PY
-          "$STATE/venv/bin/python" -u test_christmas_lights.py
+          "$STATE/venv/bin/python" -u - <<'PY'
+          import evidence,runpy
+          from pathlib import Path
+          from unittest.mock import patch
+          url="https://www.loc.gov/everyday-mysteries/item/who-invented-electric-christmas-lights/"
+          source=Path("tests_on_demand/library-of-congress-tree-lights.html").read_bytes()
+          def cached_fetch(requested,limit):
+              if requested!=url or len(source)>limit: raise ValueError("Unexpected source")
+              return source
+          with patch.object(evidence,"fetch",cached_fetch):
+              runpy.run_path("test_christmas_lights.py",run_name="__main__")
+          PY
