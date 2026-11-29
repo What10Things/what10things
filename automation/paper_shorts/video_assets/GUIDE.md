@@ -62,3 +62,16 @@ Run the bundled commands from this directory inside an existing job workspace. B
 
     python prepare.py excerpt /path/source.mp4 /path/clip.mp4 --start 4.2 --duration 15
     python prepare.py transcribe /path/source.mp4 /path/captions.srt --model /path/ggml-base.en.bin
+
+## Shot planning and recurring cast — AI Video Factory 0.6.0
+
+Use this recipe when a visual demonstration, character reaction or product comparison needs deliberate timing. For ordinary captioned footage use the existing edit recipe.
+
+1. Match recurring characters to the series' existing artwork, voice and set. Keep their asset IDs with the episode brief. See [character reuse](references/ai-video-factory/CHARACTER_GALLERY.md).
+2. For each important beat, identify the subject, one visible action, the phrase it accompanies, what the viewer should see, and how long to hold it. See [shot intent](references/ai-video-factory/SHOT_INTENT.md).
+3. Translate that direction into the current renderer's supported scene fields or a prepared insert. Keep a production note for direction the renderer cannot express. See [motion options in the upstream renderer](references/ai-video-factory/SCENE_MOTION.md).
+4. Inspect the encoded frames around the reveal with the actual narration. Verify the payoff is visible before the cut and captions leave it readable.
+
+Example café beat: Karen asks for the manager. Stay on the waitress as she turns her badge towards Karen. Reveal “Manager” on the turn, then hold the reaction before the next line. Reuse the café master, waitress and Karen assets across episodes.
+
+Source: [Ersin Koç, AI Video Factory v0.6.0](https://github.com/ersinkoc/AI-Video-Factory/tree/v0.6.0). The bundled references describe the upstream Studio. Use the existing local audio and FFmpeg workflows for everyday production.
