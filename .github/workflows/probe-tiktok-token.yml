@@ -1,0 +1,14 @@
+name: Verify TikTok token route
+on:
+  push:
+    branches: [diagnostics/tiktok-callback-20261129]
+    paths: [.github/workflows/probe-tiktok-token.yml]
+permissions: {}
+jobs:
+  probe:
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 2
+    steps:
+      - name: Test unauthenticated token request from n8n
+        run: |
+          docker exec mainbuyer-automation-n8n-1 node -e 'const h=require("https");const r=h.request("https://business-api.tiktok.com/open_mcp/tt-ads-mcp-organic-social/oauth/tiktok/token",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},timeout:8000},s=>{console.log("Token endpoint HTTP",s.statusCode);let body="";s.on("data",b=>body+=b);s.on("end",()=>{try{const err=JSON.parse(body).error;if(typeof err==="string" && /^[a-z_]{1,50}$/.test(err))console.log("OAuth response",err)}catch{}})});r.on("error",e=>console.log("Token route error",e.code));r.on("timeout",()=>r.destroy());r.end("grant_type=authorization_code")'
