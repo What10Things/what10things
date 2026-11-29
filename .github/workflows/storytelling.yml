@@ -1,0 +1,75 @@
+name: Storytelling experiment
+on:
+  push:
+    branches: [main]
+    paths: ['automation/stories/**', '.github/workflows/storytelling.yml']
+  workflow_dispatch:
+    inputs:
+      pilot:
+        type: choice
+        options: [bedtime-in-orbit, the-flat-white]
+        required: true
+      brief:
+        description: Optional brief for an original variation within this set
+        type: string
+      episode_id:
+        description: Unique slug for a new brief
+        type: string
+      publish:
+        description: Queue on the configured storytelling TikTok account
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: what10things-storytelling
+  cancel-in-progress: false
+jobs:
+  preview:
+    if: github.event_name == 'push'
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Render and decode both pilots
+        working-directory: automation/stories
+        run: |
+          set -euo pipefail
+          python="${XDG_DATA_HOME:-$HOME/.local/share}/what10things-shorts/venv/bin/python"
+          for pilot in bedtime-in-orbit the-flat-white; do
+            "$python" produce.py "$pilot" "$RUNNER_TEMP/stories-$GITHUB_RUN_ID"
+          done
+  produce:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Script, direct, render and optionally queue
+        working-directory: automation/stories
+        env:
+          PILOT: ${{ inputs.pilot }}
+          BRIEF: ${{ inputs.brief }}
+          EPISODE_ID: ${{ inputs.episode_id }}
+          PUBLISH: ${{ inputs.publish }}
+          STORY_CHANNEL_ID: ${{ vars.STORY_TIKTOK_CHANNEL_ID }}
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+          GH_MEDIA_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          state="${XDG_DATA_HOME:-$HOME/.local/share}"
+          python="$state/what10things-shorts/venv/bin/python"
+          args=("$PILOT" "$state/what10things-stories" --brief "$BRIEF" --episode-id "$EPISODE_ID")
+          if [[ "$PUBLISH" == true ]]; then args+=(--publish); fi
+          "$python" produce.py "${args[@]}"
+          mkdir -p output
+          cp "$state/what10things-stories/${EPISODE_ID:-$PILOT}"/{episode.mp4,script.json} output/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: story-${{ github.run_id }}
+          path: automation/stories/output/
+          retention-days: 3
