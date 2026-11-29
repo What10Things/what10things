@@ -18,3 +18,7 @@ Use the existing self-hosted ARM64 runner with Python 3.10+, FFmpeg/ffprobe with
 One-time TikTok setup: connect the intended What10Things TikTok channel to Buffer and store BUFFER_ACCESS_TOKEN and BUFFER_TIKTOK_CHANNEL_ID in repository Actions secrets. The workflow token uploads content-addressed MP4s to public media releases in this repository. The worker checks the public HTTPS bytes before sending the URL to Buffer. Buffer fetches it and queues an automatic TikTok video with AI disclosure. A queued receipt records acceptance by Buffer. Subsequent cycles query that receipt for the remote sent or error status. Ambiguous submissions retain confirm_remote to prevent duplicates. Reconcile these in Buffer before changing a receipt. Other social channels require their own destination mapping.
 
 Use the Actions workflow summary for status. Without a connected publisher up to five episodes are rendered locally. The worker does not create additional compute or purchase services. To change the schedule, edit .github/workflows/paper-shorts.yml.
+
+## Optional production assets
+
+Use [the video asset guide](video_assets/GUIDE.md) to choose a recipe for each brief. Set `opening_treatment` to `question-card` on a standard episode to display the first spoken question until the answer starts. Use a concise question that fits the title area. The clip and subtitle helpers are available for source-footage jobs.

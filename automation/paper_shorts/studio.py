@@ -94,7 +94,13 @@ def draw(plan,i,t,audio,folder):
     g.text((48,68),"What10Things",font=font(36,"italic"),fill=INK)
     g.text((603,80),f'{i+1:02} / 10',font=font(24,"display"),fill=BLUE,anchor="rt")
     g.line((49,128,621,128),fill=INK,width=2)
-    words(g,(50,152,570,148),s["title"],"display",62,INK)
+    heading = s["title"]
+    if i == 0 and plan.get("opening_treatment") == "question-card" and t < s["answer_start"]:
+        heading = s["question"]
+        elapsed = max(0, t - s["question_start"])
+        width = round(36 + 144 * min(1, elapsed / 0.40))
+        g.rectangle((50, 314, 50 + width, 319), fill=ORANGE)
+    words(g,(50,152,570,148),heading,"display",62,INK)
     paper(frame,-8,341,736,502,[BLUE,INK,"#98553a"][i%3])
     if s["kind"]=="lock":lock(frame,s["value"],p)
     elif s["kind"]=="orbit":lunar(frame,p)

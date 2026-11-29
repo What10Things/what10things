@@ -1,0 +1,64 @@
+# On-demand video production assets
+
+Choose by the material in the brief. Use the local recipe first. The pinned source provides the full specialist workflow when deeper direction is needed. Keep creative authoring in the existing agent session. Routine jobs use local media and existing workers.
+
+## talking-head — Ghost Editor
+
+Mark the best complete take of each line. Cut false starts at breath boundaries, preserve reaction pauses, and place captions below the speaker’s face. Check a frame at each cut. Use these editing rules with the local renderer.
+
+[Local specialist guide](references/ghost-editor.md) · [Upstream files at this revision](https://github.com/kurbaitaev/ghost-editor/tree/a775c8a0717b2fa6be0ff510501360ffaea4b8a7)
+
+## excerpt — Claude Shorts
+
+Read the timed transcript. Select a complete question and answer, record start and end times, and check the seconds on either side. Supply a short opening question if the first line assumes missing context. Keep the edit decision with the source job.
+
+[Local specialist guide](references/claude-shorts.md) · [Upstream files at this revision](https://github.com/AgriciDaniel/claude-shorts/tree/a369fad9d84287edbb8fa3ab515f268e770f683b)
+
+## reference-motion — MotionClone
+
+For an owned reference, mark each shot boundary, text entrance, easing and hold. Rebuild one editable title or transition with the series artwork. Compare first, middle and last frames before saving it as a reusable asset.
+
+[Specialist workflow](https://github.com/kurshinator/motionclone/blob/c2bdab5af79bd330998133db71e01a5eff7484e5/docs/AGENT-WORKFLOW.md)
+
+## vertical-hook — iart.ai Motion Skills
+
+Use the first spoken question as the opening visual when it makes sense on its own. Keep it legible from the first frame, animate the accent only, and clear it when the answer begins. For paper shorts set opening_treatment to question-card.
+
+[Local specialist guide](references/short-form-video.md) · [Upstream files at this revision](https://github.com/iart-ai/tiktok-video-skills/tree/88e7152fc2710fa16852d013959cfd988a8adc8b)
+
+## 3d-insert — ThreeJS Skills
+
+For a spatial explanation, define the camera, geometry and one labelled movement. Sample animation from frame number at fixed fps. Review an orbit or loop at the join and save the rendered insert for reuse. Daily workers consume the finished asset.
+
+[Local specialist guide](references/threejs-animation.md) · [Upstream files at this revision](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95)
+
+## source-media — yt-dlp
+
+For a supported source you can reuse, fetch subtitles first. Use a private job directory and retain the source URL and timecodes with the edit decision.
+
+    yt-dlp --no-playlist --skip-download --write-subs --sub-langs 'en.*' -o 'source.%(ext)s' -- "$SOURCE_URL"
+
+If the clip itself is required, download the single video with `yt-dlp --no-playlist -o 'source.%(ext)s' -- "$SOURCE_URL"`. Pass URLs as process arguments. Use the local master directly when available.
+
+## transcription — Whisper
+
+Prefer the existing timed script or matching source subtitle track. For unscripted English audio without timings, use a local whisper.cpp installation and an available English model:
+
+    ffmpeg -nostdin -i source.mp4 -vn -ar 16000 -ac 1 -c:a pcm_s16le speech.wav
+    whisper-cli -m "$WHISPER_MODEL" -f speech.wav -l en -t 2 -osrt -of captions
+
+Verify names, numbers and the cut boundaries against the audio. If the model is unavailable, report the missing dependency for this job.
+
+## finish — FFmpeg
+
+For a selected excerpt, use the source start time and clip duration recorded by the editor. This example fits the entire picture inside a vertical canvas and retains the original framing. It expects a source with audio.
+
+    ffmpeg -nostdin -ss "$START" -i source.mp4 -t "$DURATION" -vf 'scale=720:1280:force_original_aspect_ratio=decrease:force_divisible_by=2,pad=720:1280:(ow-iw)/2:(oh-ih)/2,setsar=1' -map 0:v:0 -map 0:a:0 -c:v libx264 -threads 2 -pix_fmt yuv420p -c:a aac -movflags +faststart preview.mp4
+    ffprobe -v error -show_entries stream=codec_type,width,height:format=duration -of json preview.mp4
+
+For generated paper shorts, use the worker's existing render and verification stages. For recurring skits, retain cast, set, voice and title treatment across episodes. Use the excerpt recipe for teasers and the reference-motion recipe for reusable series titles.
+
+Run the bundled commands from this directory inside an existing job workspace. Both write a local file and replace the destination only after producing output.
+
+    python prepare.py excerpt /path/source.mp4 /path/clip.mp4 --start 4.2 --duration 15
+    python prepare.py transcribe /path/source.mp4 /path/captions.srt --model /path/ggml-base.en.bin
