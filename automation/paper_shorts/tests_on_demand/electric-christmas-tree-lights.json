@@ -1,0 +1,126 @@
+{
+  "slug": "electric-christmas-tree-lights",
+  "subject": "Electric Christmas tree lights",
+  "hook": "Why did the first electrically lit Christmas tree spin?",
+  "aliases": [
+    "Christmas tree lights",
+    "history of Christmas lights",
+    "Edward Johnson's electric Christmas tree"
+  ],
+  "trends": [
+    {
+      "query": "Michael Russell Christmas Lights",
+      "source": "https://business-api.tiktok.com/open_api/v1.3/discovery/trending/search/",
+      "date": "2026-11-29",
+      "retrieved": "2026-11-29T15:01:55Z",
+      "region": "unspecified",
+      "workflow": "https://github.com/What10Things/what10things/actions/runs/46276035958"
+    },
+    {
+      "query": "Christmas Decor 2026 Trend",
+      "source": "https://business-api.tiktok.com/open_api/v1.3/discovery/trending/search/",
+      "date": "2026-11-29",
+      "retrieved": "2026-11-29T15:01:55Z",
+      "region": "unspecified",
+      "workflow": "https://github.com/What10Things/what10things/actions/runs/46276035958"
+    }
+  ],
+  "closing_question": "Which Christmas tradition should we explain next? Tell us in the comments.",
+  "scenes": [
+    {
+      "title": "candles",
+      "kind": "metric",
+      "value": "candles",
+      "question": "You mean people put real flames on Christmas trees?",
+      "answer": "Families used candles on their Christmas trees, and the flames led to many home fires.",
+      "source": "https://www.loc.gov/everyday-mysteries/item/who-invented-electric-christmas-lights/",
+      "evidence": "Families used candles on their Christmas trees, and the flames led to many home fires."
+    },
+    {
+      "title": "1880",
+      "kind": "year",
+      "value": "1880",
+      "question": "So did Edison put electric lights on a tree instead?",
+      "answer": "In 1880 Edison hung electric lights outside his Menlo Park laboratory for Christmas.",
+      "source": "https://www.loc.gov/everyday-mysteries/item/who-invented-electric-christmas-lights/",
+      "evidence": "In 1880 Edison hung electric lights outside his Menlo Park laboratory for Christmas."
+    },
+    {
+      "title": "Railroad passengers",
+      "kind": "metric",
+      "value": "Railroad passengers",
+      "question": "Who came to see a laboratory at Christmas?",
+      "answer": "Railroad passengers saw the display as they passed the laboratory with its strands of electric lights.",
+      "source": "https://www.loc.gov/everyday-mysteries/item/who-invented-electric-christmas-lights/",
+      "evidence": "Railroad passengers saw the display as they passed the laboratory with its strands of electric lights."
+    },
+    {
+      "title": "1882",
+      "kind": "year",
+      "value": "1882",
+      "question": "Then who actually wrapped lights round a tree?",
+      "answer": "In 1882 Edward Johnson made a string of electric lights for his own Christmas tree.",
+      "source": "https://www.loc.gov/everyday-mysteries/item/who-invented-electric-christmas-lights/",
+      "evidence": "In 1882 Edward Johnson made a string of electric lights for his own Christmas tree."
+    },
+    {
+      "title": "80",
+      "kind": "metric",
+      "value": "80",
+      "question": "How many bulbs could he get onto one tree?",
+      "answer": "Johnson wired 80 bulbs by hand, mixing red, white and blue around the tree.",
+      "source": "https://www.loc.gov/everyday-mysteries/item/who-invented-electric-christmas-lights/",
+      "evidence": "Johnson wired 80 bulbs by hand, mixing red, white and blue around the tree."
+    },
+    {
+      "title": "Christmas tree",
+      "kind": "metric",
+      "value": "Christmas tree",
+      "question": "Could people see the lights round the back?",
+      "answer": "Johnson’s Christmas tree actually revolved, carrying the red, white and blue bulbs round with it.",
+      "source": "https://www.loc.gov/everyday-mysteries/item/who-invented-electric-christmas-lights/",
+      "evidence": "Johnson’s Christmas tree actually revolved, carrying the red, white and blue bulbs round with it."
+    },
+    {
+      "title": "wireman",
+      "kind": "metric",
+      "value": "wireman",
+      "question": "Could I have copied that at home?",
+      "answer": "You needed a wireman, because wiring a Christmas tree with electric lights was expensive work.",
+      "source": "https://www.loc.gov/everyday-mysteries/item/who-invented-electric-christmas-lights/",
+      "evidence": "You needed a wireman, because wiring a Christmas tree with electric lights was expensive work."
+    },
+    {
+      "title": "1903",
+      "kind": "year",
+      "value": "1903",
+      "question": "When could I buy a set already wired together?",
+      "answer": "General Electric started selling kits of pre-assembled Christmas lights in 1903.",
+      "source": "https://www.loc.gov/everyday-mysteries/item/who-invented-electric-christmas-lights/",
+      "evidence": "General Electric started selling kits of pre-assembled Christmas lights in 1903."
+    },
+    {
+      "title": "1917",
+      "kind": "year",
+      "value": "1917",
+      "question": "Who thought coloured lights could sell to more people?",
+      "answer": "In 1917 Albert Sadacca suggested selling coloured Christmas lights through his family’s lighting business.",
+      "source": "https://www.loc.gov/everyday-mysteries/item/who-invented-electric-christmas-lights/",
+      "evidence": "In 1917 Albert Sadacca suggested selling coloured Christmas lights through his family’s lighting business."
+    },
+    {
+      "title": "3,000",
+      "kind": "metric",
+      "value": "3,000",
+      "question": "How big did these displays get?",
+      "answer": "On Christmas Eve in 1923, President Coolidge lit the National Christmas Tree with 3,000 electric lights.",
+      "source": "https://www.loc.gov/everyday-mysteries/item/who-invented-electric-christmas-lights/",
+      "evidence": "On Christmas Eve in 1923, President Coolidge lit the National Christmas Tree with 3,000 electric lights."
+    }
+  ],
+  "hashtags": [
+    "ChristmasLights",
+    "ChristmasTree"
+  ],
+  "search_phrase": "Christmas tree"
+}
