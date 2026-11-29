@@ -1,0 +1,28 @@
+name: Verify autonomous n8n research on Mainbuyer2
+on:
+  push:
+    branches: [automation/n8n-buffer-research]
+    paths: ['.github/workflows/verify-n8n-shorts.yml', 'automation/paper_shorts/autonomous.py']
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Research one new episode with the production n8n credential and writer
+        working-directory: automation/paper_shorts
+        run: |
+          set -eu
+          state="${XDG_DATA_HOME:-$HOME/.local/share}/what10things-shorts"
+          export OPENBLAS_NUM_THREADS=1
+          flock "$state/worker.lock" "$state/venv/bin/python" -u - "$state" <<'PYTHON'
+          from pathlib import Path
+          from autonomous import generate
+          import sys
+          plan=generate(Path(sys.argv[1]))
+          print('Verified', plan['slug'], len(plan['scenes']), 'sourced scenes')
+          PYTHON

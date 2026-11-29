@@ -44,9 +44,11 @@ def identities(plan):
 def candidates(spool):
     today = datetime.now(ZoneInfo("Europe/London")).date().isoformat()
     batch = BATCHES / (today + ".json")
-    if not batch.exists():
-        return {}
-    entries = json.loads(batch.read_text())
+    generated = spool.parent / "autonomous" / batch.name
+    entries = []
+    for path in (generated, batch):
+        if path.exists():
+            entries.extend(json.loads(path.read_text()))
     used = {key(s) for s in HISTORY}
     for previous in sorted(BATCHES.glob("*.json")):
         if previous.stem < today:

@@ -32,6 +32,16 @@ def run(root, publish, *, locked=False, reconcile=True):
         else:
             if len(backlog)>=5:return "Five verified episodes await TikTok connection"
             candidates=daily_candidates(spool)
+            if can_post and os.environ.get("W10_N8N_RESEARCH") == "1":
+                ready = any(item.get("autonomous") and not (spool / slug / "retry.json").exists()
+                            for slug, item in candidates.items())
+                if not ready:
+                    from autonomous import generate
+                    try:
+                        generate(root)
+                    except ValueError as exc:
+                        print(f"Autonomous research: {exc}", flush=True)
+                    candidates = daily_candidates(spool)
             save(root/"ideas.json",list(candidates))
             folder=None
             for slug in candidates:
@@ -52,6 +62,8 @@ def run(root, publish, *, locked=False, reconcile=True):
                     if not (job/"timed.json").exists():
                         record(script,job,root/"models");save(job/"timed.json",script)
                     script=json.loads((job/"timed.json").read_text())
+                    if script.get("autonomous") and not 65 <= script["scenes"][-1]["end"] <= 100:
+                        raise ValueError("Autonomous episode outside 65–100 seconds")
                     studio.render(script,job)
                     save(job/"checks.json",studio.check(script,job))
                 except ValueError as exc:
