@@ -1,0 +1,20 @@
+[
+ {"slug":"bedtime-in-orbit","set":"orbit","series":"ORBITAL FIELD NOTES","title":"Where's the bed?","source":"https://robotics.nasa.gov/spaceflight-qa/","caption":"Your first night on the International Space Station. Where would you put the bed? Source: NASA Spaceflight Q&A. #SpaceStation #AstronautLife","beats":[
+ ["narrator","drift","First night on the space station. You let go of the wall to climb into bed."],
+ ["narrator","drift","Small problem. You've just floated past it."],
+ ["narrator","bag","See that sleeping bag on the wall? That's your bed."],
+ ["narrator","clip","It's fastened there so you won't drift through the cabin in your sleep."],
+ ["narrator","sleep","You zip yourself in. From the doorway, you look like you're sleeping standing up."],
+ ["narrator","sleep","From inside the bag? It's just bedtime."]]},
+ {"slug":"the-flat-white","set":"cafe","series":"THE LITERAL CAFÉ","title":"One flat white","caption":"A flat white at the Literal Café. What would you dare order next? #CafeComedy #FlatWhite","beats":[
+ ["customer","order","A flat white, please."],
+ ["barista","order","How flat?"],
+ ["customer","order","Sorry?"],
+ ["barista","measure","Letterbox flat, or under the door flat?"],
+ ["customer","order","I just want to drink it on the bus."],
+ ["barista","press","Right. Commuter flat."],
+ ["customer","reveal","That's an envelope."],
+ ["barista","reveal","Careful. The stamp's still hot."],
+ ["customer","exit","Actually, can I get a long black?"],
+ ["barista","tape","How long's the bus?"]]}
+]
