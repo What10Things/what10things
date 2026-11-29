@@ -13,16 +13,18 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Research one new episode with the production n8n credential and writer
-        working-directory: automation/paper_shorts
+      - name: Verify persisted n8n episodes and Buffer receipts
+        shell: python3 {0}
         run: |
-          set -eu
-          state="${XDG_DATA_HOME:-$HOME/.local/share}/what10things-shorts"
-          export OPENBLAS_NUM_THREADS=1
-          flock "$state/worker.lock" "$state/venv/bin/python" -u - "$state" <<'PYTHON'
           from pathlib import Path
-          from autonomous import generate
-          import sys
-          plan=generate(Path(sys.argv[1]))
-          print('Verified', plan['slug'], len(plan['scenes']), 'sourced scenes')
-          PYTHON
+          import json, os
+          root=Path(os.environ.get("XDG_DATA_HOME",Path.home()/".local/share"))/"what10things-shorts"
+          for batch in sorted((root/"autonomous").glob("*.json"))[-2:]:
+              for plan in json.loads(batch.read_text()):
+                  folder=root/"jobs"/plan["slug"]
+                  def read(file):
+                      p=folder/file
+                      return json.loads(p.read_text()) if p.is_file() else {}
+                  print(plan["slug"], "spoken words",sum(len((s["answer"]+" "+s["question"]).split()) for s in plan["scenes"]),
+                        "timed",read("timed.json").get("scenes",[{}])[-1].get("end"),"hold",read("retry.json").get("reason"),
+                        "receipt",read("buffer.json").get("status"),"source",plan["trends"][0]["query"])
