@@ -1,5 +1,7 @@
 """Persist each release step; ambiguous remote acceptance is never replayed."""
 import hashlib,json,os
+import re
+import unicodedata
 from pathlib import Path
 from datetime import datetime, timezone
 from urllib.request import Request,urlopen
@@ -37,12 +39,35 @@ def host(folder,slug):
             raise ValueError("Public video bytes differ from the verified MP4")
     return url
 
+def caption(plan):
+    """Build visible TikTok hashtags from the verified episode subject and script."""
+    subject = unicodedata.normalize("NFKD", plan["subject"]).encode("ascii", "ignore").decode()
+    words = re.findall(r"[A-Za-z0-9]+", subject)
+    topic = "".join(word[:1].upper() + word[1:] for word in words)
+    tags = ["What10Things"]
+    if len(words) > 5:
+        topic = re.split(r"\s+(?:and|in|at|of)\s+", subject, maxsplit=1, flags=re.I)[0].replace(" ", "")
+    if topic.isalnum() and len(topic) <= 40:
+        tags.append(topic)
+    evidence = " ".join([plan["subject"], plan["hook"]] + [scene["answer"] for scene in plan["scenes"]]).casefold()
+    for pattern, tag in [(r"uefa cup", "UEFACup"), (r"\bfa cup", "FACup"),
+                         (r"association football|wembley|old trafford|uefa cup|ibrox", "FootballHistory"),
+                         (r"wrestling|wwe", "ProWrestling"), (r"rugby union", "RugbyUnion"),
+                         (r"exoplanet|planet|orbit", "Astronomy"), (r"canal|narrowboat", "Waterways"),
+                         (r"catwalk|fashion", "Fashion"), (r"sitcom|television", "Television")]:
+        if re.search(pattern, evidence) and tag.casefold() not in {t.casefold() for t in tags}:
+            tags.append(tag)
+        if len(tags) == 4:
+            break
+    return plan["hook"] + " " + " ".join("#" + tag for tag in tags)
+
+
 def submit(folder,plan,channel):
     receipt=folder/"buffer.json"
     if receipt.exists():return json.loads(receipt.read_text())
     hosted=folder/"host.json"
     if not hosted.exists():save(hosted,{"url":host(folder,plan["slug"])})
-    body={"channelId":channel,"text":plan["hook"]+" #What10Things","schedulingType":"automatic","mode":"addToQueue",
+    body={"channelId":channel,"text":caption(plan),"schedulingType":"automatic","mode":"addToQueue",
           "metadata":{"tiktok":{"isAiGenerated":True}},"assets":[{"video":{"url":json.loads(hosted.read_text())["url"]}}]}
     query="mutation($input:CreatePostInput!){createPost(input:$input){... on PostActionSuccess{post{id dueAt status}} ... on MutationError{message}}}"
     req=Request("https://api.buffer.com",data=json.dumps({"query":query,"variables":{"input":body}}).encode(),
