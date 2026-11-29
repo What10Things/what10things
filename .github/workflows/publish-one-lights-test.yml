@@ -1,0 +1,39 @@
+name: Publish one Christmas lights test
+on:
+  push:
+    branches: [production-test/christmas-tree-lights-20261129]
+    paths: [.github/workflows/publish-one-lights-test.yml]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Render verify and publish one TikTok
+        working-directory: automation/paper_shorts
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '2'
+          BUFFER_TIKTOK_CHANNEL_ID: ${{ secrets.BUFFER_TIKTOK_CHANNEL_ID }}
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+          GH_MEDIA_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -eu
+          export STATE="${XDG_DATA_HOME:-$HOME/.local/share}/what10things-shorts"
+          # Only this checkout uses immediate delivery for the owner's single test.
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path("release.py")
+          s=p.read_text()
+          assert s.count('"mode":"addToQueue"')==1
+          p.write_text(s.replace('"mode":"addToQueue"','"mode":"shareNow"'))
+          PY
+          "$STATE/venv/bin/python" -u test_christmas_lights.py
