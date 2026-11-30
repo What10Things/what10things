@@ -2,7 +2,7 @@ name: What10Things pop-up book
 on:
   push:
     branches: [main]
-    paths: ['automation/popup_books/request.txt', '.github/workflows/popup-books.yml']
+    paths: ['automation/popup_books/request.txt']
   workflow_dispatch:
     inputs:
       episode:
@@ -17,7 +17,7 @@ concurrency:
 jobs:
   render:
     runs-on: [self-hosted, Linux, ARM64]
-    timeout-minutes: 40
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
         with:

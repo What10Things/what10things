@@ -1,4 +1,6 @@
 """Publish the finished book once, preserving a receipt across reruns."""
+from datetime import datetime, time
+from zoneinfo import ZoneInfo
 import fcntl
 import json
 import os
@@ -8,7 +10,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'paper_shorts'))
-from release import refresh, submit
+from release import refresh, save, submit
 
 def main():
     slug = os.environ['BOOK_SLUG']
@@ -31,15 +33,28 @@ def main():
                 'ffprobe', '-v', 'error', '-show_streams', '-of', 'json', str(source)
             ]))['streams']
             for codec in ['h264', 'aac']:
-                if not any(s['codec_name'] == codec and float(s['duration']) >= 61 for s in streams):
-                    raise ValueError(f'Missing 61-second {codec} stream')
+                if not any(s['codec_name'] == codec and 240 <= float(s['duration']) <= 300 for s in streams):
+                    raise ValueError(f'Missing 240–300 second {codec} stream')
             episode = json.loads((tmp / 'popup-subject.json').read_text())
             subject = ' '.join(episode['title'])
             plan = dict(slug=slug, subject=subject, hook=episode['dialogue'][0][0],
                         search_phrase=episode['trend']['query'], hashtags=episode.get('hashtags', []),
                         scenes=[{'answer': ' '.join(lines)} for lines in episode['dialogue'][1::2]])
             shutil.copyfile(source, folder / 'episode.mp4')
-            result = submit(folder, plan, channel, immediate=os.environ.get('POST_NOW') == 'true')
+            london = ZoneInfo('Europe/London')
+            now = datetime.now(london)
+            day = now.date().isoformat()
+            if episode.get('publication_date') != day:
+                raise ValueError('Only today’s London episode can be submitted')
+            slot = folder.parent / (day + '.json')
+            with (folder.parent / 'daily.lock').open('a') as daily_lock:
+                fcntl.flock(daily_lock, fcntl.LOCK_EX)
+                if slot.exists() and json.loads(slot.read_text())['slug'] != slug:
+                    raise ValueError('Another episode already holds today’s TikTok slot')
+                save(slot, {'slug': slug})
+                due = datetime.combine(now.date(), time(18), london)
+                result = submit(folder, plan, channel, immediate=now >= due,
+                                due_at=due.isoformat() if now < due else None)
         print(json.dumps(result))
         if result.get('status') not in {'queued', 'sent'} or not result.get('post_id'):
             raise ValueError('Reconcile the Buffer receipt before another submission')

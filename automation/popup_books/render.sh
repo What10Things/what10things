@@ -27,8 +27,8 @@ ffprobe -v error -show_entries stream=codec_name,duration,width,height -of json 
 python3 - <<'PY'
 import json
 streams=json.load(open("probe.json"))["streams"]
-assert any(s["codec_name"]=="h264" and (s["width"],s["height"])==(720,1280) and float(s["duration"])>=61 for s in streams)
-assert any(s["codec_name"]=="aac" and float(s["duration"])>=61 for s in streams)
+assert any(s["codec_name"]=="h264" and (s["width"],s["height"])==(720,1280) and 240 <= float(s["duration"]) <= 300 for s in streams)
+assert any(s["codec_name"]=="aac" and 240 <= float(s["duration"]) <= 300 for s in streams)
 print(json.dumps(streams))
 PY
 sha256sum episode.mp4

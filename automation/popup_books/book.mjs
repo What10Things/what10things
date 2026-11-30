@@ -6,7 +6,7 @@ globalThis.OffscreenCanvas=class{constructor(w,h){return createCanvas(w,h)}};
 const slug=process.argv[2];
 if (!/^[a-z0-9-]+$/.test(slug)) throw Error('Invalid episode slug');
 const episode=JSON.parse(fs.readFileSync('episodes/'+slug+'/episode.json'));
-const {illustrate,camera}=await import('./episodes/'+slug+'/art.mjs');
+const {illustrate,camera,cutaway}=await import('./episodes/'+slug+'/art.mjs');
 const meta=JSON.parse(fs.readFileSync('timing.json')),T=meta.turns.map(a=>a[0]),C=createCanvas(720,1280);let g=C.getContext('2d');
 const PI=Math.PI,cl=x=>Math.min(1,Math.max(0,x)),mix=(a,b,v)=>a+(b-a)*v,paper='#f3e4c9',dark='#22333b',gold='#eac688',navy='#21475d',cream='#fff0d4',red='#c65140';
 const tex=new Map();function mat(c){if(!tex.has(c))tex.set(c,paperSheet({size:160,color:c,seed:715,mottle:.06,tooth:.065,grain:.052,fibres:.9}));return g.createPattern(tex.get(c),'repeat')}
@@ -75,7 +75,16 @@ function pencil(t,page){
  rect(106,-4.6,9,9.2,'#939b8c');for(let n=0;n<3;n++)rect(107+n*2.5,-4.6,.7,9.2,'#e3d7b7');
  rect(115,-4,7,8,'#c58072');g.restore()
 }
-function render(t){g.reset();g.scale(1.5,1.5);g.drawImage(desk,0,0,480,854);
+// Each insert is drawn in portrait design coordinates, before the shared captions.
+function render(t){
+ g.reset();g.scale(1.5,1.5);
+ if (typeof cutaway === 'function') {
+   g.save();
+   const visible = cutaway(g,t,T,cue);
+   g.restore();
+   if (visible) {textLines(t);return}
+ }
+ g.drawImage(desk,0,0,480,854);
  let open=smooth(.90,T[1]-.55,t),fold=smooth(T[4]+.05,T[4]+.78,t),turn=smooth(T[4]+.67,T[5]-.39,t),cam=smooth(T[1]-.14,T[1]+2.65,t)*(1-smooth(T[4]-.12,T[4]+1.15,t))+smooth(T[5]-.12,T[5]+2.8,t);
  let ang=mix(-.09,-.036,open)-cam*.038,el=mix(1.22,.66,cam),z=mix(1.53,1.008,open)*(1+cam*.024),cx=240-(1-open)*158,cy=413+cam*62;
  const shot=typeof camera==='function'?camera(t,T,cue):{zoom:1.22,x:0,y:0};
@@ -96,6 +105,9 @@ function render(t){g.reset();g.scale(1.5,1.5);g.drawImage(desk,0,0,480,854);
  }else{for(let a of objs.filter(a=>a.pg))sceneObj(a,t,0)}
  if(open>=1&&(turn===0||turn===1))pencil(t,turn===0?0:1);
  textLines(t)}
-if(meta.duration<61)throw Error('Episode shorter than 61 seconds');
-if(process.argv.includes('--check')){for(let t of [0,.8,2.15,4.4,5.4,7.4,18.7,26.4,28.3,33,43.2]){render(t);fs.writeFileSync('f'+t+'.jpg',C.toBuffer('image/jpeg',88))}}else{
+if (!process.argv.includes('--check')) {
+ if (meta.duration < 240 || meta.duration > 300) throw Error('Narrated episode must run 240–300 seconds');
+ if (typeof cutaway !== 'function' || !cutaway(g,0,T,cue)) throw Error('Missing first-frame visual hook');
+}
+if(process.argv.includes('--check')){for(let t of [0,.8,2.15,4.4, ...T.slice(1), meta.duration-2]){render(t);fs.writeFileSync('f'+t+'.jpg',C.toBuffer('image/jpeg',88))}}else{
 let f=spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-framerate','24','-vcodec','mjpeg','-i','-','-i','mix.wav','-c:v','libx264','-threads','3','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-af','loudnorm=I=-16:TP=-1.5:LRA=9','-ar','48000','-c:a','aac','-b:a','128k','-metadata','comment=Voices: Piper northern_english_male (OpenSLR 83, CC BY-SA 4.0) and Alba (University of Edinburgh CSTR, CC BY 4.0). Artwork: What10Things, with Anidoodle (Apache 2.0) and Papercraft (MIT).','-movflags','+faststart',process.env.BOOK_OUTPUT || 'episode.mp4'],{stdio:['pipe','inherit','inherit']});let end=once(f,'exit');for(let j=0;j<Math.ceil(meta.duration*24);j++){render(j/24);if(!f.stdin.write(C.toBuffer('image/jpeg',91)))await once(f.stdin,'drain')}f.stdin.end();let [status]=await end;process.exitCode=status}
