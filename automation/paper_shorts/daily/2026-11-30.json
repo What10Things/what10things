@@ -1,0 +1,842 @@
+[
+  {
+    "slug": "arsenal-royal-arsenal-origins",
+    "subject": "Arsenal Football Club origins",
+    "hook": "Why is Arsenal named after weapons?",
+    "search_phrase": "Arsenal Football Club origins",
+    "hashtags": ["ArsenalFC", "RoyalArsenal", "DialSquare"],
+    "closing_question": "Which football nickname should we decode next?",
+    "opening_treatment": "question-card",
+    "aliases": [
+      "Arsenal F.C.",
+      "Royal Arsenal",
+      "Dial Square",
+      "Q9617"
+    ],
+    "trends": [
+      {
+        "query": "arsenal vs man city",
+        "source": "https://trends.google.com/trending?geo=GB&hl=en-GB&hours=24&sort=search-volume",
+        "date": "2026-11-30",
+        "region": "GB",
+        "volume": "500000+",
+        "window_hours": 24,
+        "observed_at": "2026-11-30T00:09:00Z"
+      }
+    ],
+    "scenes": [
+      {
+        "title": "Dial Square",
+        "question": "Why is Arsenal named after weapons?",
+        "answer": "Munitions workers at the Royal Arsenal founded Dial Square in 1886.",
+        "kind": "metric",
+        "value": "Dial Square",
+        "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+        "evidence": "Munitions workers at the Royal Arsenal founded Dial Square in 1886."
+      },
+      {
+        "title": "1886",
+        "question": "When did that workshop team begin?",
+        "answer": "The workers formed Dial Square Football Club in 1886.",
+        "kind": "year",
+        "value": "1886",
+        "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+        "evidence": "The workers formed Dial Square Football Club in 1886."
+      },
+      {
+        "title": "6–0",
+        "question": "Did their first match go well?",
+        "answer": "Dial Square beat Eastern Wanderers 6–0 in their first match.",
+        "kind": "metric",
+        "value": "6–0",
+        "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+        "evidence": "Dial Square beat Eastern Wanderers 6–0 in their first match."
+      },
+      {
+        "title": "Royal Arsenal",
+        "question": "When did Arsenal enter the name?",
+        "answer": "By January 1887, Dial Square had become Royal Arsenal.",
+        "kind": "metric",
+        "value": "Royal Arsenal",
+        "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+        "evidence": "By January 1887, Dial Square had become Royal Arsenal."
+      },
+      {
+        "title": "1891",
+        "question": "Were they always a professional club?",
+        "answer": "Royal Arsenal became London's first professional club in 1891.",
+        "kind": "year",
+        "value": "1891",
+        "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+        "evidence": "Royal Arsenal became London's first professional club in 1891."
+      },
+      {
+        "title": "Highbury",
+        "question": "How did they reach north London?",
+        "answer": "The club crossed the city to Highbury in 1913.",
+        "kind": "metric",
+        "value": "Highbury",
+        "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+        "evidence": "The club crossed the city to Highbury in 1913."
+      },
+      {
+        "title": "Herbert Chapman",
+        "question": "Who transformed the team next?",
+        "answer": "Arsenal recruited Huddersfield manager Herbert Chapman in 1925.",
+        "kind": "metric",
+        "value": "Herbert Chapman",
+        "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+        "evidence": "Arsenal recruited Huddersfield manager Herbert Chapman in 1925."
+      },
+      {
+        "title": "1930",
+        "question": "When did national silverware arrive?",
+        "answer": "Chapman's Arsenal won its first national trophy in 1930.",
+        "kind": "year",
+        "value": "1930",
+        "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+        "evidence": "Chapman's Arsenal won its first national trophy in 1930."
+      },
+      {
+        "title": "Emirates Stadium",
+        "question": "Why did Highbury stop being home?",
+        "answer": "Arsenal moved to the nearby Emirates Stadium in 2006.",
+        "kind": "metric",
+        "value": "Emirates Stadium",
+        "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+        "evidence": "Arsenal moved to the nearby Emirates Stadium in 2006."
+      },
+      {
+        "title": "Three cannons",
+        "question": "So why keep the cannon today?",
+        "answer": "Royal Arsenal's first crest featured three cannons in 1888.",
+        "kind": "metric",
+        "value": "three cannons",
+        "source": "https://en.wikipedia.org/wiki/Arsenal_F.C.",
+        "evidence": "Royal Arsenal's first crest featured three cannons in 1888."
+      }
+    ],
+    "selection": "primary",
+    "performance_context": "No comparable What10Things videos had 7–28 days of mature Buffer metrics. Seven new-format posts were under one day old at the 2026-11-29T21:17:42Z metrics refresh, so the question-card opening is an experiment, not a causal performance claim."
+  },
+  {
+    "slug": "willie-carr-donkey-kick",
+    "subject": "Willie Carr and the donkey kick free kick",
+    "hook": "Why was the donkey kick banned?",
+    "search_phrase": "Willie Carr donkey kick",
+    "hashtags": ["WillieCarr", "DonkeyKick", "CoventryCity"],
+    "closing_question": "What forgotten football trick should we explain next?",
+    "opening_treatment": "question-card",
+    "aliases": [
+      "William McInanny Carr",
+      "Ernie Hunt donkey kick",
+      "Coventry City free kick",
+      "Q8021845"
+    ],
+    "trends": [
+      {
+        "query": "willie carr",
+        "source": "https://trends.google.com/trending?geo=GB&hl=en-GB&hours=24&sort=search-volume",
+        "date": "2026-11-30",
+        "region": "GB",
+        "volume": "100000+",
+        "window_hours": 24,
+        "observed_at": "2026-11-30T00:09:00Z"
+      }
+    ],
+    "scenes": [
+      {
+        "title": "Ernie Hunt",
+        "question": "Why was the donkey kick banned?",
+        "answer": "Willie Carr flicked a free kick up for Ernie Hunt to volley.",
+        "kind": "metric",
+        "value": "Ernie Hunt",
+        "source": "https://en.wikipedia.org/wiki/Willie_Carr",
+        "evidence": "Willie Carr flicked a free kick up for Ernie Hunt to volley."
+      },
+      {
+        "title": "Glasgow",
+        "question": "Where did Carr's story begin?",
+        "answer": "Carr was born in Glasgow and spent teenage years in Cambridge.",
+        "kind": "metric",
+        "value": "Glasgow",
+        "source": "https://en.wikipedia.org/wiki/Willie_Carr",
+        "evidence": "Carr was born in Glasgow and spent teenage years in Cambridge."
+      },
+      {
+        "title": "1967",
+        "question": "How young was his Coventry start?",
+        "answer": "Carr joined Coventry City as an apprentice in 1967.",
+        "kind": "year",
+        "value": "1967",
+        "source": "https://en.wikipedia.org/wiki/Willie_Carr",
+        "evidence": "Carr joined Coventry City as an apprentice in 1967."
+      },
+      {
+        "title": "Arsenal",
+        "question": "Who faced him on debut?",
+        "answer": "Carr made his Coventry debut as a substitute against Arsenal.",
+        "kind": "metric",
+        "value": "Arsenal",
+        "source": "https://en.wikipedia.org/wiki/Willie_Carr",
+        "evidence": "Carr made his Coventry debut as a substitute against Arsenal."
+      },
+      {
+        "title": "Sixth",
+        "question": "How good was that Coventry side?",
+        "answer": "Coventry achieved its highest league finish, sixth, in 1970.",
+        "kind": "metric",
+        "value": "sixth",
+        "source": "https://en.wikipedia.org/wiki/Willie_Carr",
+        "evidence": "Coventry achieved its highest league finish, sixth, in 1970."
+      },
+      {
+        "title": "1970–71",
+        "question": "Did sixth place lead anywhere?",
+        "answer": "That finish earned Coventry a place in the 1970–71 Inter-Cities Fairs Cup.",
+        "kind": "metric",
+        "value": "1970–71",
+        "source": "https://en.wikipedia.org/wiki/Willie_Carr",
+        "evidence": "That finish earned Coventry a place in the 1970–71 Inter-Cities Fairs Cup."
+      },
+      {
+        "title": "October 1970",
+        "question": "When did the strange kick happen?",
+        "answer": "Carr performed the donkey kick against Everton in October 1970.",
+        "kind": "metric",
+        "value": "October 1970",
+        "source": "https://en.wikipedia.org/wiki/Willie_Carr",
+        "evidence": "Carr performed the donkey kick against Everton in October 1970."
+      },
+      {
+        "title": "Between his ankles",
+        "question": "How did he lift the ball?",
+        "answer": "Carr gripped the ball between his ankles and flicked it up.",
+        "kind": "metric",
+        "value": "between his ankles",
+        "source": "https://en.wikipedia.org/wiki/Willie_Carr",
+        "evidence": "Carr gripped the ball between his ankles and flicked it up."
+      },
+      {
+        "title": "Match of the Day",
+        "question": "Why did everyone see it?",
+        "answer": "The televised match put the move on Match of the Day.",
+        "kind": "metric",
+        "value": "Match of the Day",
+        "source": "https://en.wikipedia.org/wiki/Willie_Carr",
+        "evidence": "The televised match put the move on Match of the Day."
+      },
+      {
+        "title": "End of the season",
+        "question": "So what ended the trick?",
+        "answer": "Football's authorities banned the technique at the end of the season.",
+        "kind": "metric",
+        "value": "end of the season",
+        "source": "https://en.wikipedia.org/wiki/Willie_Carr",
+        "evidence": "Football's authorities banned the technique at the end of the season."
+      }
+    ],
+    "selection": "primary",
+    "performance_context": "No comparable What10Things videos had 7–28 days of mature Buffer metrics. Seven new-format posts were under one day old at the 2026-11-29T21:17:42Z metrics refresh, so the question-card opening is an experiment, not a causal performance claim."
+  },
+  {
+    "slug": "uk-severe-weather-warning-colours",
+    "subject": "UK severe weather warning colours",
+    "hook": "Can a yellow warning still be dangerous?",
+    "search_phrase": "UK yellow weather warning meaning",
+    "hashtags": ["SevereWeather", "WeatherWarning", "WarningColours"],
+    "closing_question": "Would you rather unpack amber or red next?",
+    "opening_treatment": "question-card",
+    "aliases": [
+      "National Severe Weather Warning Service",
+      "NSWWS",
+      "Met Office warning matrix",
+      "Q6956093"
+    ],
+    "trends": [
+      {
+        "query": "met office uk yellow weather warning",
+        "source": "https://trends.google.com/trending?geo=GB&hl=en-GB&hours=24&sort=search-volume",
+        "date": "2026-11-30",
+        "region": "GB",
+        "volume": "20000+",
+        "window_hours": 24,
+        "observed_at": "2026-11-30T00:09:00Z"
+      }
+    ],
+    "scenes": [
+      {
+        "title": "Travel delays",
+        "question": "Can a yellow warning still be dangerous?",
+        "answer": "Yellow can mean possible travel delays and disruption to daily activities.",
+        "kind": "metric",
+        "value": "travel delays",
+        "source": "https://en.wikipedia.org/wiki/National_Severe_Weather_Warning_Service",
+        "evidence": "Yellow can mean possible travel delays and disruption to daily activities."
+      },
+      {
+        "title": "Danger to life",
+        "question": "What is the warning service for?",
+        "answer": "It warns of hazardous weather that may cause danger to life.",
+        "kind": "metric",
+        "value": "danger to life",
+        "source": "https://en.wikipedia.org/wiki/National_Severe_Weather_Warning_Service",
+        "evidence": "It warns of hazardous weather that may cause danger to life."
+      },
+      {
+        "title": "Likelihood and impact",
+        "question": "What decides the warning colour?",
+        "answer": "The colour combines the event's likelihood and its possible impact.",
+        "kind": "metric",
+        "value": "likelihood and impact",
+        "source": "https://en.wikipedia.org/wiki/National_Severe_Weather_Warning_Service",
+        "evidence": "The colour combines the event's likelihood and its possible impact."
+      },
+      {
+        "title": "Yellow, amber or red",
+        "question": "How many colours are used?",
+        "answer": "Warnings are issued as yellow, amber or red.",
+        "kind": "metric",
+        "value": "yellow, amber or red",
+        "source": "https://en.wikipedia.org/wiki/National_Severe_Weather_Warning_Service",
+        "evidence": "Warnings are issued as yellow, amber or red."
+      },
+      {
+        "title": "Plan ahead",
+        "question": "What should yellow make you do?",
+        "answer": "A yellow warning tells people to plan ahead for disruption.",
+        "kind": "metric",
+        "value": "plan ahead",
+        "source": "https://en.wikipedia.org/wiki/National_Severe_Weather_Warning_Service",
+        "evidence": "A yellow warning tells people to plan ahead for disruption."
+      },
+      {
+        "title": "Be prepared",
+        "question": "What changes when amber appears?",
+        "answer": "Amber means be prepared for severely or extremely bad weather.",
+        "kind": "metric",
+        "value": "be prepared",
+        "source": "https://en.wikipedia.org/wiki/National_Severe_Weather_Warning_Service",
+        "evidence": "Amber means be prepared for severely or extremely bad weather."
+      },
+      {
+        "title": "Road and rail closures",
+        "question": "What disruption can amber bring?",
+        "answer": "Amber can bring road and rail closures and interrupted power.",
+        "kind": "metric",
+        "value": "road and rail closures",
+        "source": "https://en.wikipedia.org/wiki/National_Severe_Weather_Warning_Service",
+        "evidence": "Amber can bring road and rail closures and interrupted power."
+      },
+      {
+        "title": "Take action",
+        "question": "What does red tell you?",
+        "answer": "Red means take action now to keep people safe.",
+        "kind": "metric",
+        "value": "take action",
+        "source": "https://en.wikipedia.org/wiki/National_Severe_Weather_Warning_Service",
+        "evidence": "Red means take action now to keep people safe."
+      },
+      {
+        "title": "Emergency Alert System",
+        "question": "Can warnings reach your phone?",
+        "answer": "Since December 2024, extreme weather can use the Emergency Alert System.",
+        "kind": "metric",
+        "value": "Emergency Alert System",
+        "source": "https://en.wikipedia.org/wiki/National_Severe_Weather_Warning_Service",
+        "evidence": "Since December 2024, extreme weather can use the Emergency Alert System."
+      },
+      {
+        "title": "Event likelihood",
+        "question": "So is yellow automatically harmless?",
+        "answer": "No; warning colours combine event likelihood with the impact conditions may have.",
+        "kind": "metric",
+        "value": "event likelihood",
+        "source": "https://en.wikipedia.org/wiki/National_Severe_Weather_Warning_Service",
+        "evidence": "No; warning colours combine event likelihood with the impact conditions may have."
+      }
+    ],
+    "selection": "primary",
+    "performance_context": "No comparable What10Things videos had 7–28 days of mature Buffer metrics. Seven new-format posts were under one day old at the 2026-11-29T21:17:42Z metrics refresh, so the question-card opening is an experiment, not a causal performance claim."
+  },
+  {
+    "slug": "uk-tv-licence-live-streaming-rules",
+    "subject": "UK TV Licence rules for live and on-demand viewing",
+    "hook": "Can you own a TV without a licence?",
+    "search_phrase": "UK TV Licence rules",
+    "hashtags": ["TVLicence", "BBCiPlayer", "UKStreaming"],
+    "closing_question": "Which TV Licence rule still confuses you?",
+    "opening_treatment": "question-card",
+    "aliases": [
+      "British television licence",
+      "BBC licence fee",
+      "television licensing in the United Kingdom",
+      "Q7694652"
+    ],
+    "trends": [
+      {
+        "query": "bbc licence fee streaming services",
+        "source": "https://trends.google.com/trending?geo=GB&hl=en-GB&hours=24&sort=search-volume",
+        "date": "2026-11-30",
+        "region": "GB",
+        "volume": "20000+",
+        "window_hours": 24,
+        "observed_at": "2026-11-30T00:09:00Z"
+      }
+    ],
+    "scenes": [
+      {
+        "title": "Live broadcasts",
+        "question": "Can you own a TV without a licence?",
+        "answer": "Households watching or recording live broadcasts as they air need a licence.",
+        "kind": "metric",
+        "value": "live broadcasts",
+        "source": "https://en.wikipedia.org/wiki/Television_licensing_in_the_United_Kingdom",
+        "evidence": "Households watching or recording live broadcasts as they air need a licence."
+      },
+      {
+        "title": "Internet streaming",
+        "question": "Does the delivery method matter?",
+        "answer": "The live rule includes terrestrial, satellite, cable and internet streaming.",
+        "kind": "metric",
+        "value": "internet streaming",
+        "source": "https://en.wikipedia.org/wiki/Television_licensing_in_the_United_Kingdom",
+        "evidence": "The live rule includes terrestrial, satellite, cable and internet streaming."
+      },
+      {
+        "title": "BBC iPlayer",
+        "question": "What about watching something later?",
+        "answer": "On-demand viewing on BBC iPlayer also requires a licence.",
+        "kind": "metric",
+        "value": "BBC iPlayer",
+        "source": "https://en.wikipedia.org/wiki/Television_licensing_in_the_United_Kingdom",
+        "evidence": "On-demand viewing on BBC iPlayer also requires a licence."
+      },
+      {
+        "title": "Catch-up TV",
+        "question": "Does every catch-up service count?",
+        "answer": "Non-live catch-up TV is outside the rule, except BBC iPlayer.",
+        "kind": "metric",
+        "value": "catch-up TV",
+        "source": "https://en.wikipedia.org/wiki/Television_licensing_in_the_United_Kingdom",
+        "evidence": "Non-live catch-up TV is outside the rule, except BBC iPlayer."
+      },
+      {
+        "title": "One licence",
+        "question": "Does every screen need one?",
+        "answer": "One licence normally covers a household at one address.",
+        "kind": "metric",
+        "value": "One licence",
+        "source": "https://en.wikipedia.org/wiki/Television_licensing_in_the_United_Kingdom",
+        "evidence": "One licence normally covers a household at one address."
+      },
+      {
+        "title": "Laptop or mobile phone",
+        "question": "Do phones somehow escape the rule?",
+        "answer": "A laptop or mobile phone can count as television receiving equipment.",
+        "kind": "metric",
+        "value": "laptop or mobile phone",
+        "source": "https://en.wikipedia.org/wiki/Television_licensing_in_the_United_Kingdom",
+        "evidence": "A laptop or mobile phone can count as television receiving equipment."
+      },
+      {
+        "title": "Internal batteries",
+        "question": "What if the device is portable?",
+        "answer": "Portable laptops and phones using internal batteries are covered by the owner's home licence.",
+        "kind": "metric",
+        "value": "Internal batteries",
+        "source": "https://en.wikipedia.org/wiki/Television_licensing_in_the_United_Kingdom",
+        "evidence": "Portable laptops and phones using internal batteries are covered by the owner's home licence."
+      },
+      {
+        "title": "£60.50",
+        "question": "Are black-and-white licences still sold?",
+        "answer": "From April 2026, a black-and-white licence costs £60.50.",
+        "kind": "metric",
+        "value": "£60.50",
+        "source": "https://en.wikipedia.org/wiki/Television_licensing_in_the_United_Kingdom",
+        "evidence": "From April 2026, a black-and-white licence costs £60.50."
+      },
+      {
+        "title": "Half price",
+        "question": "Is there a sight-loss concession?",
+        "answer": "Licences are half price for legally blind people.",
+        "kind": "metric",
+        "value": "half price",
+        "source": "https://en.wikipedia.org/wiki/Television_licensing_in_the_United_Kingdom",
+        "evidence": "Licences are half price for legally blind people."
+      },
+      {
+        "title": "Pre-recorded DVDs",
+        "question": "So can the television simply exist?",
+        "answer": "Yes; using it for pre-recorded DVDs does not require a licence.",
+        "kind": "metric",
+        "value": "pre-recorded DVDs",
+        "source": "https://en.wikipedia.org/wiki/Television_licensing_in_the_United_Kingdom",
+        "evidence": "Yes; using it for pre-recorded DVDs does not require a licence."
+      }
+    ],
+    "selection": "primary",
+    "performance_context": "No comparable What10Things videos had 7–28 days of mature Buffer metrics. Seven new-format posts were under one day old at the 2026-11-29T21:17:42Z metrics refresh, so the question-card opening is an experiment, not a causal performance claim."
+  },
+  {
+    "slug": "toronto-santa-claus-parade-history",
+    "subject": "Toronto Santa Claus Parade history",
+    "hook": "How did one Santa float become huge?",
+    "search_phrase": "Toronto Santa Claus Parade history",
+    "hashtags": ["TorontoSantaClausParade", "TorontoHistory", "SantaParade"],
+    "closing_question": "Which Christmas tradition should we trace next?",
+    "opening_treatment": "question-card",
+    "aliases": [
+      "The Original Santa Claus Parade",
+      "Eaton's Santa Claus Parade",
+      "Toronto Christmas parade",
+      "Q7825394"
+    ],
+    "trends": [
+      {
+        "query": "Santa Claus Parade Tour Launches In Toronto",
+        "source": "https://business-api.tiktok.com/open_api/v1.3/discovery/trending/search/",
+        "date": "2026-11-30",
+        "region": "unspecified",
+        "signal": "trending_search_terms",
+        "observed_at": "2026-11-30T00:13:36Z",
+        "request_id": "20261130001336ADEE0E0BBDCF1AFCF8E5"
+      }
+    ],
+    "scenes": [
+      {
+        "title": "Single float",
+        "question": "How did one Santa float become huge?",
+        "answer": "The first official parade used a single float in 1905.",
+        "kind": "metric",
+        "value": "single float",
+        "source": "https://en.wikipedia.org/wiki/Toronto_Santa_Claus_Parade",
+        "evidence": "The first official parade used a single float in 1905."
+      },
+      {
+        "title": "1904",
+        "question": "Was there an earlier rehearsal?",
+        "answer": "In 1904, Santa walked from Union Station to Eaton's store.",
+        "kind": "year",
+        "value": "1904",
+        "source": "https://en.wikipedia.org/wiki/Toronto_Santa_Claus_Parade",
+        "evidence": "In 1904, Santa walked from Union Station to Eaton's store."
+      },
+      {
+        "title": "1905",
+        "question": "When did the official parade start?",
+        "answer": "The official Toronto Santa Claus Parade began in 1905.",
+        "kind": "year",
+        "value": "1905",
+        "source": "https://en.wikipedia.org/wiki/Toronto_Santa_Claus_Parade",
+        "evidence": "The official Toronto Santa Claus Parade began in 1905."
+      },
+      {
+        "title": "Labrador reindeer",
+        "question": "Did real reindeer ever appear?",
+        "answer": "Eaton's brought Labrador reindeer to pull Santa's sleigh in 1913.",
+        "kind": "metric",
+        "value": "Labrador reindeer",
+        "source": "https://en.wikipedia.org/wiki/Toronto_Santa_Claus_Parade",
+        "evidence": "Eaton's brought Labrador reindeer to pull Santa's sleigh in 1913."
+      },
+      {
+        "title": "By plane",
+        "question": "How else did Santa arrive?",
+        "answer": "In 1919, Santa arrived in Toronto by plane.",
+        "kind": "metric",
+        "value": "by plane",
+        "source": "https://en.wikipedia.org/wiki/Toronto_Santa_Claus_Parade",
+        "evidence": "In 1919, Santa arrived in Toronto by plane."
+      },
+      {
+        "title": "Paper",
+        "question": "Did wartime shortages stop it?",
+        "answer": "The parade continued, with wartime floats made from paper.",
+        "kind": "metric",
+        "value": "paper",
+        "source": "https://en.wikipedia.org/wiki/Toronto_Santa_Claus_Parade",
+        "evidence": "The parade continued, with wartime floats made from paper."
+      },
+      {
+        "title": "1952",
+        "question": "When could television viewers join?",
+        "answer": "CBC Television first televised the parade in 1952.",
+        "kind": "year",
+        "value": "1952",
+        "source": "https://en.wikipedia.org/wiki/Toronto_Santa_Claus_Parade",
+        "evidence": "CBC Television first televised the parade in 1952."
+      },
+      {
+        "title": "1970",
+        "question": "When did colour broadcasting arrive?",
+        "answer": "The parade received its first colour broadcast in 1970.",
+        "kind": "year",
+        "value": "1970",
+        "source": "https://en.wikipedia.org/wiki/Toronto_Santa_Claus_Parade",
+        "evidence": "The parade received its first colour broadcast in 1970."
+      },
+      {
+        "title": "1982",
+        "question": "Did Eaton's always pay for it?",
+        "answer": "Eaton's association ended in 1982 and nearly ended the parade.",
+        "kind": "year",
+        "value": "1982",
+        "source": "https://en.wikipedia.org/wiki/Toronto_Santa_Claus_Parade",
+        "evidence": "Eaton's association ended in 1982 and nearly ended the parade."
+      },
+      {
+        "title": "6.3 kilometres",
+        "question": "How big did that float become?",
+        "answer": "Today's parade route stretches almost 6.3 kilometres through Toronto.",
+        "kind": "metric",
+        "value": "6.3 kilometres",
+        "source": "https://en.wikipedia.org/wiki/Toronto_Santa_Claus_Parade",
+        "evidence": "Today's parade route stretches almost 6.3 kilometres through Toronto."
+      }
+    ],
+    "selection": "primary",
+    "performance_context": "No comparable What10Things videos had 7–28 days of mature Buffer metrics. Seven new-format posts were under one day old at the 2026-11-29T21:17:42Z metrics refresh, so the question-card opening is an experiment, not a causal performance claim."
+  },
+  {
+    "slug": "montreux-convention-black-sea-warships",
+    "subject": "Montreux Convention rules for Black Sea warships",
+    "hook": "Why can Turkey stop a warship?",
+    "search_phrase": "Montreux Convention warship rules",
+    "hashtags": ["MontreuxConvention", "BlackSea", "TurkishStraits"],
+    "closing_question": "Should we explain the Bosporus or Dardanelles next?",
+    "opening_treatment": "question-card",
+    "aliases": [
+      "Montreux Convention Regarding the Regime of the Straits",
+      "Turkish Straits Convention",
+      "Black Sea naval passage",
+      "Q201225"
+    ],
+    "trends": [
+      {
+        "query": "russian mediterranean convoy turns back",
+        "source": "https://trends.google.com/trending?geo=GB&hl=en-GB&hours=24&sort=search-volume",
+        "date": "2026-11-30",
+        "region": "GB",
+        "volume": "20000+",
+        "window_hours": 24,
+        "observed_at": "2026-11-30T00:09:00Z"
+      }
+    ],
+    "scenes": [
+      {
+        "title": "Turkish control",
+        "question": "Why can Turkey stop a warship?",
+        "answer": "The Montreux Convention restored Turkish control over the Straits.",
+        "kind": "metric",
+        "value": "Turkish control",
+        "source": "https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits",
+        "evidence": "The Montreux Convention restored Turkish control over the Straits."
+      },
+      {
+        "title": "1936",
+        "question": "When did these rules begin?",
+        "answer": "The Montreux Convention came into force in 1936.",
+        "kind": "year",
+        "value": "1936",
+        "source": "https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits",
+        "evidence": "The Montreux Convention came into force in 1936."
+      },
+      {
+        "title": "Merchant vessels",
+        "question": "Do cargo ships get stopped too?",
+        "answer": "In peacetime, merchant vessels have freedom of passage through the Straits.",
+        "kind": "metric",
+        "value": "merchant vessels",
+        "source": "https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits",
+        "evidence": "In peacetime, merchant vessels have freedom of passage through the Straits."
+      },
+      {
+        "title": "Articles 8–22",
+        "question": "Where are warships covered?",
+        "answer": "Articles 8–22 of the Convention cover war vessels.",
+        "kind": "metric",
+        "value": "Articles 8–22",
+        "source": "https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits",
+        "evidence": "Articles 8–22 of the Convention cover war vessels."
+      },
+      {
+        "title": "15 days",
+        "question": "Must foreign navies warn Turkey?",
+        "answer": "Non-Black Sea powers must notify Turkey 15 days before passage.",
+        "kind": "metric",
+        "value": "15 days",
+        "source": "https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits",
+        "evidence": "Non-Black Sea powers must notify Turkey 15 days before passage."
+      },
+      {
+        "title": "Nine warships",
+        "question": "Can a whole fleet sail through?",
+        "answer": "No more than nine warships may pass at one time.",
+        "kind": "metric",
+        "value": "nine warships",
+        "source": "https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits",
+        "evidence": "No more than nine warships may pass at one time."
+      },
+      {
+        "title": "15,000 tons",
+        "question": "Is there a combined weight limit?",
+        "answer": "Those passing warships face a combined limit of 15,000 tons.",
+        "kind": "metric",
+        "value": "15,000 tons",
+        "source": "https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits",
+        "evidence": "Those passing warships face a combined limit of 15,000 tons."
+      },
+      {
+        "title": "21 days",
+        "question": "How long may outsiders remain?",
+        "answer": "Non-Black Sea warships may stay in the Black Sea for 21 days.",
+        "kind": "metric",
+        "value": "21 days",
+        "source": "https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits",
+        "evidence": "Non-Black Sea warships may stay in the Black Sea for 21 days."
+      },
+      {
+        "title": "Return to base",
+        "question": "What changes during a war?",
+        "answer": "Article 19 bars belligerent warships, except those returning to base.",
+        "kind": "metric",
+        "value": "returning to base",
+        "source": "https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits",
+        "evidence": "Article 19 bars belligerent warships, except those returning to base."
+      },
+      {
+        "title": "Close the Straits",
+        "question": "So where does Turkey's power come from?",
+        "answer": "The Convention lets Turkey close the Straits to foreign warships during war.",
+        "kind": "metric",
+        "value": "close the Straits",
+        "source": "https://en.wikipedia.org/wiki/Montreux_Convention_Regarding_the_Regime_of_the_Straits",
+        "evidence": "The Convention lets Turkey close the Straits to foreign warships during war."
+      }
+    ],
+    "selection": "alternate",
+    "performance_context": "No comparable What10Things videos had 7–28 days of mature Buffer metrics. Seven new-format posts were under one day old at the 2026-11-29T21:17:42Z metrics refresh, so the question-card opening is an experiment, not a causal performance claim."
+  },
+  {
+    "slug": "national-energy-system-operator-grid-balance",
+    "subject": "National Energy System Operator and grid balancing",
+    "hook": "Who keeps Britain's grid in balance?",
+    "search_phrase": "National Energy System Operator grid balancing",
+    "hashtags": ["NESO", "ElectricityGrid", "GridBalancing"],
+    "closing_question": "Would you choose black starts or interconnectors next?",
+    "opening_treatment": "question-card",
+    "aliases": [
+      "NESO",
+      "Independent System Operator and Planner",
+      "Great Britain electricity system operator",
+      "Q130187144"
+    ],
+    "trends": [
+      {
+        "query": "national energy system operator",
+        "source": "https://trends.google.com/trending?geo=GB&hl=en-GB&hours=24&sort=search-volume",
+        "date": "2026-11-30",
+        "region": "GB",
+        "volume": "5000+",
+        "window_hours": 24,
+        "observed_at": "2026-11-30T00:09:00Z"
+      }
+    ],
+    "scenes": [
+      {
+        "title": "Real time",
+        "question": "Who keeps Britain's grid in balance?",
+        "answer": "NESO balances electricity supply and demand in real time.",
+        "kind": "metric",
+        "value": "real time",
+        "source": "https://en.wikipedia.org/wiki/National_Energy_System_Operator",
+        "evidence": "NESO balances electricity supply and demand in real time."
+      },
+      {
+        "title": "Government-owned",
+        "question": "Is NESO a private company?",
+        "answer": "NESO is a government-owned energy system operator for Great Britain.",
+        "kind": "metric",
+        "value": "government-owned",
+        "source": "https://en.wikipedia.org/wiki/National_Energy_System_Operator",
+        "evidence": "NESO is a government-owned energy system operator for Great Britain."
+      },
+      {
+        "title": "Warwick",
+        "question": "Where is the operator based?",
+        "answer": "The National Energy System Operator is based in Warwick.",
+        "kind": "metric",
+        "value": "Warwick",
+        "source": "https://en.wikipedia.org/wiki/National_Energy_System_Operator",
+        "evidence": "The National Energy System Operator is based in Warwick."
+      },
+      {
+        "title": "Energy Act 2023",
+        "question": "What created its legal role?",
+        "answer": "The Energy Act 2023 created the independent operator framework.",
+        "kind": "metric",
+        "value": "Energy Act 2023",
+        "source": "https://en.wikipedia.org/wiki/National_Energy_System_Operator",
+        "evidence": "The Energy Act 2023 created the independent operator framework."
+      },
+      {
+        "title": "1 October 2024",
+        "question": "When did NESO start operating?",
+        "answer": "NESO began operating on 1 October 2024.",
+        "kind": "metric",
+        "value": "1 October 2024",
+        "source": "https://en.wikipedia.org/wiki/National_Energy_System_Operator",
+        "evidence": "NESO began operating on 1 October 2024."
+      },
+      {
+        "title": "£630 million",
+        "question": "How did government obtain it?",
+        "answer": "Government bought National Grid's system operator division for £630 million.",
+        "kind": "metric",
+        "value": "£630 million",
+        "source": "https://en.wikipedia.org/wiki/National_Energy_System_Operator",
+        "evidence": "Government bought National Grid's system operator division for £630 million."
+      },
+      {
+        "title": "Separate network companies",
+        "question": "Does NESO own the pylons?",
+        "answer": "Separate network companies own and run the transmission networks.",
+        "kind": "metric",
+        "value": "Separate network companies",
+        "source": "https://en.wikipedia.org/wiki/National_Energy_System_Operator",
+        "evidence": "Separate network companies own and run the transmission networks."
+      },
+      {
+        "title": "Future infrastructure",
+        "question": "Does it only handle today?",
+        "answer": "NESO plans future electricity networks and future infrastructure needs.",
+        "kind": "metric",
+        "value": "future infrastructure",
+        "source": "https://en.wikipedia.org/wiki/National_Energy_System_Operator",
+        "evidence": "NESO plans future electricity networks and future infrastructure needs."
+      },
+      {
+        "title": "Gas forecasting",
+        "question": "Does it operate the gas network?",
+        "answer": "NESO handles gas forecasting, not day-to-day gas system operation.",
+        "kind": "metric",
+        "value": "gas forecasting",
+        "source": "https://en.wikipedia.org/wiki/National_Energy_System_Operator",
+        "evidence": "NESO handles gas forecasting, not day-to-day gas system operation."
+      },
+      {
+        "title": "Supply meets demand",
+        "question": "So what prevents the imbalance?",
+        "answer": "NESO operates the electricity system so supply meets demand.",
+        "kind": "metric",
+        "value": "supply meets demand",
+        "source": "https://en.wikipedia.org/wiki/National_Energy_System_Operator",
+        "evidence": "NESO operates the electricity system so supply meets demand."
+      }
+    ],
+    "selection": "alternate",
+    "performance_context": "No comparable What10Things videos had 7–28 days of mature Buffer metrics. Seven new-format posts were under one day old at the 2026-11-29T21:17:42Z metrics refresh, so the question-card opening is an experiment, not a causal performance claim."
+  }
+]
