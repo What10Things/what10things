@@ -1,0 +1,59 @@
+name: Publish What10Things pop-up book to TikTok
+on:
+  workflow_run:
+    workflows: ['What10Things pop-up book']
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths: ['automation/popup_books/publish-run.txt']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: what10things-popup-publisher
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event_name == 'push' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push' && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Identify verified production run and original subject
+        id: source
+        env:
+          EVENT_RUN: ${{ github.event.workflow_run.id }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          run="${EVENT_RUN:-$(cat automation/popup_books/publish-run.txt)}"
+          [[ "$run" =~ ^[0-9]+$ ]]
+          api="$GITHUB_API_URL/repos/$GITHUB_REPOSITORY"
+          auth="Authorization: Bearer $GH_TOKEN"
+          data=$(curl -fsS -H "$auth" "$api/actions/runs/$run")
+          sha=$(jq -er --arg repo "$GITHUB_REPOSITORY" 'select(.head_repository.full_name==$repo and .head_branch=="main" and .path==".github/workflows/popup-books.yml" and .event=="push" and .conclusion=="success") | .head_sha' <<<"$data")
+          read_at_commit() {
+            curl -fsS -H "$auth" -H 'Accept: application/vnd.github.raw+json' "$api/contents/automation/popup_books/$1?ref=$sha"
+          }
+          slug=$(read_at_commit request.txt)
+          [[ "$slug" =~ ^[a-z0-9][a-z0-9-]+$ ]]
+          read_at_commit "episodes/$slug/episode.json" > "$RUNNER_TEMP/popup-subject.json"
+          echo "slug=$slug" >> "$GITHUB_OUTPUT"
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: what10things-popup-book-${{ steps.source.outputs.run }}
+          run-id: ${{ steps.source.outputs.run }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/popup-post-media
+      - name: Submit verified MP4 to What10Things TikTok
+        env:
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+          BUFFER_TIKTOK_CHANNEL_ID: ${{ secrets.BUFFER_TIKTOK_CHANNEL_ID }}
+          GH_MEDIA_TOKEN: ${{ github.token }}
+          BOOK_SLUG: ${{ steps.source.outputs.slug }}
+          POST_NOW: ${{ github.event_name == 'push' }}
+        run: python3 automation/popup_books/publish.py
