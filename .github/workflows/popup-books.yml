@@ -1,0 +1,46 @@
+name: What10Things pop-up book
+on:
+  push:
+    branches: [main]
+    paths: ['automation/popup_books/request.txt', '.github/workflows/popup-books.yml']
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: Episode folder under automation/popup_books/episodes
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: what10things-popup-books
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Draw, fold, narrate and verify the book
+        working-directory: automation/popup_books
+        shell: bash
+        env:
+          EPISODE: ${{ inputs.episode }}
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '2'
+        run: |
+          set -euo pipefail
+          episode="${EPISODE:-$(cat request.txt)}"
+          bash render.sh "$episode"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: what10things-popup-book-${{ github.run_id }}
+          path: |
+            automation/popup_books/episode.mp4
+            automation/popup_books/probe.json
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,15 @@
+{
+ "title":["London","Christmas Lights"],
+ "trend":{"query":"London Christmas Lights","provider":"TikTok Business Discovery trending search keywords","personalised":false,"observed":"2026-11-30","region":null,"volume":null},
+ "sources":["https://www.regentstreetonline.com/news/history-of-regent-streets-christmas-lights","https://www.regentstreetonline.com/news/the-spirit-of-christmas-by-regent-street","https://www.london.gov.uk/traffic-free-oxford-streets-first-ever-christmas-tree-lit-mark-spectacular-start-new-season-festive"],
+ "dialogue":[
+ ["Why are there angels over Regent Street?"],
+ ["Look up between the rooftops.","Those great golden wings belong to figures called the Spirits of Christmas.","To see where the idea came from, wind the clock back to nineteen fifty-four.","Regent Street put on central London's first Christmas lights display. Its angels looked as though they were playing trumpets."],
+ ["So someone kept a box of enormous Christmas decorations for seventy years?","I'd love to see the loft."],
+ ["Imagine getting one of those down the ladder!","The old angels inspired a new design. The modern figures are sculptures made in London.","Little lights follow the lines of the wings. When they twinkle together, the light seems to ripple along the street."],
+ ["What about Oxford Street?","Has London hung the same decorations round the corner?"],
+ ["Look down this time. In November twenty twenty-six, the newly traffic-free stretch got its first Christmas tree.","It's a thirty-foot Nordmann fir, where Oxford Street meets Old Cavendish Street.","There's a star at the top and more than three thousand fairy lights in the branches."],
+ ["Wait. Is that Big Ben hanging from a Christmas tree?"],
+ ["It is. Look closer and you can find Buckingham Palace and Saint Paul's Cathedral among the decorations too.","So here's a little London treasure hunt. On Regent Street, look up for the wings. On Oxford Street, look into the tree for a city in miniature.","Which landmark would you hang on the next branch?"]
+ ]
+}
