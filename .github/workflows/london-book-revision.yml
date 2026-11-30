@@ -1,0 +1,54 @@
+name: Deliver the approved London book revision
+on:
+  push:
+    branches: ['publish/london-book-da6b857c']
+permissions:
+  contents: write
+concurrency:
+  group: london-book-revision-da6b857c
+jobs:
+  deliver:
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare transfer or publish the exact approved cut
+        env:
+          GH_MEDIA_TOKEN: ${{ github.token }}
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+          BUFFER_TIKTOK_CHANNEL_ID: ${{ secrets.BUFFER_TIKTOK_CHANNEL_ID }}
+        run: |
+          set -euo pipefail
+          umask 077
+          folder="${XDG_DATA_HOME:-$HOME/.local/share}/what10things-popups/published/london-christmas-lights-second-edition"
+          mkdir -p "$folder"
+          if [[ ! -f approved-transfer.b64 ]]; then
+            if [[ ! -s "$folder/transfer.pem" ]]; then openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:4096 -out "$folder/transfer.pem" 2>/dev/null; fi
+            printf 'MEDIA_PUBLIC_KEY='
+            openssl pkey -in "$folder/transfer.pem" -pubout | base64 -w0
+            echo
+            exit 0
+          fi
+          if [[ ! -f "$folder/episode.mp4" ]]; then
+            url=$(base64 -d approved-transfer.b64 | openssl pkeyutl -decrypt -inkey "$folder/transfer.pem" -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256)
+            curl -fsSL --retry 2 --max-time 180 "$url" -o "$folder/incoming.mp4"
+            echo "da6b857c8612b990cf0aba9839793ef532f6df07b8530b1615393ab2e7c4096e  $folder/incoming.mp4" | sha256sum -c -
+            mv "$folder/incoming.mp4" "$folder/episode.mp4"
+            rm -f "$folder/transfer.pem"
+          fi
+          export REVISION_FOLDER="$folder"
+          python3 - <<'PY'
+          import os,sys
+          from pathlib import Path
+          sys.path.insert(0,'automation/paper_shorts')
+          from release import submit
+          folder=Path(os.environ['REVISION_FOLDER'])
+          channel=os.environ['BUFFER_TIKTOK_CHANNEL_ID']
+          assert channel=='6b0b52da8541f09ecbda429f'
+          plan=dict(slug=folder.name,subject='London Christmas Lights',hook='Why are there angels above Regent Street? Open the pop-up book and spot a tiny Big Ben on Oxford Street’s Christmas tree.',hashtags=['RegentStreet','OxfordStreet'],scenes=[])
+          result=submit(folder,plan,channel,immediate=True)
+          print('Buffer receipt:',result.get('post_id'),result.get('status'))
+          assert result.get('post_id')
+          PY
