@@ -188,11 +188,27 @@ def extract_artifact(github, item, folder):
 
 
 def short_description(episode):
-    title = " ".join(episode["title"])
+    settings = episode.get("youtube_short", {})
+    title = settings.get("title") or " ".join(episode["title"])
     hook = episode["dialogue"][0][0]
-    hashtags = ["#What10Things", "#Shorts"]
-    hashtags += ["#" + re.sub(r"[^\w]", "", tag.lstrip("#")) for tag in episode.get("hashtags", [])[:3]]
-    return f"{title} — {hook}\n\n" + " ".join(dict.fromkeys(hashtags))
+    description = settings.get("description") or f"{title} — {hook}"
+    if not isinstance(description, str) or not description.strip():
+        raise ValueError("Write a short, accurate YouTube description")
+    subjects = settings.get("hashtags", episode.get("hashtags", []))
+    if not isinstance(subjects, list) or any(not isinstance(tag, str) for tag in subjects):
+        raise ValueError("YouTube hashtags must be a list of relevant topic strings")
+    hashtags = []
+    for tag in subjects:
+        clean = re.sub(r"[^\w]", "", tag.lstrip("#"))
+        if clean and clean.lower() not in {"shorts", "what10things"} and "#" + clean not in hashtags:
+            hashtags.append("#" + clean)
+        if len(hashtags) == 3:
+            break
+    hashtags += ["#What10Things", "#Shorts"]
+    result = description.strip() + "\n\n" + " ".join(hashtags)
+    if len(result) > 5000:
+        raise ValueError("YouTube description exceeds 5,000 characters")
+    return result
 
 
 def prepare_production(github, state, item):
@@ -202,7 +218,7 @@ def prepare_production(github, state, item):
     if ready.exists():
         return load_json(ready)
     source = extract_artifact(github, item, folder)
-    episode = item["episode"]
+    episode = dict(item["episode"])
     timing = load_json(folder / "timing.json")
     pair_indices = None
     override = load_json(HERE / "overrides" / (item["slug"] + "-edit.json"))
@@ -213,6 +229,7 @@ def prepare_production(github, state, item):
         if expected_run is None or int(expected_run) != int(item["run_id"]):
             raise ValueError("Editorial override does not identify this source production")
         pair_indices = override.get("pair_indices", override.get("selected_pairs"))
+        episode["youtube_short"] = {**episode.get("youtube_short", {}), **override.get("youtube_short", {})}
         if timing is None:
             timing = load_json(HERE / "overrides" / (item["slug"] + "-timing.json"))
     if timing is None:

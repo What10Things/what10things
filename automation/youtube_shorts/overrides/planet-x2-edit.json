@@ -12,5 +12,14 @@
   "timing_file": "planet-x2-timing.json",
   "expected_source_duration": 266.3,
   "expected_short_duration": 149.62934240362813,
-  "reason": "Preserves the complete original question/hook and explanation of the unseen-planet hypothesis, the complete distance/faintness question and answer, then the complete detection caveats and final audience question. Removes only whole middle Q&A pairs; no altered narration or arbitrary time cutoff."
+  "reason": "Preserves the complete original question/hook and explanation of the unseen-planet hypothesis, the complete distance/faintness question and answer, then the complete detection caveats and final audience question. Removes only whole middle Q&A pairs; no altered narration or arbitrary time cutoff.",
+  "youtube_short": {
+    "title": "Planet X2: Could a hidden planet be shaping our Solar System?",
+    "description": "Planet X2 is a proposed world beyond Neptune, not a confirmed discovery. Explore how distant orbits could reveal a hidden planet, why it would be so hard to see, and what astronomers still need to test.",
+    "hashtags": [
+      "PlanetX2",
+      "Astronomy",
+      "KuiperBelt"
+    ]
+  }
 }

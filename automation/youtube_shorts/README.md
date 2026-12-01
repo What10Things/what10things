@@ -29,7 +29,9 @@ Add `youtube_short` to each new `episode.json`:
 {
   "youtube_short": {
     "title": "An accurate title no longer than 100 characters",
-    "pair_indices": [0, 2, 5]
+    "pair_indices": [0, 2, 5],
+    "description": "One or two unique sentences explaining the subject in natural language.",
+    "hashtags": ["SpecificTopic", "RelatedSubject"]
   }
 }
 ```
@@ -43,6 +45,13 @@ Without an explicit selection, a structural fallback keeps the opening and
 ending and admits whole middle pairs only when they fit. A story that cannot
 retain its complete opening/ending within budget fails visibly for editorial
 repair rather than publishing a truncated video.
+
+Use the subject people would search for naturally in the title and first line
+of the description. Keep the promise accurate. The publisher uses at most three
+subject hashtags plus the channel/Shorts hashtags. Buffer does not expose
+YouTube's separate hidden keyword-tag field or custom Shorts thumbnails. Buffer
+organisation tags are internal labels and are not search metadata. The opening
+visual, spoken hook and viewer retention remain part of the production brief.
 
 ## Recovery and inspection
 
