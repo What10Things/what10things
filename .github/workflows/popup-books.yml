@@ -42,5 +42,7 @@ jobs:
           path: |
             automation/popup_books/episode.mp4
             automation/popup_books/probe.json
+            automation/popup_books/timing.json
           if-no-files-found: error
           retention-days: 30
+

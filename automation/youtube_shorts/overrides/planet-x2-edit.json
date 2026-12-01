@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "slug": "planet-x2",
+  "pair_indices": [
+    0,
+    3,
+    5
+  ],
+  "source_commit": "0191355471fe69a30be319f9c1736f8248a14eca",
+  "source_run_id": 46545244659,
+  "source_sha256": "8cedfd36931f32cb4b35b7b12bbfab47e346b5025d244670a93be6cf97c8cbee",
+  "timing_file": "planet-x2-timing.json",
+  "expected_source_duration": 266.3,
+  "expected_short_duration": 149.62934240362813,
+  "reason": "Preserves the complete original question/hook and explanation of the unseen-planet hypothesis, the complete distance/faintness question and answer, then the complete detection caveats and final audience question. Removes only whole middle Q&A pairs; no altered narration or arbitrary time cutoff."
+}

@@ -1,0 +1,59 @@
+name: Publish What10Things YouTube Shorts
+on:
+  push:
+    branches: [main]
+    paths: ['automation/youtube_shorts/**', '.github/workflows/youtube-shorts.yml']
+  workflow_run:
+    workflows: ['What10Things pop-up book']
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: '17 6,12,18,22 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: what10things-youtube-shorts
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Verify edits, channel isolation and duplicate prevention
+        run: python3 -m unittest discover -s automation/youtube_shorts -p 'test_*.py' -v
+      - name: Prepare Shorts and replenish the automatic queue
+        env:
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+          GH_MEDIA_TOKEN: ${{ github.token }}
+        run: python3 automation/youtube_shorts/publish.py
+      - name: Collect publishing receipts
+        if: always()
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, shutil
+          from pathlib import Path
+          root = Path(os.environ.get('XDG_DATA_HOME') or Path.home() / '.local/share') / 'what10things-youtube-shorts'
+          output = Path(os.environ['RUNNER_TEMP']) / 'youtube-shorts-receipts'
+          output.mkdir(exist_ok=True)
+          for name in ['summary.json', 'catalog.json']:
+              source = root / name
+              if source.exists():
+                  shutil.copy2(source, output / name)
+          for source in (root / 'items').glob('*/*.edit.json'):
+              shutil.copy2(source, output / (source.parent.name + '.edit.json'))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: what10things-youtube-shorts-${{ github.run_id }}
+          path: ${{ runner.temp }}/youtube-shorts-receipts/
+          if-no-files-found: warn
+          retention-days: 30

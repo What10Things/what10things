@@ -1,0 +1,349 @@
+"""Prepare and schedule Shorts without changing the TikTok publishing path.
+
+Run on the existing ARM runner. All mutable state lives outside the checkout.
+Fresh daily episodes get the 19:00 London slot; a finite, explicitly authorised
+backfill uses 13:00. No more than two uploads per day or eight pending posts.
+"""
+from __future__ import annotations
+
+from datetime import datetime, timezone
+import fcntl
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import sys
+import tempfile
+from urllib.parse import quote, urlsplit
+from urllib.request import Request, HTTPRedirectHandler, build_opener
+import zipfile
+
+from buffer_client import (BufferClient, CapacityUnavailable, YOUTUBE_CHANNEL_ID,
+                           QUEUE_STATUSES, choose_slot, queued_count, save_json)
+from shorts_edit import export_short, probe_media, sha256
+
+HERE = Path(__file__).resolve().parent
+REPOSITORY = "What10Things/what10things"
+API = "https://api.github.com/repos/" + REPOSITORY
+START_DATE = "2026-12-01"
+MAX_PENDING = 8
+BACKFILL_PENDING = 6
+
+
+class SafeRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if urlsplit(newurl).scheme != "https":
+            raise ValueError("Downloads must remain on HTTPS")
+        redirected = super().redirect_request(req, fp, code, msg, headers, newurl)
+        if urlsplit(req.full_url).netloc != urlsplit(newurl).netloc:
+            redirected.remove_header("Authorization")
+        return redirected
+
+
+class GitHub:
+    def __init__(self):
+        self.token = os.environ["GH_MEDIA_TOKEN"]
+        self.opener = build_opener(SafeRedirect())
+
+    def request(self, url, *, raw=False):
+        if not url.startswith(API + "/"):
+            raise ValueError("GitHub request must stay in the What10Things repository")
+        headers = {"Authorization": "Bearer " + self.token,
+                   "Accept": "application/vnd.github.raw+json" if raw else "application/vnd.github+json",
+                   "User-Agent": "What10Things-YouTubeShorts/1.0"}
+        with self.opener.open(Request(url, headers=headers), timeout=90) as response:
+            data = response.read()
+        return data if raw else json.loads(data)
+
+    def file(self, path, ref):
+        if not re.fullmatch(r"[a-f0-9]{40}", ref):
+            raise ValueError("Source files require the exact production commit")
+        return self.request(API + "/contents/" + quote(path, safe="/") + "?ref=" + ref, raw=True)
+
+    def download(self, url, target, *, authenticated=False):
+        if urlsplit(url).scheme != "https":
+            raise ValueError("Only HTTPS media downloads are accepted")
+        if authenticated and not url.startswith(API + "/actions/artifacts/"):
+            raise ValueError("Authenticated downloads must be verified repository artifacts")
+        headers = {"User-Agent": "What10Things-YouTubeShorts/1.0"}
+        if authenticated:
+            headers["Authorization"] = "Bearer " + self.token
+        target = Path(target)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        part = target.with_suffix(target.suffix + ".download")
+        try:
+            with self.opener.open(Request(url, headers=headers), timeout=180) as response, part.open("wb") as stream:
+                total = 0
+                for block in iter(lambda: response.read(1024 * 1024), b""):
+                    total += len(block)
+                    if total > 1024 * 1024 * 1024:
+                        raise ValueError("Video artifact exceeded the one-gigabyte download budget")
+                    stream.write(block)
+            os.replace(part, target)
+        finally:
+            part.unlink(missing_ok=True)
+
+
+def record_folder(state, source_key):
+    return state / "items" / hashlib.sha256(source_key.encode()).hexdigest()[:24]
+
+
+def load_json(path, default=None):
+    return json.loads(Path(path).read_text()) if Path(path).exists() else default
+
+
+def seed_existing(state, entries):
+    for entry in entries:
+        if not entry.get("existing_post_id"):
+            continue
+        path = record_folder(state, entry["source_key"]) / "buffer.json"
+        if not path.exists():
+            save_json(path, {"source_key": entry["source_key"], "channel_id": YOUTUBE_CHANNEL_ID,
+                             "post_id": entry["existing_post_id"], "status": "queued"})
+
+
+def discover_productions(github, state):
+    """Remember verified producer runs so later queue fills need no rerender."""
+    catalog_path = state / "catalog.json"
+    catalog = load_json(catalog_path, {"runs": {}, "episodes": {}})
+    for page in range(1, 21):
+        listing = github.request(API + "/actions/workflows/popup-books.yml/runs"
+                                 f"?status=success&branch=main&per_page=100&page={page}")
+        runs = listing.get("workflow_runs", [])
+        stop = False
+        for run in runs:
+            if run.get("created_at", "")[:10] < START_DATE:
+                stop = True
+                continue
+            run_key = str(run["id"])
+            if run_key in catalog["runs"]:
+                continue
+            if (run.get("event") != "push" or run.get("head_branch") != "main"
+                    or run.get("conclusion") != "success"
+                    or run.get("path") != ".github/workflows/popup-books.yml"
+                    or (run.get("head_repository") or {}).get("full_name") != REPOSITORY):
+                continue
+            ref = run["head_sha"]
+            slug = github.file("automation/popup_books/request.txt", ref).decode().strip()
+            if not re.fullmatch(r"[a-z0-9][a-z0-9-]+", slug):
+                raise ValueError("Invalid production episode slug")
+            episode = json.loads(github.file(f"automation/popup_books/episodes/{slug}/episode.json", ref))
+            day = episode.get("publication_date")
+            if not isinstance(day, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day) or day < START_DATE:
+                catalog["runs"][run_key] = "before-shorts-start"
+                continue
+            key = f"popup:{day}:{slug}"
+            # A newer successful render is preferred until this episode is prepared.
+            previous = catalog["episodes"].get(key)
+            prepared = (record_folder(state, key) / "ready.json").exists()
+            submitted = load_json(record_folder(state, key) / "buffer.json", {}).get("post_id")
+            if previous is None or (int(run["id"]) > int(previous["run_id"]) and not prepared and not submitted):
+                catalog["episodes"][key] = {"source_key": key, "slug": slug, "run_id": run["id"],
+                                              "head_sha": ref, "publication_date": day,
+                                              "episode": episode, "run_url": run["html_url"]}
+            catalog["runs"][run_key] = key
+        save_json(catalog_path, catalog)
+        if stop or len(runs) < 100:
+            break
+    else:
+        raise RuntimeError("Production discovery exceeded its bounded history window")
+    return sorted(catalog["episodes"].values(), key=lambda item: (item["publication_date"], item["slug"]))
+
+
+def extract_artifact(github, item, folder):
+    source = folder / "master.mp4"
+    timing_cached = (folder / "timing.json").exists()
+    historical_timing = (HERE / "overrides" / (item["slug"] + "-timing.json")).exists()
+    if source.exists() and (timing_cached or historical_timing):
+        return source
+    result = github.request(API + f"/actions/runs/{item['run_id']}/artifacts?per_page=100")
+    expected = f"what10things-popup-book-{item['run_id']}"
+    artifact = next((a for a in result.get("artifacts", []) if a.get("name") == expected and not a.get("expired")), None)
+    if not artifact:
+        raise RuntimeError("The verified production artifact is missing or expired")
+    archive = folder / "production.zip"
+    github.download(artifact["archive_download_url"], archive, authenticated=True)
+    try:
+        with zipfile.ZipFile(archive) as zipped:
+            for filename, destination in (("episode.mp4", source), ("timing.json", folder / "timing.json")):
+                matches = [name for name in zipped.namelist() if name.rsplit("/", 1)[-1] == filename]
+                if not matches:
+                    if filename == "episode.mp4":
+                        raise ValueError("Production artifact has no publishing master")
+                    continue
+                if len(matches) != 1:
+                    raise ValueError("Production artifact contains ambiguous file names")
+                info = zipped.getinfo(matches[0])
+                if info.file_size > 1024 * 1024 * 1024:
+                    raise ValueError("Uncompressed artifact is too large")
+                stage = destination.with_suffix(destination.suffix + ".tmp")
+                with zipped.open(info) as stream, stage.open("wb") as output:
+                    shutil.copyfileobj(stream, output)
+                os.replace(stage, destination)
+    finally:
+        archive.unlink(missing_ok=True)
+    return source
+
+
+def short_description(episode):
+    title = " ".join(episode["title"])
+    hook = episode["dialogue"][0][0]
+    hashtags = ["#What10Things", "#Shorts"]
+    hashtags += ["#" + re.sub(r"[^\w]", "", tag.lstrip("#")) for tag in episode.get("hashtags", [])[:3]]
+    return f"{title} — {hook}\n\n" + " ".join(dict.fromkeys(hashtags))
+
+
+def prepare_production(github, state, item):
+    folder = record_folder(state, item["source_key"])
+    folder.mkdir(parents=True, exist_ok=True)
+    ready = folder / "ready.json"
+    if ready.exists():
+        return load_json(ready)
+    source = extract_artifact(github, item, folder)
+    episode = item["episode"]
+    timing = load_json(folder / "timing.json")
+    pair_indices = None
+    override = load_json(HERE / "overrides" / (item["slug"] + "-edit.json"))
+    if override:
+        # Overrides only apply to the original render, never to a future re-edit.
+        provenance = override.get("provenance", {})
+        expected_run = override.get("source_run_id", override.get("run_id", provenance.get("run_id")))
+        if expected_run is None or int(expected_run) != int(item["run_id"]):
+            raise ValueError("Editorial override does not identify this source production")
+        pair_indices = override.get("pair_indices", override.get("selected_pairs"))
+        if timing is None:
+            timing = load_json(HERE / "overrides" / (item["slug"] + "-timing.json"))
+    if timing is None:
+        raise ValueError("Original turn timings are required for a Shorts edition")
+    edit = export_short(source, folder / "episode.mp4", episode=episode, timing=timing,
+                        pair_indices=pair_indices, max_duration=175)
+    sys.path.insert(0, str(HERE.parent / "paper_shorts"))
+    from release import host
+    hosted_path = folder / "host.json"
+    hosted = load_json(hosted_path)
+    if not hosted:
+        hosted = {"url": host(folder, item["slug"] + "-youtube-short")}
+        save_json(hosted_path, hosted)
+    title = episode.get("youtube_short", {}).get("title") or " ".join(episode["title"])
+    if not 1 <= len(title) <= 100:
+        raise ValueError("Author a YouTube title no longer than 100 characters")
+    result = {"source_key": item["source_key"], "media_url": hosted["url"], "title": title,
+              "description": short_description(episode), "duration_seconds": edit["media"]["duration"],
+              "width": edit["media"]["width"], "height": edit["media"]["height"],
+              "source_run": item["run_id"], "selected_pairs": edit["selected_pairs"]}
+    save_json(ready, result)
+    return result
+
+
+def prepare_backfill(github, state, item):
+    folder = record_folder(state, item["source_key"])
+    folder.mkdir(parents=True, exist_ok=True)
+    ready = folder / "ready.json"
+    if ready.exists():
+        return load_json(ready)
+    if not item["media_url"].startswith("https://github.com/What10Things/what10things/releases/download/"):
+        raise ValueError("Backfill media must be from the verified project archive")
+    source = folder / "original.mp4"
+    if not source.exists():
+        github.download(item["media_url"], source)
+    expected = re.search(r"-([a-f0-9]{16})\.mp4$", item["media_url"])
+    if expected and not sha256(source).startswith(expected.group(1)):
+        raise ValueError("Backfill bytes do not match their content-addressed archive filename")
+    media = probe_media(source)
+    if not 0 < media["duration"] <= 180:
+        raise ValueError("Backfill needs a separately edited Shorts version")
+    result = {"source_key": item["source_key"], "media_url": item["media_url"], "title": item["title"],
+              "description": item["description"], "duration_seconds": media["duration"],
+              "width": media["width"], "height": media["height"]}
+    save_json(ready, result)
+    return result
+
+
+def refresh_existing(client, state):
+    errors = []
+    for path in (state / "items").glob("*/buffer.json"):
+        record = load_json(path)
+        if record.get("post_id") and record.get("status") != "sent":
+            try:
+                record = client.refresh_receipt(path)
+            except Exception as exc:
+                errors.append({"source_key": record.get("source_key"), "post_id": record.get("post_id"),
+                               "error": "Existing post could not be checked: " + str(exc)})
+                continue
+        if record.get("status") in {"delivery_failed", "draft", "needs_approval", "confirm_remote"}:
+            errors.append({"source_key": record.get("source_key"), "status": record.get("status"),
+                           "post_id": record.get("post_id")})
+    return errors
+
+
+def publish_item(client, state, ready, hour):
+    path = record_folder(state, ready["source_key"]) / "buffer.json"
+    posts = client.posts()
+    due_at = choose_slot(posts, hour=hour)
+    args = {key: ready[key] for key in ("source_key", "media_url", "title", "description", "duration_seconds", "width", "height")}
+    result = client.schedule_short(path, due_at=due_at, queue_target=MAX_PENDING, **args)
+    print(json.dumps({"source_key": ready["source_key"], "status": result["status"],
+                      "post_id": result.get("post_id"), "due_at": result.get("due_at"),
+                      "duration_seconds": ready["duration_seconds"]}))
+    return result
+
+
+def run(state, client, github):
+    manifest = load_json(HERE / "backfill.json")
+    seed_existing(state, manifest["videos"])
+    refresh_existing(client, state)
+    issues = []
+    # Existing receipts are never silently replaced, even if a user deletes a post.
+    for item in discover_productions(github, state):
+        receipt = load_json(record_folder(state, item["source_key"]) / "buffer.json")
+        if receipt and receipt.get("post_id"):
+            continue
+        if queued_count(client.posts()) >= MAX_PENDING:
+            break
+        try:
+            publish_item(client, state, prepare_production(github, state, item), 19)
+        except CapacityUnavailable:
+            break
+        except Exception as exc:
+            issues.append({"source_key": item["source_key"], "error": str(exc)})
+    for item in manifest["videos"]:
+        receipt = load_json(record_folder(state, item["source_key"]) / "buffer.json")
+        if receipt and receipt.get("post_id"):
+            continue
+        posts = client.posts()
+        backfill_ids = {load_json(record_folder(state, video["source_key"]) / "buffer.json", {}).get("post_id")
+                        for video in manifest["videos"]}
+        waiting = sum(p.get("id") in backfill_ids and p.get("status") in QUEUE_STATUSES for p in posts)
+        if waiting >= BACKFILL_PENDING or queued_count(posts) >= MAX_PENDING - 1:
+            break
+        try:
+            publish_item(client, state, prepare_backfill(github, state, item), 13)
+        except CapacityUnavailable:
+            break
+        except Exception as exc:
+            issues.append({"source_key": item["source_key"], "error": str(exc)})
+    issues.extend(refresh_existing(client, state))
+    receipts = [load_json(path) for path in (state / "items").glob("*/buffer.json")]
+    summary = {"checked_at": datetime.now(timezone.utc).isoformat(), "channel_id": YOUTUBE_CHANNEL_ID,
+               "records": receipts, "issues": issues}
+    save_json(state / "summary.json", summary)
+    print(json.dumps(summary))
+    if issues:
+        raise RuntimeError("One or more Shorts need reconciliation; see the workflow summary")
+
+
+def main():
+    data_home = Path(os.environ.get("XDG_DATA_HOME") or Path.home() / ".local/share")
+    state = data_home / "what10things-youtube-shorts"
+    state.mkdir(parents=True, exist_ok=True)
+    with (state / "publisher.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        client = BufferClient()
+        client.channel()
+        run(state, client, GitHub())
+
+
+if __name__ == "__main__":
+    main()
