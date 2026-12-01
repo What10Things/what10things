@@ -240,6 +240,37 @@
       "title": "How can a shadow reveal the planet WASP-39 b?",
       "width": 720
     },
+    "items/19c152570865165ee07ec53f/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-68/joanna-page-68d8b89cad1e2b65.png",
+      "bytes": 733395,
+      "headline_lines": [
+        "YOU KNOW",
+        "HER VOICE"
+      ],
+      "height": 1920,
+      "input_hash": "18bf4ee24c11e0af90537f37532ab4d2023b3db22f43c9aec9eb76192c19a0a4",
+      "label": "JOANNA PAGE",
+      "prepared_at": "2026-12-01T11:48:22.870356+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "68d8b89cad1e2b650957ee70b97222d29e713297c0d35c8308ce30684df16824",
+      "slug": "joanna-page",
+      "source_key": "backfill:6b0b5906c2c05b6cf4a9faf9",
+      "source_refs": {
+        "art": {
+          "path": "automation/youtube_shorts/cover_motifs.mjs",
+          "sha256": "48f5c6ba82df11f175bf44818631a502ebb76cfe6f079438bf34c49816928c84"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-07/joanna-page-0725a39bdd31c247.mp4",
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451",
+        "source_tiktok_post_id": "6b0b5906c2c05b6cf4a9faf9"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/21de333526c11d2f96cc5575/buffer.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
       "checked_at": "2026-12-01T11:47:04.332666+00:00",
@@ -772,9 +803,9 @@
       ]
     }
   },
-  "generation": 56,
+  "generation": 57,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-01T11:48:17.756505+00:00",
+  "updated_at": "2026-12-01T11:48:23.088156+00:00",
   "writer_id": "333d5902a1464999b6c398d49661df9d"
 }
