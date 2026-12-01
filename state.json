@@ -7,6 +7,12 @@
       "source_key": "backfill:6b0c40f729c771e720b25815",
       "status": "queued"
     },
+    "items/21de333526c11d2f96cc5575/buffer.json": {
+      "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+      "post_id": "6b0ea7a35aac232d6824de05",
+      "source_key": "backfill:6b0b551c6deb644351e4504e",
+      "status": "queued"
+    },
     "items/e95ab56f289b26e3fbf7fb65/buffer.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
       "post_id": "6b0ea337d5b3e86c01657344",
@@ -14,9 +20,9 @@
       "status": "queued"
     }
   },
-  "generation": 2,
+  "generation": 3,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-01T11:13:57.731043+00:00",
+  "updated_at": "2026-12-01T11:14:00.712930+00:00",
   "writer_id": "abe5cc2679ef4f05b1b824dac88f2be1"
 }
