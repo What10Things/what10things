@@ -416,6 +416,37 @@
       "title": "Planet X2: Could a hidden planet be shaping our Solar System?",
       "version": 1
     },
+    "items/535746937ee2a2c9de7ad21c/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-5e/planet-x2-5e3b32cf7339491d.png",
+      "bytes": 766578,
+      "headline_lines": [
+        "A HIDDEN",
+        "PLANET?"
+      ],
+      "height": 1920,
+      "input_hash": "91644fc103552ea58f29c5c9a0797bb7c1e8f955c4793a5a2066545d5e632d8b",
+      "label": "PLANET X2",
+      "prepared_at": "2026-12-01T11:48:33.246058+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "5e3b32cf7339491de54292a016923f84c74a139ff9791ba052204f7d4688e5ef",
+      "slug": "planet-x2",
+      "source_key": "popup:2026-12-01:planet-x2",
+      "source_refs": {
+        "art": {
+          "path": "automation/youtube_shorts/cover_motifs.mjs",
+          "sha256": "48f5c6ba82df11f175bf44818631a502ebb76cfe6f079438bf34c49816928c84"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "0191355471fe69a30be319f9c1736f8248a14eca",
+        "run_id": 46545244659,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/535746937ee2a2c9de7ad21c/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-a0/planet-x2-youtube-short-a01ad698d5055587.mp4"
     },
@@ -834,9 +865,9 @@
       ]
     }
   },
-  "generation": 58,
+  "generation": 59,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-01T11:48:28.247147+00:00",
+  "updated_at": "2026-12-01T11:48:33.437127+00:00",
   "writer_id": "333d5902a1464999b6c398d49661df9d"
 }
