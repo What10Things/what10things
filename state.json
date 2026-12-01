@@ -192,7 +192,7 @@
     "items/3cf0dac0e4dcc24396da9f76/buffer.json": {
       "attempted_at": "2026-12-01T11:14:58.767227+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-01T11:47:00.787716+00:00",
+      "checked_at": "2026-12-01T11:47:21.776661+00:00",
       "description": "How do canal locks lift narrowboats uphill? Follow water moving between levels in this animated engineering explainer.\n\n#CanalLocks #Narrowboats #Engineering #What10Things #Shorts",
       "due_at": "2026-12-03T13:00:00.000Z",
       "external_link": null,
@@ -430,9 +430,9 @@
       ]
     }
   },
-  "generation": 44,
+  "generation": 45,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-01T11:47:19.284597+00:00",
+  "updated_at": "2026-12-01T11:47:22.104904+00:00",
   "writer_id": "333d5902a1464999b6c398d49661df9d"
 }
