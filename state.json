@@ -372,6 +372,37 @@
       "title": "Planet X2: Could a hidden planet be shaping our Solar System?",
       "width": 720
     },
+    "items/a5bd759f0d785fa0081ed3b1/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-66/ipswich-az-two-legged-final-66790df56a69f313.png",
+      "bytes": 739366,
+      "headline_lines": [
+        "LOSE. STILL",
+        "WIN THE CUP."
+      ],
+      "height": 1920,
+      "input_hash": "ad852aad10ed1f5f00a52ab4d75061cfb529c15107c03efdbe56a38789b92ee8",
+      "label": "IPSWICH TOWN · 1981",
+      "prepared_at": "2026-12-01T11:48:02.257281+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "66790df56a69f3139caa28b1540ac3c1134769c8687446ef61bc5de931e0c778",
+      "slug": "ipswich-az-two-legged-final",
+      "source_key": "backfill:6b0c4a83f3fb62025645823d",
+      "source_refs": {
+        "art": {
+          "path": "automation/youtube_shorts/cover_motifs.mjs",
+          "sha256": "48f5c6ba82df11f175bf44818631a502ebb76cfe6f079438bf34c49816928c84"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-44/ipswich-az-two-legged-final-4426332c81ef11fc.mp4",
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451",
+        "source_tiktok_post_id": "6b0c4a83f3fb62025645823d"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/aefc37e3929cb74b05d69b56/buffer.json": {
       "attempted_at": "2026-12-01T11:15:34.984656+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
@@ -648,9 +679,9 @@
       ]
     }
   },
-  "generation": 52,
+  "generation": 53,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-01T11:47:57.797045+00:00",
+  "updated_at": "2026-12-01T11:48:02.455049+00:00",
   "writer_id": "333d5902a1464999b6c398d49661df9d"
 }
