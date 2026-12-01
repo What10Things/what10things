@@ -220,6 +220,37 @@
       "source_key": "backfill:6b0b551c6deb644351e4504e",
       "status": "queued"
     },
+    "items/21de333526c11d2f96cc5575/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-e9/lunar-field-notes-e97669db868ef506.png",
+      "bytes": 827127,
+      "headline_lines": [
+        "THE MOON'S",
+        "HIDDEN SIDE"
+      ],
+      "height": 1920,
+      "input_hash": "372f531a9379450abafde59e8cbf0d8856208e0ae3036efd5087093d31383c50",
+      "label": "SPACE EXPLAINED",
+      "prepared_at": "2026-12-01T11:47:38.021668+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "e97669db868ef50698e8b901693856131484ff9c31ff0ffdf106fcd5c408ae00",
+      "slug": "lunar-field-notes",
+      "source_key": "backfill:6b0b551c6deb644351e4504e",
+      "source_refs": {
+        "art": {
+          "path": "automation/youtube_shorts/cover_motifs.mjs",
+          "sha256": "48f5c6ba82df11f175bf44818631a502ebb76cfe6f079438bf34c49816928c84"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-6a/lunar-field-notes-6a00ae671843edf1.mp4",
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451",
+        "source_tiktok_post_id": "6b0b551c6deb644351e4504e"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/3cf0dac0e4dcc24396da9f76/buffer.json": {
       "attempted_at": "2026-12-01T11:14:58.767227+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
@@ -493,9 +524,9 @@
       ]
     }
   },
-  "generation": 47,
+  "generation": 48,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-01T11:47:33.035230+00:00",
+  "updated_at": "2026-12-01T11:47:38.182217+00:00",
   "writer_id": "333d5902a1464999b6c398d49661df9d"
 }
