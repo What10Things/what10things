@@ -515,6 +515,37 @@
       "title": "How the economy evolved: from barter to digital markets",
       "width": 720
     },
+    "items/d7712fc8aeeeebd9cf06ad8f/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-0e/alaves-liverpool-golden-goal-0ebe41b4d4215b9d.png",
+      "bytes": 751315,
+      "headline_lines": [
+        "OWN GOAL.",
+        "GAME OVER."
+      ],
+      "height": 1920,
+      "input_hash": "ff774e719217a9c96258eb0422ef6e23da1854b340a5b229bb19e71b206c0105",
+      "label": "2001 UEFA CUP FINAL",
+      "prepared_at": "2026-12-01T11:48:07.130050+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "0ebe41b4d4215b9dda23aab720fb6466a0a8a44eaf78dedc9193396c584358a9",
+      "slug": "alaves-liverpool-golden-goal",
+      "source_key": "backfill:6b0c483d7409e3e8628c5a10",
+      "source_refs": {
+        "art": {
+          "path": "automation/youtube_shorts/cover_motifs.mjs",
+          "sha256": "48f5c6ba82df11f175bf44818631a502ebb76cfe6f079438bf34c49816928c84"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-60/alaves-liverpool-golden-goal-606b5a1e2311c536.mp4",
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451",
+        "source_tiktok_post_id": "6b0c483d7409e3e8628c5a10"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/e95ab56f289b26e3fbf7fb65/buffer.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
       "checked_at": "2026-12-01T11:14:06.787576+00:00",
@@ -679,9 +710,9 @@
       ]
     }
   },
-  "generation": 53,
+  "generation": 54,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-01T11:48:02.455049+00:00",
+  "updated_at": "2026-12-01T11:48:07.338878+00:00",
   "writer_id": "333d5902a1464999b6c398d49661df9d"
 }
