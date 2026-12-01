@@ -164,6 +164,9 @@
       "source_key": "backfill:6b0b551c6deb644351e4504e",
       "status": "queued"
     },
+    "items/535746937ee2a2c9de7ad21c/host.json": {
+      "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-a0/planet-x2-youtube-short-a01ad698d5055587.mp4"
+    },
     "items/e95ab56f289b26e3fbf7fb65/buffer.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
       "checked_at": "2026-12-01T11:14:06.787576+00:00",
@@ -176,9 +179,9 @@
       "status": "sent"
     }
   },
-  "generation": 7,
+  "generation": 8,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-01T11:14:14.598888+00:00",
+  "updated_at": "2026-12-01T11:14:42.030785+00:00",
   "writer_id": "abe5cc2679ef4f05b1b824dac88f2be1"
 }
