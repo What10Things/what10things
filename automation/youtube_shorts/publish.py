@@ -1,6 +1,6 @@
 """Prepare and schedule Shorts without changing the TikTok publishing path.
 
-Run on the existing ARM runner. All mutable state lives outside the checkout.
+Run on a free standard GitHub runner with durable remote publishing receipts.
 Fresh daily episodes get the 19:00 London slot; a finite, explicitly authorised
 backfill uses 13:00. No more than two uploads per day or eight pending posts.
 """
@@ -15,7 +15,6 @@ from pathlib import Path
 import re
 import shutil
 import sys
-import tempfile
 from urllib.parse import quote, urlsplit
 from urllib.request import Request, HTTPRedirectHandler, build_opener
 import zipfile
@@ -154,10 +153,27 @@ def discover_productions(github, state):
 
 def extract_artifact(github, item, folder):
     source = folder / "master.mp4"
-    timing_cached = (folder / "timing.json").exists()
+    timing_path = folder / "timing.json"
+    provenance_path = folder / "source.json"
+    identity = {"run_id": int(item["run_id"]), "head_sha": item["head_sha"]}
+    try:
+        provenance = load_json(provenance_path, {})
+    except (json.JSONDecodeError, UnicodeDecodeError):
+        provenance = {}
     historical_timing = (HERE / "overrides" / (item["slug"] + "-timing.json")).exists()
-    if source.exists() and (timing_cached or historical_timing):
-        return source
+    if (isinstance(provenance, dict) and source.exists()
+            and all(provenance.get(key) == value for key, value in identity.items())
+            and provenance.get("master_sha256") == sha256(source)):
+        expected_timing = provenance.get("timing_sha256")
+        if timing_path.exists():
+            if expected_timing and expected_timing == sha256(timing_path):
+                return source
+        elif expected_timing is None and historical_timing:
+            return source
+    # Invalidate the previous extraction before any request or replacement.
+    # A killed download/extraction therefore cannot leave a reusable mixed cache.
+    provenance_path.unlink(missing_ok=True)
+    timing_path.unlink(missing_ok=True)
     result = github.request(API + f"/actions/runs/{item['run_id']}/artifacts?per_page=100")
     expected = f"what10things-popup-book-{item['run_id']}"
     artifact = next((a for a in result.get("artifacts", []) if a.get("name") == expected and not a.get("expired")), None)
@@ -167,7 +183,7 @@ def extract_artifact(github, item, folder):
     github.download(artifact["archive_download_url"], archive, authenticated=True)
     try:
         with zipfile.ZipFile(archive) as zipped:
-            for filename, destination in (("episode.mp4", source), ("timing.json", folder / "timing.json")):
+            for filename, destination in (("episode.mp4", source), ("timing.json", timing_path)):
                 matches = [name for name in zipped.namelist() if name.rsplit("/", 1)[-1] == filename]
                 if not matches:
                     if filename == "episode.mp4":
@@ -182,6 +198,12 @@ def extract_artifact(github, item, folder):
                 with zipped.open(info) as stream, stage.open("wb") as output:
                     shutil.copyfileobj(stream, output)
                 os.replace(stage, destination)
+        # This atomic marker is written last, only after both available files
+        # have been extracted successfully from the selected producer artifact.
+        save_json(provenance_path, {"schema_version": 1, **identity,
+                                   "artifact_id": artifact["id"],
+                                   "master_sha256": sha256(source),
+                                   "timing_sha256": sha256(timing_path) if timing_path.exists() else None})
     finally:
         archive.unlink(missing_ok=True)
     return source
@@ -212,12 +234,14 @@ def short_description(episode):
 
 
 def prepare_production(github, state, item):
+    print(f"Preparing new Short: {item['slug']} from run {item['run_id']}", flush=True)
     folder = record_folder(state, item["source_key"])
     folder.mkdir(parents=True, exist_ok=True)
     ready = folder / "ready.json"
     if ready.exists():
         return load_json(ready)
     source = extract_artifact(github, item, folder)
+    print(f"Verified source artifact for {item['slug']}; preparing complete dialogue pairs", flush=True)
     episode = dict(item["episode"])
     timing = load_json(folder / "timing.json")
     pair_indices = None
@@ -236,6 +260,7 @@ def prepare_production(github, state, item):
         raise ValueError("Original turn timings are required for a Shorts edition")
     edit = export_short(source, folder / "episode.mp4", episode=episode, timing=timing,
                         pair_indices=pair_indices, max_duration=175)
+    print(f"Short validated: {edit['media']['duration']:.3f} seconds; hosting verified media", flush=True)
     sys.path.insert(0, str(HERE.parent / "paper_shorts"))
     from release import host
     hosted_path = folder / "host.json"
@@ -255,6 +280,7 @@ def prepare_production(github, state, item):
 
 
 def prepare_backfill(github, state, item):
+    print(f"Checking archived Short: {item['title']}", flush=True)
     folder = record_folder(state, item["source_key"])
     folder.mkdir(parents=True, exist_ok=True)
     ready = folder / "ready.json"
@@ -286,6 +312,9 @@ def refresh_existing(client, state):
             try:
                 record = client.refresh_receipt(path)
             except Exception as exc:
+                from github_state import RemoteStateError
+                if isinstance(exc, RemoteStateError):
+                    raise
                 errors.append({"source_key": record.get("source_key"), "post_id": record.get("post_id"),
                                "error": "Existing post could not be checked: " + str(exc)})
                 continue
@@ -312,6 +341,12 @@ def run(state, client, github):
     seed_existing(state, manifest["videos"])
     refresh_existing(client, state)
     issues = []
+    def checkpoint():
+        records = [load_json(path) for path in (state / "items").glob("*/buffer.json")]
+        summary = {"checked_at": datetime.now(timezone.utc).isoformat(), "channel_id": YOUTUBE_CHANNEL_ID,
+                   "records": records, "issues": issues}
+        save_json(state / "summary.json", summary)
+        return summary
     # Existing receipts are never silently replaced, even if a user deletes a post.
     for item in discover_productions(github, state):
         receipt = load_json(record_folder(state, item["source_key"]) / "buffer.json")
@@ -324,7 +359,12 @@ def run(state, client, github):
         except CapacityUnavailable:
             break
         except Exception as exc:
+            from github_state import RemoteStateError
+            if isinstance(exc, RemoteStateError):
+                raise
             issues.append({"source_key": item["source_key"], "error": str(exc)})
+            print(json.dumps(issues[-1]), flush=True)
+            checkpoint()
     for item in manifest["videos"]:
         receipt = load_json(record_folder(state, item["source_key"]) / "buffer.json")
         if receipt and receipt.get("post_id"):
@@ -340,23 +380,38 @@ def run(state, client, github):
         except CapacityUnavailable:
             break
         except Exception as exc:
+            from github_state import RemoteStateError
+            if isinstance(exc, RemoteStateError):
+                raise
             issues.append({"source_key": item["source_key"], "error": str(exc)})
+            print(json.dumps(issues[-1]), flush=True)
+            checkpoint()
     issues.extend(refresh_existing(client, state))
-    receipts = [load_json(path) for path in (state / "items").glob("*/buffer.json")]
-    summary = {"checked_at": datetime.now(timezone.utc).isoformat(), "channel_id": YOUTUBE_CHANNEL_ID,
-               "records": receipts, "issues": issues}
-    save_json(state / "summary.json", summary)
+    summary = checkpoint()
     print(json.dumps(summary))
     if issues:
         raise RuntimeError("One or more Shorts need reconciliation; see the workflow summary")
 
 
 def main():
+    # An already queued pre-migration job checks out main on the former ARM
+    # runner. It must retire without publishing or using that machine's stale
+    # local receipts when the hosted publisher is running independently.
+    if os.environ.get("GITHUB_ACTIONS") == "true" and os.environ.get("YOUTUBE_STATE_BACKEND") != "github":
+        print("Retired publisher workflow revision; durable hosted workflow owns the queue.", flush=True)
+        return
     data_home = Path(os.environ.get("XDG_DATA_HOME") or Path.home() / ".local/share")
     state = data_home / "what10things-youtube-shorts"
     state.mkdir(parents=True, exist_ok=True)
     with (state / "publisher.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
+        if os.environ.get("YOUTUBE_STATE_BACKEND") == "github":
+            from github_state import GitHubState
+            from buffer_client import set_save_hook
+            remote = GitHubState(state)
+            remote.restore()
+            set_save_hook(remote.save_hook)
+            print("Restored durable publishing receipts from GitHub.", flush=True)
         client = BufferClient()
         client.channel()
         run(state, client, GitHub())

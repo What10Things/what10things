@@ -14,25 +14,34 @@ permissions:
   contents: write
   actions: read
 concurrency:
-  group: what10things-youtube-shorts
+  group: what10things-youtube-shorts-durable
   cancel-in-progress: false
 jobs:
   publish:
-    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)
-    runs-on: [self-hosted, Linux, ARM64]
+    if: github.event.repository.private == false && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
           persist-credentials: false
+      - name: Install the free video tools if needed
+        shell: bash
+        run: |
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg
+          fi
       - name: Verify edits, channel isolation and duplicate prevention
         run: python3 -m unittest discover -s automation/youtube_shorts -p 'test_*.py' -v
       - name: Prepare Shorts and replenish the automatic queue
         env:
           BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
           GH_MEDIA_TOKEN: ${{ github.token }}
-        run: python3 automation/youtube_shorts/publish.py
+          YOUTUBE_STATE_BACKEND: github
+          PYTHONUNBUFFERED: '1'
+        run: python3 -u automation/youtube_shorts/publish.py
       - name: Collect publishing receipts
         if: always()
         shell: bash
@@ -56,4 +65,4 @@ jobs:
           name: what10things-youtube-shorts-${{ github.run_id }}
           path: ${{ runner.temp }}/youtube-shorts-receipts/
           if-no-files-found: warn
-          retention-days: 30
+          retention-days: 7

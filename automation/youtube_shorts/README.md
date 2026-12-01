@@ -18,8 +18,9 @@ Shorts on 1 December 2026. The connected destination is the What10Things channel
   leaving room for new episodes. The regular reconciliation job replenishes it.
 - YouTube posts use automatic publishing, public visibility, Education category,
   AI disclosure and the general-audience setting. No paid APIs or extra hosting
-  are used. The existing ARM runner and content-addressed GitHub media archive
-  handle editing and hosting.
+  are used. A standard GitHub-hosted Ubuntu runner (free for this public
+  repository) and the content-addressed GitHub media archive handle editing
+  and hosting. Original daily book production continues on the ARM runner.
 
 ## Editorial handoff
 
@@ -55,11 +56,15 @@ visual, spoken hook and viewer retention remain part of the production brief.
 
 ## Recovery and inspection
 
-State is stored in `${XDG_DATA_HOME:-$HOME/.local/share}/what10things-youtube-shorts`
-outside the disposable checkout. Each source has a stable key, prepared media,
-an edit receipt and a Buffer receipt. The worker writes submission intent before
-calling Buffer, reconciles ambiguous responses by media/title, and never blindly
-replays a possibly accepted upload. The original TikTok receipts are separate.
+Publishing receipts are stored in `state.json` on the `youtube-shorts-state`
+branch. They are restored to a local work directory at the start of each run.
+Each source has a stable key, prepared-media metadata and a Buffer receipt.
+The worker durably saves submission intent to GitHub before calling Buffer,
+reconciles ambiguous responses by media/title, and never blindly replays a
+possibly accepted upload. Remote state conflicts or failures stop publishing.
+Only public media/posting metadata is saved, never access tokens. The original
+TikTok receipts are separate. Pre-migration queued workflow revisions retire
+without publishing when they eventually start.
 
 `youtube-shorts.yml` runs after successful book renders, on relevant changes,
 four times daily for queue recovery, or by manual dispatch. It uploads a JSON

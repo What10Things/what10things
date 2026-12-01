@@ -26,6 +26,7 @@ LONDON = ZoneInfo("Europe/London")
 QUEUE_TARGET = 8  # Free plan allows ten; leave space for the daily new episode.
 DAILY_CAP = 2
 QUEUE_STATUSES = {"scheduled", "sending", "needs_approval"}
+_SAVE_HOOK: Callable[[Path, Any], None] | None = None
 
 POST_FIELDS = """
 id status channelId channelService text dueAt sentAt createdAt externalLink schedulingType
@@ -57,8 +58,19 @@ def parse_datetime(value: str | datetime) -> datetime:
     return result
 
 
+def set_save_hook(hook: Callable[[Path, Any], None] | None):
+    """Install a synchronous durability hook; return the previous hook.
+
+    Restore remote state before installing this hook. Hook failures deliberately
+    propagate: a pending mutation must not start until its intent is durable.
+    """
+    global _SAVE_HOOK
+    previous, _SAVE_HOOK = _SAVE_HOOK, hook
+    return previous
+
+
 def save_json(path: str | Path, value: Any) -> None:
-    """Replace one durable JSON record atomically, flushing file and directory."""
+    """Flush locally, then synchronously confirm configured remote durability."""
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, temp_name = tempfile.mkstemp(prefix=path.name + ".", suffix=".tmp", dir=path.parent)
@@ -77,6 +89,8 @@ def save_json(path: str | Path, value: Any) -> None:
     finally:
         if os.path.exists(temp_name):
             os.unlink(temp_name)
+    if _SAVE_HOOK is not None:
+        _SAVE_HOOK(path, value)
 
 
 @contextmanager
