@@ -338,6 +338,37 @@
       "title": "How can a narrowboat go uphill without a crane?",
       "width": 720
     },
+    "items/48b435df89936c12e7d64193/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-46/bronson-reed-46c48597ea12111e.png",
+      "bytes": 768952,
+      "headline_lines": [
+        "THREE NAMES.",
+        "ONE WRESTLER."
+      ],
+      "height": 1920,
+      "input_hash": "229e642d6fa9c378915b490c1a04568f9ca11b76aee3f36d0df72ce47202dfd2",
+      "label": "BRONSON REED",
+      "prepared_at": "2026-12-01T11:48:12.374691+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "46c48597ea12111ea09a942ac8dc986cefd2f87f561ceaaa2d562ef79ef03c56",
+      "slug": "bronson-reed",
+      "source_key": "backfill:6b0bf30cd3271b9fa20923c5",
+      "source_refs": {
+        "art": {
+          "path": "automation/youtube_shorts/cover_motifs.mjs",
+          "sha256": "48f5c6ba82df11f175bf44818631a502ebb76cfe6f079438bf34c49816928c84"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-88/bronson-reed-88a6d1e8bb1a743f.mp4",
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451",
+        "source_tiktok_post_id": "6b0bf30cd3271b9fa20923c5"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/535746937ee2a2c9de7ad21c/buffer.json": {
       "attempted_at": "2026-12-01T11:14:47.564907+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
@@ -710,9 +741,9 @@
       ]
     }
   },
-  "generation": 54,
+  "generation": 55,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-01T11:48:07.338878+00:00",
+  "updated_at": "2026-12-01T11:48:12.559109+00:00",
   "writer_id": "333d5902a1464999b6c398d49661df9d"
 }
