@@ -267,6 +267,37 @@
       "title": "How can a narrowboat go uphill without a crane?",
       "version": 1
     },
+    "items/3cf0dac0e4dcc24396da9f76/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-17/canal-locks-1778e89e89dc1936.png",
+      "bytes": 717878,
+      "headline_lines": [
+        "BOATS GO",
+        "UPHILL?"
+      ],
+      "height": 1920,
+      "input_hash": "bd6f71d02c0d5e4583ca0999d63e1444b7cf2b4618f0d51e1709c467b4124fbc",
+      "label": "CANAL LOCKS",
+      "prepared_at": "2026-12-01T11:47:42.713255+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "1778e89e89dc1936e679d6dbf5fc2fa323a3d908781c263b712b9d0eff6d15a0",
+      "slug": "canal-locks",
+      "source_key": "backfill:6b0b55185d4376bde3e29d17",
+      "source_refs": {
+        "art": {
+          "path": "automation/youtube_shorts/cover_motifs.mjs",
+          "sha256": "48f5c6ba82df11f175bf44818631a502ebb76cfe6f079438bf34c49816928c84"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-a4/canal-locks-a4d68e8c8913c5b8.mp4",
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451",
+        "source_tiktok_post_id": "6b0b55185d4376bde3e29d17"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/3cf0dac0e4dcc24396da9f76/ready.json": {
       "description": "How do canal locks lift narrowboats uphill? Follow water moving between levels in this animated engineering explainer.\n\n#CanalLocks #Narrowboats #Engineering #What10Things #Shorts",
       "duration_seconds": 85.916667,
@@ -524,9 +555,9 @@
       ]
     }
   },
-  "generation": 48,
+  "generation": 49,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-01T11:47:38.182217+00:00",
+  "updated_at": "2026-12-01T11:47:42.953597+00:00",
   "writer_id": "333d5902a1464999b6c398d49661df9d"
 }
