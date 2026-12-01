@@ -200,6 +200,37 @@
       "title": "How can a shadow reveal the planet WASP-39 b?",
       "version": 1
     },
+    "items/11367eb1454835e88deacfdb/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-8a/wasp-39-b-8ae454e29ceb6caa.png",
+      "bytes": 753080,
+      "headline_lines": [
+        "A PLANET'S",
+        "SHADOW"
+      ],
+      "height": 1920,
+      "input_hash": "e493aead1914f8a7fe0b71e4add545ebc7ac8ffdbbc7169d3a7ffe1bb55c198a",
+      "label": "WASP-39 B",
+      "prepared_at": "2026-12-01T11:47:47.474800+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "8ae454e29ceb6caaa428db69ef8357f2d736de43e69b46ebd3905cf63c25f066",
+      "slug": "wasp-39-b",
+      "source_key": "backfill:6b0b56bc64285fb337413baf",
+      "source_refs": {
+        "art": {
+          "path": "automation/youtube_shorts/cover_motifs.mjs",
+          "sha256": "48f5c6ba82df11f175bf44818631a502ebb76cfe6f079438bf34c49816928c84"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-e6/wasp-39-b-e6d03ee46e3c1e29.mp4",
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451",
+        "source_tiktok_post_id": "6b0b56bc64285fb337413baf"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/11367eb1454835e88deacfdb/ready.json": {
       "description": "How can a shadow reveal WASP-39 b? Explore how astronomers use a distant planet passing in front of its star to uncover clues about an exoplanet.\n\n#WASP39b #Exoplanets #Astronomy #What10Things #Shorts",
       "duration_seconds": 96.833333,
@@ -555,9 +586,9 @@
       ]
     }
   },
-  "generation": 49,
+  "generation": 50,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-01T11:47:42.953597+00:00",
+  "updated_at": "2026-12-01T11:47:47.661394+00:00",
   "writer_id": "333d5902a1464999b6c398d49661df9d"
 }
