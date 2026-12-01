@@ -164,6 +164,17 @@
       "source_key": "backfill:6b0b551c6deb644351e4504e",
       "status": "queued"
     },
+    "items/535746937ee2a2c9de7ad21c/buffer.json": {
+      "attempted_at": "2026-12-01T11:14:47.564907+00:00",
+      "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+      "description": "Planet X2 is a proposed world beyond Neptune, not a confirmed discovery. Explore how distant orbits could reveal a hidden planet, why it would be so hard to see, and what astronomers still need to test.\n\n#PlanetX2 #Astronomy #KuiperBelt #What10Things #Shorts",
+      "due_at": "2026-12-02T19:00:00+00:00",
+      "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-a0/planet-x2-youtube-short-a01ad698d5055587.mp4",
+      "source_key": "popup:2026-12-01:planet-x2",
+      "status": "confirm_remote",
+      "title": "Planet X2: Could a hidden planet be shaping our Solar System?",
+      "version": 1
+    },
     "items/535746937ee2a2c9de7ad21c/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-a0/planet-x2-youtube-short-a01ad698d5055587.mp4"
     },
@@ -194,9 +205,9 @@
       "status": "sent"
     }
   },
-  "generation": 9,
+  "generation": 10,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-01T11:14:44.349323+00:00",
+  "updated_at": "2026-12-01T11:14:47.834373+00:00",
   "writer_id": "abe5cc2679ef4f05b1b824dac88f2be1"
 }
