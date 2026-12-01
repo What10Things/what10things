@@ -276,7 +276,7 @@
     "items/ce06389a97ba81717ac60da0/buffer.json": {
       "attempted_at": "2026-12-01T11:15:24.075074+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-01T11:46:52.564488+00:00",
+      "checked_at": "2026-12-01T11:47:13.160667+00:00",
       "description": "How did economies develop from barter to digital markets? Explore five stages in this short animated look at economic history.\n\n#Economics #EconomicHistory #History #What10Things #Shorts",
       "due_at": "2026-12-05T13:00:00.000Z",
       "external_link": null,
@@ -430,9 +430,9 @@
       ]
     }
   },
-  "generation": 41,
+  "generation": 42,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-01T11:47:10.580315+00:00",
+  "updated_at": "2026-12-01T11:47:13.430288+00:00",
   "writer_id": "333d5902a1464999b6c398d49661df9d"
 }
