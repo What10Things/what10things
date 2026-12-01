@@ -32,7 +32,11 @@ Add `youtube_short` to each new `episode.json`:
     "title": "An accurate title no longer than 100 characters",
     "pair_indices": [0, 2, 5],
     "description": "One or two unique sentences explaining the subject in natural language.",
-    "hashtags": ["SpecificTopic", "RelatedSubject"]
+    "hashtags": ["SpecificTopic", "RelatedSubject"],
+    "cover": {
+      "headline_lines": ["A HIDDEN", "PLANET?"],
+      "label": "PLANET X2"
+    }
   }
 }
 ```
@@ -53,6 +57,27 @@ subject hashtags plus the channel/Shorts hashtags. Buffer does not expose
 YouTube's separate hidden keyword-tag field or custom Shorts thumbnails. Buffer
 organisation tags are internal labels and are not search metadata. The opening
 visual, spoken hook and viewer retention remain part of the production brief.
+
+## Portrait covers
+
+`cover.mjs` generates 1080 × 1920 PNG and outlined SVG covers using the existing
+native vector artwork and a local free bold font. Author an accurate headline
+of three to five words across two lines. The publisher rejects text that would
+be too small to read rather than silently shrinking or rewriting it. Each new
+episode's self-contained `art.mjs` must return a clear cover hero from
+`illustrate()`, as the existing book artwork does.
+
+`cover_catalog.json` provides reviewed covers for the approved archive and the
+first Planet episode. `cover_motifs.mjs` provides matching original vector art
+for older videos whose source files contain only text cards. No stock-image,
+model API or paid service is required. Covers are hosted as immutable PNG assets
+in this repository's releases and recorded in each item's `cover.json`.
+
+These receipts mean **prepared**, not applied to YouTube. Buffer currently
+does not expose YouTube thumbnail selection. YouTube added direct Shorts
+thumbnail uploads to `thumbnails.set` on 3 November 2026, after processing
+completes, but that operation requires a directly authorised YouTube account.
+This worker does not read OAuth secrets or claim to have changed a live cover.
 
 ## Recovery and inspection
 

@@ -1,0 +1,87 @@
+{
+  "backfill:6b0d9a63519a87044999d551": {
+    "slug": "london-christmas-lights",
+    "headline_lines": ["LONDON", "IN MINIATURE"],
+    "label": "CHRISTMAS LIGHTS",
+    "art_path": "automation/popup_books/episodes/london-christmas-lights/art.mjs",
+    "art_ref": "cc2e32659f72d8c750b103e4218a463c8614d026"
+  },
+  "backfill:6b0c40f729c771e720b25815": {
+    "slug": "electric-christmas-tree-lights",
+    "headline_lines": ["THIS TREE", "SPUN!"],
+    "label": "CHRISTMAS LIGHTS",
+    "motif": "tree"
+  },
+  "backfill:6b0b551c6deb644351e4504e": {
+    "slug": "lunar-field-notes",
+    "headline_lines": ["THE MOON'S", "HIDDEN SIDE"],
+    "label": "SPACE EXPLAINED",
+    "motif": "moon"
+  },
+  "backfill:6b0b55185d4376bde3e29d17": {
+    "slug": "canal-locks",
+    "headline_lines": ["BOATS GO", "UPHILL?"],
+    "label": "CANAL LOCKS",
+    "motif": "canal"
+  },
+  "backfill:6b0b56bc64285fb337413baf": {
+    "slug": "wasp-39-b",
+    "headline_lines": ["A PLANET'S", "SHADOW"],
+    "label": "WASP-39 b",
+    "motif": "transit"
+  },
+  "backfill:6b0c4f2c7409e3e8628fd28e": {
+    "slug": "economy",
+    "headline_lines": ["FROM BARTER", "TO DIGITAL"],
+    "label": "HOW ECONOMIES EVOLVED",
+    "motif": "economy"
+  },
+  "backfill:6b0c4d0ff3fb62025646d5c6": {
+    "slug": "1987-fa-cup-final",
+    "headline_lines": ["COVENTRY'S", "CUP MOMENT"],
+    "label": "1987 FA CUP",
+    "motif": "cup"
+  },
+  "backfill:6b0c4a83f3fb62025645823d": {
+    "slug": "ipswich-az-two-legged-final",
+    "headline_lines": ["LOSE. STILL", "WIN THE CUP."],
+    "label": "IPSWICH TOWN · 1981",
+    "motif": "aggregate"
+  },
+  "backfill:6b0c483d7409e3e8628c5a10": {
+    "slug": "alaves-liverpool-golden-goal",
+    "headline_lines": ["OWN GOAL.", "GAME OVER."],
+    "label": "2001 UEFA CUP FINAL",
+    "motif": "owngoal"
+  },
+  "backfill:6b0bf30cd3271b9fa20923c5": {
+    "slug": "bronson-reed",
+    "headline_lines": ["THREE NAMES.", "ONE WRESTLER."],
+    "label": "BRONSON REED",
+    "motif": "wrestling"
+  },
+  "backfill:6b0bf20dc0909a510604c8dc": {
+    "slug": "old-trafford",
+    "headline_lines": ["UNITED'S HOME", "AT CITY?"],
+    "label": "MANCHESTER FOOTBALL",
+    "motif": "stadium"
+  },
+  "backfill:6b0b5906c2c05b6cf4a9faf9": {
+    "slug": "joanna-page",
+    "headline_lines": ["YOU KNOW", "HER VOICE"],
+    "label": "JOANNA PAGE",
+    "motif": "voice"
+  },
+  "backfill:6b0b57e25e276ead9fdc923a": {
+    "slug": "leomie-anderson",
+    "headline_lines": ["BEFORE THE", "CATWALK"],
+    "label": "LEOMIE ANDERSON",
+    "motif": "runway"
+  },
+  "popup:2026-12-01:planet-x2": {
+    "slug": "planet-x2",
+    "headline_lines": ["A HIDDEN", "PLANET?"],
+    "label": "PLANET X2",
+    "motif": "planet"
+  }
+}

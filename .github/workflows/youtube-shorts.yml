@@ -2,7 +2,7 @@ name: Publish What10Things YouTube Shorts
 on:
   push:
     branches: [main]
-    paths: ['automation/youtube_shorts/**', '.github/workflows/youtube-shorts.yml']
+    paths: ['automation/youtube_shorts/**', 'automation/popup_books/cover.mjs', '.github/workflows/youtube-shorts.yml']
   workflow_run:
     workflows: ['What10Things pop-up book']
     types: [completed]
@@ -26,13 +26,19 @@ jobs:
         with:
           ref: main
           persist-credentials: false
-      - name: Install the free video tools if needed
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install the free video and cover tools if needed
         shell: bash
         run: |
-          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null || [ ! -r /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf ]; then
             sudo apt-get update -qq
-            sudo apt-get install -y ffmpeg
+            sudo apt-get install -y ffmpeg fonts-dejavu-core
           fi
+      - name: Install the existing vector-art renderer
+        working-directory: automation/popup_books
+        run: npm ci --no-fund --no-audit
       - name: Verify edits, channel isolation and duplicate prevention
         run: python3 -m unittest discover -s automation/youtube_shorts -p 'test_*.py' -v
       - name: Prepare Shorts and replenish the automatic queue

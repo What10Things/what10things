@@ -341,10 +341,13 @@ def run(state, client, github):
     seed_existing(state, manifest["videos"])
     refresh_existing(client, state)
     issues = []
+    covers = {"prepared": [], "issues": []}
     def checkpoint():
         records = [load_json(path) for path in (state / "items").glob("*/buffer.json")]
         summary = {"checked_at": datetime.now(timezone.utc).isoformat(), "channel_id": YOUTUBE_CHANNEL_ID,
-                   "records": records, "issues": issues}
+                   "records": records, "issues": issues,
+                   "covers_prepared": len(covers["prepared"]),
+                   "covers_applied_to_youtube": False}
         save_json(state / "summary.json", summary)
         return summary
     # Existing receipts are never silently replaced, even if a user deletes a post.
@@ -387,6 +390,9 @@ def run(state, client, github):
             print(json.dumps(issues[-1]), flush=True)
             checkpoint()
     issues.extend(refresh_existing(client, state))
+    from covers import prepare_covers
+    covers = prepare_covers(state, github)
+    issues.extend(covers["issues"])
     summary = checkpoint()
     print(json.dumps(summary))
     if issues:

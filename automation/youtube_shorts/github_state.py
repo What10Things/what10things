@@ -35,7 +35,7 @@ from uuid import uuid4
 REPOSITORY = "What10Things/what10things"
 BRANCH = "youtube-shorts-state"
 MAX_BYTES = 16 * 1024 * 1024
-_RECORD = re.compile(r"(?:items|records)/[0-9a-f]{24}/(?:buffer|ready|host|episode\.edit)\.json\Z")
+_RECORD = re.compile(r"(?:items|records)/[0-9a-f]{24}/(?:buffer|ready|host|cover|episode\.edit)\.json\Z")
 _SECRET_KEY = re.compile(r"(?:token|secret|password|authorization|credential|cookie|api[_-]?key)", re.I)
 _LOCAL_KEYS = {"source_file", "output_file", "source_path", "output_path", "local_path", "state_dir", "cache_dir"}
 _DROP = object()
@@ -263,7 +263,7 @@ class GitHubState:
                 raise RemoteStateError("Publishing receipt is outside its durable state directory")
             name = target.relative_to(self.root).as_posix()
             if not _allowed(name):
-                if target.name in {"buffer.json", "ready.json", "host.json"}:
+                if target.name in {"buffer.json", "ready.json", "host.json", "cover.json"}:
                     raise RemoteStateError("Publishing receipt uses an unsupported durable state path")
                 return  # media extraction provenance and other rebuildable cache files
             clean = _public(value, self.secrets)
