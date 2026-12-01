@@ -1,0 +1,119 @@
+{
+  "title": ["The Planet", "Nobody Has Seen"],
+  "publication_date": "2026-12-01",
+  "opening_sound": "thud",
+  "trend": {
+    "query": "planets beyond neptune",
+    "provider": "Google Trends GB Trending Now RSS",
+    "source_url": "https://trends.google.com/trending/rss?geo=GB&hours=24",
+    "observed_at": "2026-12-01T00:10:00Z",
+    "published_at": "2026-11-30T23:50:00Z",
+    "region": "GB",
+    "window": "current 24 hours",
+    "metric_label": "approximate search volume",
+    "volume": "500+",
+    "rank": null
+  },
+  "trend_signals": [
+    {
+      "query": "planets beyond neptune",
+      "provider": "Google Trends GB Trending Now RSS",
+      "source_url": "https://trends.google.com/trending/rss?geo=GB&hours=24",
+      "observed_at": "2026-12-01T00:10:00Z",
+      "region": "GB",
+      "window": "current 24 hours",
+      "metric_label": "approximate search volume",
+      "volume": "500+",
+      "rank": null
+    },
+    {
+      "query": "GTA 6 Fishing Guide",
+      "provider": "TikTok Business Discovery trending search keywords",
+      "source_url": "https://business-api.tiktok.com/portal/docs?id=1811826457800705",
+      "observed_at": "2026-12-01T00:08:46Z",
+      "region": null,
+      "window": null,
+      "metric_label": null,
+      "volume": null,
+      "rank": 1,
+      "used_for_episode": false,
+      "note": "No verified TikTok and Google subject overlap was present. TikTok supplies list order but no geography, volume or window."
+    }
+  ],
+  "hashtags": ["PlanetX2", "OuterSolarSystem", "KuiperBelt"],
+  "sources": [
+    "https://academic.oup.com/mnras/article/553/3/stag2033/9003824",
+    "https://ras.ac.uk/news-and-press/research-highlights/could-astronomers-be-closing-hidden-planet-beyond-neptune",
+    "https://science.nasa.gov/solar-system/planet-x/",
+    "https://rubinobservatory.org/for-scientists/science-collaborations/sssc"
+  ],
+  "analytics_note": "Recent comparable posts were only one to two days old. TikTok Accounts data showed three-second retention of 36% for canal locks, 46% for WASP-39 b and 29% for the Moon episode. Their mean watch times were 8.71, 7.85 and 7.24 seconds respectively. This episode therefore tests the same concrete-puzzle opening style while delivering the key clue immediately. The sample is too small and too fresh for causal claims, and no comparable 240–300-second episode exists yet.",
+  "closing_question": "Would you search for the hidden planet, or map the strange objects first?",
+  "dialogue": [
+    [
+      "How can a planet hide while tugging on other worlds?"
+    ],
+    [
+      "Because astronomers are not claiming they have photographed it.",
+      "They have watched small icy bodies beyond Neptune follow paths that are awkward to explain.",
+      "A newly published simulation asks whether one unseen planet could have nudged those paths over billions of years.",
+      "Gravity does not need a planet to shine. If an unseen mass repeatedly bends other orbits, astronomers can work backwards from the bends and test what kind of object would produce them.",
+      "The proposed world is called Planet X2. Think of it as a suspect identified by footprints, not a planet already caught on camera."
+    ],
+    [
+      "What is strange about the icy bodies? Surely every orbit is a bit wonky."
+    ],
+    [
+      "Some stay detached, meaning even the nearest part of their orbit remains far beyond Neptune's strongest reach.",
+      "Some travel on steeply tilted paths, while a few extreme objects trace huge stretched ellipses.",
+      "Most familiar Kuiper Belt objects occupy a broad disc tens of Earth-Sun distances out. Detached objects break the simple picture because their entire routes remain separated from the giant planets.",
+      "Sedna is the famous example. Its closest approach is still roughly seventy-six times Earth's distance from the Sun.",
+      "Neptune orbits at about thirty times that Earth-Sun distance, so Sedna never comes close enough for an ordinary modern encounter with Neptune to provide an easy answer."
+    ],
+    [
+      "So the researchers simply dropped an extra planet into a computer until the picture looked right?"
+    ],
+    [
+      "They tested competing histories across four point five billion years.",
+      "Their model included the four known giant planets, a disc of smaller bodies and fifteen hundred Pluto-class objects.",
+      "Those ingredients were allowed to scatter, migrate and trade tiny gravitational kicks, while the researchers compared the final synthetic system with the orbits actually catalogued today.",
+      "One idea used temporary Mars-to-Earth-mass embryos among the young planets.",
+      "Most were thrown out or destroyed within a few tens of millions of years, and the surviving systems did not build the distant populations well.",
+      "Then they tested a planet that stayed far away for the whole simulation."
+    ],
+    [
+      "How far away is far? Just past Pluto?"
+    ],
+    [
+      "Much farther.",
+      "The strongest models used a world about twice Earth's mass with an average orbital size between three hundred and fifty and five hundred Earth-Sun distances.",
+      "Even at its closest, it remained about two hundred Earth-Sun distances away.",
+      "Put the Sun and Earth one metre apart, and Neptune sits near thirty metres. Planet X2 never enters the first two hundred metres, and its long orbit reaches much farther.",
+      "At two hundred Earth-Sun distances, sunlight is only about one forty-thousandth as intense as it is here, before the reflected light has travelled all the way back to our telescopes.",
+      "That makes it faint, slow against the background stars and easy to miss in a vast sky."
+    ],
+    [
+      "And that distant pull really rearranged the smaller objects?"
+    ],
+    [
+      "In the simulations, its gentle pull accumulated over immense time.",
+      "The preferred Planet X2 models produced detached objects, a reservoir of highly tilted objects and paths resembling all eleven extreme bodies examined in the study.",
+      "They also preserved important structures nearer Neptune.",
+      "That is the visual trick: one small tug does almost nothing, but repeat it at the right part of an orbit for billions of laps and the final route can look very different."
+    ],
+    [
+      "Then why not announce the ninth planet now?"
+    ],
+    [
+      "Because a successful model is evidence for a testable idea, not a detection.",
+      "The researchers found a mismatch in one distribution, and some observations were matched by models both with and without Planet X2.",
+      "Other astronomers also study a different, heavier Planet Nine proposal, so the names must not be treated as one confirmed object.",
+      "The Vera C. Rubin Observatory can help by repeatedly scanning the sky and finding many more moving bodies.",
+      "It photographs huge areas again and again. Software can subtract one view from another, spot a point that moved, and combine later sightings into an orbit.",
+      "Rubin scientists expect the ten-year survey to catalogue more than forty thousand Kuiper Belt objects. That larger sample matters because a pattern based on a handful of rare objects can change as discoveries arrive.",
+      "More orbits could strengthen the pattern, break it, or point telescopes towards the suspect itself.",
+      "For now, the honest answer is wonderfully unfinished: something may be shaping the dark outskirts, but nobody has seen the planet.",
+      "Would you search for the hidden planet, or map the strange objects first?"
+    ]
+  ]
+}
