@@ -309,6 +309,38 @@
       "source_key": "backfill:6b0d9a63519a87044999d551",
       "status": "sent"
     },
+    "items/e95ab56f289b26e3fbf7fb65/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-4e/london-christmas-lights-4edc4c81270f0a1c.png",
+      "bytes": 792765,
+      "headline_lines": [
+        "LONDON",
+        "IN MINIATURE"
+      ],
+      "height": 1920,
+      "input_hash": "cc05d496106735f2f3f99029fdc5174dfba97a4afee2df52f21264de0849069b",
+      "label": "CHRISTMAS LIGHTS",
+      "prepared_at": "2026-12-01T11:47:28.020862+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "4edc4c81270f0a1c03dc0f995645ad332d8dabe1bd3d3a919f603d8f51b0c021",
+      "slug": "london-christmas-lights",
+      "source_key": "backfill:6b0d9a63519a87044999d551",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/london-christmas-lights/art.mjs",
+          "ref": "cc2e32659f72d8c750b103e4218a463c8614d026",
+          "sha256": "68abc9dcf653653d7ba2939c9a29f68075d805613bd1bda56e437cc5fc7dc595"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-da/london-christmas-lights-second-edition-da6b857c8612b990.mp4",
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451",
+        "source_tiktok_post_id": "6b0d9a63519a87044999d551"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "summary.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
       "checked_at": "2026-12-01T11:16:03.687846+00:00",
@@ -430,9 +462,9 @@
       ]
     }
   },
-  "generation": 45,
+  "generation": 46,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-01T11:47:22.104904+00:00",
+  "updated_at": "2026-12-01T11:47:28.183917+00:00",
   "writer_id": "333d5902a1464999b6c398d49661df9d"
 }
