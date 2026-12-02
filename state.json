@@ -675,6 +675,17 @@
       "uploaded_to_youtube": false,
       "width": 1080
     },
+    "items/74b5ddc8486fa2deabe854ba/buffer.json": {
+      "attempted_at": "2026-12-02T00:38:32.005770+00:00",
+      "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+      "description": "Michael Caine's stage name began beside a Leicester Square phone box. This Short explains how Maurice Micklewhite found the name and made his working-class voice part of British cinema history.\n\n#MichaelCaine #BritishCinema #FilmHistory #What10Things #Shorts",
+      "due_at": "2026-12-03T19:00:00+00:00",
+      "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-49/michael-caine-two-names-youtube-short-49416bcafb7106eb.mp4",
+      "source_key": "popup:2026-12-02:michael-caine-two-names",
+      "status": "confirm_remote",
+      "title": "Why Did Maurice Micklewhite Become Michael Caine?",
+      "version": 1
+    },
     "items/74b5ddc8486fa2deabe854ba/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-49/michael-caine-two-names-youtube-short-49416bcafb7106eb.mp4"
     },
@@ -1066,9 +1077,9 @@
       ]
     }
   },
-  "generation": 70,
+  "generation": 71,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-02T00:38:28.675702+00:00",
+  "updated_at": "2026-12-02T00:38:32.365496+00:00",
   "writer_id": "2e386ca4539f41e0a922b7442688d1c9"
 }
