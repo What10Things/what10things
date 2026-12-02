@@ -691,6 +691,38 @@
       "title": "Why Did Maurice Micklewhite Become Michael Caine?",
       "version": 1
     },
+    "items/74b5ddc8486fa2deabe854ba/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-da/michael-caine-two-names-da0b796e9f73b3d9.png",
+      "bytes": 725230,
+      "headline_lines": [
+        "TWO NAMES",
+        "ONE STAR"
+      ],
+      "height": 1920,
+      "input_hash": "47fd1d7f7528a707522205b20f70470f5b02f951c33df528066566867d9c081e",
+      "label": "MICHAEL CAINE",
+      "prepared_at": "2026-12-02T00:39:04.728315+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "da0b796e9f73b3d9f5b3094fa14ef524d2969629422b07bc407f277ab86f2dbb",
+      "slug": "michael-caine-two-names",
+      "source_key": "popup:2026-12-02:michael-caine-two-names",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/michael-caine-two-names/art.mjs",
+          "ref": "ed05249698be86894a68f08f8eadf75be2f16abb",
+          "sha256": "67ab63251e4730b144bb29b4e34d70608b233508849e55531d26ff4c4c98ea9b"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "ed05249698be86894a68f08f8eadf75be2f16abb",
+        "run_id": 46778923661,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/74b5ddc8486fa2deabe854ba/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-49/michael-caine-two-names-youtube-short-49416bcafb7106eb.mp4"
     },
@@ -1082,9 +1114,9 @@
       ]
     }
   },
-  "generation": 79,
+  "generation": 80,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-02T00:38:58.548029+00:00",
+  "updated_at": "2026-12-02T00:39:05.009909+00:00",
   "writer_id": "2e386ca4539f41e0a922b7442688d1c9"
 }
