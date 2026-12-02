@@ -993,14 +993,14 @@
     },
     "summary.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-01T11:48:35.309766+00:00",
+      "checked_at": "2026-12-02T00:39:07.446685+00:00",
       "covers_applied_to_youtube": false,
-      "covers_prepared": 14,
+      "covers_prepared": 15,
       "issues": [],
       "records": [
         {
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-01T11:47:04.332666+00:00",
+          "checked_at": "2026-12-02T00:38:39.156387+00:00",
           "due_at": "2026-12-02T13:00:00.000Z",
           "external_link": null,
           "post_id": "6b0ea7a35aac232d6824de05",
@@ -1012,7 +1012,7 @@
         {
           "attempted_at": "2026-12-01T11:14:47.564907+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-01T11:47:07.184125+00:00",
+          "checked_at": "2026-12-02T00:38:42.329584+00:00",
           "description": "Planet X2 is a proposed world beyond Neptune, not a confirmed discovery. Explore how distant orbits could reveal a hidden planet, why it would be so hard to see, and what astronomers still need to test.\n\n#PlanetX2 #Astronomy #KuiperBelt #What10Things #Shorts",
           "due_at": "2026-12-02T19:00:00.000Z",
           "external_link": null,
@@ -1026,9 +1026,25 @@
           "version": 1
         },
         {
+          "attempted_at": "2026-12-02T00:38:32.005770+00:00",
+          "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+          "checked_at": "2026-12-02T00:38:45.407510+00:00",
+          "description": "Michael Caine's stage name began beside a Leicester Square phone box. This Short explains how Maurice Micklewhite found the name and made his working-class voice part of British cinema history.\n\n#MichaelCaine #BritishCinema #FilmHistory #What10Things #Shorts",
+          "due_at": "2026-12-03T19:00:00.000Z",
+          "external_link": null,
+          "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-49/michael-caine-two-names-youtube-short-49416bcafb7106eb.mp4",
+          "post_id": "6b0f688b4d8d8b8a734cd4e9",
+          "remote_status": "scheduled",
+          "sent_at": null,
+          "source_key": "popup:2026-12-02:michael-caine-two-names",
+          "status": "queued",
+          "title": "Why Did Maurice Micklewhite Become Michael Caine?",
+          "version": 1
+        },
+        {
           "attempted_at": "2026-12-01T11:15:10.627580+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-01T11:47:10.233133+00:00",
+          "checked_at": "2026-12-02T00:38:48.423419+00:00",
           "description": "How can a shadow reveal WASP-39 b? Explore how astronomers use a distant planet passing in front of its star to uncover clues about an exoplanet.\n\n#WASP39b #Exoplanets #Astronomy #What10Things #Shorts",
           "due_at": "2026-12-04T13:00:00.000Z",
           "external_link": null,
@@ -1044,7 +1060,7 @@
         {
           "attempted_at": "2026-12-01T11:15:24.075074+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-01T11:47:13.160667+00:00",
+          "checked_at": "2026-12-02T00:38:51.846233+00:00",
           "description": "How did economies develop from barter to digital markets? Explore five stages in this short animated look at economic history.\n\n#Economics #EconomicHistory #History #What10Things #Shorts",
           "due_at": "2026-12-05T13:00:00.000Z",
           "external_link": null,
@@ -1060,7 +1076,7 @@
         {
           "attempted_at": "2026-12-01T11:15:34.984656+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-01T11:47:16.131788+00:00",
+          "checked_at": "2026-12-02T00:38:54.825461+00:00",
           "description": "What happened after Coventry City beat Leeds to reach their first FA Cup final? Revisit Coventry's historic 1987 FA Cup story in this animated football explainer.\n\n#CoventryCity #FACup #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-06T13:00:00.000Z",
           "external_link": null,
@@ -1086,19 +1102,19 @@
         },
         {
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-01T11:47:18.985332+00:00",
+          "checked_at": "2026-12-02T00:37:57.911178+00:00",
           "due_at": "2026-12-01T13:00:00.000Z",
-          "external_link": null,
+          "external_link": "https://www.youtube.com/shorts/6kANS_a9ciY",
           "post_id": "6b0ea7a0e243e5b62b6a9880",
-          "remote_status": "scheduled",
-          "sent_at": null,
+          "remote_status": "sent",
+          "sent_at": "2026-12-01T13:00:54.772Z",
           "source_key": "backfill:6b0c40f729c771e720b25815",
-          "status": "queued"
+          "status": "sent"
         },
         {
           "attempted_at": "2026-12-01T11:14:58.767227+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-01T11:47:21.776661+00:00",
+          "checked_at": "2026-12-02T00:38:58.186551+00:00",
           "description": "How do canal locks lift narrowboats uphill? Follow water moving between levels in this animated engineering explainer.\n\n#CanalLocks #Narrowboats #Engineering #What10Things #Shorts",
           "due_at": "2026-12-03T13:00:00.000Z",
           "external_link": null,
@@ -1114,9 +1130,9 @@
       ]
     }
   },
-  "generation": 80,
+  "generation": 81,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-02T00:39:05.009909+00:00",
+  "updated_at": "2026-12-02T00:39:07.771104+00:00",
   "writer_id": "2e386ca4539f41e0a922b7442688d1c9"
 }
