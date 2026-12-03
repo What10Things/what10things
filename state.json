@@ -678,6 +678,23 @@
     "items/229089023af41c2a06e8acea/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-92/amoc-ocean-current-youtube-short-9248e45a78d9e318.mp4"
     },
+    "items/229089023af41c2a06e8acea/ready.json": {
+      "description": "The Atlantic Meridional Overturning Circulation moves heat through the ocean, but new modelling asks whether the speed of climate change matters as much as temperature. Follow the AMOC conveyor from warm surface water to its deep return flow.\n\n#AMOC #OceanCurrents #ClimateScience #What10Things #Shorts",
+      "duration_seconds": 149.976,
+      "height": 1280,
+      "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-92/amoc-ocean-current-youtube-short-9248e45a78d9e318.mp4",
+      "selected_pairs": [
+        0,
+        1,
+        4,
+        5,
+        8
+      ],
+      "source_key": "popup:2026-12-03:amoc-ocean-current",
+      "source_run": 47002516627,
+      "title": "Could the Atlantic Ocean's Great Current Stall?",
+      "width": 720
+    },
     "items/3cf0dac0e4dcc24396da9f76/buffer.json": {
       "attempted_at": "2026-12-01T11:14:58.767227+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
@@ -1316,9 +1333,9 @@
       ]
     }
   },
-  "generation": 105,
+  "generation": 106,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-03T00:37:29.851617+00:00",
+  "updated_at": "2026-12-03T00:37:32.307273+00:00",
   "writer_id": "44a0095d04cd4aab8665fa838fffe6a0"
 }
