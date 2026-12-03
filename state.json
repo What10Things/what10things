@@ -452,14 +452,14 @@
     },
     "items/21de333526c11d2f96cc5575/buffer.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-02T11:08:34.778685+00:00",
+      "checked_at": "2026-12-03T00:36:47.627153+00:00",
       "due_at": "2026-12-02T13:00:00.000Z",
-      "external_link": null,
+      "external_link": "https://www.youtube.com/watch?v=6qCgnmEJSac",
       "post_id": "6b0ea7a35aac232d6824de05",
-      "remote_status": "scheduled",
-      "sent_at": null,
+      "remote_status": "sent",
+      "sent_at": "2026-12-02T13:03:18.712Z",
       "source_key": "backfill:6b0b551c6deb644351e4504e",
-      "status": "queued"
+      "status": "sent"
     },
     "items/21de333526c11d2f96cc5575/cover.json": {
       "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-e9/lunar-field-notes-e97669db868ef506.png",
@@ -1130,9 +1130,9 @@
       ]
     }
   },
-  "generation": 96,
+  "generation": 97,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-02T11:09:00.945567+00:00",
-  "writer_id": "989c0ba1575646d2b9ffbe2e1581c7ca"
+  "updated_at": "2026-12-03T00:36:47.909467+00:00",
+  "writer_id": "44a0095d04cd4aab8665fa838fffe6a0"
 }
