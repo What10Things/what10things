@@ -678,7 +678,7 @@
     "items/229089023af41c2a06e8acea/buffer.json": {
       "attempted_at": "2026-12-03T00:37:35.244748+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-03T00:37:38.619716+00:00",
+      "checked_at": "2026-12-03T00:38:07.544699+00:00",
       "description": "The Atlantic Meridional Overturning Circulation moves heat through the ocean, but new modelling asks whether the speed of climate change matters as much as temperature. Follow the AMOC conveyor from warm surface water to its deep return flow.\n\n#AMOC #OceanCurrents #ClimateScience #What10Things #Shorts",
       "due_at": "2026-12-04T19:00:00.000Z",
       "external_link": null,
@@ -1374,9 +1374,9 @@
       ]
     }
   },
-  "generation": 116,
+  "generation": 117,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-03T00:38:05.011285+00:00",
+  "updated_at": "2026-12-03T00:38:07.847742+00:00",
   "writer_id": "44a0095d04cd4aab8665fa838fffe6a0"
 }
