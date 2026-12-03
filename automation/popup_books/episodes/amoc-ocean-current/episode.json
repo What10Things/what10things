@@ -1,0 +1,154 @@
+{
+  "title": ["The Current", "That Could Stall"],
+  "publication_date": "2026-12-03",
+  "opening_sound": "splash",
+  "trend": {
+    "query": "amoc collapse",
+    "provider": "Google Trends GB Trending Now full table",
+    "source_url": "https://trends.google.com/trending?geo=GB&hours=24&hl=en-GB",
+    "observed_at": "2026-12-03T00:04:23Z",
+    "region": "GB",
+    "window": "current 24 hours",
+    "metric_label": "approximate search volume",
+    "volume": "10K+",
+    "rank": null
+  },
+  "trend_signals": [
+    {
+      "query": "amoc collapse",
+      "provider": "Google Trends GB Trending Now full table",
+      "source_url": "https://trends.google.com/trending?geo=GB&hours=24&hl=en-GB",
+      "observed_at": "2026-12-03T00:04:23Z",
+      "region": "GB",
+      "window": "current 24 hours",
+      "metric_label": "approximate search volume",
+      "volume": "10K+",
+      "rank": null,
+      "note": "The current table was read highest approximate search volume first. Its display did not provide a durable ordinal rank for this record. The RSS feed was also checked; it exposed only the ten latest additions and did not include this earlier trend."
+    },
+    {
+      "query": "GTA 6 Fishing Guide",
+      "provider": "TikTok Business Discovery trending search keywords",
+      "source_url": "https://business-api.tiktok.com/portal/docs?id=1811826457800705",
+      "observed_at": "2026-12-03T00:06:15Z",
+      "region": null,
+      "window": null,
+      "metric_label": null,
+      "volume": null,
+      "rank": null,
+      "used_for_episode": false,
+      "note": "TikTok returned this first in an ordered keyword list but supplied no labelled rank, geography, volume or measurement window. No subject overlap with Google was present."
+    }
+  ],
+  "hashtags": ["AMOC", "OceanCurrents", "ClimateScience"],
+  "sources": [
+    "https://www.nature.com/articles/s41558-026-02730-w",
+    "https://weather.metoffice.gov.uk/learn-about/weather/oceans/amoc",
+    "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2025/climate-change-amoc-likely-to-withstand-future-warming",
+    "https://www.metoffice.gov.uk/blog/2024/the-atlantic-meridional-overturning-circulation-in-a-changing-climate",
+    "https://oceanservice.noaa.gov/facts/amoc.html",
+    "https://www.aoml.noaa.gov/advancing-our-understanding-of-the-amoc/"
+  ],
+  "analytics_note": "The two comparable 240–300-second TikToks had insufficient same-age evidence. Planet X2 had 9 views and 8.23 seconds mean watch time after roughly 33 hours; Michael Caine had 33 views but its watch metrics were last refreshed about 15 minutes after publication and remained unpopulated. Buffer exposed no usable three-second retention for either and reach was not populated. This episode therefore tests a six-word opening puzzle, immediate moving-water imagery and a first-answer clue. The evidence is insufficient to infer causation.",
+  "closing_question": "Which ocean mystery should we follow next?",
+  "youtube_short": {
+    "title": "Could the Atlantic Ocean's Great Current Stall?",
+    "pair_indices": [0, 1, 4, 5, 8],
+    "description": "The Atlantic Meridional Overturning Circulation moves heat through the ocean, but new modelling asks whether the speed of climate change matters as much as temperature. Follow the AMOC conveyor from warm surface water to its deep return flow.",
+    "hashtags": ["AMOC", "OceanCurrents", "ClimateScience"],
+    "cover": {
+      "headline_lines": ["CAN AMOC", "STALL?"],
+      "label": "AMOC"
+    }
+  },
+  "dialogue": [
+    [
+      "Can an ocean current suddenly stall?"
+    ],
+    [
+      "Not like a tap snapping shut, but the Atlantic's great overturning circulation can weaken and, in climate models, shift into a persistently weak state.",
+      "The clue is a patch of seawater near Greenland that must become heavy enough to sink.",
+      "If less water sinks, less warm water is pulled north to replace it.",
+      "That is why scientists watch the Atlantic Meridional Overturning Circulation, or AMOC."
+    ],
+    [
+      "What is AMOC actually moving?"
+    ],
+    [
+      "Picture a vast loop rather than one river in the sea.",
+      "Warm upper-ocean water travels north through the Atlantic, carrying heat towards Europe.",
+      "Farther north it cools, becomes denser and sinks.",
+      "Cold deep water then spreads south, while winds and mixing eventually help bring deep water back upwards.",
+      "The Gulf Stream is part of the surface journey, but AMOC is the larger overturning system from surface to depth."
+    ],
+    [
+      "Why does northern water sink at all?"
+    ],
+    [
+      "Density is the engine.",
+      "Cooling makes seawater denser, while evaporation can leave the remaining water saltier and heavier.",
+      "Sea ice also leaves much of its salt behind when it forms.",
+      "Cold, salty water can plunge kilometres below the surface, creating the deep southward limb.",
+      "It is slow: NOAA estimates that a parcel of water can take about a thousand years to complete the wider global conveyor journey."
+    ],
+    [
+      "So how does warming interfere with that engine?"
+    ],
+    [
+      "A warmer surface has more trouble losing enough heat to become dense.",
+      "Extra rainfall and melting ice add fresh water, which is lighter than salty seawater.",
+      "Together those changes can reduce the sinking that helps pull the loop around.",
+      "But the real ocean is not a simple bathtub experiment: winds, mixing, southern-ocean upwelling and natural variability all matter too.",
+      "That complexity is why one alarming graph cannot tell us the current has already collapsed."
+    ],
+    [
+      "What did the latest modelling add?"
+    ],
+    [
+      "A 2026 Nature Climate Change study tested not only how much the planet warms, but how quickly the forcing changes.",
+      "In one model, slow carbon-dioxide growth of half a part per million each year let ocean properties adjust, and AMOC stayed stable even at much higher warming.",
+      "With faster ramps of two and a half or five parts per million each year, the model circulation collapsed near two degrees of warming.",
+      "The result is not a forecast date. It shows that the route and speed of change can matter, not just a single temperature threshold."
+    ],
+    [
+      "Does that mean collapse is now certain?"
+    ],
+    [
+      "No.",
+      "Climate models agree that AMOC is very likely to weaken this century, but they disagree about how far and how fast.",
+      "The Met Office says an abrupt collapse before 2100 is unlikely, consistent with the IPCC's medium-confidence assessment that it will not occur.",
+      "Another Met Office-led study found southern-ocean winds can keep some North Atlantic sinking going even under extreme simulations.",
+      "So the honest message is serious risk and active research, not a countdown clock."
+    ],
+    [
+      "What would a much weaker AMOC change?"
+    ],
+    [
+      "It would carry less heat northwards.",
+      "North-west Europe could become cooler than it would otherwise be, although gradual weakening does not cancel the wider warming trend.",
+      "Rain belts and regional weather patterns could shift, North Atlantic ecosystems would face different temperatures and nutrients, and sea level could rise along parts of the United States east coast.",
+      "For Britain, researchers also examine possible changes to winter storms, rainfall, farming, marine industries and renewable energy.",
+      "Those are consequences of a changed heat conveyor, not a promise of an instant ice age."
+    ],
+    [
+      "How can anyone measure a loop that deep?"
+    ],
+    [
+      "Since 2004, the RAPID array has used instruments across the Atlantic near twenty-six degrees north to estimate the circulation continuously.",
+      "Other arrays, ships, satellites and ocean models add different pieces of the picture.",
+      "The record shows large year-to-year and decade-to-decade variation, so it is still too short to isolate a definitive long-term trend.",
+      "That is why scientists compare direct measurements with sediments, temperature patterns and many model experiments rather than trusting one indicator."
+    ],
+    [
+      "So what is the picture to remember?"
+    ],
+    [
+      "Imagine warm red ribbons sliding north at the surface and cold blue ribbons returning deep below.",
+      "The hinge is not a motor. It is dense northern water sinking under its own weight.",
+      "Warm or freshen that hinge enough, or change conditions faster than the ocean can adjust, and the whole loop can lose strength.",
+      "It has not simply switched off, and researchers cannot give it one certain collapse date.",
+      "But measuring how the loop responds helps distinguish a plausible high-impact risk from a dramatic headline.",
+      "Which ocean mystery should we follow next?"
+    ]
+  ]
+}
