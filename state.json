@@ -1294,7 +1294,7 @@
     },
     "summary.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-03T00:38:18.878774+00:00",
+      "checked_at": "2026-12-03T15:09:55.858213+00:00",
       "covers_applied_to_youtube": false,
       "covers_prepared": 16,
       "issues": [],
@@ -1329,7 +1329,7 @@
         {
           "attempted_at": "2026-12-02T00:38:32.005770+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-03T00:37:52.206731+00:00",
+          "checked_at": "2026-12-03T15:09:28.624583+00:00",
           "description": "Michael Caine's stage name began beside a Leicester Square phone box. This Short explains how Maurice Micklewhite found the name and made his working-class voice part of British cinema history.\n\n#MichaelCaine #BritishCinema #FilmHistory #What10Things #Shorts",
           "due_at": "2026-12-03T19:00:00.000Z",
           "external_link": null,
@@ -1345,7 +1345,7 @@
         {
           "attempted_at": "2026-12-01T11:15:10.627580+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-03T00:37:55.562425+00:00",
+          "checked_at": "2026-12-03T15:09:31.805443+00:00",
           "description": "How can a shadow reveal WASP-39 b? Explore how astronomers use a distant planet passing in front of its star to uncover clues about an exoplanet.\n\n#WASP39b #Exoplanets #Astronomy #What10Things #Shorts",
           "due_at": "2026-12-04T13:00:00.000Z",
           "external_link": null,
@@ -1361,7 +1361,7 @@
         {
           "attempted_at": "2026-12-01T11:15:24.075074+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-03T00:37:58.637375+00:00",
+          "checked_at": "2026-12-03T15:09:35.622564+00:00",
           "description": "How did economies develop from barter to digital markets? Explore five stages in this short animated look at economic history.\n\n#Economics #EconomicHistory #History #What10Things #Shorts",
           "due_at": "2026-12-05T13:00:00.000Z",
           "external_link": null,
@@ -1377,7 +1377,7 @@
         {
           "attempted_at": "2026-12-01T11:15:34.984656+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-03T00:38:01.317766+00:00",
+          "checked_at": "2026-12-03T15:09:39.689852+00:00",
           "description": "What happened after Coventry City beat Leeds to reach their first FA Cup final? Revisit Coventry's historic 1987 FA Cup story in this animated football explainer.\n\n#CoventryCity #FACup #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-06T13:00:00.000Z",
           "external_link": null,
@@ -1415,7 +1415,7 @@
         {
           "attempted_at": "2026-12-03T00:37:45.499104+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-03T00:38:04.667753+00:00",
+          "checked_at": "2026-12-03T15:09:43.364709+00:00",
           "description": "How could Ipswich Town lose the last game and still win the UEFA Cup? Explore the two-legged 1981 final against AZ in this animated football-history explainer.\n\n#IpswichTown #UEFACup #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-07T13:00:00.000Z",
           "external_link": null,
@@ -1431,7 +1431,7 @@
         {
           "attempted_at": "2026-12-03T00:37:35.244748+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-03T00:38:07.544699+00:00",
+          "checked_at": "2026-12-03T15:09:47.106263+00:00",
           "description": "The Atlantic Meridional Overturning Circulation moves heat through the ocean, but new modelling asks whether the speed of climate change matters as much as temperature. Follow the AMOC conveyor from warm surface water to its deep return flow.\n\n#AMOC #OceanCurrents #ClimateScience #What10Things #Shorts",
           "due_at": "2026-12-04T19:00:00.000Z",
           "external_link": null,
@@ -1447,25 +1447,41 @@
         {
           "attempted_at": "2026-12-01T11:14:58.767227+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-03T00:38:10.434204+00:00",
+          "checked_at": "2026-12-03T15:09:11.748790+00:00",
           "description": "How do canal locks lift narrowboats uphill? Follow water moving between levels in this animated engineering explainer.\n\n#CanalLocks #Narrowboats #Engineering #What10Things #Shorts",
           "due_at": "2026-12-03T13:00:00.000Z",
-          "external_link": null,
+          "external_link": "https://www.youtube.com/shorts/g_gS-n_b-ak",
           "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-a4/canal-locks-a4d68e8c8913c5b8.mp4",
           "post_id": "6b0eac369c19d0c0667f195b",
+          "remote_status": "sent",
+          "sent_at": "2026-12-03T13:03:42.462Z",
+          "source_key": "backfill:6b0b55185d4376bde3e29d17",
+          "status": "sent",
+          "title": "How can a narrowboat go uphill without a crane?",
+          "version": 1
+        },
+        {
+          "attempted_at": "2026-12-03T15:09:20.792330+00:00",
+          "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+          "checked_at": "2026-12-03T15:09:52.720821+00:00",
+          "description": "Why did an own goal end a European final before the clock ran out? Explore Liverpool versus Alaves in the 2001 UEFA Cup final and the golden-goal rule.\n\n#Liverpool #UEFACup #FootballHistory #What10Things #Shorts",
+          "due_at": "2026-12-08T13:00:00.000Z",
+          "external_link": null,
+          "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-60/alaves-liverpool-golden-goal-606b5a1e2311c536.mp4",
+          "post_id": "6b1186240e91d24230d82f1c",
           "remote_status": "scheduled",
           "sent_at": null,
-          "source_key": "backfill:6b0b55185d4376bde3e29d17",
+          "source_key": "backfill:6b0c483d7409e3e8628c5a10",
           "status": "queued",
-          "title": "How can a narrowboat go uphill without a crane?",
+          "title": "How an own goal ended the 2001 UEFA Cup final",
           "version": 1
         }
       ]
     }
   },
-  "generation": 137,
+  "generation": 138,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-03T15:09:53.114276+00:00",
+  "updated_at": "2026-12-03T15:09:56.207635+00:00",
   "writer_id": "36fec630c791462eb0566a5387edf2e1"
 }
