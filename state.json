@@ -691,6 +691,38 @@
       "title": "Could the Atlantic Ocean's Great Current Stall?",
       "version": 1
     },
+    "items/229089023af41c2a06e8acea/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-28/amoc-ocean-current-284d6eaea71f4b5d.png",
+      "bytes": 728936,
+      "headline_lines": [
+        "CAN AMOC",
+        "STALL?"
+      ],
+      "height": 1920,
+      "input_hash": "a663eb06daeaaa5bb469f5c460dbc7fee6477833f30a599ad8dfc8c81bd73bcf",
+      "label": "AMOC",
+      "prepared_at": "2026-12-03T00:38:16.559719+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "284d6eaea71f4b5da0b158e1ee6384952f4dac800e553134981b62510b41eee1",
+      "slug": "amoc-ocean-current",
+      "source_key": "popup:2026-12-03:amoc-ocean-current",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/amoc-ocean-current/art.mjs",
+          "ref": "0f999fcf1085f4392fdce4b149086c61f6339e06",
+          "sha256": "8777b19ea2815a861805688ccd3e1e6a86b1f283787d4222e9cfd3de736aabaa"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "0f999fcf1085f4392fdce4b149086c61f6339e06",
+        "run_id": 47002516627,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/229089023af41c2a06e8acea/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-92/amoc-ocean-current-youtube-short-9248e45a78d9e318.mp4"
     },
@@ -1374,9 +1406,9 @@
       ]
     }
   },
-  "generation": 118,
+  "generation": 119,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-03T00:38:10.736858+00:00",
+  "updated_at": "2026-12-03T00:38:16.742836+00:00",
   "writer_id": "44a0095d04cd4aab8665fa838fffe6a0"
 }
