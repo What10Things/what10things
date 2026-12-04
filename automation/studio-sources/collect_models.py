@@ -33,7 +33,7 @@ def run(pack):
         raise ValueError('no CC0 link')
     downloads=[urljoin(page,x) for x in parser.hrefs if '.zip' in x.lower()]
     if pack=='food-kit':
-        print('Official page download elements:', [a for a in html.splitlines() if any(w in a.lower() for w in ['.zip','without donating','download.php','download.kenney','data-download'])][-12:], flush=True)
+        print('Official download function:',html[html.find('function initiateDownload'):html.find('function initiateDownload')+3200],flush=True)
     if not downloads:
         raise ValueError('No ZIP in anchors: '+repr([a for a in parser.hrefs if any(w in a for w in ['media','download','file'])])[:200])
     download=next(x for x in downloads if urlparse(x).hostname == 'kenney.nl' or urlparse(x).hostname.endswith('.kenney.nl'))
