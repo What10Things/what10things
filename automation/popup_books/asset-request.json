@@ -1,0 +1,20 @@
+{
+  "brief": {
+    "id": "bellows-camera-focus",
+    "kind": "cutout",
+    "query": "antique folding bellows camera focusing screen",
+    "action": "Show how extending the pleated bellows increases the distance between the lens board and the rear ground-glass focusing screen along a wood base rail.",
+    "mustShow": [
+      "upright front lens board with one large brass lens",
+      "an accordion of dark triangular pleats connecting the lens board to the taller rear camera standard",
+      "a ground-glass screen in the rear standard and a wooden base rail underneath"
+    ],
+    "directions": [
+      "Side elevation of the entire wooden camera, front lens facing left. Make six dark, joined pleats and both upright standards visibly connected above the long rail. Clear silhouette on transparency.",
+      "Rear three-quarter view looking towards the broad pale ground-glass focusing screen in its wood frame. Show the receding folded bellows, smaller front lens board and base so the object remains identifiable.",
+      "Front three-quarter close view dominated by the round brass lens and square front board. Fan the bellows visibly back and right towards the higher rear standard. Keep the key physical connections in frame."
+    ],
+    "dataClass": "public"
+  },
+  "rejectReason": "The existing camera artwork does not establish the relationship between the lens board, folding bellows and ground-glass screen."
+}
