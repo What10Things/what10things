@@ -1,0 +1,59 @@
+name: Sample one public camera drawing
+on:
+  push:
+    branches: ['asset-verification/free-artist-schema-01']
+permissions:
+  contents: read
+jobs:
+  probe:
+    if: github.repository == 'What10Things/what10things' && github.event_name == 'push' && github.ref == 'refs/heads/asset-verification/free-artist-schema-01'
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: bd5314c4133529f88156af77f23cb86ae5f826ed
+          persist-credentials: false
+          sparse-checkout: |
+            automation/popup_books/production/assets/asset-options
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Exercise the deployed free route against the pinned public subject
+        shell: bash
+        run: |
+          set -euo pipefail
+          job=$(mktemp -d "$RUNNER_TEMP/director-camera-schema.XXXXXXXX")
+          echo "SAMPLE_DIR=$job" >> "$GITHUB_ENV"
+          cp automation/popup_books/production/assets/asset-options/free-artist.mjs "$job/free-artist.mjs"
+          cd "$job"
+          echo 'export {mainbuyerTransport, drawing, system, checkRoute};' >> free-artist.mjs
+          cat > check.mjs <<'JS'
+          import {mainbuyerTransport, drawing, system, checkRoute} from './free-artist.mjs';
+          import {writeFile} from 'node:fs/promises';
+          const instructions={subject:'antique folding bellows camera focusing screen', action:'Show how extending the pleated bellows increases the distance between the lens board and the rear ground-glass focusing screen along a wood base rail.',features:['brass lens and lens board','six dark pleats','ground glass and base rail'],view:'Side elevation of entire wooden folding camera on rail with brass lens facing left.',canvas:'512 by 512 transparent. No backdrop, ground plane or rectangular paper. Frame the subject with comfortable margins.',previousViews:[]};
+          for(let i=0;i<2;i++) {
+            const result=await mainbuyerTransport({system,user:JSON.stringify(instructions),task_class:'structured_json',data_class:'public',temperature:.25,max_tokens:3500});
+            checkRoute(result);
+            const content=result.content;
+            if(typeof content!=='string'||content.length>60000) throw Error('Unexpected public drawing response');
+            await writeFile('public-drawing-'+i+'.json',JSON.stringify({provider:result.provider,model:result.model,free_route:result.free_route,paid_fallback:result.paid_fallback,content}));
+            try {const image=drawing(content,'cutout');console.log('Accepted:',image.label);break;}
+            catch(e) {console.log('Drawing schema at sample',i,e.message.slice(0,90));}
+            instructions.correction='Give the same exact JSON schema and twelve visible layers with simple geometry, no external references.';
+          }
+          JS
+          node check.mjs
+      - uses: actions/upload-artifact@v4
+        if: always() && env.SAMPLE_DIR != ''
+        with:
+          name: public-camera-drawing-schema
+          path: ${{ env.SAMPLE_DIR }}/public-drawing-*.json
+          if-no-files-found: warn
+          retention-days: 2
+      - name: Clear temporary sample
+        if: always() && env.SAMPLE_DIR != ''
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$SAMPLE_DIR" == "$RUNNER_TEMP"/director-camera-schema.* ]]; then rm -rf -- "$SAMPLE_DIR"; fi
