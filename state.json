@@ -1485,11 +1485,16 @@
     "items/f2e0ca388fbaee7110d1ecc4/buffer.json": {
       "attempted_at": "2026-12-04T00:21:17.983673+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+      "checked_at": "2026-12-04T00:21:21.045784+00:00",
       "description": "Tottenham Hotspur’s retractable pitch splits into three grass strips. Follow the trays past the South Stand columns and watch the halfway line fit back together.\n\n#TottenhamHotspur #RetractablePitch #What10Things #Shorts",
-      "due_at": "2026-12-05T19:00:00+00:00",
+      "due_at": "2026-12-05T19:00:00.000Z",
+      "external_link": null,
       "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-7a/spurs-sliding-pitch-youtube-short-7af6b78adc3fbf60.mp4",
+      "post_id": "6b12078087adb08dd0aa48fb",
+      "remote_status": "scheduled",
+      "sent_at": null,
       "source_key": "popup:2026-12-04:spurs-sliding-pitch",
-      "status": "confirm_remote",
+      "status": "queued",
       "title": "How does Tottenham Hotspur slide its pitch past two steel columns?",
       "version": 1
     },
@@ -1700,9 +1705,9 @@
       ]
     }
   },
-  "generation": 149,
+  "generation": 150,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-04T00:21:18.197760+00:00",
+  "updated_at": "2026-12-04T00:21:21.242605+00:00",
   "writer_id": "ac18fb8ff6884513adc2a84d3b6cb1cd"
 }
