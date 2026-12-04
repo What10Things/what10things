@@ -1,0 +1,23 @@
+{
+  "brief": {
+    "id": "harbour-gauge-arm-proof",
+    "kind": "scene",
+    "query": "harbour tide gauge",
+    "queries": [
+      "harbour",
+      "tide"
+    ],
+    "action": "Read the changing waterline against the marks on the harbour tide staff and show the float inside the stilling well.",
+    "mustShow": [
+      "waterline against the marked staff",
+      "float inside the stilling well"
+    ],
+    "directions": [
+      "Establish the fixed tide staff beside the harbour pier.",
+      "Frame the water surface meeting the staff graduations in close-up.",
+      "Cut through the stilling well to show its float and the inlet from the harbour."
+    ],
+    "dataClass": "local"
+  },
+  "rejectReason": "The harbour and museum views establish the location but do not show the marked scale and the float in the stilling well. Draw the measurement at wide, detail and sectional scale."
+}
