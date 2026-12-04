@@ -1,0 +1,94 @@
+name: Build and test the What10Things visual asset bank
+on:
+  push:
+    branches: ['asset-build/visual-library']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: what10things-visual-bank
+  cancel-in-progress: false
+jobs:
+  bake:
+    if: github.event.repository.private == false && github.ref == 'refs/heads/asset-build/visual-library'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    outputs:
+      candidate: ${{ steps.commit.outputs.candidate }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install one-time CPU build dependencies
+        run: python -m pip install --disable-pip-version-check 'numpy==2.3.5' 'Pillow==12.1.1'
+      - name: Fetch the locked CC0 source meshes and notices
+        uses: actions/checkout@v4
+        with:
+          repository: Mcamento8/omnimod-3d-library
+          ref: ecbc7387232c26e203f71495ba85751ba43252cc
+          path: upstream-models
+          sparse-checkout: models/kenney
+          persist-credentials: false
+      - name: Check source identity and render the complete inventory
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          kit=automation/asset_studio
+          bank=automation/popup_books/production/assets/bank
+          python "$kit/verify_model_sources.py" upstream-models/models/kenney "$kit/model-lock.json"
+          g++ -O3 -std=c++17 -shared -fPIC "$kit/engine/raster.cpp" -o "$kit/engine/libraster.so"
+          python "$kit/build_bank.py" --models upstream-models/models/kenney --selection "$kit/selection.json" --hero-dir "$kit/painted" --out "$RUNNER_TEMP/art-bank" --workers 3
+          mkdir -p "$bank"
+          rsync -a --delete "$RUNNER_TEMP/art-bank/art/" "$bank/art/"
+          cp "$RUNNER_TEMP/art-bank/index.json" "$bank/index.json"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Exercise the production Canvas loader
+        working-directory: automation/popup_books
+        run: |
+          npm ci --no-audit --no-fund
+          node --test production/assets/bank/bank.test.mjs
+          node production/assets/bank/check_bank.mjs
+      - name: Store individually usable files on the staging branch
+        id: commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'What10Things studio'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f -- automation/popup_books/production/assets/bank/art automation/popup_books/production/assets/bank/index.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Bake and verify the reusable What10Things illustration bank [skip ci]'
+          fi
+          git push origin "HEAD:refs/heads/asset-build/visual-library"
+          echo "candidate=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-studio-art
+          path: automation/popup_books/production/assets/bank/
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 1
+  server:
+    needs: bake
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.bake.outputs.candidate }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - working-directory: automation/popup_books
+        run: |
+          npm ci --no-audit --no-fund
+          node --test production/assets/bank/bank.test.mjs
+          node production/assets/bank/check_bank.mjs

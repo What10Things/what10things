@@ -2,6 +2,12 @@
 
 The modules draw original artwork into the existing book renderer's Canvas 2D context. They need no external images, font downloads or model calls. The book defines the coordinate system as 480 × 854 and handles the final resolution separately. Draw subject labels and action above the shared caption band. Use the actual rendered captions to check clearance.
 
+## Search the production asset bank
+
+The [visual bank](bank/README.md) ships ready-made scenes and transparent foregrounds with this checkout. Search for the action as well as the noun, such as a hand tapping a phone. Inspect the picture before assigning it to a shot. Choose illustrated settings for atmosphere, diagrams for mechanisms and model cutouts for objects that need an isolated silhouette. Combine them when the viewpoint, scale, lighting and drawing style agree.
+
+A scenic background establishes the place. Use a foreground action to show what the narrator describes. For a return shot, change the physical state, framing or viewpoint to show what the audience has learnt. Treat generic artwork as an illustration and verify any claim about a particular building, person, historical event or machine.
+
 | Module | Exports | Intended use |
 | --- | --- | --- |
 | `studio.mjs` | `studioPaper(g, scheme)` | Fixed-grain printed stocks named `midnight`, `indigo` and `parchment`. The renderer caches the stock per scale. |
