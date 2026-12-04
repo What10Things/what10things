@@ -22,6 +22,10 @@ Shorts on 1 December 2026. The connected destination is the What10Things channel
   repository) and the content-addressed GitHub media archive handle editing
   and hosting. Original daily book production continues on the ARM runner.
 
+## Reviewed daily editions
+
+New daily productions render on the existing ARM worker. The preview saves the master, narration timings and quality report as a checkpoint, then the free standard GitHub worker edits and checks the Short. Its encoder streams one video path while applying sample-accurate audio cuts. A failed Shorts job can retry from the checkpoint. The production publisher retrieves the approved two files and verifies their digests and the selected dialogue pairs. The earlier editing path supports historical episodes and the existing backfill. [Daily preview and release](../popup_books/production/RELEASE.md)
+
 ## Editorial handoff
 
 Add `youtube_short` to each new `episode.json`:

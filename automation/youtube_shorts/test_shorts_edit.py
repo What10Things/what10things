@@ -1,5 +1,7 @@
 """Exercise the edit on real encoded media, checking pictures AND sound."""
+from array import array
 import importlib.util
+import math
 from pathlib import Path
 import struct
 import subprocess
@@ -55,6 +57,41 @@ class ShortsEditTest(unittest.TestCase):
             copied = root / "already-short.mp4"
             self.assertEqual(edit.export_short(source, copied, max_duration=9)["method"], "unchanged_short")
             self.assertEqual(edit.sha256(copied), original_hash)
+
+    def test_fractional_joins_preserve_frame_rate_and_spoken_time(self):
+        # The gaps span fractional 24fps frames. Audio must join on its own
+        # sample clock, and the output must keep the source's frame rate.
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            source, output = root / "source.mp4", root / "short.mp4"
+            subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y",
+                "-f", "lavfi", "-i", "testsrc2=s=90x160:r=24:d=8.4",
+                "-f", "lavfi", "-i", "aevalsrc=0.35*sin(2*PI*(180*t+21*t*t)):s=48000:d=8.4",
+                "-c:v", "libx264", "-threads", "1", "-c:a", "aac", str(source)], check=True)
+            episode = {"dialogue": [[f"Line {i}"] for i in range(14)], "youtube_short": {"pair_indices": [0, 2, 4, 6]}}
+            timing = {"turns": [[i * .6, i * .6 + .53] for i in range(14)], "duration": 8.4}
+            receipt = edit.export_short(source, output, episode=episode, timing=timing, max_duration=5)
+            self.assertEqual(receipt["media"]["frame_rate"], "24/1")
+            def pcm(filename):
+                raw = subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", str(filename), "-vn",
+                                              "-ac", "1", "-ar", "48000", "-f", "s16le", "-"])
+                values = array("h")
+                values.frombytes(raw)
+                return values
+            before, after = pcm(source), pcm(output)
+            edit_start = 0
+            for interval in receipt["segments"]:
+                # Compare both ends of every retained section against the decoded
+                # source chirp. A missing syllable or inserted silence shifts phase.
+                length = interval["end"] - interval["start"]
+                for inside in (.06, length - .14):
+                    a = round(48000 * (interval["start"] + inside))
+                    b = round(48000 * (edit_start + inside))
+                    ref, got = before[a:a+2048], after[b:b+2048]
+                    correlation = sum(x*y for x,y in zip(ref,got)) / math.sqrt(
+                        sum(x*x for x in ref) * sum(y*y for y in got))
+                    self.assertGreater(correlation, .99)
+                edit_start += length
 
     def test_rejects_wrong_timing_and_removed_conclusion(self):
         episode = {"dialogue": [[f"Turn {i}."] for i in range(8)]}

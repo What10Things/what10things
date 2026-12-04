@@ -57,7 +57,9 @@ def probe_media(path: Path) -> dict[str, Any]:
     return {"duration": duration, "width": video["width"], "height": video["height"],
             "video_duration": _number(video.get("duration", duration)),
             "audio_duration": _number(audio.get("duration", duration)),
-            "video_codec": video["codec_name"], "audio_codec": audio["codec_name"]}
+            "video_codec": video["codec_name"], "audio_codec": audio["codec_name"],
+            "frame_rate": video["avg_frame_rate"] if video.get("avg_frame_rate") not in (None, "0/0", "0/1")
+                          else video["r_frame_rate"]}
 
 
 def plan_edit(episode: dict[str, Any], timing: dict[str, Any], source_duration: float,
@@ -172,19 +174,31 @@ def export_short(source: Path | str, output: Path | str, *, episode: dict[str, A
         if plan["method"] == "unchanged_short":
             shutil.copyfile(source, stage)
         else:
-            filters = []
-            labels = []
+            # Keep one video path. Splitting full-size decoded frames among trim
+            # branches lets concat buffer entire later shots on a small runner.
+            # Remove source-time gaps from PTS so fractional-frame edits remain
+            # aligned to the same sample-accurate audio cuts across every join.
+            selections, gaps, audio_filters, audio_labels = [], [], [], []
+            previous_end = 0.0
             for index, segment in enumerate(plan["segments"]):
-                bounds = f"start={segment['start']:.9f}:end={segment['end']:.9f}"
-                filters += [f"[0:v:0]trim={bounds},setpts=PTS-STARTPTS[v{index}]",
-                            f"[0:a:0]atrim={bounds},asetpts=PTS-STARTPTS[a{index}]"]
-                labels += [f"[v{index}][a{index}]"]
-            filters.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=1[vout][aout]")
+                start, end = segment["start"], segment["end"]
+                selections.append(f"gte(t,{start:.9f})*lt(t,{end:.9f})")
+                if start > previous_end:
+                    gaps.append(f"{start - previous_end:.9f}*gte(T,{start:.9f})")
+                previous_end = end
+                audio_filters.append(f"[0:a:0]atrim=start={start:.9f}:end={end:.9f},"
+                                     f"asetpts=PTS-STARTPTS[a{index}]")
+                audio_labels.append(f"[a{index}]")
+            offset = "+".join(gaps) or "0"
+            video = f"[0:v:0]select='{'+'.join(selections)}',setpts='PTS-({offset})/TB'[vout]"
+            audio = "".join(audio_labels) + f"concat=n={len(audio_labels)}:v=0:a=1[aout]"
+            filters = [video, *audio_filters, audio]
             subprocess.run([
-                "ffmpeg", "-nostdin", "-hide_banner", "-loglevel", "error", "-y", "-i", str(source),
+                "ffmpeg", "-nostdin", "-hide_banner", "-loglevel", "error", "-y",
+                "-threads", "2", "-i", str(source),
                 "-filter_complex_threads", "1", "-filter_complex", ";".join(filters),
                 "-map", "[vout]", "-map", "[aout]", "-map_metadata", "0", "-c:v", "libx264",
-                "-threads", "2", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
+                "-threads", "2", "-r:v", media["frame_rate"], "-vsync", "cfr", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
                 "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-movflags", "+faststart", str(stage)
             ], check=True)
         rendered = probe_media(stage)
@@ -196,7 +210,7 @@ def export_short(source: Path | str, output: Path | str, *, episode: dict[str, A
             raise EditError("Encoded duration does not match the complete-pair edit")
         # Decode the finished file once to catch corrupt frames or audio before
         # its receipt becomes eligible for publication.
-        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-xerror", "-i", str(stage),
+        subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-xerror", "-threads", "2", "-i", str(stage),
                         "-f", "null", "-"], check=True)
         receipt = {**plan, "source_sha256": source_digest, "output_sha256": sha256(stage),
                    "source_file": str(source), "output_file": str(output), "media": rendered}
