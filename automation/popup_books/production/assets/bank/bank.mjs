@@ -31,17 +31,44 @@ const synonyms = [
   ['motorbike', 'motorbikes', 'motorcycle', 'motorcycles'],
   ['lorry', 'lorries', 'truck', 'trucks'],
   ['aeroplane', 'aeroplanes', 'airplane', 'airplanes', 'aircraft', 'plane', 'planes'],
-  ['train', 'trains', 'railway', 'railroad', 'rail'],
+  ['train', 'trains'],
+  ['railway', 'railways', 'railroad', 'railroads', 'rail'],
   ['bus', 'buses', 'busses'],
   ['boat', 'boats', 'watercraft'],
   ['pavement', 'sidewalk'],
   ['colour', 'color'],
   ['centre', 'center'],
 ];
-const aliases = new Map(synonyms.flatMap(group => group.map(word => [word, group[0]])));
+// Only fold registered nouns. A generic trailing-s stemmer would conflate
+// unrelated subjects such as spectacles ('glasses') and the material 'glass'.
+const regularNouns = `
+  house tree flower ruler ball hand crowd cloud road street building room vehicle
+  station shop town village bridge garden plant seed planet star moon rocket
+  phone camera desk chair table book door window tool wheel railcar
+  platform tunnel track pillar tray ramp field stand arena football
+  park figure prop scene setting plate landscape backdrop cutout portrait
+  bird animal insect kitchen market meal ingredient utensil stall sign signal
+  uniform helmet ticket passenger farmer engineer worker driver boat harbour
+  carrier ship balloon tablet computer keyboard key pen
+  pencil cup bowl leaflet umbrella fountain shed
+`.trim().split(/\s+/);
+const irregularNouns = [
+  ['bush', 'bushes'], ['stadium', 'stadiums', 'stadia'], ['bench', 'benches'],
+  ['box', 'boxes'], ['branch', 'branches'], ['beach', 'beaches'],
+  ['pitch', 'pitches'], ['dish', 'dishes'], ['church', 'churches'],
+  ['shelf', 'shelves'], ['knife', 'knives'], ['leaf', 'leaves'],
+  ['factory', 'factories'], ['family', 'families'], ['city', 'cities'],
+  ['body', 'bodies'], ['child', 'children'], ['woman', 'women'], ['man', 'men'],
+  ['closeup', 'closeups'], ['telephone', 'telephones', 'phone', 'phones'],
+  ['pavement', 'pavements', 'sidewalk', 'sidewalks'],
+];
+const groups = [...new Set(regularNouns)].map(noun => [noun, noun + 's']);
+const aliases = new Map([...groups, ...synonyms, ...irregularNouns]
+  .flatMap(group => group.map(word => [word, group[0]])));
 
 function tokens(value) {
-  return normalise(value).replace(/\bpush bikes?\b/g, 'pushbike').split(' ')
+  return normalise(value).replace(/\bpush bikes?\b/g, 'pushbike')
+    .replace(/\bclose ups?\b/g, 'closeup').split(' ')
     .filter(Boolean).map(word => aliases.get(word) ?? word);
 }
 
@@ -70,9 +97,11 @@ function getCatalogue() {
       throw new Error(`Invalid or duplicate asset: ${row.id}`);
     }
     const asset = Object.freeze({ ...row, tags: Object.freeze([...row.tags]) });
+    const titleWords = tokens(asset.title);
     const entry = {
       asset, location: filePath(asset), title: normalise(asset.title), id: normalise(asset.id),
-      titleTokens: new Set(tokens(asset.title)),
+      titleKey: titleWords.join(' '), titleWordCount: titleWords.length,
+      titleTokens: new Set(titleWords), categoryKey: tokens(asset.category).join(' '),
       terms: new Set(tokens([asset.id, asset.title, asset.category, asset.kind, ...asset.tags].join(' '))),
     };
     byId.set(asset.id, entry);
@@ -86,7 +115,9 @@ function getCatalogue() {
 export function searchAssets(query = '', { kind, category, limit = 24 } = {}) {
   if (!Number.isSafeInteger(limit) || limit < 0) throw new RangeError('limit must be a nonnegative integer');
   const phrase = normalise(query);
-  const wanted = [...new Set(tokens(query))];
+  const queryTokens = tokens(query);
+  const queryKey = queryTokens.join(' ');
+  const wanted = [...new Set(queryTokens)];
   const matches = [];
   for (const entry of getCatalogue().entries) {
     const { asset } = entry;
@@ -95,13 +126,15 @@ export function searchAssets(query = '', { kind, category, limit = 24 } = {}) {
     let rank = 0;
     if (phrase && phrase === entry.title) rank = 10000;
     else if (phrase && phrase === entry.id) rank = 9000;
+    else if (queryKey && queryKey === entry.titleKey) rank = 8000;
     else {
-      if (phrase && (' ' + entry.title + ' ').includes(' ' + phrase + ' ')) rank += 100;
+      if (queryKey && queryKey === entry.categoryKey) rank += 200;
+      if (queryKey && (' ' + entry.titleKey + ' ').includes(' ' + queryKey + ' ')) rank += 100;
       for (const term of wanted) if (entry.titleTokens.has(term)) rank += 8;
     }
-    matches.push({ rank, asset });
+    matches.push({ rank, asset, titleLength: entry.titleWordCount });
   }
-  return matches.sort((a, b) => b.rank - a.rank ||
+  return matches.sort((a, b) => b.rank - a.rank || (phrase ? a.titleLength - b.titleLength : 0) ||
     a.asset.title.localeCompare(b.asset.title, 'en-GB') || a.asset.id.localeCompare(b.asset.id))
     .slice(0, limit).map(item => item.asset);
 }

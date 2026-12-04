@@ -19,12 +19,28 @@ jobs:
       candidate: ${{ steps.commit.outputs.candidate }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Detect changes to source artwork or the build inputs
+        id: inputs
+        shell: bash
+        run: |
+          needs_bake=true
+          if [[ -s automation/popup_books/production/assets/bank/index.json ]] && git rev-parse HEAD^ >/dev/null 2>&1; then
+            if ! git diff --name-only HEAD^ HEAD | grep -Eqv '^(automation/popup_books/production/assets/bank/(bank\.mjs|bank\.test\.mjs|check_bank\.mjs|README\.md|CREDITS\.md)|automation/asset_studio/exports/(catalogue\.html|build_exports\.py)|\.github/workflows/studio-asset-bank\.yml)$'; then
+              needs_bake=false
+            fi
+          fi
+          echo "bake=$needs_bake" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
+        if: steps.inputs.outputs.bake == 'true'
         with:
           python-version: '3.12'
       - name: Install one-time CPU build dependencies
+        if: steps.inputs.outputs.bake == 'true'
         run: python -m pip install --disable-pip-version-check 'numpy==2.3.5' 'Pillow==12.1.1'
       - name: Fetch the locked CC0 source meshes and notices
+        if: steps.inputs.outputs.bake == 'true'
         uses: actions/checkout@v4
         with:
           repository: Mcamento8/omnimod-3d-library
@@ -33,6 +49,7 @@ jobs:
           sparse-checkout: models/kenney
           persist-credentials: false
       - name: Check source identity and render the complete inventory
+        if: steps.inputs.outputs.bake == 'true'
         env:
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '1'
@@ -65,6 +82,8 @@ jobs:
           git add -f -- automation/popup_books/production/assets/bank/art automation/popup_books/production/assets/bank/index.json
           if ! git diff --cached --quiet; then
             git commit -m 'Bake and verify the reusable What10Things illustration bank [skip ci]'
+          elif [[ "$(git log -1 --format=%s)" != *'[skip ci]'* ]]; then
+            git commit --allow-empty -m 'Verify the catalogue and its previously baked artwork [skip ci]'
           fi
           git push origin "HEAD:refs/heads/asset-build/visual-library"
           echo "candidate=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"

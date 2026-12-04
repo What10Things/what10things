@@ -23,6 +23,11 @@ test('rank, preload and draw a vector cutout and native portrait plate', async t
   const rows = [row,
     { ...row, id: 'roadster-study', title: 'A roadster study' },
     { ...row, id: 'basket-bike', title: 'Basket bicycle', tags: ['bicycle'] },
+    { ...row, id: 'house', title: 'House', tags: ['home'] },
+    { ...row, id: 'hills', title: 'Hills behind houses', tags: ['landscape'] },
+    { ...row, id: 'close-view', title: 'Close-up of a tree', tags: ['detail'] },
+    { ...row, id: 'glass-cup', title: 'Glass', tags: ['material'] },
+    { ...row, id: 'eyewear', title: 'Glasses', tags: ['spectacles'] },
     { ...row, id: 'dock', title: 'Harbour', kind: 'scene', category: 'places',
       tags: ['dock'], path: 'art/test/harbour.webp', width: 18, height: 32 },
     { ...row, id: 'unbuilt', title: 'Unbuilt plate', path: 'art/test/missing.svg' },
@@ -35,6 +40,9 @@ test('rank, preload and draw a vector cutout and native portrait plate', async t
   assert.ok(searchAssets('cars', { category: 'transport' }).some(r => r.id === 'roadster'));
   assert.equal(searchAssets('push bike', { kind: 'cutout', limit: 1 })[0].id, 'basket-bike');
   assert.equal(searchAssets('motorcycle', { kind: 'cutout' }).length, 0);
+  assert.deepEqual(searchAssets('houses').map(r => r.id), ['house', 'hills']);
+  assert.equal(searchAssets('trees close-ups')[0].id, 'close-view');
+  assert.deepEqual(searchAssets('glasses').map(r => r.id), ['eyewear']);
   assert.deepEqual(searchAssets('dock', { category: 'places', kind: 'scene' }).map(r => r.id), ['dock']);
 
   // Thin bars in sub-unit viewBox coordinates distinguish native SVG rendering from

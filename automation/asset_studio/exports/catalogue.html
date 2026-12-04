@@ -19,7 +19,7 @@ dialog{padding:0;width:min(560px,calc(100vw - 24px));border:1px solid #566967;bo
 <header><div class="mast"><span aria-hidden="true" class="mark"></span><p class="brand">What10Things</p></div><div class="lead"><div><h1>Visual asset catalogue</h1><p id="inventory"></p></div></div></header>
 <main>
 <form class="controls" role="search" id="filters"><label class="search-label">Search assets<input type="search" id="search" placeholder="Search by subject, tag or exact ID" autocomplete="off"></label><label>Category<select id="category"><option value="">All categories</option></select></label><label>Type<select id="kind"><option value="">All types</option></select></label><button type="reset" class="secondary reset" id="reset">Clear filters</button></form>
-<section aria-labelledby="heading"><div class="results-head"><h2 id="heading">Assets</h2><span class="count" id="count" role="status"></span></div><div class="grid" id="grid"></div><nav class="paging" aria-label="Results pages"><button class="secondary" id="prev">Previous</button><span id="page"></span><button class="secondary" id="next">Next</button></nav></section>
+<section aria-labelledby="heading"><div class="results-head"><h2 id="heading">Assets</h2><span class="count" id="count" role="status"></span></div><p id="exact-hidden" hidden>A matching ID is outside the selected filters. <button class="mini" id="show-exact">Show exact asset</button></p><div class="grid" id="grid"></div><nav class="paging" aria-label="Results pages"><button class="secondary" id="prev">Previous</button><span id="page"></span><button class="secondary" id="next">Next</button></nav></section>
 </main><footer><p>Open an asset for its file path, dimensions and source. Use “Copy ID” to reference it in a shot.</p></footer>
 <dialog id="detail" aria-labelledby="detail-title"><div class="dheader"><h2 id="detail-title"></h2><button class="secondary" id="close">Close</button></div><div class="dthumb" id="detail-preview"></div><div class="info" id="info"></div></dialog>
 <div class="live" role="status" id="live"></div>
@@ -33,7 +33,51 @@ const label=s=>String(s).replace(/[-_]+/g,' ').replace(/\b\w/g,c=>c.toUpperCase(
 const text=(tag,value,cls)=>{const el=document.createElement(tag);if(cls)el.className=cls;el.textContent=value;return el};
 const human=v=>Array.isArray(v)?v.map(human).join(' · '):v&&typeof v==='object'?Object.entries(v).map(([k,val])=>label(k)+' '+human(val)).join(' · '):String(v??'');
 const ordered=[...picks.map(id=>byId.get(id)).filter(Boolean),...assets.filter(a=>!picks.includes(a.id))];
-const searchText=new Map(assets.map(a=>[a.id,norm([a.title,a.id,a.kind,a.category,...a.tags].join(' '))]));
+// Search whole concepts first so a house query does not match a warehouse.
+const irregular={people:'person',children:'child',feet:'foot',teeth:'tooth',mice:'mouse',
+  shelves:'shelf',knives:'knife',leaves:'leaf',wolves:'wolf',buses:'bus'};
+const unchanged=new Set(['species','series','news','lens','analysis','axis','physics']);
+function singular(word){
+  if(Object.hasOwn(irregular,word))return irregular[word];
+  if(unchanged.has(word)||word.length<4)return word;
+  if(word.endsWith('ies')&&word.length>4)return word.slice(0,-3)+'y';
+  if(/(ches|shes|sses|xes|zzes)$/.test(word))return word.slice(0,-2);
+  return word.endsWith('s')&&!/(ss|us|is)$/.test(word)?word.slice(0,-1):word;
+}
+const groups=[
+ ['bicycle','bike','pushbike','cycle'],['lorry','truck','hgv'],
+ ['railway','railroad'],['aeroplane','airplane','plane'],['motorbike','motorcycle'],
+ ['pavement','sidewalk'],['lift','elevator'],['flat','apartment'],['tap','faucet'],
+ ['petrol','gasoline'],['rubbish','garbage'],['tyre','tire'],['theatre','theater'],
+ ['harbour','harbor'],['colour','color'],['centre','center'],['carpark','parkinglot'],
+ ['fireengine','firetruck'],['house','dwelling','residence']
+];
+const aliases=new Map(groups.flatMap(group=>group.map(word=>[word,group[0]])));
+function words(value){
+ const phrased=norm(value).replace(/\b(?:push|pedal)[\s-]*(?:bikes?|bicycles?)\b/g,' bicycle ')
+   .replace(/\b(?:car[\s-]*parks?|parking[\s-]*lots?)\b/g,' carpark ')
+   .replace(/\bfire[\s-]*(?:engines?|trucks?)\b/g,' fireengine ');
+ return [...new Set((phrased.match(/[\p{L}\p{N}]+/gu)||[]).map(singular))];
+}
+const concept=word=>aliases.get(word)||word;
+const searchIndex=new Map(assets.map(a=>{
+ const title=words(a.title),terms=words([a.id,a.title,a.kind,a.category,a.family||'',...a.tags].join(' '));
+ return [a.id,{title,terms,titleKeys:new Set(title.map(concept)),keys:new Set(terms.map(concept))}];
+}));
+function relevance(a,terms,exact){
+ if(a===exact)return Number.MAX_SAFE_INTEGER;
+ const item=searchIndex.get(a.id);let score=0;
+ for(const q of terms){
+   const key=concept(q);
+   if(item.title.includes(q))score+=12;
+   else if(item.titleKeys.has(key))score+=10;
+   else if(item.terms.includes(q))score+=6;
+   else if(item.keys.has(key))score+=5;
+   else if(q.length>=3&&item.terms.some(word=>word.startsWith(q)))score+=1;
+   else return -1;
+ }
+ return score;
+}
 const categories=[...new Set(assets.map(a=>a.category))].sort(),kinds=[...new Set(assets.map(a=>a.kind))].sort();
 for(const [sel,values] of [['#category',categories],['#kind',kinds]])for(const val of values){const option=text('option',label(val));option.value=val;$(sel).append(option)}
 $('#inventory').textContent=assets.length.toLocaleString('en-GB')+' assets across '+categories.length+' categories';
@@ -58,7 +102,17 @@ function openDetail(a){
 }
 function card(a){const c=text('article','','card');const b=text('button','','inspect');b.setAttribute('aria-label','Inspect '+a.title);b.onclick=()=>openDetail(a);const head=text('div','','cardhead');head.append(text('span',label(a.category),'category'),text('span',a.title,'asset-title'));b.append(sprite(a),head);const row=text('div','','copyrow');const key=text('code',a.id,'key');key.title=a.id;row.append(key,copyButton(a));c.append(b,row);return c}
 function render(){const n=Math.ceil(matches.length/perPage);pageNo=Math.max(0,Math.min(pageNo,n-1));const start=pageNo*perPage,end=Math.min(start+perPage,matches.length);const fragment=document.createDocumentFragment();for(const a of matches.slice(start,end))fragment.append(card(a));if(!matches.length)fragment.append(text('p','No assets match these filters.','empty'));$('#grid').replaceChildren(fragment);$('#count').textContent=matches.length?(start+1)+'–'+end+' of '+matches.length.toLocaleString('en-GB'):'0 results';$('#page').textContent=n?'Page '+(pageNo+1)+' of '+n:'No pages';$('#prev').disabled=pageNo===0;$('#next').disabled=pageNo+1>=n;$('#reset').disabled=!$('#search').value&&!$('#category').value&&!$('#kind').value}
-function filter(){const terms=norm($('#search').value.trim()).split(/\s+/).filter(Boolean);const cat=$('#category').value,kind=$('#kind').value;pageNo=0;matches=ordered.filter(a=>(!cat||a.category===cat)&&(!kind||a.kind===kind)&&terms.every(q=>searchText.get(a.id).includes(q)));render()}
+function filter(){
+ const query=$('#search').value.trim(),terms=words(query),cat=$('#category').value,kind=$('#kind').value;
+ const exact=byId.get(query)||byId.get(norm(query));const inScope=a=>(!cat||a.category===cat)&&(!kind||a.kind===kind);
+ $('#exact-hidden').hidden=!exact||inScope(exact);
+ pageNo=0;const found=[];
+ for(const a of ordered){if(!inScope(a))continue;const score=relevance(a,terms,exact);if(score>=0)found.push({a,score})}
+ if(query)found.sort((a,b)=>b.score-a.score);
+ matches=found.map(hit=>hit.a);render();
+}
+$('#show-exact').onclick=()=>{$('#category').value='';$('#kind').value='';filter();$('#grid button')?.focus()};
+
 $('#filters').onsubmit=e=>e.preventDefault();$('#filters').onreset=()=>setTimeout(filter,0);$('#search').oninput=filter;$('#category').onchange=filter;$('#kind').onchange=filter;$('#close').onclick=()=>$('#detail').close();for(const [sel,step] of [['#prev',-1],['#next',1]])$(sel).onclick=()=>{pageNo+=step;render();$('#heading').scrollIntoView({block:'start'});$('#grid button')?.focus({preventScroll:true})};render();
 </script>
 </body></html>
