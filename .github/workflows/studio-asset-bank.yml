@@ -60,6 +60,7 @@ jobs:
           python "$kit/verify_model_sources.py" upstream-models/models/kenney "$kit/model-lock.json"
           g++ -O3 -std=c++17 -shared -fPIC "$kit/engine/raster.cpp" -o "$kit/engine/libraster.so"
           python "$kit/build_bank.py" --models upstream-models/models/kenney --selection "$kit/selection.json" --hero-dir "$kit/painted" --out "$RUNNER_TEMP/art-bank" --workers 3
+          python "$kit/expansion/merge.py" "$bank" "$RUNNER_TEMP/art-bank"
           mkdir -p "$bank"
           rsync -a --delete "$RUNNER_TEMP/art-bank/art/" "$bank/art/"
           cp "$RUNNER_TEMP/art-bank/index.json" "$bank/index.json"

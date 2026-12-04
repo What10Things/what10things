@@ -1,0 +1,338 @@
+[
+  {
+    "sequence": "mechanism-balance-lever",
+    "title": "Counterweighted lever",
+    "states": [
+      "left-end-low",
+      "right-end-low"
+    ]
+  },
+  {
+    "sequence": "mechanism-fixed-pulley",
+    "title": "Fixed pulley redirecting a rope",
+    "states": [
+      "load-lowered",
+      "load-raised"
+    ]
+  },
+  {
+    "sequence": "mechanism-moving-pulley",
+    "title": "Travelling pulley block",
+    "states": [
+      "block-lowered",
+      "block-raised"
+    ]
+  },
+  {
+    "sequence": "mechanism-wedge-lift",
+    "title": "Wedge lifting a guided load",
+    "states": [
+      "wedge-withdrawn",
+      "wedge-advanced"
+    ]
+  },
+  {
+    "sequence": "mechanism-spur-pair",
+    "title": "Meshing spur gears with witness marks",
+    "states": [
+      "input-at-start",
+      "input-turned"
+    ]
+  },
+  {
+    "sequence": "mechanism-rack-pinion",
+    "title": "Rack and pinion with marked tooth",
+    "states": [
+      "rack-left",
+      "rack-right"
+    ]
+  },
+  {
+    "sequence": "mechanism-pawl-ratchet",
+    "title": "Pawl and saw-tooth ratchet",
+    "states": [
+      "pawl-lifted",
+      "pawl-seated"
+    ]
+  },
+  {
+    "sequence": "mechanism-jaw-clutch",
+    "title": "Interlocking dog clutch",
+    "states": [
+      "disengaged",
+      "engaged"
+    ]
+  },
+  {
+    "sequence": "mechanism-disc-brake",
+    "title": "Brake pads across a disc section",
+    "states": [
+      "pads-open",
+      "pads-clamped"
+    ]
+  },
+  {
+    "sequence": "mechanism-belt-tensioner",
+    "title": "Belt drive and pivoting tensioner",
+    "states": [
+      "idler-clear",
+      "idler-engaged"
+    ]
+  },
+  {
+    "sequence": "mechanism-ball-bearing",
+    "title": "Ball bearing with a marked rolling element",
+    "states": [
+      "marked-ball-at-top",
+      "marked-ball-advanced"
+    ]
+  },
+  {
+    "sequence": "mechanism-slider-crank",
+    "title": "Crank and connecting rod",
+    "states": [
+      "piston-inboard",
+      "piston-outboard"
+    ]
+  },
+  {
+    "sequence": "mechanism-scotch-yoke",
+    "title": "Scotch yoke with a slotted slider",
+    "states": [
+      "left-end-of-travel",
+      "right-end-of-travel"
+    ]
+  },
+  {
+    "sequence": "mechanism-eccentric-cam",
+    "title": "Lobed cam and vertical follower",
+    "states": [
+      "base-circle",
+      "full-lift"
+    ]
+  },
+  {
+    "sequence": "mechanism-lead-screw",
+    "title": "Lead screw and moving carriage",
+    "states": [
+      "carriage-near",
+      "carriage-far"
+    ]
+  },
+  {
+    "sequence": "mechanism-iris-aperture",
+    "title": "Overlapping iris diaphragm blades",
+    "states": [
+      "aperture-wide",
+      "aperture-narrow"
+    ]
+  },
+  {
+    "sequence": "mechanism-scissor-platform",
+    "title": "Two-stage scissor platform",
+    "states": [
+      "platform-lowered",
+      "platform-raised"
+    ]
+  },
+  {
+    "sequence": "mechanism-toggle-clamp",
+    "title": "Pivoting toggle clamp and workpiece",
+    "states": [
+      "jaw-open",
+      "jaw-down"
+    ]
+  },
+  {
+    "sequence": "mechanism-telescopic-runner",
+    "title": "Three nested sliding channels",
+    "states": [
+      "runner-retracted",
+      "runner-extended"
+    ]
+  },
+  {
+    "sequence": "mechanism-spring-press",
+    "title": "Compression spring under a moving platen",
+    "states": [
+      "spring-relaxed",
+      "spring-compressed"
+    ]
+  },
+  {
+    "sequence": "mechanism-leaf-spring",
+    "title": "Stacked leaf spring and central load",
+    "states": [
+      "unloaded-arch",
+      "load-flattens-arch"
+    ]
+  },
+  {
+    "sequence": "mechanism-oil-damper",
+    "title": "Oil damper with visible piston ports",
+    "states": [
+      "rod-extended",
+      "rod-compressed"
+    ]
+  },
+  {
+    "sequence": "mechanism-pendulum",
+    "title": "Suspended pendulum and reference arc",
+    "states": [
+      "bob-right",
+      "bob-left"
+    ]
+  },
+  {
+    "sequence": "mechanism-flyball-governor",
+    "title": "Flyball governor and sliding collar",
+    "states": [
+      "balls-in",
+      "balls-out"
+    ]
+  },
+  {
+    "sequence": "mechanism-thermal-strip",
+    "title": "Bonded bimetal strip beside a contact",
+    "states": [
+      "strip-cool",
+      "strip-heated"
+    ]
+  },
+  {
+    "sequence": "mechanism-expansion-joint",
+    "title": "Bridge deck thermal expansion joint",
+    "states": [
+      "gap-wide",
+      "gap-narrow"
+    ]
+  },
+  {
+    "sequence": "mechanism-relay-contact",
+    "title": "Electromagnetic relay and contact",
+    "states": [
+      "contact-open",
+      "contact-closed"
+    ]
+  },
+  {
+    "sequence": "mechanism-diaphragm-pump",
+    "title": "Flexible-diaphragm pump section",
+    "states": [
+      "chamber-contracted",
+      "chamber-expanded"
+    ]
+  },
+  {
+    "sequence": "mechanism-piston-pump",
+    "title": "Reciprocating liquid pump and check balls",
+    "states": [
+      "suction-stroke",
+      "delivery-stroke"
+    ]
+  },
+  {
+    "sequence": "mechanism-flap-check",
+    "title": "Hinged non-return valve",
+    "states": [
+      "flap-seated",
+      "flap-open"
+    ]
+  },
+  {
+    "sequence": "mechanism-butterfly-valve",
+    "title": "Butterfly valve viewed along the pipe section",
+    "states": [
+      "flow-blocked",
+      "flow-open"
+    ]
+  },
+  {
+    "sequence": "mechanism-float-valve",
+    "title": "Float valve following a tank level",
+    "states": [
+      "float-low",
+      "float-high"
+    ]
+  },
+  {
+    "sequence": "mechanism-accordion-bellows",
+    "title": "Accordion bellows with an outlet",
+    "states": [
+      "bellows-expanded",
+      "bellows-compressed"
+    ]
+  },
+  {
+    "sequence": "mechanism-u-tube",
+    "title": "U-tube differential manometer",
+    "states": [
+      "levels-equal",
+      "right-pressure-higher"
+    ]
+  },
+  {
+    "sequence": "mechanism-bourdon-gauge",
+    "title": "Bourdon gauge with visible curved tube",
+    "states": [
+      "lower-pressure",
+      "higher-pressure"
+    ]
+  },
+  {
+    "sequence": "mechanism-levelling-tanks",
+    "title": "Two communicating water vessels",
+    "states": [
+      "valve-shut-levels-split",
+      "valve-open-levels-equal"
+    ]
+  },
+  {
+    "sequence": "mechanism-hydraulic-lift",
+    "title": "Unequal hydraulic pistons in section",
+    "states": [
+      "small-piston-raised",
+      "large-piston-raised"
+    ]
+  },
+  {
+    "sequence": "mechanism-lock-chamber",
+    "title": "Canal lock chamber and floating boat",
+    "states": [
+      "chamber-at-low-level",
+      "chamber-at-high-level"
+    ]
+  },
+  {
+    "sequence": "mechanism-bascule-bridge",
+    "title": "Counterweighted bascule bridge",
+    "states": [
+      "deck-down",
+      "deck-raised"
+    ]
+  },
+  {
+    "sequence": "mechanism-sliding-bridge",
+    "title": "Retracting bridge deck on rollers",
+    "states": [
+      "deck-spanning",
+      "deck-retracted"
+    ]
+  },
+  {
+    "sequence": "mechanism-sluice-gate",
+    "title": "Vertical sluice gate and downstream water",
+    "states": [
+      "gate-shut",
+      "gate-lifted"
+    ]
+  },
+  {
+    "sequence": "mechanism-floating-load",
+    "title": "Changing displacement of a cargo boat",
+    "states": [
+      "boat-light",
+      "boat-loaded"
+    ]
+  }
+]

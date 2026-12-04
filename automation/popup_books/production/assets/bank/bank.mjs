@@ -102,7 +102,9 @@ function getCatalogue() {
       asset, location: filePath(asset), title: normalise(asset.title), id: normalise(asset.id),
       titleKey: titleWords.join(' '), titleWordCount: titleWords.length,
       titleTokens: new Set(titleWords), categoryKey: tokens(asset.category).join(' '),
-      terms: new Set(tokens([asset.id, asset.title, asset.category, asset.kind, ...asset.tags].join(' '))),
+      terms: new Set(tokens([asset.id, asset.title, asset.category, asset.kind, asset.family,
+        asset.source, asset.artist, asset.accession, asset.date, asset.medium, asset.sequence, asset.state,
+        ...asset.tags].filter(Boolean).join(' '))),
     };
     byId.set(asset.id, entry);
     return entry;
@@ -137,6 +139,14 @@ export function searchAssets(query = '', { kind, category, limit = 24 } = {}) {
   return matches.sort((a, b) => b.rank - a.rank || (phrase ? a.titleLength - b.titleLength : 0) ||
     a.asset.title.localeCompare(b.asset.title, 'en-GB') || a.asset.id.localeCompare(b.asset.id))
     .slice(0, limit).map(item => item.asset);
+}
+
+/** Return the drawings for an editorial sequence in the order they were directed. */
+export function sequenceAssets(sequence) {
+  if (typeof sequence !== 'string' || !sequence.trim()) return [];
+  return getCatalogue().entries.map(entry => entry.asset)
+    .filter(asset => asset.sequence === sequence)
+    .sort((a, b) => a.sequence_order - b.sequence_order);
 }
 
 function rasterSize(asset, edge, isVector) {
@@ -232,4 +242,56 @@ export function draw(ctx, id, x, y, width, height, { fit = 'contain' } = {}) {
   } else {
     throw new Error(`Unknown asset fit: ${fit}`);
   }
+}
+
+const cc0Url = 'https://creativecommons.org/publicdomain/zero/1.0/';
+
+function assetCredit(row) {
+  if (!row.source || !row.license || !row.source_url) {
+    throw new Error(`Missing source, licence or link for asset: ${row.id}`);
+  }
+  let words;
+  let group;
+  let licenseUrl = row.license_url || (row.license === 'CC0-1.0' ? cc0Url : '');
+  if (row.origin === 'museum-mount') {
+    words = [row.title, row.artist, row.date, row.source, row.accession, row.credit_line];
+    group = row.id;
+  } else if (row.credit) {
+    // The selected specimen and its transformations belong with its exact plate.
+    words = [row.title, row.credit, row.changes];
+    group = row.id;
+  } else if (row.origin === 'cartographic-plate') {
+    words = [row.credit_line || row.source];
+    if (!licenseUrl) licenseUrl = 'https://www.naturalearthdata.com/about/terms-of-use/';
+  } else if (row.origin === 'model-render') {
+    words = [`3D models by ${row.source}`, row.pack?.replaceAll('-', ' '), 'Rendered by What10Things studio'];
+  } else if (row.license === 'Project artwork') {
+    words = [row.source, row.origin === 'generated-painting' ? 'AI-generated editorial illustrations' : 'Original editorial illustrations'];
+  } else {
+    words = [row.title, row.source, row.credit_line, row.changes];
+    group = row.id;
+  }
+  const parts = words.filter(Boolean);
+  if (!parts.some(part => part.split(' · ').includes(row.license))) parts.push(row.license);
+  const credit = parts.join(' · ');
+  const record = {assetIds: [row.id], credit, sourceUrl: row.source_url, license: row.license, licenseUrl};
+  // Group shared pack and map notices only if source, terms and wording also match.
+  return {key: JSON.stringify([group, credit, row.source_url, licenseUrl]), record};
+}
+
+/** Credit exactly the IDs appearing in one edition, in order of first use. */
+export function creditsForAssets(ids) {
+  if (!Array.isArray(ids) || !ids.every(id => typeof id === 'string' && id.length > 0)) {
+    throw new TypeError('ids must be an array of catalogue IDs');
+  }
+  const groups = new Map();
+  const {byId} = getCatalogue();
+  for (const id of new Set(ids)) {
+    const entry = byId.get(id);
+    if (!entry) throw new Error(`Unknown asset ID: ${id}`);
+    const {key, record} = assetCredit(entry.asset);
+    if (groups.has(key)) groups.get(key).assetIds.push(id);
+    else groups.set(key, record);
+  }
+  return [...groups.values()];
 }

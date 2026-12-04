@@ -1,0 +1,9 @@
+# Portrait atlas plates
+
+The pack contains 230 offline, caption-ready geographic maps. Its 213 named country and territory locators, two US regional locators, nine river courses and six lakes use Natural Earth v5.1.2. Every SVG includes a visible credit. The lower 300 pixels of the 720 × 1280 canvas are available for captions.
+
+Import the standard-library module `build.py` and iterate `assets()`. The only runtime data file is `charts.json.gz`. Each asset has a stable ID, searchable tags, source URL, source revision and licence. The regional panels use local Lambert azimuthal equal-area projections. The world inset uses the Equal Earth projection centered on Greenwich or the Pacific. Regional selections such as metropolitan France or the principal islands of Fiji are identified on the graphic. A symbol marks very small islands and the Vatican City locator at regional scale.
+
+The eight original public-domain input layers are independently gzip-compressed under `sources/`. The manifest records the exact release, Git commit, publisher, upstream file URL, original data hashes and Natural Earth's terms. Political shapes follow Natural Earth's historical default de facto treatment. Labels for mountain ranges and islands use its physical label polygons solely as placement guides. The river plates depict the named reaches included in the source. The scale bar represents geodesic distance near its own position.
+
+To regenerate the prepared geometry using the archived originals, run `/usr/bin/python3 prepare.py` with GDAL Python bindings, pyproj, Pillow and DejaVu fonts installed. The runtime and published SVGs need none of those inputs or tools. The optional `preview/audit.py` checks the eight archive hashes, renders every plate with librsvg/Cairo, compares the regional-map pixel hashes independently of the headings and produces the sample sheet.

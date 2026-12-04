@@ -32,6 +32,30 @@ Author the matching cue in `direction.json`. Check the plate and road before sel
 
 ## Credits and extensions
 
-[CREDITS.md](CREDITS.md) identifies the artists, source collections and terms. The catalogue links individual rendered objects to their originating collections. For an actual museum photograph or historical film, use the [archive workflow](../../archive-media.md). The bank pictures are illustrations.
+[CREDITS.md](CREDITS.md) identifies the artists, source collections and terms. The catalogue links individual rendered objects to their originating collections. For additional archive photographs and films, use the [archive workflow](../../archive-media.md). Entries labelled `museum-mount` reproduce individually credited collection works. Check the artist, date and depicted place before using one as historical evidence. Entries labelled `generated-painting` illustrate generic settings.
 
 The [preparation tools](../../../../asset_studio) verify the source meshes and record the inventory before rendering. The daily worker loads the completed artwork directly. Add a new subject or pose with its own ID and reviewed picture. Build the expanded collection on `asset-build/visual-library`, then check the ARM worker result before promotion.
+
+## Find the next shot
+
+Search for what changes on screen. A search for `canal lock`, for example, finds the chamber at two water levels. A search for `parcel` finds the hands and reverse angles that show who passed it to whom. Every matched entry includes a sequence name, state and shot order. A producer can fetch the ordered set from the same offline catalogue.
+
+```js
+import {sequenceAssets, preloadAssets} from './production/assets/bank/bank.mjs';
+
+const lock = sequenceAssets('mechanism-lock-chamber');
+await preloadAssets(lock.map(shot => shot.id), {maxEdge: 640});
+// lock[0] shows the low level. lock[1] shows the same boat and chamber at the high level.
+```
+
+Use a sequence when the spoken line explains a change. For a historic claim, match the collection record to the narration. For a location, read the atlas plate's extent and date before using its boundaries. The [second collection notes](../../../../asset_studio/expansion/README.md) list the new subjects and credits.
+
+## Credit the selected artwork
+
+From `automation/popup_books`, pass the bank IDs that appear in the final cut. Run the command separately for the master and the Short when their shots differ.
+
+```sh
+node production/assets/bank/credits.mjs atlas-japan collection-cma-103037
+```
+
+Paste the resulting lines, including their links, into that edition’s description. Use `--end` for shorter text to lay out on end cards, or `--json` for credit records grouped by source with their contributing IDs. JavaScript callers can import `creditsForAssets(ids)` from `bank.mjs`. The producer supplies the visible IDs and places the returned credits. The publishing workflows automatically assemble credits for separately declared archive shots.

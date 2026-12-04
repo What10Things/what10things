@@ -5,11 +5,23 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createCanvas} from '@napi-rs/canvas';
-import {searchAssets,preloadAssets,draw} from './bank.mjs';
+import {searchAssets,sequenceAssets,preloadAssets,draw} from './bank.mjs';
 
 const root=path.dirname(fileURLToPath(import.meta.url));
 const db=JSON.parse(fs.readFileSync(path.join(root,'index.json')));
 assert.ok(db.assets.length >= 1000 && db.count === db.assets.length);
+const additions = db.assets.filter(row => row.collection === 'expansion-02');
+assert.ok(additions.length >= 1000, 'Incomplete second collection');
+for (const row of additions) {
+  assert.ok(row.source_url && row.origin);
+}
+const sequences = new Set(additions.map(row => row.sequence).filter(Boolean));
+for (const name of sequences) {
+  const shots = sequenceAssets(name);
+  assert.ok(shots.length > 1, 'Incomplete sequence: '+name);
+  assert.equal(new Set(shots.map(row => row.state)).size, shots.length, 'Repeated state: '+name);
+  shots.forEach((row, i) => assert.equal(row.sequence_order, i+1, 'Unexpected shot order: '+name));
+}
 const digests=new Set();
 const canvas=createCanvas(96,96);
 const ctx=canvas.getContext('2d');
