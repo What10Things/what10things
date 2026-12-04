@@ -1498,6 +1498,38 @@
       "title": "How does Tottenham Hotspur slide its pitch past two steel columns?",
       "version": 1
     },
+    "items/f2e0ca388fbaee7110d1ecc4/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-2b/spurs-sliding-pitch-2b5ad324fb2bd9d9.png",
+      "bytes": 800537,
+      "headline_lines": [
+        "WHERE SPURS",
+        "PARK GRASS"
+      ],
+      "height": 1920,
+      "input_hash": "88388c386729ca666992f3b32d116135e1d0acc22af11d122f6860ec5ab9aa43",
+      "label": "TOTTENHAM HOTSPUR",
+      "prepared_at": "2026-12-04T00:21:45.560382+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "2b5ad324fb2bd9d988e2fdfc81e70700a618821cc31986ba8f3d77d924b63650",
+      "slug": "spurs-sliding-pitch",
+      "source_key": "popup:2026-12-04:spurs-sliding-pitch",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/spurs-sliding-pitch/art.mjs",
+          "ref": "951e25ddf4e9c2c018246588d3d419d297d19a66",
+          "sha256": "de445fdde1f1bbe481002a8fb6c7b228884b33f8fadf348206a32bc28051d815"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "951e25ddf4e9c2c018246588d3d419d297d19a66",
+        "run_id": 47233763931,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/f2e0ca388fbaee7110d1ecc4/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-7a/spurs-sliding-pitch-youtube-short-7af6b78adc3fbf60.mp4"
     },
@@ -1705,9 +1737,9 @@
       ]
     }
   },
-  "generation": 157,
+  "generation": 158,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-04T00:21:39.046857+00:00",
+  "updated_at": "2026-12-04T00:21:45.676755+00:00",
   "writer_id": "ac18fb8ff6884513adc2a84d3b6cb1cd"
 }
