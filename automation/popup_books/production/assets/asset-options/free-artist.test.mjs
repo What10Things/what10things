@@ -111,3 +111,25 @@ test('scene artist uses the portrait canvas in both instructions and raster dime
   const image = await loadImage(Buffer.from(scene.svg));
   assert.deepEqual([image.width,image.height],[405,720]);
 });
+
+test('repair accepts bounded static SVG after the native proof parser; links and scripts still fail',async () => {
+  function svg(n) {
+    const marks = Array.from({length:9},(_,i)=>`<rect x='${15+i*35}' y='${20+i*(7+n)}' width='30' height='${40+n*10}' fill='${['#112244','#665544','#aabbcc'][i%3]}'/>`).join('');
+    return `<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 512 512'>${marks}</svg>`;
+  }
+  let index = 0;
+  const artist = createFreeArtist(async (payload, wait) => {
+    assert.ok(wait>=120000 && wait<=245000);
+    const i=index++;
+    if (!i) return {...envelope,content:JSON.stringify({title:'unsuitable',shapes:[['unknown']]})};
+    if (i===1) assert.match(payload.system,/complete original, static SVG/);
+    return {...envelope,content:JSON.stringify({title:'Bellows camera',svg:svg(i)})};
+  });
+  const out = await artist(brief,directions);
+  assert.equal(new Set(out.map(v=>v.label)).size,3);
+  assert.ok((await bytesFromSvg(out[0].svg)).length);
+  for(const extra of ["<script>ignored</script>","<image href='https://example.invalid/a'/>"]) {
+    const unsafe = createFreeArtist(async()=>({...envelope,content:JSON.stringify({title:'Unsafe',svg:svg(1).replace('</svg>',extra+'</svg>')})}));
+    await assert.rejects(unsafe(brief,directions),e=>e.code==='ARTIST_REQUIRED'&&e.message.includes('static SVG'));
+  }
+});

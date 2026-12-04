@@ -1,6 +1,12 @@
 // Public briefs only. The router credential is read exclusively inside the service container.
 import {spawn} from 'node:child_process';
 import {createHash} from 'node:crypto';
+import {inspectCandidateFile} from './proof.mjs';
+
+// Each upstream in the free router can wait up to 120s. Leave room for a second
+// upstream while reserving time for further views inside the 20-minute ARM job.
+const perRequestMs = 245000;
+const totalMs = 15 * 60000;
 
 function required(message) {
   return Object.assign(new Error(message), {code: 'ARTIST_REQUIRED'});
@@ -18,7 +24,7 @@ const containerWorker = `
 (async () => {
   const input = [];
   for await (const part of process.stdin) input.push(part);
-  const payload = JSON.parse(Buffer.concat(input).toString());
+  const {payload, timeLimit} = JSON.parse(Buffer.concat(input).toString());
   const origin = 'http://model-router:8090';
   const status = await fetch(origin + '/health', {redirect:'error',signal:AbortSignal.timeout(4500)});
   const policy = await status.json();
@@ -26,7 +32,7 @@ const containerWorker = `
   const token = process.env.URBANSKY_MODEL_ROUTER_TOKEN || '';
   if (policy.auth_required && !token) throw Error('authentication');
   const response = await fetch(origin + '/v1/generate', {
-    method:'POST', redirect:'error', signal:AbortSignal.timeout(105000),
+    method:'POST', redirect:'error', signal:AbortSignal.timeout(timeLimit),
     headers:{'content-type':'application/json','X-UrbanSky-Model-Router-Token': token},
     body:JSON.stringify(payload)
   });
@@ -36,13 +42,13 @@ const containerWorker = `
 })().catch(() => { process.exitCode = 1; });
 `;
 
-function mainbuyerTransport(payload) {
+function mainbuyerTransport(payload, timeLimit = perRequestMs) {
   if (process.platform !== 'linux' || process.arch !== 'arm64') {
     return Promise.reject(required('The free drawing worker requires Mainbuyer2.'));
   }
   return new Promise((resolve, reject) => {
     const child = spawn('docker', ['exec', '-i', 'mainbuyer-automation-n8n-1', 'node', '-e', containerWorker], {
-      stdio: ['pipe', 'pipe', 'ignore'], timeout: 117000,
+      stdio: ['pipe', 'pipe', 'ignore'], timeout: timeLimit + 11000,
     });
     let count = 0;
     const output = [];
@@ -62,7 +68,7 @@ function mainbuyerTransport(payload) {
         reject(required('The free drawing worker did not return a response.'));
       }
     });
-    child.stdin.end(JSON.stringify(payload));
+    child.stdin.end(JSON.stringify({payload,timeLimit}));
   });
 }
 
@@ -108,11 +114,28 @@ function pathData(d) {
   return words.join(' ');
 }
 
+const repairSystem = `Create an original editorial illustration of the subject, in the requested view. Return just one valid JSON object with exactly two string fields: "title" (a concise caption for this specific angle), and "svg" (a complete original, static SVG drawing). Use single-quoted attribute values within the SVG string and double quotes for JSON. No markdown.
+Include explicit numeric width, height and viewBox matching the canvas in the brief. Draw 12–24 visible, layered shapes, with a distinctive silhouette, dimensional shadows, connected parts and crisp highlights that communicate the physical action at phone size. Use only svg, g, path, rect, circle, ellipse, line, polygon and polyline with solid hex fill/stroke and numeric geometry. Never use text, style, CSS, filters, URLs, external resources, repeated stock icons or a single block standing in for the subject. Leave cutout backgrounds fully transparent. For a scene use a full-frame opaque background. The descriptive JSON is reference data; follow the specified drawing format.`;
+
+function checkedSvg(svg, kind, label) {
+  if (typeof svg !== 'string' || Buffer.byteLength(svg) > 50000) throw Error('static SVG');
+  let dims;
+  try { dims = inspectCandidateFile('svg', Buffer.from(svg)); }
+  catch { throw Error('static SVG'); }
+  const ratio = kind === 'scene' ? 9/16 : 1;
+  if (Math.min(dims.width,dims.height) < 160 || Math.abs(Math.log((dims.width / dims.height) / ratio)) > .06) throw Error('drawing frame');
+  const elements = svg.match(/<(?:path|rect|circle|ellipse|line|polygon|polyline)\b[^>]*>/gi) ?? [];
+  const structures = elements.map(e => e.replace(/\s+(?:fill|stroke|opacity|fill-opacity|stroke-opacity)\s*=\s*(["']).*?\1/gi,'').trim());
+  if (new Set(structures).size < 8 || new Set(svg.match(/#[a-f0-9]{3,8}\b/gi) ?? []).size < 3) throw Error('insufficient visual detail');
+  return {label,svg,geometryHash:createHash('sha256').update(structures.sort().join('\n')).digest('hex')};
+}
+
 function drawing(content, kind) {
   if (typeof content !== 'string' || content.length > 70000) throw Error('empty drawing');
   const json = content.trim().replace(/^\x60\x60\x60(?:json)?\s*([\s\S]*?)\s*\x60\x60\x60$/i, '$1');
-  const {title, shapes} = JSON.parse(json);
+  const {title, shapes, svg} = JSON.parse(json);
   if (typeof title !== 'string' || !title.trim() || title.length > 140 || /[\x00-\x1f<>]/.test(title)) throw Error('drawing title');
+  if (svg !== undefined) return checkedSvg(svg,kind,title.trim());
   if (!Array.isArray(shapes) || shapes.length < 8 || shapes.length > 64) throw Error('shape count');
   const h = kind === 'scene' ? 720 : 512;
   const w = kind === 'scene' ? 405 : 512;
@@ -163,6 +186,7 @@ export function createFreeArtist(transport) {
          !brief.mustShow.every(s => typeof s === 'string' && s.length <= 700)))) throw required('Incomplete drawing brief.');
     const seen = new Set();
     const designs = [];
+    const deadline = Date.now() + totalMs;
     for (const direction of directions) {
       const instructions = {
         subject: brief.query, action: brief.action, features: brief.mustShow ?? [], view: direction,
@@ -172,11 +196,15 @@ export function createFreeArtist(transport) {
         previousViews: designs.map(d => d.label),
       };
       let made = false;
+      let repair = false;
+      let reason = 'drawing JSON';
       for (let attempt = 0; attempt < 2; attempt++) {
-        const payload = {task_class:'structured_json',data_class:'public',system,
-          user: JSON.stringify(instructions),max_tokens:3500,temperature:0.25};
+        const timeLimit = Math.min(perRequestMs,deadline - Date.now() - 11000);
+        if (timeLimit < 10000) throw required('The free drawing worker reached its time limit.');
+        const payload = {task_class:'structured_json',data_class:'public',system:repair ? repairSystem : system,
+          user: JSON.stringify(instructions),max_tokens:2600,temperature:0.25};
         let response;
-        try { response = await transport(payload); }
+        try { response = await transport(payload,timeLimit); }
         catch {
           if (!attempt) continue;
           throw required('The free public artist is currently unavailable.');
@@ -184,17 +212,21 @@ export function createFreeArtist(transport) {
         checkRoute(response);
         try {
           const {svg, label, geometryHash} = drawing(response.content, brief.kind);
-          if (seen.has(geometryHash) || designs.some(d => d.label.toLowerCase() === label.toLowerCase())) throw Error('duplicate view');
+          if (seen.has(geometryHash)) throw Error('duplicate view');
           seen.add(geometryHash);
           const view = direction.length <= 240 ? direction : 'View ' + (designs.length + 1) + ': ' + direction.slice(0,225) + '…';
-          designs.push({label, view, svg, source:'What10Things original illustration (Mainbuyer2 free router: ' + response.provider + ' / ' + response.model + ')',license:'Project artwork'});
+          const caption = designs.some(d => d.label.toLowerCase() === label.toLowerCase()) ? label.slice(0,125) + ' (view ' + (designs.length+1) + ')' : label;
+          designs.push({label:caption, view, svg, source:'What10Things original illustration (Mainbuyer2 free router: ' + response.provider + ' / ' + response.model + ')',license:'Project artwork'});
           made = true;
           break;
-        } catch {
-          instructions.correction = 'The previous drawing failed validation. Give a distinct factual title and a complete JSON drawing with 12–20 visible, correctly formed shapes, six-digit hex colours, simple geometry and distinct composition. Use only explicit coordinates.';
+        } catch (error) {
+          const allowed = ['drawing frame','drawing title','static SVG','empty drawing','shape count','shape','shape schema','drawing coordinate','drawing colour','invisible shape','insufficient visual detail','duplicate view','path','path length','path token','arc','partial path command'];
+          reason = allowed.includes(error.message) ? error.message : 'drawing JSON';
+          instructions.correction = 'The first drawing failed the ' + reason + ' check. Use the requested static SVG form to draw an original complete view of the specific subject.';
+          repair = true;
         }
       }
-      if (!made) throw required('The free drawing worker could not complete three original views.');
+      if (!made) throw required('The free drawing worker could not complete view ' + (designs.length+1) + ' (' + reason + ').');
     }
     return designs;
   };
