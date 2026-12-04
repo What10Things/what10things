@@ -4,18 +4,22 @@ on:
     branches: ['production-review/**']
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: production-review-${{ github.ref }}
   cancel-in-progress: true
+defaults:
+  run:
+    working-directory: automation/popup_books
+    shell: bash
 jobs:
-  preview:
-    if: github.event.deleted == false
-    runs-on: [self-hosted, Linux, ARM64]
+  master:
+    if: github.event.deleted == false && github.event.repository.private == false
+    runs-on: ${{ fromJSON(contains(github.event.head_commit.message, '[public-cpu-retry]') && '["ubuntu-latest"]' || '["self-hosted","Linux","ARM64"]') }}
     timeout-minutes: 300
-    defaults:
-      run:
-        working-directory: automation/popup_books
-        shell: bash
+    outputs:
+      slug: ${{ steps.scope.outputs.slug }}
+      artifact_id: ${{ steps.checkpoint.outputs.artifact-id }}
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '2'
@@ -26,22 +30,90 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Resolve episode and preview directory
+      - name: Prepare standard CPU recovery runner
+        if: contains(github.event.head_commit.message, '[public-cpu-retry]')
+        run: |
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null || [ ! -r /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf ]; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg fonts-dejavu-core
+          fi
+      - name: Resolve episode
         id: scope
         run: |
           set -euo pipefail
           slug="${GITHUB_REF_NAME#production-review/}"
           [[ "$slug" =~ ^[a-z0-9][a-z0-9-]+$ && -f "episodes/$slug/episode.json" ]]
           echo "slug=$slug" >> "$GITHUB_OUTPUT"
-          echo "dir=$(mktemp -d "$RUNNER_TEMP/production-preview.XXXXXXXX")" >> "$GITHUB_OUTPUT"
       - name: Narrate, render and inspect master
         env:
           EPISODE: ${{ steps.scope.outputs.slug }}
         run: bash render.sh "$EPISODE"
+      - name: Save verified master for the Shorts edit
+        id: checkpoint
+        uses: actions/upload-artifact@v4
+        with:
+          name: verified-master-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            automation/popup_books/episode.mp4
+            automation/popup_books/timing.json
+            automation/popup_books/probe.json
+            automation/popup_books/quality/master/
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 7
+      - name: Keep diagnostics from held masters
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: held-master-${{ github.run_id }}-${{ github.run_attempt }}
+          path: automation/popup_books/quality/master/
+          if-no-files-found: ignore
+          retention-days: 3
+  preview:
+    needs: master
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install the free video tools if needed
+        run: |
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null || [ ! -r /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf ]; then
+            sudo apt-get update -qq
+            sudo apt-get install -y ffmpeg fonts-dejavu-core
+          fi
+      - name: Require the successful master job's exact artifact ID
+        env:
+          CHECKPOINT_ID: ${{ needs.master.outputs.artifact_id }}
+        run: '[[ "$CHECKPOINT_ID" =~ ^[1-9][0-9]*$ ]]'
+      - name: Retrieve this master job's immutable checkpoint
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ needs.master.outputs.artifact_id }}
+          github-token: ${{ github.token }}
+          run-id: ${{ github.run_id }}
+          merge-multiple: true
+          path: automation/popup_books/
+      - name: Match encoded master to its passing technical review
+        run: |
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          report = json.loads(Path('quality/master/review.json').read_text())
+          with Path('episode.mp4').open('rb') as handle:
+              digest = hashlib.file_digest(handle, 'sha256').hexdigest()
+          if report.get('technical_pass') is not True or report['sha256'] != digest:
+              raise ValueError('The downloaded master does not match the verified ARM render')
+          PY
       - name: Edit and inspect the actual Shorts edition
         env:
-          EPISODE: ${{ steps.scope.outputs.slug }}
-          BUNDLE_DIR: ${{ steps.scope.outputs.dir }}
+          EPISODE: ${{ needs.master.outputs.slug }}
+          BUNDLE_DIR: ${{ runner.temp }}/review-bundle
         run: |
           set -euo pipefail
           python3 ../youtube_shorts/shorts_edit.py --input episode.mp4 --output short.mp4 --episode "episodes/$EPISODE/episode.json" --timing timing.json
@@ -52,10 +124,11 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: video-review-${{ github.run_id }}-${{ github.run_attempt }}
-          path: ${{ steps.scope.outputs.dir }}/
+          path: ${{ runner.temp }}/review-bundle/
+          compression-level: 0
           if-no-files-found: error
           retention-days: 7
-      - name: Keep diagnostics from held previews
+      - name: Keep diagnostics from held Shorts edits
         if: failure()
         uses: actions/upload-artifact@v4
         with:
@@ -63,8 +136,3 @@ jobs:
           path: automation/popup_books/quality/
           if-no-files-found: ignore
           retention-days: 3
-      - name: Clean up staging copies
-        if: always() && steps.scope.outcome == 'success'
-        env:
-          BUNDLE_DIR: ${{ steps.scope.outputs.dir }}
-        run: rm -rf -- "$BUNDLE_DIR"
