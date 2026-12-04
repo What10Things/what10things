@@ -141,20 +141,25 @@ function drawing(content, kind) {
   const w = kind === 'scene' ? 405 : 512;
   const geometries = new Set();
   const colours = new Set();
-  const elements = shapes.map(row => {
+  const elements = shapes.map((row,index) => {
     if (!Array.isArray(row)) throw Error('shape');
     const [type, rawFill, rawStroke, sw, ...coords] = row;
     const fill = colour(rawFill), stroke = colour(rawStroke), width = finite(sw, 0, 16);
     if (fill === 'none' && (stroke === 'none' || width === 0)) throw Error('invisible shape');
-    if (fill !== 'none') colours.add(fill);
-    if (stroke !== 'none' && width > 0) colours.add(stroke);
     let geometry;
     if (type === 'path' && coords.length === 1) {
       geometry = 'd="' + pathData(coords[0]) + '"';
     } else if (['rect','ellipse'].includes(type) && coords.length === 4) {
       const keys = type === 'rect' ? ['x','y','width','height'] : ['cx','cy','rx','ry'];
       geometry = keys.map((key,i) => key + '="' + finite(coords[i],i < 2 ? -90 : 0.1,i % 2 ? h + 90 : w + 90) + '"').join(' ');
+      // Some illustrators put a paper-colour rectangle behind the artwork even
+      // on a transparent cutout brief. Only an unambiguous bottom layer qualifies.
+      const [x,y,rw,rh] = coords;
+      if (index === 0 && kind === 'cutout' && type === 'rect' && fill !== 'none' &&
+          x <= 0 && y <= 0 && x+rw >= w && y+rh >= h) return '';
     } else throw Error('shape schema');
+    if (fill !== 'none') colours.add(fill);
+    if (stroke !== 'none' && width > 0) colours.add(stroke);
     geometries.add(type + ':' + geometry);
     return '<' + type + ' ' + geometry + ' fill="' + fill + '" stroke="' + stroke + '" stroke-width="' + width + '" stroke-linecap="round" stroke-linejoin="round"/>';
   });

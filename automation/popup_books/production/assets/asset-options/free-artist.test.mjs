@@ -133,3 +133,25 @@ test('repair accepts bounded static SVG after the native proof parser; links and
     await assert.rejects(unsafe(brief,directions),e=>e.code==='ARTIST_REQUIRED'&&e.message.includes('static SVG'));
   }
 });
+
+test('drops only a bottom full-canvas rectangle for a transparent cutout, retaining every foreground and scene layer',async () => {
+  const ground = ['rect','#432100','#321000',4,-1,-1,514,514];
+  const panel = ['rect','#a63414','none',0,212,310,75,45];
+  function transport(first, second) {
+    let n=0;
+    return async () => {
+      const sketch=example(n++);
+      sketch.shapes.unshift(first,second);
+      return {...envelope,content:JSON.stringify(sketch)};
+    };
+  }
+  const [cutout]=await createFreeArtist(transport(ground,panel))(brief,directions);
+  assert.ok(!cutout.svg.includes('#432100')); assert.ok(cutout.svg.includes('#a63414'));
+  assert.equal((await bytesFromSvg(cutout.svg))[3],0);
+  const [scene]=await createFreeArtist(transport(['rect','#432100','none',0,0,0,405,720],panel))({...brief,kind:'scene'},directions);
+  assert.ok(scene.svg.includes('#432100')); assert.equal((await bytesFromSvg(scene.svg))[3],255);
+  const [other]=await createFreeArtist(transport(panel,ground))(brief,directions);
+  assert.ok(other.svg.includes('#432100')); assert.ok(other.svg.includes('#a63414'));
+  const [partial]=await createFreeArtist(transport(['rect','#432100','none',0,0,0,510,512],panel))(brief,directions);
+  assert.ok(partial.svg.includes('#432100'));
+});
