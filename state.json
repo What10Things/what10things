@@ -739,16 +739,16 @@
     "items/11367eb1454835e88deacfdb/buffer.json": {
       "attempted_at": "2026-12-01T11:15:10.627580+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-04T09:45:16.761666+00:00",
+      "checked_at": "2026-12-04T20:59:28.439661+00:00",
       "description": "How can a shadow reveal WASP-39 b? Explore how astronomers use a distant planet passing in front of its star to uncover clues about an exoplanet.\n\n#WASP39b #Exoplanets #Astronomy #What10Things #Shorts",
       "due_at": "2026-12-04T13:00:00.000Z",
-      "external_link": null,
+      "external_link": "https://www.youtube.com/shorts/gvij47b39Yc",
       "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-e6/wasp-39-b-e6d03ee46e3c1e29.mp4",
       "post_id": "6b0eac42db751e14bf51a92a",
-      "remote_status": "scheduled",
-      "sent_at": null,
+      "remote_status": "sent",
+      "sent_at": "2026-12-04T13:04:18.713Z",
       "source_key": "backfill:6b0b56bc64285fb337413baf",
-      "status": "queued",
+      "status": "sent",
       "title": "How can a shadow reveal the planet WASP-39 b?",
       "version": 1
     },
@@ -1753,9 +1753,9 @@
       ]
     }
   },
-  "generation": 174,
+  "generation": 175,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-04T09:45:36.074532+00:00",
-  "writer_id": "7ad16fb91cdb4f109c72568b7fc65a8a"
+  "updated_at": "2026-12-04T20:59:28.683051+00:00",
+  "writer_id": "42a4733d71f946c6b4c11e17b72b3283"
 }
