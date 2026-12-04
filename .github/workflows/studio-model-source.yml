@@ -1,0 +1,21 @@
+name: Prepare licensed studio model sources
+on:
+  push:
+    branches: [asset-build/licensed-catalogue]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 automation/studio-sources/collect_models.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: studio-licensed-models
+          path: model-source/
+          if-no-files-found: error
+          retention-days: 3
