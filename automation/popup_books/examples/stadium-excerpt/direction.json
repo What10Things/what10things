@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "at": [
+        0,
+        0
+      ],
+      "line": "How do you get a football pitch past these two pillars?",
+      "beat": "hook",
+      "id": "pillars",
+      "kind": "illustration",
+      "action": "Frame the pitch against two supports in its path.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/",
+        "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/tottenham-hotspur-stadium"
+      ]
+    },
+    {
+      "at": [
+        1,
+        0
+      ],
+      "line": "Watch the white line.",
+      "beat": "clue",
+      "id": "halfway-line",
+      "kind": "illustration",
+      "action": "Hold the white line in view while the seams open.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/",
+        "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/tottenham-hotspur-stadium"
+      ]
+    },
+    {
+      "at": [
+        2,
+        0
+      ],
+      "line": "But the gaps are still too narrow.",
+      "beat": "development",
+      "id": "narrow-gaps",
+      "kind": "illustration",
+      "action": "Compare the spaces beside the fixed supports.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/",
+        "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/tottenham-hotspur-stadium"
+      ]
+    },
+    {
+      "at": [
+        3,
+        2
+      ],
+      "line": "The outside strips move sideways.",
+      "beat": "development",
+      "id": "make-room",
+      "kind": "illustration",
+      "action": "Keep the middle in the same lane as the outer strips separate.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/",
+        "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/tottenham-hotspur-stadium"
+      ]
+    },
+    {
+      "at": [
+        3,
+        3
+      ],
+      "line": "Now the grass can pass either side of the pillars.",
+      "beat": "payoff",
+      "id": "pass-columns",
+      "kind": "illustration",
+      "action": "Follow the trays in a continuous wide view past the two stationary columns.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/",
+        "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/tottenham-hotspur-stadium"
+      ]
+    },
+    {
+      "at": [
+        4,
+        0
+      ],
+      "line": "And that patch of green underneath?",
+      "beat": "development",
+      "id": "under-the-grass",
+      "kind": "illustration",
+      "action": "Hold the view on the exposed lower surface.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/",
+        "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/tottenham-hotspur-stadium"
+      ]
+    },
+    {
+      "at": [
+        5,
+        2
+      ],
+      "line": "The American football field was there all along.",
+      "beat": "payoff",
+      "id": "second-field",
+      "kind": "illustration",
+      "action": "Show the end zones and yard lines of the uncovered American football field.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/",
+        "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/tottenham-hotspur-stadium"
+      ]
+    }
+  ]
+}

@@ -15,6 +15,7 @@ from pathlib import Path
 import re
 import shutil
 import sys
+from urllib.error import HTTPError
 from urllib.parse import quote, urlsplit
 from urllib.request import Request, HTTPRedirectHandler, build_opener
 import zipfile
@@ -24,6 +25,8 @@ from buffer_client import (BufferClient, CapacityUnavailable, YOUTUBE_CHANNEL_ID
 from shorts_edit import export_short, probe_media, sha256
 
 HERE = Path(__file__).resolve().parent
+sys.path.append(str(HERE.parent / "popup_books"))
+from production.archive_media import archive_credits
 REPOSITORY = "What10Things/what10things"
 API = "https://api.github.com/repos/" + REPOSITORY
 START_DATE = "2026-12-01"
@@ -151,11 +154,15 @@ def discover_productions(github, state):
     return sorted(catalog["episodes"].values(), key=lambda item: (item["publication_date"], item["slug"]))
 
 
-def extract_artifact(github, item, folder):
+def extract_artifact(github, item, folder, approval=None):
     source = folder / "master.mp4"
     timing_path = folder / "timing.json"
     provenance_path = folder / "source.json"
     identity = {"run_id": int(item["run_id"]), "head_sha": item["head_sha"]}
+    files = {"episode.mp4": source, "timing.json": timing_path}
+    if approval:
+        files.update({"short.mp4": folder / "episode.mp4", "short.edit.json": folder / "episode.edit.json"})
+        identity["approved_short_sha256"] = approval["short_sha256"]
     try:
         provenance = load_json(provenance_path, {})
     except (json.JSONDecodeError, UnicodeDecodeError):
@@ -163,7 +170,10 @@ def extract_artifact(github, item, folder):
     historical_timing = (HERE / "overrides" / (item["slug"] + "-timing.json")).exists()
     if (isinstance(provenance, dict) and source.exists()
             and all(provenance.get(key) == value for key, value in identity.items())
-            and provenance.get("master_sha256") == sha256(source)):
+            and provenance.get("master_sha256") == sha256(source)
+            and (not approval or (files["short.mp4"].exists() and files["short.edit.json"].exists()
+                                  and sha256(files["short.mp4"]) == approval["short_sha256"]
+                                  and sha256(files["short.edit.json"]) == provenance.get("edit_sha256")))):
         expected_timing = provenance.get("timing_sha256")
         if timing_path.exists():
             if expected_timing and expected_timing == sha256(timing_path):
@@ -183,11 +193,11 @@ def extract_artifact(github, item, folder):
     github.download(artifact["archive_download_url"], archive, authenticated=True)
     try:
         with zipfile.ZipFile(archive) as zipped:
-            for filename, destination in (("episode.mp4", source), ("timing.json", timing_path)):
+            for filename, destination in files.items():
                 matches = [name for name in zipped.namelist() if name.rsplit("/", 1)[-1] == filename]
                 if not matches:
-                    if filename == "episode.mp4":
-                        raise ValueError("Production artifact has no publishing master")
+                    if approval or filename == "episode.mp4":
+                        raise ValueError(f"Production artifact is missing {filename}")
                     continue
                 if len(matches) != 1:
                     raise ValueError("Production artifact contains ambiguous file names")
@@ -198,7 +208,11 @@ def extract_artifact(github, item, folder):
                 with zipped.open(info) as stream, stage.open("wb") as output:
                     shutil.copyfileobj(stream, output)
                 os.replace(stage, destination)
-        # This atomic marker is written last, only after both available files
+        if approval:
+            if sha256(source) != approval["master_sha256"] or sha256(files["short.mp4"]) != approval["short_sha256"]:
+                raise ValueError("Publishing artifact differs from the reviewed video")
+            identity["edit_sha256"] = sha256(files["short.edit.json"])
+        # This atomic marker is written last, only after all required files
         # have been extracted successfully from the selected producer artifact.
         save_json(provenance_path, {"schema_version": 1, **identity,
                                    "artifact_id": artifact["id"],
@@ -209,7 +223,7 @@ def extract_artifact(github, item, folder):
     return source
 
 
-def short_description(episode):
+def short_description(episode, selected_pairs=None):
     settings = episode.get("youtube_short", {})
     title = settings.get("title") or " ".join(episode["title"])
     hook = episode["dialogue"][0][0]
@@ -228,6 +242,9 @@ def short_description(episode):
             break
     hashtags += ["#What10Things", "#Shorts"]
     result = description.strip() + "\n\n" + " ".join(hashtags)
+    credits = archive_credits(episode, selected_pairs)
+    if credits:
+        result += "\n\n" + credits
     if len(result) > 5000:
         raise ValueError("YouTube description exceeds 5,000 characters")
     return result
@@ -240,7 +257,18 @@ def prepare_production(github, state, item):
     ready = folder / "ready.json"
     if ready.exists():
         return load_json(ready)
-    source = extract_artifact(github, item, folder)
+    try:
+        approval = json.loads(github.file(f"automation/popup_books/episodes/{item['slug']}/approval.json", item["head_sha"]))
+        if not isinstance(approval, dict) or approval.get("decision") != "release":
+            raise ValueError("A staged episode needs an accepted release decision")
+    except HTTPError as exc:
+        # Only the original five episodes predate reviewed Shorts encodes.
+        old_slugs = {"amoc-ocean-current", "london-christmas-lights", "michael-caine-two-names",
+                     "planet-x2", "spurs-sliding-pitch"}
+        if exc.code != 404 or item["slug"] not in old_slugs:
+            raise
+        approval = None
+    source = extract_artifact(github, item, folder, approval)
     print(f"Verified source artifact for {item['slug']}; preparing complete dialogue pairs", flush=True)
     episode = dict(item["episode"])
     timing = load_json(folder / "timing.json")
@@ -258,13 +286,24 @@ def prepare_production(github, state, item):
             timing = load_json(HERE / "overrides" / (item["slug"] + "-timing.json"))
     if timing is None:
         raise ValueError("Original turn timings are required for a Shorts edition")
-    edit = export_short(source, folder / "episode.mp4", episode=episode, timing=timing,
-                        pair_indices=pair_indices, max_duration=175)
+    if approval:
+        edit = load_json(folder / "episode.edit.json")
+        if (edit["source_sha256"] != approval["master_sha256"] or edit["output_sha256"] != approval["short_sha256"]
+                or edit["selected_pairs"] != episode["youtube_short"]["pair_indices"]):
+            raise ValueError("The Shorts receipt differs from the approved episode and selected pairs")
+        edit["media"] = probe_media(folder / "episode.mp4")
+        if not 61 <= edit["media"]["duration"] < 180:
+            raise ValueError("Approved Shorts edition must be at least 61 and under 180 seconds")
+    else:
+        edit = export_short(source, folder / "episode.mp4", episode=episode, timing=timing,
+                            pair_indices=pair_indices, max_duration=175)
     print(f"Short validated: {edit['media']['duration']:.3f} seconds; hosting verified media", flush=True)
     sys.path.insert(0, str(HERE.parent / "paper_shorts"))
     from release import host
     hosted_path = folder / "host.json"
     hosted = load_json(hosted_path)
+    if approval and hosted and not hosted["url"].endswith(f"-{approval['short_sha256'][:16]}.mp4"):
+        hosted = None
     if not hosted:
         hosted = {"url": host(folder, item["slug"] + "-youtube-short")}
         save_json(hosted_path, hosted)
@@ -272,7 +311,7 @@ def prepare_production(github, state, item):
     if not 1 <= len(title) <= 100:
         raise ValueError("Author a YouTube title no longer than 100 characters")
     result = {"source_key": item["source_key"], "media_url": hosted["url"], "title": title,
-              "description": short_description(episode), "duration_seconds": edit["media"]["duration"],
+              "description": short_description(episode, edit["selected_pairs"]), "duration_seconds": edit["media"]["duration"],
               "width": edit["media"]["width"], "height": edit["media"]["height"],
               "source_run": item["run_id"], "selected_pairs": edit["selected_pairs"]}
     save_json(ready, result)

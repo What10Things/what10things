@@ -1,0 +1,48 @@
+{
+  "title": [
+    "The Pitch",
+    "That Parks"
+  ],
+  "opening_sound": "click",
+  "dialogue": [
+    [
+      "How do you get a football pitch past these two pillars?"
+    ],
+    [
+      "Watch the white line.",
+      "The grass splits into three strips."
+    ],
+    [
+      "But the gaps are still too narrow."
+    ],
+    [
+      "Exactly.",
+      "The centre strip stays on its track.",
+      "The outside strips move sideways.",
+      "Now the grass can pass either side of the pillars."
+    ],
+    [
+      "And that patch of green underneath?"
+    ],
+    [
+      "That's a second playing field.",
+      "The grass parks under the stand.",
+      "The American football field was there all along."
+    ]
+  ],
+  "sound_design": {
+    "version": 1,
+    "cues": [
+      {
+        "line": "The grass parks under the stand.",
+        "effect": "rail",
+        "offset_seconds": 0.15,
+        "action": "A paper model of the trays glides beneath the stand."
+      }
+    ]
+  },
+  "sources": [
+    "https://arx.co.uk/projects/tottenham-hotspur-fc/",
+    "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/tottenham-hotspur-stadium"
+  ]
+}

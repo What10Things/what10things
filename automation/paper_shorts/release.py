@@ -47,8 +47,13 @@ def caption(plan):
     # Provide only episode data over stdin and keep publishing credentials out of Node.
     adapter = "const p=JSON.parse(require('fs').readFileSync(0,'utf8')); const $input={all:()=>[{json:p}]};"
     program = adapter + "const rows=(()=>{" + logic + "})();process.stdout.write(rows[0].json.caption);"
-    return subprocess.run(["node", "-e", program], input=json.dumps(plan), env={"PATH":os.environ["PATH"]},
+    text = subprocess.run(["node", "-e", program], input=json.dumps(plan), env={"PATH":os.environ["PATH"]},
                           capture_output=True, text=True, timeout=10, check=True).stdout
+    if plan.get("media_credits"):
+        text += "\n\n" + plan["media_credits"]
+        if len(text) > 2200:
+            raise ValueError("TikTok caption with full archive credits exceeds Buffer’s 2,200-character limit")
+    return text
 
 
 def submit(folder,plan,channel, *, immediate=False, due_at=None):

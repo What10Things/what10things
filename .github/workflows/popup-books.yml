@@ -11,38 +11,74 @@ on:
         type: string
 permissions:
   contents: read
+  actions: read
 concurrency:
   group: what10things-popup-books
   cancel-in-progress: false
 jobs:
   render:
     runs-on: [self-hosted, Linux, ARM64]
-    timeout-minutes: 150
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - name: Draw, fold, narrate and verify the book
+      - name: Identify the approved preview and episode
+        id: release
         working-directory: automation/popup_books
-        shell: bash
         env:
           EPISODE: ${{ inputs.episode }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 production/release_review.py gate "${EPISODE:-$(cat request.txt)}"
+          echo "dir=$(mktemp -d "$RUNNER_TEMP/approved-production.XXXXXXXX")" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.release.outputs.mode == 'legacy'
+        with:
+          node-version: 22
+      - name: Render original archived episode
+        if: steps.release.outputs.mode == 'legacy'
+        working-directory: automation/popup_books
+        env:
+          EPISODE: ${{ steps.release.outputs.slug }}
+          DEST: ${{ steps.release.outputs.dir }}
           OPENBLAS_NUM_THREADS: '1'
           OMP_NUM_THREADS: '2'
         run: |
           set -euo pipefail
-          episode="${EPISODE:-$(cat request.txt)}"
-          bash render.sh "$episode"
+          bash render.sh "$EPISODE"
+          cp episode.mp4 probe.json timing.json "$DEST/"
+      - name: Get the immutable preview source
+        if: steps.release.outputs.mode == 'reviewed'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.release.outputs.ref }}
+          path: .review-source
+          persist-credentials: false
+      - name: Download the reviewed encodes
+        if: steps.release.outputs.mode == 'reviewed'
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ steps.release.outputs.artifact }}
+          run-id: ${{ steps.release.outputs.run }}
+          github-token: ${{ github.token }}
+          path: ${{ steps.release.outputs.dir }}
+      - name: Check approval, source inputs and exact files for both platforms
+        if: steps.release.outputs.mode == 'reviewed'
+        env:
+          EPISODE: ${{ steps.release.outputs.slug }}
+          DEST: ${{ steps.release.outputs.dir }}
+        run: python3 automation/popup_books/production/release_review.py verify "$EPISODE" --preview-checkout .review-source --folder "$DEST"
       - uses: actions/upload-artifact@v4
         with:
           name: what10things-popup-book-${{ github.run_id }}
-          path: |
-            automation/popup_books/episode.mp4
-            automation/popup_books/probe.json
-            automation/popup_books/timing.json
+          path: ${{ steps.release.outputs.dir }}/
           if-no-files-found: error
           retention-days: 30
-
+          overwrite: true
+      - name: Clean up staging copies
+        if: always() && steps.release.outcome == 'success'
+        env:
+          DEST: ${{ steps.release.outputs.dir }}
+        run: rm -rf -- "$DEST"

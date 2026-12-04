@@ -1,0 +1,21 @@
+{
+  "verified_on": "2026-12-04",
+  "rights_field": "share_license_status",
+  "rights_value": "CC0",
+  "asset": {
+    "provider": "cleveland",
+    "id": "1921.441",
+    "title": "The Cut from Culebra, Panama",
+    "creator": "Joseph Pennell",
+    "date": "1912",
+    "collection": "Cleveland Museum of Art",
+    "source_url": "https://www.clevelandart.org/art/1921.441",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "kind": "still",
+    "original_url": "https://www.clevelandart.org/_next/image?url=https%3A%2F%2Fopenaccess-cdn.clevelandart.org%2F1921.441%2F1921.441_web.jpg&w=1080&q=75",
+    "description": "A vertically oriented lithograph in black ink on tan paper depicts a rocky excavation with tiered slopes. In the foreground, railroad tracks run diagonally from the lower left toward the right. At the center, a locomotive and steam shovel release large plumes of smoke. A rounded mountain rises in the background. Billowing clouds of smoke and steam, rendered with dense hatching and soft shading, fill the upper composition and partially obscure the sky.",
+    "credit_line": "Gift of Myron T. Herrick",
+    "sha256": "4db4614b6488dc311e031d3e6cb3ea733d21c1f80d9b92accb0d4b37c8fb2e7e"
+  },
+  "use_note": "A 1912 lithograph of excavation at Culebra in Panama. A period artist's illustration, not camera footage."
+}

@@ -11,6 +11,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'paper_shorts'))
 from release import refresh, save, submit
+from production.archive_media import archive_credits
+
+def episode_plan(episode, slug):
+    return dict(slug=slug, subject=' '.join(episode['title']), hook=episode['dialogue'][0][0],
+                media_credits=archive_credits(episode), search_phrase=episode['trend']['query'],
+                hashtags=episode.get('hashtags', []),
+                scenes=[{'answer': ' '.join(lines)} for lines in episode['dialogue'][1::2]])
 
 def main():
     slug = os.environ['BOOK_SLUG']
@@ -36,10 +43,7 @@ def main():
                 if not any(s['codec_name'] == codec and 240 <= float(s['duration']) <= 300 for s in streams):
                     raise ValueError(f'Missing 240–300 second {codec} stream')
             episode = json.loads((tmp / 'popup-subject.json').read_text())
-            subject = ' '.join(episode['title'])
-            plan = dict(slug=slug, subject=subject, hook=episode['dialogue'][0][0],
-                        search_phrase=episode['trend']['query'], hashtags=episode.get('hashtags', []),
-                        scenes=[{'answer': ' '.join(lines)} for lines in episode['dialogue'][1::2]])
+            plan = episode_plan(episode, slug)
             shutil.copyfile(source, folder / 'episode.mp4')
             london = ZoneInfo('Europe/London')
             now = datetime.now(london)
@@ -60,4 +64,9 @@ def main():
             raise ValueError('Reconcile the Buffer receipt before another submission')
 
 if __name__ == '__main__':
-    main()
+    if len(sys.argv) == 3 and sys.argv[1] == '--preview-caption':
+        from release import caption
+        directory = Path(sys.argv[2])
+        print(caption(episode_plan(json.loads((directory / 'episode.json').read_text()), directory.name)))
+    else:
+        main()

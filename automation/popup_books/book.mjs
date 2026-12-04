@@ -1,3 +1,5 @@
+import {loadDirector} from './production/director.mjs';
+import {prepareCaptions} from './production/captions.mjs';
 import {workshop} from './workshop.mjs';
 import {createCanvas} from '@napi-rs/canvas';
 import fs from 'node:fs';import{spawn}from'node:child_process';import{once}from'node:events';
@@ -5,9 +7,17 @@ import {stroke} from './lib/marks.js';import{paperSheet}from'./lib/paperkit.js';
 globalThis.OffscreenCanvas=class{constructor(w,h){return createCanvas(w,h)}};
 const slug=process.argv[2];
 if (!/^[a-z0-9-]+$/.test(slug)) throw Error('Invalid episode slug');
-const episode=JSON.parse(fs.readFileSync('episodes/'+slug+'/episode.json'));
-const {illustrate,camera,cutaway}=await import('./episodes/'+slug+'/art.mjs');
-const meta=JSON.parse(fs.readFileSync('timing.json')),T=meta.turns.map(a=>a[0]),C=createCanvas(720,1280);let g=C.getContext('2d');
+const episodeDir = (process.argv.includes('--excerpt') ? 'examples/' : 'episodes/') + slug;
+const episode=JSON.parse(fs.readFileSync(episodeDir + '/episode.json'));
+const {illustrate,camera,cutaway}=await import('./' + episodeDir + '/art.mjs');
+const meta=JSON.parse(fs.readFileSync('timing.json')),T=meta.turns.map(a=>a[0]);
+const director = await loadDirector(episodeDir, episode, meta);
+const archiveShot = episode.archive_shots?.length
+  ? await (await import('./production/archive_media.mjs')).loadArchiveShots(episode, slug, meta)
+  : () => false;
+const width = director ? 1080 : 720, height = width * 16 / 9;
+const C = createCanvas(width, height); let g = C.getContext('2d');
+const captions = director ? prepareCaptions(g, meta.cues) : (_, t) => textLines(t);
 const PI=Math.PI,cl=x=>Math.min(1,Math.max(0,x)),mix=(a,b,v)=>a+(b-a)*v,paper='#f3e4c9',dark='#22333b',gold='#eac688',navy='#21475d',cream='#fff0d4',red='#c65140';
 const tex=new Map();function mat(c){if(!tex.has(c))tex.set(c,paperSheet({size:160,color:c,seed:715,mottle:.06,tooth:.065,grain:.052,fibres:.9}));return g.createPattern(tex.get(c),'repeat')}
 function path(a){g.beginPath();a.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.closePath()}
@@ -77,8 +87,9 @@ function pencil(t,page){
 }
 // Each insert is drawn in portrait design coordinates, before the shared captions.
 function render(t){
- g.reset();g.scale(1.5,1.5);
- if (typeof cutaway === 'function') {
+ g.reset(); g.scale(width / 480, width / 480);
+ if (archiveShot(g, t) || director?.draw(g, t)) { captions(g, t); return }
+ if (!director && typeof cutaway === 'function') {
    g.save();
    const visible = cutaway(g,t,T,cue);
    g.restore();
@@ -104,10 +115,10 @@ function render(t){
  for(let i=0;i<43;i++){let u=i*219/43,dx=219/43,[x,h]=slice(u),[xn,hn]=slice(u+dx),p=project(x,-160,h),q=project(xn,-160,hn),dy=project(x,-159,h);g.save();g.transform((q[0]-p[0])/dx,(q[1]-p[1])/dx,dy[0]-p[0],dy[1]-p[1],...p);if(xn>x){let k=printed.width/(438);g.drawImage(printed,(219+u)*k,0,dx*k,printed.height,0,0,dx+.65,350)}else{rect(0,0,dx+.7,350,paper);g.globalAlpha=.11*Math.sin(th);rect(0,0,dx+.7,350,'#806840')}g.restore()}
  }else{for(let a of objs.filter(a=>a.pg))sceneObj(a,t,0)}
  if(open>=1&&(turn===0||turn===1))pencil(t,turn===0?0:1);
- textLines(t)}
+ captions(g, t)}
 if (!process.argv.includes('--check')) {
- if (meta.duration < 240 || meta.duration > 300) throw Error('Narrated episode must run 240–300 seconds');
- if (typeof cutaway !== 'function' || !cutaway(g,0,T,cue)) throw Error('Missing first-frame visual hook');
+ if (!process.argv.includes('--excerpt') && (meta.duration < 240 || meta.duration > 300)) throw Error('Narrated episode must run 240–300 seconds');
+ if (!director && (typeof cutaway !== 'function' || !cutaway(g,0,T,cue))) throw Error('Missing first-frame visual hook');
 }
 if(process.argv.includes('--check')){for(let t of [0,.8,2.15,4.4, ...T.slice(1), meta.duration-2]){render(t);fs.writeFileSync('f'+t+'.jpg',C.toBuffer('image/jpeg',88))}}else{
 let f=spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-framerate','24','-vcodec','mjpeg','-i','-','-i','mix.wav','-c:v','libx264','-threads','3','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-af','loudnorm=I=-16:TP=-1.5:LRA=9','-ar','48000','-c:a','aac','-b:a','128k','-metadata','comment=Voices: Piper northern_english_male (OpenSLR 83, CC BY-SA 4.0) and Alba (University of Edinburgh CSTR, CC BY 4.0). Artwork: What10Things, with Anidoodle (Apache 2.0) and Papercraft (MIT).','-movflags','+faststart',process.env.BOOK_OUTPUT || 'episode.mp4'],{stdio:['pipe','inherit','inherit']});let end=once(f,'exit');for(let j=0;j<Math.ceil(meta.duration*24);j++){render(j/24);if(!f.stdin.write(C.toBuffer('image/jpeg',91)))await once(f.stdin,'drain')}f.stdin.end();let [status]=await end;process.exitCode=status}

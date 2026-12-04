@@ -4,8 +4,14 @@ from piper.config import SynthesisConfig
 import sys
 from pathlib import Path
 episode, cache = map(Path, sys.argv[1:3])
-voices=[PiperVoice.load(str(cache / (name+".onnx"))) for name in ("northern_english_male","alba")]
 spec=json.loads(episode.read_text())
+if "sound_design" in spec:
+    from production.directed_audio import render
+    render(spec, cache, Path.cwd())
+    sys.exit(0)
+
+# Retain the original timing and mix path for earlier episodes.
+voices=[PiperVoice.load(str(cache / (name+".onnx"))) for name in ("northern_english_male","alba")]
 lines=spec["dialogue"]
 sr=22050;audio=[np.zeros(int(.04*sr),dtype=float)];pos=len(audio[0]);cues=[];turns=[]
 for i,phrases in enumerate(lines):

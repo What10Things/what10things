@@ -1,0 +1,70 @@
+name: Review What10Things video
+on:
+  push:
+    branches: ['production-review/**']
+permissions:
+  contents: read
+concurrency:
+  group: production-review-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  preview:
+    if: github.event.deleted == false
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 300
+    defaults:
+      run:
+        working-directory: automation/popup_books
+        shell: bash
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Resolve episode and preview directory
+        id: scope
+        run: |
+          set -euo pipefail
+          slug="${GITHUB_REF_NAME#production-review/}"
+          [[ "$slug" =~ ^[a-z0-9][a-z0-9-]+$ && -f "episodes/$slug/episode.json" ]]
+          echo "slug=$slug" >> "$GITHUB_OUTPUT"
+          echo "dir=$(mktemp -d "$RUNNER_TEMP/production-preview.XXXXXXXX")" >> "$GITHUB_OUTPUT"
+      - name: Narrate, render and inspect master
+        env:
+          EPISODE: ${{ steps.scope.outputs.slug }}
+        run: bash render.sh "$EPISODE"
+      - name: Edit and inspect the actual Shorts edition
+        env:
+          EPISODE: ${{ steps.scope.outputs.slug }}
+          BUNDLE_DIR: ${{ steps.scope.outputs.dir }}
+        run: |
+          set -euo pipefail
+          python3 ../youtube_shorts/shorts_edit.py --input episode.mp4 --output short.mp4 --episode "episodes/$EPISODE/episode.json" --timing timing.json
+          python3 production/review_video.py short.mp4 --edition shorts --out quality/short
+          python3 publish.py --preview-caption "episodes/$EPISODE" > quality/master/caption.txt
+          python3 -c 'import json,sys; sys.path.insert(0,"../youtube_shorts"); from publish import short_description; print(short_description(json.load(open(sys.argv[1])), json.load(open("short.edit.json"))["selected_pairs"]))' "episodes/$EPISODE/episode.json" > quality/short/caption.txt
+          python3 production/release_review.py bundle "$EPISODE" --folder "$BUNDLE_DIR"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-review-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ steps.scope.outputs.dir }}/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Keep diagnostics from held previews
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: held-review-${{ github.run_id }}-${{ github.run_attempt }}
+          path: automation/popup_books/quality/
+          if-no-files-found: ignore
+          retention-days: 3
+      - name: Clean up staging copies
+        if: always() && steps.scope.outcome == 'success'
+        env:
+          BUNDLE_DIR: ${{ steps.scope.outputs.dir }}
+        run: rm -rf -- "$BUNDLE_DIR"
