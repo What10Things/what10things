@@ -1,0 +1,43 @@
+name: Check cleared archive media on public CPU
+on:
+  push:
+    branches: ['studio-check/archive-hosted-20261204']
+permissions:
+  contents: read
+jobs:
+  check:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install FFmpeg when needed
+        run: if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+      - name: Decode real cleared collection images and moving footage
+        working-directory: automation/popup_books
+        run: |
+          python3 - <<'PY'
+          import json, tempfile, sys
+          from pathlib import Path
+          sys.path.insert(0, "production")
+          from archive_media import archive_credits, prepare
+          bank = Path("production/archive_bank")
+          with tempfile.TemporaryDirectory() as work:
+              folder = Path(work)
+              for pin, context in [
+                  (bank / "panama-cut-1912/record.json", "Panama Canal excavation, 1912"),
+                  (bank / "tottenham-stadium-2025/catalog-pin.json", "Tottenham stadium exterior, 2025"),
+                  (bank / "lawrence-weston-turbine-2026/catalog-pin.json", "Avonmouth wind turbine, 2026"),
+              ]:
+                  record = json.loads(pin.read_text())
+                  asset = record.get("asset", record)
+                  line = "Look at this detail."
+                  shot = dict(asset=asset, cue=line, turn=0, role="illustration", context=context, seconds=3, catalog_excerpt=asset["title"])
+                  episode = dict(dialogue=[[line]], archive_shots=[shot])
+                  (folder/"episode.json").write_text(json.dumps(episode))
+                  prepare(folder, folder/"frames")
+                  receipt = json.loads((folder/"frames/receipt.json").read_text())
+                  print(json.dumps(dict(item=asset["id"], media=asset["kind"], decoded_frames=receipt["shots"][0]["count"], sha256=asset["sha256"], credit=archive_credits(episode))))
+          PY
