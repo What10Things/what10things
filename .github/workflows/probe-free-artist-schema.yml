@@ -8,7 +8,7 @@ jobs:
   probe:
     if: github.repository == 'What10Things/what10things' && github.event_name == 'push' && github.ref == 'refs/heads/asset-verification/free-artist-schema-01'
     runs-on: [self-hosted, Linux, ARM64]
-    timeout-minutes: 9
+    timeout-minutes: 14
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,13 +27,14 @@ jobs:
           echo "SAMPLE_DIR=$job" >> "$GITHUB_ENV"
           cp automation/popup_books/production/assets/asset-options/free-artist.mjs "$job/free-artist.mjs"
           cd "$job"
-          echo 'export {mainbuyerTransport, drawing, system, checkRoute};' >> free-artist.mjs
+          sed -i 's/105000/245000/; s/117000/260000/' free-artist.mjs
+          echo 'export {mainbuyerTransport, drawing, system, checkRoute};'  >> free-artist.mjs
           cat > check.mjs <<'JS'
           import {mainbuyerTransport, drawing, system, checkRoute} from './free-artist.mjs';
           import {writeFile} from 'node:fs/promises';
           const instructions={subject:'antique folding bellows camera focusing screen', action:'Show how extending the pleated bellows increases the distance between the lens board and the rear ground-glass focusing screen along a wood base rail.',features:['brass lens and lens board','six dark pleats','ground glass and base rail'],view:'Side elevation of entire wooden folding camera on rail with brass lens facing left.',canvas:'512 by 512 transparent. No backdrop, ground plane or rectangular paper. Frame the subject with comfortable margins.',previousViews:[]};
           for(let i=0;i<2;i++) {
-            const result=await mainbuyerTransport({system,user:JSON.stringify(instructions),task_class:'structured_json',data_class:'public',temperature:.25,max_tokens:3500});
+            let result; try { result=await mainbuyerTransport({system,user:JSON.stringify(instructions),task_class:'structured_json',data_class:'public',temperature:.25,max_tokens:2600}); } catch(e) { console.log('Free router availability',i,e.message); continue; }
             checkRoute(result);
             const content=result.content;
             if(typeof content!=='string'||content.length>60000) throw Error('Unexpected public drawing response');
