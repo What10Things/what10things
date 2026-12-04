@@ -1,0 +1,152 @@
+name: Verify and stage the second studio asset expansion
+on:
+  push:
+    branches: ['asset-imports/expansion-02']
+permissions:
+  contents: read
+concurrency:
+  group: studio-asset-import-expansion-02
+  cancel-in-progress: false
+env:
+  BASE: 628e6313154b1e34f55a9ea9bf7533783c179c59
+  REVIEW: refs/heads/asset-reviews/expansion-02
+  OBJECTS: refs/heads/asset-objects/expansion-02
+  INPUT: .studio-expansion-02
+jobs:
+  import:
+    if: github.repository == 'What10Things/what10things' && github.ref == 'refs/heads/asset-imports/expansion-02' && github.event.deleted == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    outputs:
+      candidate: ${{ steps.stage.outputs.candidate }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify the bundle and stage the canonical asset tree
+        id: stage
+        shell: bash
+        run: |
+          set -euo pipefail
+          export BUNDLE="$RUNNER_TEMP/studio-expansion-02.bundle"
+          export RECEIPT="$RUNNER_TEMP/import-receipt.json"
+          python - <<'PY'
+          import hashlib, json, os, pathlib, re, subprocess
+          root=pathlib.Path(os.environ['INPUT'])
+          m=json.loads((root/'manifest.json').read_text())
+          assert m['version']==1 and m['base']==os.environ['BASE']
+          assert all(re.fullmatch('[0-9a-f]{40}',m[k]) for k in ('candidate','candidate_tree','workflow_blob'))
+          assert m['bundle_ref']=='refs/studio-transfer/'+m['candidate']
+          def git(*args): return subprocess.check_output(['git',*args],text=True).strip()
+          def tree(sha): return git('rev-parse',sha+'^{tree}')
+          def write_ref(sha,ref):
+              current=git('ls-remote','--heads','origin',ref).split()
+              if current and current[0]==sha: return
+              if current: raise ValueError('Existing staging reference differs: '+ref)
+              subprocess.run(['git','push','origin',sha+':'+ref],check=True)
+          def check_paths(candidate):
+              raw=subprocess.check_output(['git','diff','--no-renames','--name-only','-z',m['base'],candidate])
+              paths=[x.decode() for x in raw.split(b'\0') if x]
+              assert len(paths)==m['changed_paths'] and all(p.startswith(('automation/asset_studio/','automation/popup_books/production/assets/')) or p=='.github/workflows/studio-asset-bank.yml' for p in paths)
+          def check_catalogue(candidate):
+              body=subprocess.check_output(['git','show',candidate+':automation/popup_books/production/assets/bank/index.json'])
+              db=json.loads(body)
+              assert hashlib.sha256(body).hexdigest()==m['catalogue_sha256'] and db['count']==len(db['assets'])==m['count']
+          receipt=dict(canonical_source=m['candidate'],files_tree=m['candidate_tree'],count=m['count'],bundle_sha256=m['sha256'])
+          verify=root/'verify.json'
+          if verify.exists():
+              candidate=json.loads(verify.read_text())['review_commit']
+              assert re.fullmatch('[0-9a-f]{40}',candidate)
+              assert git('ls-remote','--heads','origin',os.environ['REVIEW']).split()[0]==candidate
+              assert tree(candidate)==m['candidate_tree']
+              subprocess.run(['git','merge-base','--is-ancestor',m['base'],candidate],check=True)
+              check_paths(candidate); check_catalogue(candidate)
+              receipt.update(status='review-staged',candidate=candidate)
+          else:
+              digest=hashlib.sha256(); size=0
+              with open(os.environ['BUNDLE'],'wb') as bundle:
+                  for i,p in enumerate(m['parts']):
+                      assert p['name']==f'part-{i:04d}'
+                      body=(root/p['name']).read_bytes()
+                      assert len(body)==p['bytes'] and hashlib.sha256(body).hexdigest()==p['sha256']
+                      size+=len(body); digest.update(body); bundle.write(body)
+              assert size==m['bytes'] and digest.hexdigest()==m['sha256']
+              subprocess.run(['git','bundle','verify',os.environ['BUNDLE']],check=True)
+              assert git('bundle','list-heads',os.environ['BUNDLE']).split()==[m['candidate'],m['bundle_ref']]
+              git('fetch','--no-tags',os.environ['BUNDLE'],m['bundle_ref'])
+              candidate=git('rev-parse','FETCH_HEAD')
+              assert candidate==m['candidate'] and tree(candidate)==m['candidate_tree']
+              subprocess.run(['git','merge-base','--is-ancestor',m['base'],candidate],check=True)
+              check_paths(candidate); check_catalogue(candidate)
+              wf='.github/workflows/studio-asset-bank.yml'
+              assert git('rev-parse',candidate+':'+wf)==m['workflow_blob']
+              changed=git('rev-parse',m['base']+':'+wf)!=m['workflow_blob']
+              assert changed==m['workflow_changed']
+              if changed:
+                  # Only the authorised app writes workflow files. The job's narrower
+                  # token stages the asset objects with the base workflow restored.
+                  git('read-tree',candidate)
+                  git('restore','--source='+m['base'],'--staged','--',wf)
+                  data_tree=git('write-tree')
+                  env=dict(os.environ,GIT_AUTHOR_NAME='What10Things studio',GIT_COMMITTER_NAME='What10Things studio',
+                           GIT_AUTHOR_EMAIL='41898282+github-actions[bot]@users.noreply.github.com',
+                           GIT_COMMITTER_EMAIL='41898282+github-actions[bot]@users.noreply.github.com',
+                           GIT_AUTHOR_DATE='2000-01-01T00:00:00Z',GIT_COMMITTER_DATE='2000-01-01T00:00:00Z')
+                  data_sha=subprocess.check_output(['git','commit-tree',data_tree,'-p',m['base'],'-m','Stage verified studio asset objects '+candidate],env=env,text=True).strip()
+                  write_ref(data_sha,os.environ['OBJECTS'])
+                  receipt.update(status='objects-staged',objects=data_sha,objects_tree=data_tree)
+                  candidate=''
+              else:
+                  write_ref(candidate,os.environ['REVIEW'])
+                  receipt.update(status='review-staged',candidate=candidate)
+          with open(os.environ['GITHUB_OUTPUT'],'a') as out: print('candidate='+candidate,file=out)
+          pathlib.Path(os.environ['RECEIPT']).write_text(json.dumps(receipt,indent=2)+'\n')
+          print(json.dumps(receipt))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: expansion-import-receipt
+          path: ${{ runner.temp }}/import-receipt.json
+          retention-days: 14
+  arm:
+    needs: import
+    if: needs.import.outputs.candidate != ''
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.import.outputs.candidate }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Render every catalogue asset on the production architecture
+        working-directory: automation/popup_books
+        shell: bash
+        env:
+          CANDIDATE: ${{ needs.import.outputs.candidate }}
+          RUNNER_LABEL: ${{ runner.name }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$CANDIDATE"
+          test "$(uname -m)" = aarch64
+          npm ci --no-fund --no-audit
+          node --test production/assets/bank/bank.test.mjs
+          node production/assets/bank/check_bank.mjs
+          python3 - <<'PY'
+          import hashlib,json,os,pathlib,platform,subprocess
+          index=pathlib.Path('production/assets/bank/index.json').read_bytes()
+          db=json.loads(index)
+          assert len(db['assets'])==db['count']
+          receipt={'status':'passed','candidate':os.environ['CANDIDATE'],'tree':subprocess.check_output(['git','rev-parse','HEAD^{tree}'],text=True).strip(),'count':db['count'],'catalogue_sha256':hashlib.sha256(index).hexdigest(),'machine':platform.machine(),'runner':os.environ['RUNNER_LABEL'],'run_id':os.environ['GITHUB_RUN_ID'],'run_attempt':os.environ['GITHUB_RUN_ATTEMPT']}
+          print(json.dumps(receipt))
+          pathlib.Path(os.environ['RUNNER_TEMP'],'expansion-arm-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: expansion-arm-receipt
+          path: ${{ runner.temp }}/expansion-arm-receipt.json
+          retention-days: 14
