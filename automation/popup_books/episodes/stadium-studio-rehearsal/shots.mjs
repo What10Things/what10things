@@ -79,7 +79,8 @@ function plan(g, stage, p) {
     const local=stage==='trace-columns'?(p<.48?p/.48:(p-.48)/.52):p;
     const xx=columns[index],stop=lerp(474,313,ease(local));
     g.save();g.setLineDash([4,5]);line(g,[[xx,478],[xx,stop]],'#fdf0cf',2);g.restore();
-    disc(g,xx,stop,6,coral,'#4b3b2f',1);
+    line(g,[[xx,478],[xx,stop]],'#f6d695',6);
+    disc(g,xx,stop,11,coral,'#4b3b2f',2);
   } else if(stage==='outward'){
     arrow(g,[x+50,610],[x+37-split,610],brass);
     arrow(g,[x+w-50,610],[x+w-37+split,610],brass);
@@ -87,7 +88,9 @@ function plan(g, stage, p) {
   } else if(stage==='sightline'||stage==='centre-track'||stage==='last-clear'){
     const targets=stage==='centre-track'?[x+w/2]:columns;
     for(const xx of targets){
-      g.save();g.setLineDash([5,7]);line(g,[[xx,575],[xx,lerp(433,308,t)]],brass,1.8);g.restore();
+      const stop=lerp(546,308,t);
+      g.save();g.setLineDash([5,7]);line(g,[[xx,575],[xx,stop]],brass,3.2);g.restore();
+      disc(g,xx,stop,5.5,brass,ink,1);
     }
   }
 }
@@ -117,6 +120,66 @@ function support(g,p) {
   lettering(g,'Fixed steel supports',48,550,21,ivory,'Georgia, serif','bold');
 }
 
+function paperTry(g,p) {
+  page(g,'Cut the paper.','TABLETOP  /  SAME OUTLINE',true);
+  const x=93,y=243,w=293,h=284,split=[x+w*.24,x+w*.76];
+  g.fillStyle='#9c8965';g.fillRect(x+7,y+10,w,h);
+  shape(g,[[x,y],[x+w,y],[x+w,y+h],[x,y+h]],'#83a367','#4a6653',1.5);
+  for(let k=0;k<12;k+=2){g.fillStyle='#759a60';g.fillRect(x+1,y+1+k*h/12,w-2,h/12);}
+  g.strokeStyle=ivory;g.lineWidth=2;g.strokeRect(x+7,y+6,w-14,h-12);
+  line(g,[[x+7,y+h/2],[x+w-7,y+h/2]],ivory,2.5);
+  g.beginPath();g.arc(x+w/2,y+h/2,33,0,2*Math.PI);g.stroke();
+  for(const [i,xx] of split.entries()){
+    const u=ease(p*2-i),yy=y+u*h;
+    if(u<=0)continue;
+    line(g,[[xx,y],[xx,yy]],'#3a4430',3.6);
+    line(g,[[xx+2,y],[xx+2,yy]],'#c9c89b',1.2);
+    if(u<1){
+      g.save();g.translate(xx,yy);g.rotate(-.52);
+      shape(g,[[0,0],[-3,-18],[3,-18]],'#d8bc7a','#655e45',1);
+      shape(g,[[-3,-18],[-3,-83],[3,-83],[3,-18]],'#ad6039','#5e4b34',1);
+      shape(g,[[0,0],[-1,-5],[1,-5]],ink);g.restore();
+    }
+  }
+  line(g,[[x,545],[x,557],[x+w,557],[x+w,545]],'#765338',1.4);
+  lettering(g,'Same width before and after',80,603,20,'#354537','Georgia, serif','bold');
+}
+
+const stills=new Map();
+function plate(key) {
+  if(!stills.has(key)){
+    const c=new globalThis.OffscreenCanvas(1080,1920), ctx=c.getContext('2d');
+    ctx.scale(2.25,2.25);renderPitchShot(ctx,key,key==='halfway-line' ? .035 : 1);stills.set(key,c);
+  }
+  return stills.get(key);
+}
+function detail(g,p) {
+  page(g,'Find the join.','HALFWAY LINE  /  DETAIL');
+  const photograph=plate('halfway-line'), t=ease(p);
+  const cropWidth=lerp(407,232,t),cropHeight=lerp(251,143,t);
+  // Close in on the actual join and retain the same field landmarks as registration marks.
+  const sourceX=lerp(35,105,t), sourceY=lerp(261,330,t);
+  g.drawImage(photograph,sourceX*2.25,sourceY*2.25,cropWidth*2.25,cropHeight*2.25,31,251,418,258);
+  g.strokeStyle='#c4b695';g.lineWidth=1.5;g.strokeRect(31,251,418,258);
+  lettering(g,'The centre strip stays in its lane.',43,577,19,ivory,'Georgia, serif','bold');
+}
+function finalChoice(g,p) {
+  page(g,'What gives it away?','FROM THE STAND  /  TWO CLUES');
+  const panels=[
+    {key:'halfway-line',source:[53,300,377,147],y:221,h:155,label:'The halfway line',u:ease(p/.50)},
+    {key:'lower-field',source:[65,305,328,145],y:440,h:151,label:'The field underneath',u:ease((p-.42)/.50)}
+  ];
+  for(const row of panels){
+    const src=row.source.map(n=>n*2.25),w=406;
+    g.fillStyle='#172c2d';g.fillRect(37,row.y,w,row.h);
+    // A wipe travels across the painted line, then over the yard lines as the voice names each clue.
+    g.save();g.beginPath();g.rect(37,row.y,w*(.21+.79*row.u),row.h);g.clip();
+    g.drawImage(plate(row.key),...src,37,row.y,w,row.h);g.restore();
+    g.strokeStyle='#b6aa8b';g.lineWidth=1;g.strokeRect(37,row.y,w,row.h);
+    lettering(g,row.label,38,row.y-12,20,ivory,'Georgia, serif','bold');
+  }
+}
+
 function modules(g,p) {
   page(g,'One long section.','TRAY ASSEMBLY  /  DIAGRAM',true);
   const base=130,top=204,step=10.5;
@@ -140,6 +203,11 @@ function axes(g,mode,p) {
   shape(g,[[left,273],[left+133,273],[left+133,308],[left,308]],'#5e7877','#314d4c',2);
   line(g,[[left+8,279],[left+122,279]],'#a7b7aa',3);
   shape(g,[[left+133,283],[left+167+shift,283],[left+167+shift,298],[left+133,298]],'#a6b7af','#436361',1.5);
+  if(mode==='jack'){
+    const carriage=left+175+shift;
+    shape(g,[[carriage-11,268],[carriage+66,268],[carriage+73,278],[carriage+73,312],[carriage-11,312]],'#809a6e','#4b6359',2);
+    line(g,[[carriage-10,272],[carriage+65,272]],'#c6c3a2',2.5);
+  }
   disc(g,left+175+shift,290,12,'#7c8475','#404f43',2);disc(g,left+175+shift,290,4,'#d9bd8a');
   lettering(g,'Hydraulic jack',left,253,17,'#304b40','sans-serif','bold');
   arrow(g,[left+3,335],[left+109+shift,335],'#a15438',2);
@@ -170,12 +238,21 @@ function level(g,mode,p) {
   lettering(g,'Grass',306,yTop-12,15,ivory,'sans-serif','bold');
   lettering(g,'Synthetic',305,yLow+33,15,ivory,'sans-serif','bold');
   line(g,[[425,yTop],[435,yTop],[435,yLow],[425,yLow]],brass,1.5);
-  if(mode==='measure')lettering(g,'1.65 m',177,540,37,brass,'Georgia, serif','bold');
+  if(mode==='measure'){
+    const ruler=lerp(yTop,yLow,ease(p));
+    line(g,[[262,yTop],[262,ruler]],brass,5);
+    for(let j=0;j<12;j++){const yy=yTop+j*(yLow-yTop)/11;if(yy<=ruler)line(g,[[262,yy],[j%2?271:279,yy]],brass,1.5);}
+    lettering(g,'1.65 m',177,540,37,brass,'Georgia, serif','bold');
+  }
   else {
     const travel=(mode==='ramp'?.15:p)*2.8;
     const xx=lerp(x0,x3,clamp(travel/2.8));
     const routeY=xx<x1?yTop:xx<x2?lerp(yTop,yy,(xx-x1)/(x2-x1)):yy;
-    disc(g,xx,routeY-8,5,coral,ink,1);
+    const path=[[x0,yTop-3]];
+    if(xx>=x1)path.push([x1,yTop-3]);
+    if(xx>=x2)path.push([x2,yy-3]);
+    path.push([xx,routeY-3]);line(g,path,'#e5bb79',5);
+    disc(g,xx,routeY-8,7,coral,ink,1);
   }
 }
 
@@ -188,7 +265,11 @@ function timeWindow(g,p) {
     const rad=i*Math.PI/30,dx=Math.sin(rad),dy=-Math.cos(rad);
     line(g,[[cx+(r-6)*dx,cy+(r-6)*dy],[cx+(r-(i%5?11:19))*dx,cy+(r-(i%5?11:19))*dy]],i%5?'#9aa797':ivory,i%5?1:2);
   }
-  g.beginPath();g.arc(cx,cy,r-25,-Math.PI/2,-Math.PI/2+2*Math.PI*25/60*ease(p));g.strokeStyle=brass;g.lineWidth=5;g.stroke();
+  const angle=-Math.PI/2+2*Math.PI*25/60*ease(p);
+  g.beginPath();g.moveTo(cx,cy);g.arc(cx,cy,r-20,-Math.PI/2,angle);g.closePath();g.fillStyle='#b4a16d55';g.fill();
+  g.beginPath();g.arc(cx,cy,r-25,-Math.PI/2,angle);g.strokeStyle=brass;g.lineWidth=5;g.stroke();
+  line(g,[[cx,cy],[cx+(r-29)*Math.cos(angle),cy+(r-29)*Math.sin(angle)]],'#d2b17d',2);
+  disc(g,cx,cy,4,brass);
   lettering(g,'≈25',cx-66,cy+16,70,ivory,'Georgia, serif','bold');
   tracking(g,'MINUTES',cx-33,cy+53,12,brass,1.7);
   lettering(g,'Slide in or out',155,593,21,ivory,'Georgia, serif','bold');
@@ -201,10 +282,10 @@ const bank={
   'paint-on-tray':['undercarriage',.63,1],'storage-run':['pillars',.46,1],
   'lower-grass':['pillars',.61,.88],'yard-markings':['lower-field',0,1],
   'empty-bowl':['pillars',.86,1],'return-wide':['return',0,.34],
-  'final-seam':['halfway-line',.05,1],'seam-open':['halfway-line',0,.04],
-  'final-line':['halfway-line',.82,1], 'final-deck':['pillars',.025,.035],
+  'final-seam':['halfway-line',.05,1],
+  'final-line':['halfway-line',.82,1],
 };
-const plans=new Set(['first-clearance','blocked-path','trace-columns','slices','cut-paper','centre-track','outward','sightline','through','last-clear']);
+const plans=new Set(['first-clearance','blocked-path','trace-columns','slices','centre-track','outward','sightline','through','last-clear']);
 
 export function renderShot(g,id,progress) {
   if (bank[id]) {
@@ -214,6 +295,9 @@ export function renderShot(g,id,progress) {
   g.save();g.lineJoin='round';g.lineCap='round';
   try {
     if(plans.has(id))plan(g,id,progress);
+    else if(id==='cut-paper')paperTry(g,progress);
+    else if(id==='seam-open')detail(g,progress);
+    else if(id==='final-deck')finalChoice(g,progress);
     else if(id==='support-tree')support(g,progress);
     else if(id==='module-array')modules(g,progress);
     else if(id==='hydraulics'||id==='electric-drive'||id==='two-moves')axes(g,{'hydraulics':'jack','electric-drive':'motor','two-moves':'both'}[id],progress);
