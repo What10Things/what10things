@@ -1,0 +1,98 @@
+name: Prepare director asset options on ARM
+on:
+  workflow_run:
+    workflows: ['Signal director asset request']
+    types: [completed]
+    branches: ['asset-options/**']
+  workflow_dispatch:
+    inputs:
+      request_branch:
+        description: Request branch beginning with asset-options/
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  prepare:
+    if: >-
+      github.event.repository.private == false &&
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch) &&
+      (github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_repository.full_name == github.repository))
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 20
+    steps:
+      - name: Check out the trusted worker at this event's default-branch commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: trusted-engine
+          persist-credentials: false
+          sparse-checkout: |
+            automation/popup_books/production/assets
+      - name: Isolate the worker and read the request JSON from its exact commit
+        shell: bash
+        env:
+          REQUEST_BRANCH: ${{ inputs.request_branch || github.event.workflow_run.head_branch }}
+          SIGNAL_SHA: ${{ github.event.workflow_run.head_sha }}
+          READ_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$REQUEST_BRANCH" == asset-options/?* ]]
+          git check-ref-format "refs/heads/$REQUEST_BRANCH"
+          source_dir="$GITHUB_WORKSPACE/trusted-engine"
+          code_sha=$(git -C "$source_dir" rev-parse HEAD)
+          [[ "$code_sha" == "$GITHUB_SHA" ]]
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            ref_line=$(git -C "$source_dir" ls-remote --exit-code --heads origin "refs/heads/$REQUEST_BRANCH")
+            request_sha=${ref_line%%$'\t'*}
+          else
+            request_sha=$SIGNAL_SHA
+          fi
+          [[ "$request_sha" =~ ^[0-9a-f]{40}$ ]]
+          job_dir=$(mktemp -d "$RUNNER_TEMP/director-assets.XXXXXXXX")
+          echo "ASSET_JOB_DIR=$job_dir" >> "$GITHUB_ENV"
+          mkdir "$job_dir/engine" "$job_dir/artifact"
+          cp "$source_dir/automation/popup_books/"package{,-lock}.json "$job_dir/engine/"
+          cp -a "$source_dir/automation/popup_books/production" "$job_dir/engine/"
+          curl --fail --silent --show-error --retry 2 --max-time 45 --max-filesize 65536 \
+            -H "Authorization: Bearer $READ_TOKEN" -H 'Accept: application/vnd.github.raw+json' \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/contents/automation/popup_books/asset-request.json?ref=$request_sha" \
+            -o "$job_dir/request.json"
+          echo "ASSET_REQUEST_SHA=$request_sha" >> "$GITHUB_ENV"
+          echo "ASSET_CODE_SHA=$code_sha" >> "$GITHUB_ENV"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Prepare the director's review set
+        shell: bash
+        env:
+          ASSET_REQUEST_BRANCH: ${{ inputs.request_branch || github.event.workflow_run.head_branch }}
+        run: |
+          set -euo pipefail
+          cd "$ASSET_JOB_DIR/engine"
+          npm ci --no-audit --no-fund
+          node production/assets/asset-options/worker.mjs "$ASSET_JOB_DIR/request.json" "$ASSET_JOB_DIR/artifact"
+      - name: Keep the request decision, comparison sheet and individual artwork
+        id: artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: director-asset-options-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ env.ASSET_JOB_DIR }}/artifact/
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 3
+      - name: Link the portable result
+        env:
+          ARTIFACT_URL: ${{ steps.artifact.outputs.artifact-url }}
+        run: echo "[Download the director's artwork options]($ARTIFACT_URL)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Remove the isolated attempt
+        if: always() && env.ASSET_JOB_DIR != ''
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$ASSET_JOB_DIR" == "$RUNNER_TEMP"/director-assets.* ]]; then
+            rm -rf -- "$ASSET_JOB_DIR"
+          fi

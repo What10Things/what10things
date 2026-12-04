@@ -1,0 +1,15 @@
+name: Signal director asset request
+on:
+  push:
+    branches: ['asset-options/**']
+    paths:
+      - automation/popup_books/asset-request.json
+permissions: {}
+jobs:
+  signal:
+    if: github.event.deleted == false && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Signal the default-branch artwork worker
+        run: echo 'Artwork request received.'

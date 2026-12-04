@@ -10,6 +10,7 @@ import {searchAssets,sequenceAssets,preloadAssets,draw} from './bank.mjs';
 const root=path.dirname(fileURLToPath(import.meta.url));
 const db=JSON.parse(fs.readFileSync(path.join(root,'index.json')));
 assert.ok(db.assets.length >= 1000 && db.count === db.assets.length);
+const all = searchAssets('', {limit: Number.MAX_SAFE_INTEGER});
 const additions = db.assets.filter(row => row.collection === 'expansion-02');
 assert.ok(additions.length >= 1000, 'Incomplete second collection');
 for (const row of additions) {
@@ -25,8 +26,8 @@ for (const name of sequences) {
 const digests=new Set();
 const canvas=createCanvas(96,96);
 const ctx=canvas.getContext('2d');
-for (let i=0;i<db.assets.length;i+=20) {
-  const group=db.assets.slice(i,i+20);
+for (let i=0;i<all.length;i+=20) {
+  const group=all.slice(i,i+20);
   for (const row of group) {
     assert.ok(row.tags.length && row.source && row.license && row.title);
     const file=fs.readFileSync(path.join(root,row.path));

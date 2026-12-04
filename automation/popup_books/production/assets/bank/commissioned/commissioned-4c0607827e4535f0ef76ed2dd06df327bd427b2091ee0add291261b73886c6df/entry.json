@@ -1,0 +1,24 @@
+{
+  "title": "How the lens straightens the light",
+  "view": "cross-section",
+  "kind": "scene",
+  "width": 720,
+  "height": 1280,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "Fresnel lighthouse optics",
+    "cross-section",
+    "Show how a lighthouse lens redirects the lamp light into a beam.",
+    "lamp",
+    "lens",
+    "beam"
+  ],
+  "source": "What10Things original procedural illustration",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "id": "commissioned-4c0607827e4535f0ef76ed2dd06df327bd427b2091ee0add291261b73886c6df",
+  "sha256": "4c0607827e4535f0ef76ed2dd06df327bd427b2091ee0add291261b73886c6df",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-4c0607827e4535f0ef76ed2dd06df327bd427b2091ee0add291261b73886c6df/art.svg"
+}

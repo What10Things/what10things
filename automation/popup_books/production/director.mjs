@@ -33,6 +33,13 @@ export function compileDirection(plan, episode, timing) {
         typeof shot.action !== 'string' || !shot.action.trim()) {
       throw new Error(`Shot ${index + 1}: specify the shot ID, kind, editorial beat and visible action`);
     }
+    if (shot.assetChoice !== undefined && (shot.kind !== 'illustration' ||
+        typeof shot.assetChoice !== 'string' || !shot.assetChoice.trim())) {
+      throw new Error(`Shot ${shot.id}: assetChoice must name a request on an illustration shot`);
+    }
+    if (shot.illustration !== undefined && (shot.illustration !== 'asset-only' || !shot.assetChoice)) {
+      throw new Error(`Shot ${shot.id}: use illustration "asset-only" with a selected scene request`);
+    }
     if (used.has(shot.id) && !shot.callback?.trim()) {
       throw new Error(`Explain what the viewer now learns when reusing shot ${shot.id}`);
     }
@@ -58,8 +65,26 @@ export async function loadDirector(episodeDir, episode, timing) {
   const filename = path.join(episodeDir, 'direction.json');
   if (!fs.existsSync(filename)) return null;
   const shots = compileDirection(JSON.parse(fs.readFileSync(filename)), episode, timing);
+  const choices = new Map();
+  const requests = [...new Set(shots.map(s => s.assetChoice).filter(Boolean))];
+  if (requests.length) {
+    const {loadAssetChoice} = await import('./assets/asset-options/store.mjs');
+    for (const request of requests) {
+      const choice = await loadAssetChoice(episodeDir, request);
+      if (choice?.brief?.id !== request || !['scene', 'cutout'].includes(choice.kind) ||
+          typeof choice.draw !== 'function') {
+        throw new Error(`Invalid selected artwork for request ${request}`);
+      }
+      choices.set(request, choice);
+    }
+  }
+  for (const shot of shots) {
+    if (shot.illustration === 'asset-only' && choices.get(shot.assetChoice).kind !== 'scene') {
+      throw new Error(`Shot ${shot.id}: an asset-only shot requires a scene; compose the cutout in shots.mjs`);
+    }
+  }
   let renderShot;
-  if (shots.some(s => s.kind === 'illustration')) {
+  if (shots.some(s => s.kind === 'illustration' && s.illustration !== 'asset-only')) {
     ({renderShot} = await import(pathToFileURL(path.resolve(episodeDir, 'shots.mjs')).href));
     if (typeof renderShot !== 'function') throw new Error('shots.mjs must export renderShot');
   }
@@ -69,9 +94,25 @@ export async function loadDirector(episodeDir, episode, timing) {
       const shot = shots.findLast(s => s.start <= t);
       const progress = Math.min(1, Math.max(0, (t - shot.start) / (shot.end - shot.start)));
       if (shot.kind === 'book') return false;
-      if (renderShot(g, shot.id, progress, {t, shot}) !== true) {
+      const choice = choices.get(shot.assetChoice);
+      if (shot.illustration === 'asset-only') {
+        // book.mjs scales a 480-unit-wide 9:16 composition onto the master.
+        choice.draw(g, 0, 0, 480, 480 * 16 / 9, 'cover');
+        return true;
+      }
+      let paintedChoice = false;
+      const context = {t, shot};
+      if (choice) {
+        context.assetChoice = {...choice, draw(ctx, ...args) {
+          if (ctx !== g) throw new Error(`Shot ${shot.id}: draw the selected artwork on the shot canvas`);
+          choice.draw(ctx, ...args);
+          paintedChoice = true;
+        }};
+      }
+      if (renderShot(g, shot.id, progress, context) !== true) {
         throw new Error(`Missing illustration for shot ${shot.id}`);
       }
+      if (choice && !paintedChoice) throw new Error(`Shot ${shot.id} did not draw asset choice ${shot.assetChoice}`);
       return true;
     },
   };

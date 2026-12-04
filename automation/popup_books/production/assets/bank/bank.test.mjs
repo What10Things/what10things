@@ -138,3 +138,22 @@ test('credits follow the final asset list, preserve individual works and group s
   assert.equal(bad.status, 1);
   assert.equal(bad.stdout, '');
 });
+
+test('an unpublished or interrupted directory never enters bank search or credits', async t => {
+  const dir = await mkdtemp(join(here,'.test-unpublished-'));
+  t.after(() => rm(dir,{recursive:true,force:true}));
+  await copyFile(join(here,'bank.mjs'),join(dir,'bank.mjs'));
+  const doc={version:1,assets:[{id:'base',title:'Crown',kind:'cutout',category:'objects',
+    width:24,height:24,path:'art/objects/crown.svg',tags:['crown'],source:'Studio',
+    license:'Project artwork',source_url:'https://example.org/'}]};
+  await writeFile(join(dir,'index.json'),JSON.stringify(doc));
+  const bank=await import(pathToFileURL(join(dir,'bank.mjs')).href);
+  assert.equal(bank.searchAssets('crown').length,1);
+  const hidden=join(dir,'commissioned','.pending-interrupted');
+  await mkdir(hidden,{recursive:true});
+  await writeFile(join(hidden,'entry.json'),'incomplete');
+  await mkdir(join(dir,'commissioned','commissioned-'+'a'.repeat(64)));
+  assert.equal(bank.searchAssets('crown').length,1);
+  assert.equal(bank.creditsForAssets(['base'])[0].sourceUrl,'https://example.org/');
+  await assert.rejects(bank.readBankAsset('../entry.json'),/Unknown asset/);
+});

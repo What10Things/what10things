@@ -1,18 +1,21 @@
 /**
  * Resolve original/cleared assets on disk and prepare a complete episode working set.
- * Search reads only index.json. Preload once before the frame loop. A successful
+ * Search reads the base index and published commissioned manifests. Preload once before the frame loop. A successful
  * preload atomically replaces the active set and reuses matching renditions.
  * A set may contain 96 images and 160 MiB of decoded RGBA pixels. Replacement
  * can temporarily hold both sets. Decoder overhead is in addition to these limits.
  */
-import { readFileSync } from 'node:fs';
-import { readFile } from 'node:fs/promises';
+import { createHash } from 'node:crypto';
+import { readFileSync, readdirSync } from 'node:fs';
+import { chmod, mkdir, mkdtemp, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
-import { dirname, join, resolve, sep } from 'node:path';
+import { dirname, extname, join, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const directory = dirname(fileURLToPath(import.meta.url));
 const require = createRequire(import.meta.url);
+const commissionedDir = join(directory, 'commissioned');
+const commissionedId = /^commissioned-([a-f0-9]{64})$/;
 const maxAssets = 96;
 const maxBytes = 160 * 1024 * 1024;
 const maxRasterEdge = 4096;
@@ -72,7 +75,15 @@ function tokens(value) {
     .filter(Boolean).map(word => aliases.get(word) ?? word);
 }
 
-function filePath(row) {
+function filePath(row, commissioned = false) {
+  if (commissioned) {
+    const digest = commissionedId.exec(row.id)?.[1];
+    if (!digest || row.sha256 !== digest ||
+        !['svg', 'png', 'webp'].some(ext => row.path === `commissioned/${row.id}/art.${ext}`)) {
+      throw new Error(`Invalid commissioned asset path or digest: ${row.id}`);
+    }
+    return join(directory, row.path);
+  }
   const path = row.path;
   if (typeof path !== 'string' || !path.startsWith('art/') || path.includes('\\') ||
       path.split('/').some(part => part === '..' || part === '.' || !part)) {
@@ -83,34 +94,108 @@ function filePath(row) {
   return location;
 }
 
+function addRow(index, row, commissioned = false) {
+  if (typeof row.id !== 'string' || !row.id || index.byId.has(row.id) ||
+      typeof row.title !== 'string' || typeof row.kind !== 'string' ||
+      typeof row.category !== 'string' || !Array.isArray(row.tags) ||
+      !Number.isSafeInteger(row.width) || row.width < 1 ||
+      !Number.isSafeInteger(row.height) || row.height < 1) {
+    throw new Error(`Invalid or duplicate asset: ${row.id}`);
+  }
+  const asset = Object.freeze({ ...row, tags: Object.freeze([...row.tags]) });
+  const titleWords = tokens(asset.title);
+  const entry = {
+    asset, location: filePath(asset, commissioned), title: normalise(asset.title), id: normalise(asset.id),
+    titleKey: titleWords.join(' '), titleWordCount: titleWords.length,
+    titleTokens: new Set(titleWords), categoryKey: tokens(asset.category).join(' '),
+    terms: new Set(tokens([asset.id, asset.title, asset.category, asset.kind, asset.family, asset.view,
+      asset.source, asset.artist, asset.accession, asset.date, asset.medium, asset.sequence, asset.state,
+      ...asset.tags].filter(Boolean).join(' '))),
+  };
+  index.byId.set(asset.id, entry);
+  if (asset.sha256 && !index.byDigest.has(asset.sha256)) index.byDigest.set(asset.sha256, entry);
+  index.entries.push(entry);
+}
+
 function getCatalogue() {
-  if (catalogue) return catalogue;
-  const doc = JSON.parse(readFileSync(join(directory, 'index.json'), 'utf8'));
-  if (doc.version !== 1 || !Array.isArray(doc.assets)) throw new Error('Unsupported asset catalogue');
-  const byId = new Map();
-  const entries = doc.assets.map(row => {
-    if (typeof row.id !== 'string' || !row.id || byId.has(row.id) ||
-        typeof row.title !== 'string' || typeof row.kind !== 'string' ||
-        typeof row.category !== 'string' || !Array.isArray(row.tags) ||
-        !Number.isSafeInteger(row.width) || row.width < 1 ||
-        !Number.isSafeInteger(row.height) || row.height < 1) {
-      throw new Error(`Invalid or duplicate asset: ${row.id}`);
-    }
-    const asset = Object.freeze({ ...row, tags: Object.freeze([...row.tags]) });
-    const titleWords = tokens(asset.title);
-    const entry = {
-      asset, location: filePath(asset), title: normalise(asset.title), id: normalise(asset.id),
-      titleKey: titleWords.join(' '), titleWordCount: titleWords.length,
-      titleTokens: new Set(titleWords), categoryKey: tokens(asset.category).join(' '),
-      terms: new Set(tokens([asset.id, asset.title, asset.category, asset.kind, asset.family,
-        asset.source, asset.artist, asset.accession, asset.date, asset.medium, asset.sequence, asset.state,
-        ...asset.tags].filter(Boolean).join(' '))),
-    };
-    byId.set(asset.id, entry);
-    return entry;
-  });
-  catalogue = { entries, byId };
+  if (!catalogue) {
+    const doc = JSON.parse(readFileSync(join(directory, 'index.json'), 'utf8'));
+    if (doc.version !== 1 || !Array.isArray(doc.assets)) throw new Error('Unsupported asset catalogue');
+    const index = {entries: [], byId: new Map(), byDigest: new Map(), commissioned: new Set()};
+    for (const row of doc.assets) addRow(index, row);
+    catalogue = index;
+  }
+  // Only complete, renamed directories are visible. Another worker may approve
+  // an asset after this process loads the base catalogue.
+  let directories;
+  try { directories = readdirSync(commissionedDir, {withFileTypes: true}); }
+  catch (error) { if (error.code === 'ENOENT') return catalogue; throw error; }
+  for (const dir of directories) {
+    if (!dir.isDirectory() || !commissionedId.test(dir.name) || catalogue.commissioned.has(dir.name)) continue;
+    let row;
+    try { row = JSON.parse(readFileSync(join(commissionedDir, dir.name, 'entry.json'), 'utf8')); }
+    catch (error) { if (error.code === 'ENOENT') continue; throw error; }
+    if (row.id !== dir.name || row.origin !== 'director-commission' ||
+        !row.source || !row.license || !row.source_url) throw new Error(`Invalid commissioned entry: ${dir.name}`);
+    addRow(catalogue, row, true);
+    catalogue.commissioned.add(row.id);
+  }
   return catalogue;
+}
+
+/** Read a published asset with its exact verified bytes and original rights record. */
+export async function readBankAsset(id) {
+  const entry = getCatalogue().byId.get(id);
+  if (!entry) throw new Error(`Unknown asset ID: ${id}`);
+  const bytes = await readFile(entry.location);
+  if (createHash('sha256').update(bytes).digest('hex') !== entry.asset.sha256) {
+    throw Object.assign(new Error(`Asset digest mismatch: ${id}`), {code: 'ERR_ASSET_INTEGRITY'});
+  }
+  return {asset: entry.asset, bytes, ext: extname(entry.location).slice(1)};
+}
+
+function compatible(existing, proposed) {
+  const keys = ['kind', 'width', 'height', 'source', 'license', 'credit', 'credit_line', 'artist', 'changes', 'source_revision'];
+  if (keys.some(key => (existing[key] ?? '') !== (proposed[key] ?? ''))) return false;
+  const url = value => value ? new URL(value).href : '';
+  return url(existing.source_url) === url(proposed.source_url) && url(existing.license_url) === url(proposed.license_url);
+}
+
+/** Publish one approved file and its metadata as an indivisible, immutable directory. */
+export async function saveApprovedAsset(metadata, ext, content) {
+  // Keep the published bytes immutable across the asynchronous writes.
+  const bytes = Buffer.from(content);
+  const sha256 = createHash('sha256').update(bytes).digest('hex');
+  const id = 'commissioned-' + sha256;
+  const row = {...metadata, id, sha256, origin: 'director-commission', path: `commissioned/${id}/art.${ext}`};
+  // Validate the complete record before exposing it to the shared index.
+  if (!row.source || !row.license || !row.source_url) throw new Error('Missing approved asset rights');
+  addRow({entries: [], byId: new Map(), byDigest: new Map()}, row, true);
+  const index = getCatalogue();
+  const existing = index.byDigest.get(sha256);
+  if (index.byId.has(id) && index.byId.get(id).asset.sha256 !== sha256) throw new Error(`Asset ID already exists: ${id}`);
+  async function validateWinner(existingId) {
+    const winner = await readBankAsset(existingId);
+    if (winner.ext !== ext || !compatible(winner.asset, row)) {
+      throw new Error(`Artwork already exists with conflicting format, dimensions or attribution: ${existingId}`);
+    }
+    return existingId;
+  }
+  if (existing) return validateWinner(existing.asset.id);
+  await mkdir(commissionedDir, {recursive: true});
+  const staging = await mkdtemp(join(commissionedDir, '.pending-'));
+  try {
+    await writeFile(join(staging, `art.${ext}`), bytes, {flag: 'wx'});
+    await writeFile(join(staging, 'entry.json'), JSON.stringify(row, null, 2) + '\n', {flag: 'wx'});
+    await chmod(staging, 0o755 & ~process.umask());
+    try { await rename(staging, join(commissionedDir, id)); }
+    catch (error) {
+      if (!['EEXIST', 'ENOTEMPTY'].includes(error.code)) throw error;
+    }
+    return await validateWinner(id);
+  } finally {
+    await rm(staging, {recursive: true, force: true});
+  }
 }
 
 /** Require all search terms; exact titles, then exact IDs, rank before tag matches. */
@@ -187,7 +272,7 @@ async function prepare(ids, edge) {
       next.set(asset.id, previous);
       continue;
     }
-    const bytes = await readFile(location);
+    const bytes = asset.origin === 'director-commission' ? (await readBankAsset(asset.id)).bytes : await readFile(location);
     let image = await loadImage(isVector ? resizeSvg(bytes, asset, width, height) : bytes);
     if (isVector && (image.width !== width || image.height !== height)) {
       throw new Error(`Vector raster dimensions do not match the requested rendition: ${asset.id}`);
@@ -253,7 +338,13 @@ function assetCredit(row) {
   let words;
   let group;
   let licenseUrl = row.license_url || (row.license === 'CC0-1.0' ? cc0Url : '');
-  if (row.origin === 'museum-mount') {
+  if (row.origin === 'director-commission') {
+    words = row.credit || row.credit_line ? [row.credit || row.credit_line] : row.license === 'Project artwork'
+      ? [row.source, 'Commissioned editorial illustrations'] : [row.title, row.source];
+    if (row.artist && !words.some(part => normalise(part).includes(normalise(row.artist)))) words.push(row.artist);
+    if (!words.some(part => normalise(part).includes(normalise(row.source)))) words.push(row.source);
+    if (row.changes && !words.includes(row.changes)) words.push(row.changes);
+  } else if (row.origin === 'museum-mount') {
     words = [row.title, row.artist, row.date, row.source, row.accession, row.credit_line];
     group = row.id;
   } else if (row.credit) {
@@ -272,7 +363,10 @@ function assetCredit(row) {
     group = row.id;
   }
   const parts = words.filter(Boolean);
-  if (!parts.some(part => part.split(' · ').includes(row.license))) parts.push(row.license);
+  const includesLicense = parts.some(part => row.origin === 'director-commission'
+    ? (' ' + normalise(part) + ' ').includes(' ' + normalise(row.license) + ' ')
+    : part.split(' · ').includes(row.license));
+  if (!includesLicense) parts.push(row.license);
   const credit = parts.join(' · ');
   const record = {assetIds: [row.id], credit, sourceUrl: row.source_url, license: row.license, licenseUrl};
   // Group shared pack and map notices only if source, terms and wording also match.
