@@ -496,12 +496,202 @@
           "run_url": "https://github.com/What10Things/what10things/actions/runs/47002516627",
           "slug": "amoc-ocean-current",
           "source_key": "popup:2026-12-03:amoc-ocean-current"
+        },
+        "popup:2026-12-04:spurs-sliding-pitch": {
+          "episode": {
+            "analytics_note": "Caine averaged 9.85 seconds at 23 hours and Planet X2 averaged 7.52 seconds at 56 hours. No comparable three-second retention or 48-hour reach snapshots. Test the physical puzzle with a moving model.",
+            "closing_question": "Which would you watch from underneath, the wheels or the moving tunnel?",
+            "dialogue": [
+              [
+                "Where do Spurs park the pitch?"
+              ],
+              [
+                "Under the South Stand.",
+                "Watch the white halfway line.",
+                "Two gaps open up in it.",
+                "The pitch can now travel in three long strips, and a second playing field appears underneath.",
+                "There's a reason for those gaps.",
+                "At the far end of the journey, two enormous steel columns are standing in the way."
+              ],
+              [
+                "Hang on.",
+                "What exactly goes into the garage?",
+                "Just the grass?"
+              ],
+              [
+                "Think of taking a plant indoors.",
+                "You could pull it out of the soil, or you could pick up the whole pot.",
+                "Tottenham does something much closer to the second one.",
+                "The living surface travels on steel trays.",
+                "Each strip runs all the way from one end of the pitch to the other.",
+                "The grass stays the right way up throughout the journey.",
+                "Try following a single blade in the corner. Its neighbours on the same tray travel with it.",
+                "If you were to roll the turf up like a carpet, that patch would bend. Here it's the wheels underneath that turn."
+              ],
+              [
+                "Couldn't one big tray just roll straight back?"
+              ],
+              [
+                "Try it with this paper pitch.",
+                "Push the solid rectangle towards the stand and its front edge runs straight into the supports.",
+                "Those columns branch out like trees to carry the stand above them.",
+                "You can't shift them out of the way between matches.",
+                "So let's put our rectangle back and make two cuts along its length.",
+                "Now we've got three pieces to steer.",
+                "Here's a way to see the problem from your seat. Look along the touchline, then look up into the rows behind the goal.",
+                "The space beneath those seats looks like an inviting place to put a pitch. But the very seats you're looking at need something underneath to hold them up."
+              ],
+              [
+                "Steer them where?",
+                "Surely the cut itself is much too narrow?"
+              ],
+              [
+                "Exactly.",
+                "Cutting alone buys you almost no space.",
+                "Watch the middle strip.",
+                "It stays in line while the outside strips each move sideways by about a metre and twenty centimetres.",
+                "Now there are two clear lanes between the strips.",
+                "Line each lane up with a column.",
+                "The grass can pass on either side while the stand stays exactly where it is."
+              ],
+              [
+                "That's quite a load to push.",
+                "What's underneath each strip?"
+              ],
+              [
+                "Each of the three long sections is built from thirty-three smaller trays.",
+                "Together they make a much bigger moving structure than a row of plant pots.",
+                "Look underneath one edge and you can see the principle.",
+                "Steel wheels carry the weight on rails.",
+                "Hydraulic jacks do the sideways shift.",
+                "Electric motors drive the journey along the length of the field.",
+                "Picture the two directions on a map. Moving east or west lines up the gap. Moving south actually parks the grass.",
+                "Getting one of those movements right doesn't get you the other. A perfectly straight run south is precisely what went wrong with our first paper rectangle."
+              ],
+              [
+                "So once the grass is away, do they bring another pitch in?"
+              ],
+              [
+                "Look at the patch we've just uncovered.",
+                "The second surface was already there, one level down.",
+                "It's synthetic turf for American football.",
+                "The football club can keep its real grass out of the way while the lower field is in use.",
+                "The two teams can play inside the same bowl without asking one patch of grass to do both jobs."
+              ],
+              [
+                "But wouldn't the players come out of the tunnel at the wrong height?"
+              ],
+              [
+                "That's the bit you miss if you only watch the middle.",
+                "The edge has to change height too.",
+                "The pitch surround and the tunnel ramps move to meet the level that's in use.",
+                "There's a metre and sixty-five centimetres between the two levels.",
+                "Imagine leaving the edge up at grass height and then trying to step onto the lower field.",
+                "Now follow the route a player would take, rather than following the grass. Start in the tunnel, come up the ramp and walk out to the touchline.",
+                "All those surfaces have to meet. Lifting one piece by the right amount still leaves a step if the next piece hasn't gone with it."
+              ],
+              [
+                "How quickly can they get the grass back for football?"
+              ],
+              [
+                "The trays take around twenty-five minutes to slide into or out of place.",
+                "That's the time for moving the pitch.",
+                "Getting the rest of a stadium ready for a different event is a separate job.",
+                "Watch the return journey from above.",
+                "The three strips emerge from their bays, still spaced apart, until the columns are safely behind them.",
+                "It's easier to spot the trick on the way back. While the strips are beside the columns you can see exactly what the gaps are for.",
+                "Once their ends clear the supports, the empty space has finished its job. Now it can disappear too."
+              ],
+              [
+                "What happens to those gaps under a player's boots?"
+              ],
+              [
+                "Watch the halfway line.",
+                "Its two outer sections move back towards the middle as the trays close sideways.",
+                "The three pieces meet, the lines match up, and a player sees one continuous pitch.",
+                "The columns never moved.",
+                "It was the shape of the pitch that changed to get round them.",
+                "Which would you watch from underneath, the wheels or the moving tunnel?"
+              ]
+            ],
+            "hashtags": [
+              "TottenhamHotspur",
+              "RetractablePitch",
+              "StadiumEngineering"
+            ],
+            "opening_sound": "click",
+            "publication_date": "2026-12-04",
+            "research_note": "GB RSS also checked. No TikTok organic search signal. Latest Discovery run 47212609762 returned 40105. No owner export in Dropbox or current Studio Inspiration table available.",
+            "sources": [
+              "https://arx.co.uk/projects/tottenham-hotspur-fc/",
+              "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/tottenham-hotspur-stadium",
+              "https://www.tottenhamhotspur.com/news/998095/retractable-pitch-test-a-success-at-new-stadium",
+              "https://www.tottenhamhotspur.com/news/1047431/first-tray-for-retractable-pitch-delivered-to-new-stadium"
+            ],
+            "title": [
+              "The Pitch",
+              "That Parks"
+            ],
+            "trend": {
+              "metric_label": "approximate search volume",
+              "note": "Highest observed volume. Fixture is the editorial lead for stadium engineering. No match result is claimed.",
+              "observed_at": "2026-12-04T00:02:00Z",
+              "provider": "Google Trends GB Trending Now full table",
+              "query": "spurs vs fulham",
+              "region": "GB",
+              "source_url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+              "volume": "200K+",
+              "window": "24 hours"
+            },
+            "trend_signals": [
+              {
+                "metric_label": "approximate search volume",
+                "note": "Highest observed volume. Fixture is the editorial lead for stadium engineering. No match result is claimed.",
+                "observed_at": "2026-12-04T00:02:00Z",
+                "provider": "Google Trends GB Trending Now full table",
+                "query": "spurs vs fulham",
+                "region": "GB",
+                "source_url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+                "volume": "200K+",
+                "window": "24 hours"
+              }
+            ],
+            "youtube_short": {
+              "cover": {
+                "headline_lines": [
+                  "WHERE SPURS",
+                  "PARK GRASS"
+                ],
+                "label": "TOTTENHAM HOTSPUR"
+              },
+              "description": "Tottenham Hotspur’s retractable pitch splits into three grass strips. Follow the trays past the South Stand columns and watch the halfway line fit back together.",
+              "hashtags": [
+                "TottenhamHotspur",
+                "RetractablePitch"
+              ],
+              "pair_indices": [
+                0,
+                2,
+                3,
+                5,
+                8
+              ],
+              "title": "How does Tottenham Hotspur slide its pitch past two steel columns?"
+            }
+          },
+          "head_sha": "951e25ddf4e9c2c018246588d3d419d297d19a66",
+          "publication_date": "2026-12-04",
+          "run_id": 47233763931,
+          "run_url": "https://github.com/What10Things/what10things/actions/runs/47233763931",
+          "slug": "spurs-sliding-pitch",
+          "source_key": "popup:2026-12-04:spurs-sliding-pitch"
         }
       },
       "runs": {
         "46545244659": "popup:2026-12-01:planet-x2",
         "46778923661": "popup:2026-12-02:michael-caine-two-names",
-        "47002516627": "popup:2026-12-03:amoc-ocean-current"
+        "47002516627": "popup:2026-12-03:amoc-ocean-current",
+        "47233763931": "popup:2026-12-04:spurs-sliding-pitch"
       }
     },
     "items/0203db78af00ae13a2e2d2fd/buffer.json": {
@@ -1479,9 +1669,9 @@
       ]
     }
   },
-  "generation": 145,
+  "generation": 146,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-04T00:20:55.461331+00:00",
+  "updated_at": "2026-12-04T00:20:58.537309+00:00",
   "writer_id": "ac18fb8ff6884513adc2a84d3b6cb1cd"
 }
