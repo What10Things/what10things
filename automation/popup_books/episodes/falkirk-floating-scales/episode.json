@@ -148,7 +148,7 @@
   "closing_question": "Which would have given the trick away for you first: the water slipping past the hull, or that little jug beside the scales?",
   "sound_design": {
     "version": 1,
-    "delivery": "conversational",
+    "delivery": "measured",
     "cues": [
       {
         "line": "A little stream runs out of the spout.",
