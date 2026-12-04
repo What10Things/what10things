@@ -1,0 +1,209 @@
+{
+  "title": [
+    "The Boat That",
+    "Weighs Nothing?"
+  ],
+  "publication_date": "2026-12-04",
+  "opening_sound": "splash",
+  "trend": {
+    "query": "How does the Falkirk Wheel stay balanced?",
+    "provider": "Evergreen engineering puzzle for an extra private production run",
+    "region": "GB",
+    "note": "Different mechanism from the existing canal-lock episode. No organic rank claimed."
+  },
+  "research_note": "UK Google Trending Now RSS checked 4 December; the top TikTok Discovery terms were mostly GTA or Christmas. A Falkirk query was not present in the retrieved lists. Evergreen editorial choice for the asset trial.",
+  "analytics_note": "Test an observable answer by ten seconds: show displaced water leaving as the boat enters. This private preview has no viewer retention results.",
+  "hashtags": [
+    "FalkirkWheel",
+    "Scotland",
+    "Engineering"
+  ],
+  "sources": [
+    "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+    "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel",
+    "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/falkirk-wheel",
+    "https://artsandculture.google.com/story/vwWR0ggflzDytQ"
+  ],
+  "dialogue": [
+    [
+      "Which side is heavier?",
+      "A tank with a boat in it, or a tank with just water?"
+    ],
+    [
+      "They can weigh the same.",
+      "Watch the blue water slip out as the boat slides in.",
+      "This is the trick behind Scotland's Falkirk Wheel.",
+      "One boat can be riding up while the other tank comes down carrying nothing but water.",
+      "How does a machine that size get away with that?"
+    ],
+    [
+      "Hang on.",
+      "If I put a boat on a set of scales, the number goes up.",
+      "Where did its weight go?"
+    ],
+    [
+      "Let's try your scales.",
+      "Start with a bowl filled right up to a spout.",
+      "Put the bowl on the scales and put a little jug beside it, on the table.",
+      "Lower a toy boat into the bowl and let go.",
+      "A little stream runs out of the spout.",
+      "When the dripping stops and the boat floats free, the scales are back where they started."
+    ],
+    [
+      "What if I put the little jug on the scales as well?"
+    ],
+    [
+      "Then you would see the extra weight.",
+      "The water that left the bowl is sitting in that jug.",
+      "Weigh the spilled water on its own, allowing for the jug, and it weighs as much as the floating boat.",
+      "That's what your first reading hid.",
+      "You added one thing to the bowl and took something else away."
+    ],
+    [
+      "So would a heavier boat have to leave some of its passengers behind?"
+    ],
+    [
+      "Put a weight in our toy boat and look at the stripe on its side.",
+      "The stripe sits closer to the water now.",
+      "More of the hull is underwater, so it takes up room that more water used to occupy.",
+      "More water runs into the jug.",
+      "As long as the loaded boat is floating freely, the water it pushes aside weighs as much as the whole loaded boat."
+    ],
+    [
+      "Where's the jug at Falkirk?"
+    ],
+    [
+      "It's the canal itself.",
+      "Look at the real wheel in this photograph.",
+      "The two great tanks at opposite ends of its arms are called gondolas.",
+      "A boat sails into one while its entrance is open to the canal.",
+      "The displaced water can flow back out through that same opening.",
+      "By the time the gate closes, the swap has already happened.",
+      "The crew doesn't have to empty a bucket for every passenger."
+    ],
+    [
+      "Can I spot the difference just by looking at the two tanks?"
+    ],
+    [
+      "Try it from above.",
+      "On one side you can see a whole rectangle of blue.",
+      "On the other, part of the blue is hidden by a cabin roof.",
+      "That's a tempting reason to guess the side with the roof is heavier.",
+      "Now look at the two waterlines from the side.",
+      "With matching tanks filled to the same level, the hull has taken the place of water.",
+      "Counting the boats won't tell you which end will pull harder.",
+      "Imagine looking through glass walls.",
+      "Below each waterline there is the same amount of space.",
+      "In one tank some of that space is occupied by the hull, and in the other it is all blue."
+    ],
+    [
+      "What stops my tea sliding off the table when our end turns over?"
+    ],
+    [
+      "Follow the rim of the tank against the horizon.",
+      "The big arms turn through half a circle.",
+      "The tank turns relative to the arms as it goes, so the rim stays level.",
+      "The real machine uses gears to keep the gondolas upright.",
+      "Picture a pencil line across the cabin window.",
+      "At the side of the wheel that line is still horizontal.",
+      "At the top it is horizontal again.",
+      "Your boat has changed floor without standing on its nose."
+    ],
+    [
+      "If the loads balance, could you switch off the motors altogether?"
+    ],
+    [
+      "Balance makes the lift much easier.",
+      "The descending load helps offset the rising one.",
+      "There's still an enormous machine to set moving, friction to overcome, and a stop to make in exactly the right place.",
+      "At the top the boat has to meet a channel full of water.",
+      "Coming to rest a little to the left would make a poor doorway.",
+      "Think about pushing someone on a swing.",
+      "Even when gravity is doing some of the work, you still have to decide when to push and when to catch it.",
+      "Here the stopping point matters as much as the turning."
+    ],
+    [
+      "How far above the basin does the boat actually come out?"
+    ],
+    [
+      "Around twenty-four metres, onto the aqueduct.",
+      "That's a bridge that carries the water and the boat together.",
+      "The two canals are about thirty-five metres apart in height overall.",
+      "The wheel handles the big lift and locks take care of the remaining rise on the route.",
+      "Two different numbers, because we're measuring two different journeys."
+    ],
+    [
+      "One last bet.",
+      "Our boat comes out and leaves an empty space.",
+      "Which way do the scales tip now?"
+    ],
+    [
+      "Watch the gap behind the stern.",
+      "Canal water flows back into the open tank as the boat leaves.",
+      "Once again the water and the floating boat have traded equal weights.",
+      "The gondola can set off on its next turn carrying only water.",
+      "Which would have given the trick away for you first: the water slipping past the hull, or that little jug beside the scales?"
+    ]
+  ],
+  "closing_question": "Which would have given the trick away for you first: the water slipping past the hull, or that little jug beside the scales?",
+  "sound_design": {
+    "version": 1,
+    "delivery": "conversational",
+    "cues": [
+      {
+        "line": "A little stream runs out of the spout.",
+        "effect": "splash",
+        "action": "A stream leaves the spout into the jug.",
+        "offset_seconds": 0.12
+      }
+    ]
+  },
+  "youtube_short": {
+    "title": "Why does a boat add no weight to Scotland’s Falkirk Wheel?",
+    "description": "Watch water leave as a boat enters the Falkirk Wheel. A tabletop experiment shows how its two water-filled gondolas stay balanced.",
+    "hashtags": [
+      "FalkirkWheel",
+      "Engineering"
+    ],
+    "pair_indices": [
+      0,
+      1,
+      3,
+      4,
+      9
+    ],
+    "cover": {
+      "headline_lines": [
+        "DOES THE BOAT",
+        "ADD WEIGHT?"
+      ],
+      "label": "FALKIRK WHEEL"
+    }
+  },
+  "archive_shots": [
+    {
+      "turn": 9,
+      "cue": "Look at the real wheel in this photograph.",
+      "seconds": 4.6,
+      "role": "documentary",
+      "context": "The Falkirk Wheel, Scotland · 2017",
+      "catalog_excerpt": "Falkirk Wheel",
+      "asset": {
+        "provider": "commons",
+        "id": "File:Falkirk Wheel (35640113750).jpg",
+        "title": "Falkirk Wheel (35640113750).jpg",
+        "creator": "Alex Liivet from Chester, United Kingdom",
+        "date": "2017-07-17 10:47",
+        "collection": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/?curid=63978995",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "kind": "still",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Falkirk_Wheel_%2835640113750%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "description": "Falkirk Wheel",
+        "credit_line": "Falkirk Wheel",
+        "notices": [],
+        "sha256": "2bcbc9235e5e369f6f386e52c7fed6e66bf2b55f2abe1ebdacc8fb20dcdb9ef1"
+      }
+    }
+  ]
+}

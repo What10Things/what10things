@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "id": "boat-portrait",
+  "brief": {
+    "id": "boat-portrait",
+    "query": "canal narrowboat",
+    "action": "Show the long cabin and shallow hull of a canal narrowboat, with the boat floating level on the water.",
+    "kind": "cutout",
+    "queries": [
+      "canal narrowboat",
+      "longboat",
+      "river boat"
+    ],
+    "mustShow": [
+      "long low cabin",
+      "recognisable bow",
+      "complete hull"
+    ],
+    "dataClass": "local",
+    "directions": [
+      "Establish the subject and show what is happening in its surroundings.",
+      "Use a close view of the exact feature, contact point or detail that proves the line.",
+      "Use another physically informative angle or a clearly illustrative section to reveal the cause or result."
+    ]
+  },
+  "directions": [
+    "Establish the subject and show what is happening in its surroundings.",
+    "Use a close view of the exact feature, contact point or detail that proves the line.",
+    "Use another physically informative angle or a clearly illustrative section to reveal the cause or result."
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "id": "transport-narrowboat",
+      "label": "Canal narrowboat",
+      "view": "Transport",
+      "kind": "cutout",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "credit": "What10Things studio · Original editorial illustrations · Project artwork",
+      "width": 512,
+      "height": 512,
+      "sha256": "5e6aa1e3c9725eb0018ba43696375d5d47da30bcea50317e0399bf4dadc5658b",
+      "ext": "svg",
+      "origin": "studio-vector"
+    },
+    {
+      "id": "model-watercraft-kit-boat-sail-a",
+      "label": "Sailing boat",
+      "view": "watercraft",
+      "kind": "cutout",
+      "source": "Kenney",
+      "license": "CC0-1.0",
+      "source_url": "https://kenney.nl/assets/watercraft-kit",
+      "credit": "3D models by Kenney · watercraft kit · Rendered by What10Things studio · CC0-1.0",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "a8365b3ad68b07589aaba824400c003a4f2beb49961ac9f7fb3e017b3ff315fe",
+      "ext": "webp",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "model-render",
+      "pack": "watercraft-kit",
+      "source_revision": "ecbc7387232c26e203f71495ba85751ba43252cc"
+    },
+    {
+      "id": "model-watercraft-kit-boat-fishing-small",
+      "label": "Inshore fishing boat",
+      "view": "watercraft",
+      "kind": "cutout",
+      "source": "Kenney",
+      "license": "CC0-1.0",
+      "source_url": "https://kenney.nl/assets/watercraft-kit",
+      "credit": "3D models by Kenney · watercraft kit · Rendered by What10Things studio · CC0-1.0",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "d6901372e8c854884c065a51fa58fe1f00f85509210fd5813491ec7f9b795d1e",
+      "ext": "webp",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "model-render",
+      "pack": "watercraft-kit",
+      "source_revision": "ecbc7387232c26e203f71495ba85751ba43252cc"
+    },
+    {
+      "id": "model-watercraft-kit-boat-fan",
+      "label": "Airboat",
+      "view": "watercraft",
+      "kind": "cutout",
+      "source": "Kenney",
+      "license": "CC0-1.0",
+      "source_url": "https://kenney.nl/assets/watercraft-kit",
+      "credit": "3D models by Kenney · watercraft kit · Rendered by What10Things studio · CC0-1.0",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "de72d38ce6ae8cc8529a2b03a02944faf92d72e3dcb2da342ed76efcb20feb35",
+      "ext": "webp",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "model-render",
+      "pack": "watercraft-kit",
+      "source_revision": "ecbc7387232c26e203f71495ba85751ba43252cc"
+    },
+    {
+      "id": "model-watercraft-kit-boat-row-small",
+      "label": "Dinghy",
+      "view": "watercraft",
+      "kind": "cutout",
+      "source": "Kenney",
+      "license": "CC0-1.0",
+      "source_url": "https://kenney.nl/assets/watercraft-kit",
+      "credit": "3D models by Kenney · watercraft kit · Rendered by What10Things studio · CC0-1.0",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "41c3f830c52d5464453d72a359afcf47b9a13c454d4b50ab12dd6406493dfe08",
+      "ext": "webp",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "model-render",
+      "pack": "watercraft-kit",
+      "source_revision": "ecbc7387232c26e203f71495ba85751ba43252cc"
+    },
+    {
+      "id": "model-watercraft-kit-boat-house-a",
+      "label": "Houseboat",
+      "view": "watercraft",
+      "kind": "cutout",
+      "source": "Kenney",
+      "license": "CC0-1.0",
+      "source_url": "https://kenney.nl/assets/watercraft-kit",
+      "credit": "3D models by Kenney · watercraft kit · Rendered by What10Things studio · CC0-1.0",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "bf7f06f1d2ee4d2c96dad8d812f2ddeedafa667389b4e9d40d558326da732337",
+      "ext": "webp",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "origin": "model-render",
+      "pack": "watercraft-kit",
+      "source_revision": "ecbc7387232c26e203f71495ba85751ba43252cc"
+    }
+  ],
+  "sheet": "files/99e31f08df17527c0d7e415af2cd2c1a91e49a740c3e33247a731d8f6254e853.png",
+  "rejection": null,
+  "selection": {
+    "candidateId": "transport-narrowboat",
+    "assetId": "transport-narrowboat",
+    "reason": "The long hull and continuous cabin read side-on at phone size. It can cross the tank opening at a fixed waterline without changing perspective.",
+    "from": "bank",
+    "reviewRevision": "1f63b13301a74abf9073a738552b9cfc33251ff308f852b2975584546a5e0e7a",
+    "sha256": "5e6aa1e3c9725eb0018ba43696375d5d47da30bcea50317e0399bf4dadc5658b"
+  },
+  "batch": 0,
+  "previousSets": [],
+  "revision": "638edbb1532250e49c14b59992efc24f1bdd453644feb64a0dbf6cab946dbda4"
+}

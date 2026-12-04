@@ -1,0 +1,516 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "duel",
+      "kind": "illustration",
+      "at": [
+        0,
+        0
+      ],
+      "line": "Which side is heavier?",
+      "beat": "hook",
+      "action": "Choose the heavier tank before the answer.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "boat-portrait"
+    },
+    {
+      "id": "trade",
+      "kind": "illustration",
+      "at": [
+        1,
+        0
+      ],
+      "line": "They can weigh the same.",
+      "beat": "clue",
+      "action": "Compare identical tanks as the boat crosses the opening and water returns to the canal.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "boat-portrait"
+    },
+    {
+      "id": "site",
+      "kind": "illustration",
+      "at": [
+        1,
+        2
+      ],
+      "line": "This is the trick behind Scotland's Falkirk Wheel.",
+      "beat": "development",
+      "action": "Reveal both level gondolas rotating on opposite ends.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "bare-scale",
+      "kind": "illustration",
+      "at": [
+        2,
+        0
+      ],
+      "line": "Hang on.",
+      "beat": "development",
+      "action": "Introduce a boat sitting directly on the weighing pan.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "boat-portrait"
+    },
+    {
+      "id": "bench",
+      "kind": "illustration",
+      "at": [
+        3,
+        0
+      ],
+      "line": "Let's try your scales.",
+      "beat": "development",
+      "action": "Introduce the separate jug, bowl and mechanical scale.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "measuring-jug"
+    },
+    {
+      "id": "immersion",
+      "kind": "illustration",
+      "at": [
+        3,
+        3
+      ],
+      "line": "Lower a toy boat into the bowl and let go.",
+      "beat": "development",
+      "action": "Lower a toy boat into the brim-full bowl.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "measuring-jug"
+    },
+    {
+      "id": "spill",
+      "kind": "illustration",
+      "at": [
+        3,
+        4
+      ],
+      "line": "A little stream runs out of the spout.",
+      "beat": "payoff",
+      "action": "Trace the spill into the jug as the pointer settles.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "measuring-jug"
+    },
+    {
+      "id": "together",
+      "kind": "illustration",
+      "at": [
+        4,
+        0
+      ],
+      "line": "What if I put the little jug on the scales as well?",
+      "beat": "development",
+      "action": "Move the jug onto the extended weighing platform.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "measuring-jug"
+    },
+    {
+      "id": "equivalence",
+      "kind": "illustration",
+      "at": [
+        5,
+        2
+      ],
+      "line": "Weigh the spilled water on its own, allowing for the jug, and it weighs as much as the floating boat.",
+      "beat": "development",
+      "action": "Compare spilled water with the toy boat on paired pans.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "measuring-jug"
+    },
+    {
+      "id": "freeboard",
+      "kind": "illustration",
+      "at": [
+        6,
+        0
+      ],
+      "line": "So would a heavier boat have to leave some of its passengers behind?",
+      "beat": "development",
+      "action": "Hold the unloaded boat at the painted stripe.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "load",
+      "kind": "illustration",
+      "at": [
+        7,
+        0
+      ],
+      "line": "Put a weight in our toy boat and look at the stripe on its side.",
+      "beat": "development",
+      "action": "Land a brass weight and let the hull settle.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "second-spill",
+      "kind": "illustration",
+      "at": [
+        7,
+        3
+      ],
+      "line": "More water runs into the jug.",
+      "beat": "development",
+      "action": "Collect the additional displaced water.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "measuring-jug"
+    },
+    {
+      "id": "field-book",
+      "kind": "book",
+      "at": [
+        8,
+        0
+      ],
+      "line": "Where's the jug at Falkirk?",
+      "beat": "development",
+      "action": "Open a paper elevation of the wheel.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "field",
+      "kind": "illustration",
+      "at": [
+        9,
+        0
+      ],
+      "line": "It's the canal itself.",
+      "beat": "development",
+      "action": "Reveal the canal and the aqueduct, then hold for the documentary insert.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "entry",
+      "kind": "illustration",
+      "at": [
+        9,
+        3
+      ],
+      "line": "A boat sails into one while its entrance is open to the canal.",
+      "beat": "development",
+      "action": "Track the narrowboat sliding into the open gondola.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "boat-portrait"
+    },
+    {
+      "id": "seal",
+      "kind": "illustration",
+      "at": [
+        9,
+        5
+      ],
+      "line": "By the time the gate closes, the swap has already happened.",
+      "beat": "development",
+      "action": "Seal the gate behind the boat.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "boat-portrait"
+    },
+    {
+      "id": "plan",
+      "kind": "illustration",
+      "at": [
+        10,
+        0
+      ],
+      "line": "Can I spot the difference just by looking at the two tanks?",
+      "beat": "development",
+      "action": "Show the same tanks from above.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "equal-datum",
+      "kind": "illustration",
+      "at": [
+        11,
+        4
+      ],
+      "line": "Now look at the two waterlines from the side.",
+      "beat": "development",
+      "action": "Compare the two surface levels in section.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "boat-portrait"
+    },
+    {
+      "id": "glass",
+      "kind": "illustration",
+      "at": [
+        11,
+        7
+      ],
+      "line": "Imagine looking through glass walls.",
+      "beat": "development",
+      "action": "Trace the part of the hull below the water.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "tea",
+      "kind": "illustration",
+      "at": [
+        12,
+        0
+      ],
+      "line": "What stops my tea sliding off the table when our end turns over?",
+      "beat": "development",
+      "action": "Set a small cup against a fixed horizontal reference.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "counterturn",
+      "kind": "illustration",
+      "at": [
+        13,
+        0
+      ],
+      "line": "Follow the rim of the tank against the horizon.",
+      "beat": "development",
+      "action": "Animate the arm around a level gondola.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "gear",
+      "kind": "illustration",
+      "at": [
+        13,
+        3
+      ],
+      "line": "The real machine uses gears to keep the gondolas upright.",
+      "beat": "development",
+      "action": "Show opposite rotation with meshing teeth and a horizontal rim.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "level-top",
+      "kind": "illustration",
+      "at": [
+        13,
+        5
+      ],
+      "line": "At the side of the wheel that line is still horizontal.",
+      "beat": "development",
+      "action": "Follow the level rim to the top of the rotation.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "drive",
+      "kind": "illustration",
+      "at": [
+        14,
+        0
+      ],
+      "line": "If the loads balance, could you switch off the motors altogether?",
+      "beat": "development",
+      "action": "Follow the rising and falling loads.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "motor",
+      "kind": "illustration",
+      "at": [
+        15,
+        2
+      ],
+      "line": "There's still an enormous machine to set moving, friction to overcome, and a stop to make in exactly the right place.",
+      "beat": "development",
+      "action": "Follow the drive gear and its shaft.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "align",
+      "kind": "illustration",
+      "at": [
+        15,
+        3
+      ],
+      "line": "At the top the boat has to meet a channel full of water.",
+      "beat": "development",
+      "action": "Line up the gondola with the aqueduct.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "swing",
+      "kind": "illustration",
+      "at": [
+        15,
+        5
+      ],
+      "line": "Think about pushing someone on a swing.",
+      "beat": "development",
+      "action": "Animate a moving swing slowing to a precise stop.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "journey",
+      "kind": "illustration",
+      "at": [
+        16,
+        0
+      ],
+      "line": "How far above the basin does the boat actually come out?",
+      "beat": "development",
+      "action": "Build a side elevation from the basin to the upper canal.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "rise",
+      "kind": "illustration",
+      "at": [
+        17,
+        2
+      ],
+      "line": "The two canals are about thirty-five metres apart in height overall.",
+      "beat": "development",
+      "action": "Show separate brackets for the wheel and the entire route.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ]
+    },
+    {
+      "id": "return",
+      "kind": "illustration",
+      "at": [
+        18,
+        0
+      ],
+      "line": "One last bet.",
+      "beat": "development",
+      "action": "Follow the boat approaching the exit gate.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "boat-portrait"
+    },
+    {
+      "id": "refill",
+      "kind": "illustration",
+      "at": [
+        19,
+        0
+      ],
+      "line": "Watch the gap behind the stern.",
+      "beat": "payoff",
+      "action": "Track the stern and water refilling the vacated space.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "boat-portrait"
+    },
+    {
+      "id": "answer",
+      "kind": "illustration",
+      "at": [
+        19,
+        2
+      ],
+      "line": "Once again the water and the floating boat have traded equal weights.",
+      "beat": "payoff",
+      "action": "Set the two waterlines side by side after the exchange.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "boat-portrait"
+    },
+    {
+      "id": "last-jug",
+      "kind": "illustration",
+      "at": [
+        19,
+        4
+      ],
+      "line": "Which would have given the trick away for you first: the water slipping past the hull, or that little jug beside the scales?",
+      "beat": "outro",
+      "action": "Return to the experiment with the evidence still in the jug.",
+      "sources": [
+        "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
+        "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
+      ],
+      "assetChoice": "measuring-jug"
+    }
+  ]
+}

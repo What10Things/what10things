@@ -1,0 +1,24 @@
+{
+  "title": "Bench jug",
+  "view": "Side elevation",
+  "kind": "cutout",
+  "width": 512,
+  "height": 512,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "transparent graduated displacement beaker with open spout",
+    "Side elevation",
+    "Catch the displaced water. Its surface and the graduation marks must both be visible when the jug is drawn over the water fill.",
+    "graduations",
+    "open lip",
+    "transparent lower half"
+  ],
+  "source": "What10Things original illustration",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "id": "commissioned-ec848a2917dbc8f7eb176e6a6756944702f3c019f2766234c55f244cfe805bd4",
+  "sha256": "ec848a2917dbc8f7eb176e6a6756944702f3c019f2766234c55f244cfe805bd4",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-ec848a2917dbc8f7eb176e6a6756944702f3c019f2766234c55f244cfe805bd4/art.svg"
+}

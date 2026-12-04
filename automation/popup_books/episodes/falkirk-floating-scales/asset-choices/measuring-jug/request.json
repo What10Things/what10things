@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "measuring-jug",
+  "brief": {
+    "id": "measuring-jug",
+    "query": "transparent graduated displacement beaker with open spout",
+    "action": "Catch the displaced water. Its surface and the graduation marks must both be visible when the jug is drawn over the water fill.",
+    "kind": "cutout",
+    "queries": [],
+    "mustShow": [
+      "graduations",
+      "open lip",
+      "transparent lower half"
+    ],
+    "dataClass": "local",
+    "directions": [
+      "Straight side elevation, handle on right",
+      "Three-quarter pitcher with wide mouth",
+      "Compact laboratory beaker with pouring lip"
+    ]
+  },
+  "directions": [
+    "Straight side elevation, handle on right",
+    "Three-quarter pitcher with wide mouth",
+    "Compact laboratory beaker with pouring lip"
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Bench jug",
+      "view": "Side elevation",
+      "ext": "svg",
+      "source": "What10Things original illustration",
+      "license": "Project artwork",
+      "sha256": "ec848a2917dbc8f7eb176e6a6756944702f3c019f2766234c55f244cfe805bd4",
+      "id": "option-1",
+      "width": 512,
+      "height": 512,
+      "kind": "cutout",
+      "file": "files/ec848a2917dbc8f7eb176e6a6756944702f3c019f2766234c55f244cfe805bd4.svg"
+    },
+    {
+      "label": "Dimpled pitcher",
+      "view": "Three-quarter perspective",
+      "ext": "svg",
+      "source": "What10Things original illustration",
+      "license": "Project artwork",
+      "sha256": "e671b81f66cfc4f178c7a47367711f894fd885c0f2b957ea0432368a12c0ea66",
+      "id": "option-2",
+      "width": 512,
+      "height": 512,
+      "kind": "cutout",
+      "file": "files/e671b81f66cfc4f178c7a47367711f894fd885c0f2b957ea0432368a12c0ea66.svg"
+    },
+    {
+      "label": "Laboratory glass",
+      "view": "Handle-free bench glass",
+      "ext": "svg",
+      "source": "What10Things original illustration",
+      "license": "Project artwork",
+      "sha256": "c28e957ac22bffbd3eac6c76f4aa5af4b90d7c19aa902e7506b30514dd220338",
+      "id": "option-3",
+      "width": 512,
+      "height": 512,
+      "kind": "cutout",
+      "file": "files/c28e957ac22bffbd3eac6c76f4aa5af4b90d7c19aa902e7506b30514dd220338.svg"
+    }
+  ],
+  "sheet": "files/ffe48b5679f6094f9a5318c8095bc66c99aba3f6f300eba5fd1c4958987bb208.png",
+  "rejection": "Corrected authorship record and added a distinct highlight to the base.",
+  "selection": {
+    "candidateId": "option-1",
+    "assetId": "commissioned-ec848a2917dbc8f7eb176e6a6756944702f3c019f2766234c55f244cfe805bd4",
+    "reason": "The straight wall, handle and horizontal graduations remain clear as the animated volume rises.",
+    "from": "generated",
+    "reviewRevision": "a8c433f322383e589863ff33ddf235542f4716b91b9fa90b44446268789a669a",
+    "sha256": "ec848a2917dbc8f7eb176e6a6756944702f3c019f2766234c55f244cfe805bd4"
+  },
+  "batch": 2,
+  "previousSets": [
+    [
+      "b82e15b3f458e681f4aeef093e50599411152442a58a8b327e94fbe5119cbdc9",
+      "e82b4d45616a0fd4996a5769e8a85d0fc66dec813f32a69e1cf1de0f5b6c37a3",
+      "090aed86a2feeb442828491b4daba9e8965485d870522f921ce85642b5ede659"
+    ]
+  ],
+  "bankReview": null,
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "83e37066ccdabbfc71efdbef310946fb0ff3f1eea9e4492bc48bc29ffc91b60c"
+}
