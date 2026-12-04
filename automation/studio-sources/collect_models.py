@@ -5,7 +5,8 @@ from html.parser import HTMLParser
 from io import BytesIO
 from pathlib import Path, PurePosixPath
 from urllib.parse import urljoin, urlparse
-from urllib.request import Request, urlopen
+from urllib.request import Request, build_opener, HTTPCookieProcessor
+from http.cookiejar import CookieJar
 import json
 import re
 import zipfile
@@ -19,25 +20,28 @@ class Links(HTMLParser):
         if tag == 'a':
             self.hrefs.append(dict(attrs).get('href',''))
 
-def fetch(url):
+def fetch(opener, url):
     request = Request(url, headers={'User-Agent':'What10Things asset preparation/1.0'})
-    with urlopen(request, timeout=50) as response:
+    with opener.open(request, timeout=50) as response:
         return response.read(160_000_001)
 
 def run(pack):
     page = 'https://kenney.nl/assets/' + pack
-    html = fetch(page).decode()
+    opener = build_opener(HTTPCookieProcessor(CookieJar()))
+    html = fetch(opener, page).decode()
     parser=Links()
     parser.feed(html)
     if not any('creativecommons.org/publicdomain/zero/' in url for url in parser.hrefs):
         raise ValueError('no CC0 link')
     downloads=[urljoin(page,x) for x in parser.hrefs if '.zip' in x.lower()]
-    if pack=='food-kit':
-        print('Official download function:',html[html.find('function initiateDownload'):html.find('function initiateDownload')+3200],flush=True)
     if not downloads:
-        raise ValueError('No ZIP in anchors: '+repr([a for a in parser.hrefs if any(w in a for w in ['media','download','file'])])[:200])
+        ident=re.search(r"data-download-id=['\"]([0-9a-f]+)['\"]",html)
+        if not ident:
+            raise ValueError('No public download button')
+        endpoint='https://kenney.nl/download-link/'+ident.group(1)
+        downloads=[urljoin(page,json.loads(fetch(opener,endpoint))['url'])]
     download=next(x for x in downloads if urlparse(x).hostname == 'kenney.nl' or urlparse(x).hostname.endswith('.kenney.nl'))
-    payload=fetch(download)
+    payload=fetch(opener,download)
     folder=Path('model-source')/pack
     folder.mkdir(parents=True,exist_ok=True)
     selected=0
@@ -53,7 +57,7 @@ def run(pack):
             path.parent.mkdir(parents=True,exist_ok=True)
             path.write_bytes(archive.read(entry))
             selected += suffix=='.obj'
-    (folder/'provenance.json').write_text(json.dumps(dict(artist='Kenney',pack=pack,source=page,download=download,license='CC0-1.0',zip_sha256=sha256(payload).hexdigest(),model_count=selected),indent=2))
+    (folder/'provenance.json').write_text(json.dumps(dict(artist='Kenney',pack=pack,source=page,license='CC0-1.0',zip_sha256=sha256(payload).hexdigest(),model_count=selected),indent=2))
     return selected
 def attempt(pack):
     try:
@@ -61,7 +65,7 @@ def attempt(pack):
         print(f'{pack}: {count} meshes',flush=True)
         return count
     except Exception as err:
-        print(f'{pack}: unavailable ({type(err).__name__}: {str(err)[:110]})',flush=True)
+        print(f'{pack}: unavailable ({type(err).__name__}: {getattr(err, 'code', '')})',flush=True)
         return 0
 if __name__=='__main__':
     with ThreadPoolExecutor(max_workers=3) as pool:
