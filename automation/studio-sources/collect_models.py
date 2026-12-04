@@ -32,7 +32,11 @@ def run(pack):
     if not any('creativecommons.org/publicdomain/zero/' in url for url in parser.hrefs):
         raise ValueError('no CC0 link')
     downloads=[urljoin(page,x) for x in parser.hrefs if '.zip' in x.lower()]
-    download=next(x for x in downloads if urlparse(x).hostname in {'kenney.nl','www.kenney.nl'})
+    if pack=='food-kit':
+        print('Official page download elements:', [a for a in html.splitlines() if any(w in a.lower() for w in ['.zip','without donating','download.php','download.kenney','data-download'])][-12:], flush=True)
+    if not downloads:
+        raise ValueError('No ZIP in anchors: '+repr([a for a in parser.hrefs if any(w in a for w in ['media','download','file'])])[:200])
+    download=next(x for x in downloads if urlparse(x).hostname == 'kenney.nl' or urlparse(x).hostname.endswith('.kenney.nl'))
     payload=fetch(download)
     folder=Path('model-source')/pack
     folder.mkdir(parents=True,exist_ok=True)
