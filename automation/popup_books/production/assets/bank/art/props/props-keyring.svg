@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img"><title>Pair of cut keys</title><defs>
+  <linearGradient id="metal" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f5e9cc"/><stop offset=".25" stop-color="#b5c7b9"/><stop offset=".6" stop-color="#75959a"/><stop offset="1" stop-color="#496b70"/></linearGradient>
+  <linearGradient id="teal" x2=".8" y2="1"><stop stop-color="#74b4a5"/><stop offset=".48" stop-color="#448f84"/><stop offset="1" stop-color="#26645e"/></linearGradient>
+  <linearGradient id="ivory" x2=".8" y2="1"><stop stop-color="#fff3d7"/><stop offset=".6" stop-color="#f2dfbc"/><stop offset="1" stop-color="#d8be8d"/></linearGradient>
+  <linearGradient id="gold" x2=".9" y2="1"><stop stop-color="#f4cf78"/><stop offset=".56" stop-color="#e5a952"/><stop offset="1" stop-color="#b8793b"/></linearGradient>
+  <linearGradient id="terra" x2=".8" y2="1"><stop stop-color="#e58b62"/><stop offset=".52" stop-color="#c26d4f"/><stop offset="1" stop-color="#854839"/></linearGradient>
+  <radialGradient id="glass" cx=".32" cy=".24" r=".86"><stop stop-color="#94c5bb"/><stop offset=".24" stop-color="#518888"/><stop offset=".49" stop-color="#2d5b65"/><stop offset=".8" stop-color="#153b44"/><stop offset="1" stop-color="#102c34"/></radialGradient>
+  <radialGradient id="lemon" cx=".33" cy=".24" r=".86"><stop stop-color="#dbe884"/><stop offset=".5" stop-color="#bbc962"/><stop offset="1" stop-color="#8a9a52"/></radialGradient>
+  <radialGradient id="orange" cx=".3" cy=".25" r=".85"><stop stop-color="#f5b568"/><stop offset=".58" stop-color="#dc884d"/><stop offset="1" stop-color="#b65f3d"/></radialGradient>
+  <filter id="paper-edge" x="-10%" y="-10%" width="125%" height="125%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="1.25" result="blur"/><feOffset in="blur" dx="1.8" dy="3.6" result="offset"/>
+    <feFlood flood-color="#183a37" flood-opacity=".32" result="shade"/><feComposite in="shade" in2="offset" operator="in" result="shadow"/>
+    <feMerge><feMergeNode in="shadow"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <pattern id="fibres" width="24" height="19" patternUnits="userSpaceOnUse" patternTransform="rotate(-12)">
+    <path d="M2 4h3.5m9 1h4m-11 8h3m9 4h2" stroke="#fff1d2" opacity=".36" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M6 2h2m7 9h3m-17 6h4" stroke="#143b3d" opacity=".22" stroke-width="1" stroke-linecap="round"/>
+  </pattern>
+  <pattern id="pebble" width="10" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r="1.15" fill="#673c2c" opacity=".52"/><circle cx="7" cy="7" r="1.2" fill="#f9cf86" opacity=".6"/></pattern>
+</defs><g filter="url(#paper-edge)"><g transform="rotate(-12 256 256)"><ellipse cx="176" cy="156" rx="51" ry="43" fill="none" stroke="#173b3b" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="176" cy="154" rx="50" ry="42" fill="none" stroke="#99aaa3" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><path d="M196 187q-16-47 27-69 41-17 63 14 21 32-8 56l79 92-1 19-22 8-14-14-16 5-18-20-12 3-56-71Z" fill="url(#metal)" stroke="#173b3b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="244" cy="152" rx="10" ry="10" fill="#f6e8ca" stroke="#173b3b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M267 202l63 75" fill="none" stroke="#fff5dc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M128 235q-35-18-20-60 15-42 67-38 51 9 46 55-3 32-28 44l-13 170-15 15-22-18 4-16-13-9 5-21 11-5-3-18 10-91Z" fill="url(#gold)" stroke="#173b3b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="162" cy="171" rx="18" ry="11" fill="#173b3b" stroke="#173b3b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M177 249l-14 126" fill="none" stroke="#bd803b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M156 137q8-23 32-24" fill="none" stroke="#fff5dc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g></g></svg>
