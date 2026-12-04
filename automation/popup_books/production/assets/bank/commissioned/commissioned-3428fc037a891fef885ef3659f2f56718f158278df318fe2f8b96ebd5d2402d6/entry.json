@@ -1,0 +1,25 @@
+{
+  "title": "An image on the focusing screen",
+  "view": "Rear screen, near head-on",
+  "kind": "cutout",
+  "width": 720,
+  "height": 720,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "antique folding bellows camera focusing screen",
+    "Rear screen, near head-on",
+    "Show how extending the pleated bellows increases the distance between the lens board and the rear ground-glass focusing screen along a wood base rail.",
+    "upright front lens board with one large brass lens",
+    "an accordion of dark triangular pleats connecting the lens board to the taller rear camera standard",
+    "a ground-glass screen in the rear standard and a wooden base rail underneath"
+  ],
+  "source": "What10Things original production illustration",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "credit": "Original What10Things illustration of a period-style bellows field camera.",
+  "id": "commissioned-3428fc037a891fef885ef3659f2f56718f158278df318fe2f8b96ebd5d2402d6",
+  "sha256": "3428fc037a891fef885ef3659f2f56718f158278df318fe2f8b96ebd5d2402d6",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-3428fc037a891fef885ef3659f2f56718f158278df318fe2f8b96ebd5d2402d6/art.svg"
+}
