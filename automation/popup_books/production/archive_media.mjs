@@ -47,7 +47,7 @@ export async function loadArchiveShots(episode, slug, timing, directory = '.arch
     const image = frames[Math.min(frames.length - 1, Math.floor((t - start) * fps))];
     const scale = Math.min(418 / image.width, 411 / image.height);
     const w = image.width * scale, h = image.height * scale;
-    const left = (480 - w) / 2, top = 325 - h / 2;
+    const left = (480 - w) / 2, top = 315 - h / 2;
     g.save(); g.fillStyle = '#1b292c'; g.fillRect(0,0,480,854);
     g.fillStyle = '#ebdfc5'; g.fillRect(left-4,top-4,w+8,h+8);
     g.drawImage(image,left,top,w,h);
@@ -56,11 +56,14 @@ export async function loadArchiveShots(episode, slug, timing, directory = '.arch
     const kind = asset.kind === 'film' ? 'FILM EXTRACT' : 'COLLECTION IMAGE';
     g.fillText(shot.role === 'illustration' ? kind + '  /  ILLUSTRATION' : kind, 31, 76);
     g.font = 'bold 22px sans-serif'; g.fillStyle = '#fff0d2';
-    wrapped(g,shot.context,411,2).forEach((line,i) => g.fillText(line,31,560 + 25*i));
+    wrapped(g,shot.context,368,2).forEach((line,i) => g.fillText(line,31,548 + 24*i));
     g.fillStyle = '#d4ded5'; g.font = '15px sans-serif';
     const license = asset.license_url.includes('/licenses/by/') ? 'CC BY 4.0' : 'CC0';
-    wrapped(g,[asset.creator,asset.collection,asset.date,license].filter(Boolean).join(' · '),416,3)
-      .forEach((line,i) => g.fillText(line,31,610 + 17*i));
+    const date = /^\d{4}-\d{2}-\d{2}[T ]/.test(asset.date) ? asset.date.slice(0,10) : asset.date;
+    // Each byline fits above the two-line subtitle panel, clear of the control rail.
+    const byline = wrapped(g,[asset.creator,asset.collection].filter(Boolean).join(' · '),368,2);
+    const terms = wrapped(g,[date,license].filter(Boolean).join(' · '),368,3-byline.length);
+    [...byline,...terms].forEach((line,i) => g.fillText(line,31,597 + 16*i));
     g.restore();
     return true;
   };
