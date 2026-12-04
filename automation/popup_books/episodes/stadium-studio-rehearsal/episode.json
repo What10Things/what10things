@@ -1,0 +1,204 @@
+{
+  "title": [
+    "The Pitch",
+    "That Parks"
+  ],
+  "publication_date": "2026-12-04",
+  "opening_sound": "click",
+  "trend": {
+    "query": "spurs vs fulham",
+    "provider": "Google Trends GB Trending Now full table",
+    "source_url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+    "observed_at": "2026-12-04T00:02:00Z",
+    "region": "GB",
+    "window": "24 hours",
+    "volume": "200K+",
+    "metric_label": "approximate search volume",
+    "note": "Highest observed volume. Fixture is the editorial lead for stadium engineering. No match result is claimed."
+  },
+  "trend_signals": [
+    {
+      "query": "spurs vs fulham",
+      "provider": "Google Trends GB Trending Now full table",
+      "source_url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+      "observed_at": "2026-12-04T00:02:00Z",
+      "region": "GB",
+      "window": "24 hours",
+      "volume": "200K+",
+      "metric_label": "approximate search volume",
+      "note": "Highest observed volume. Fixture is the editorial lead for stadium engineering. No match result is claimed."
+    }
+  ],
+  "research_note": "GB RSS also checked. No TikTok organic search signal. Latest Discovery run 47212609762 returned 40105. No owner export in Dropbox or current Studio Inspiration table available. Private rehearsal of the 4 December story; reuses that day's research.",
+  "analytics_note": "Caine averaged 9.85 seconds at 23 hours and Planet X2 averaged 7.52 seconds at 56 hours. No comparable three-second retention or 48-hour reach snapshots. Test the physical puzzle with a moving model.",
+  "hashtags": [
+    "TottenhamHotspur",
+    "RetractablePitch",
+    "StadiumEngineering"
+  ],
+  "sources": [
+    "https://arx.co.uk/projects/tottenham-hotspur-fc/",
+    "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/tottenham-hotspur-stadium",
+    "https://www.tottenhamhotspur.com/news/998095/retractable-pitch-test-a-success-at-new-stadium",
+    "https://www.tottenhamhotspur.com/news/1047431/first-tray-for-retractable-pitch-delivered-to-new-stadium"
+  ],
+  "dialogue": [
+    [
+      "How do you get a football pitch past these two pillars?"
+    ],
+    [
+      "Look at the grass beside the first pillar.",
+      "See that dark strip opening up?",
+      "There's another one by the second pillar.",
+      "Those pillars hold up the South Stand at Tottenham.",
+      "The grass is about to disappear underneath the seats.",
+      "Those gaps are the clue."
+    ],
+    [
+      "I'd have pushed the whole pitch straight back.",
+      "What's in the way?"
+    ],
+    [
+      "Trace a straight path from the halfway line towards the seats.",
+      "Right here, you hit a pillar.",
+      "A little further across, you hit the other.",
+      "Both branch out at the top to carry the weight of the stand.",
+      "Look down at the two dark strips again.",
+      "Each of the three pieces runs the full length of the field."
+    ],
+    [
+      "Three strips of turf?",
+      "Do they peel up the lawn?"
+    ],
+    [
+      "Look along the edge of a strip, just below the grass.",
+      "The roots travel with it.",
+      "Underneath all that sits a steel tray.",
+      "Get down to wheel height and you can see how much of the pitch goes along for the ride.",
+      "A single long section is actually made from thirty-three smaller trays joined together.",
+      "So the corner of the pitch stays a corner all the way into storage.",
+      "So does the paint along its edge."
+    ],
+    [
+      "Wait. If I cut a piece of paper in three and leave it lying there, it's still the same width.",
+      "How does that give the pillars any room?"
+    ],
+    [
+      "Watch the middle section.",
+      "It stays in its lane.",
+      "Now watch the outer two.",
+      "Each moves sideways by about a metre twenty.",
+      "Look straight along either gap.",
+      "There's a pillar lined up with it.",
+      "Now the three sections can roll towards the stand.",
+      "The pillars pass through the spaces between the trays.",
+      "From the seats it looks like the pitch is disappearing, but from down here you can see where every bit goes."
+    ],
+    [
+      "What pushes it sideways first, then all the way down the field?",
+      "I can see wheels."
+    ],
+    [
+      "Start with the sideways move.",
+      "Hydraulic jacks shift the outside sections across.",
+      "For the long trip under the stand, electric motors do the driving.",
+      "Steel wheels run on rails underneath the trays.",
+      "Follow one wheel for a moment.",
+      "The wheel turns. The tray and the grass stay level.",
+      "That's why a strip this long can go into storage without folding.",
+      "The change of direction happens between those two jobs."
+    ],
+    [
+      "What's that other field we're uncovering?",
+      "We haven't seen anyone bring it in."
+    ],
+    [
+      "It was under the grass the whole time.",
+      "The lower field has a synthetic surface for American football.",
+      "Watch the edge of the grass tray pass over it.",
+      "Spurs play one level up.",
+      "As the grass rolls away, the painted yard lines come into view.",
+      "The stands can stay where they are.",
+      "The trouble is down at the touchline.",
+      "Imagine you're the next player coming out of the tunnel."
+    ],
+    [
+      "You'd come out of the tunnel and find a drop.",
+      "How big a step are we talking about?"
+    ],
+    [
+      "A metre sixty-five separates the two playing levels.",
+      "Look across from the tunnel mouth.",
+      "It's the route between them that has to change.",
+      "The pitch surround and the tunnel ramps rise and fall to meet the playing level in use.",
+      "Follow that route from the tunnel mouth, across the edge and onto the field.",
+      "If one edge stays put, there's still a step."
+    ],
+    [
+      "So how do you put the grass back without catching it on a pillar on the way out?"
+    ],
+    [
+      "Keep both gaps open on the return journey.",
+      "Watch the leading ends come out from under the South Stand.",
+      "They've passed the pillars, but the far ends are still underneath the seats.",
+      "Only when the far ends clear can the gaps close.",
+      "The trays take about twenty-five minutes to slide in or out.",
+      "That's the moving pitch itself.",
+      "Preparing the whole stadium for another event takes other work."
+    ],
+    [
+      "Now the grass is out. Where do those gaps go before anyone plays football?"
+    ],
+    [
+      "Look at the white halfway line.",
+      "Keep its middle piece in view.",
+      "The two outside sections come back in sideways and the three pieces of white meet.",
+      "Follow it from one touchline to the other.",
+      "There's your answer to the two pillars.",
+      "Under the stand, each gap left room for a pillar.",
+      "Once it was clear, those lanes could close.",
+      "If you were watching from the stand, which would give the trick away first, the halfway line or the field appearing underneath?"
+    ]
+  ],
+  "closing_question": "If you were watching from the stand, which would give the trick away first, the halfway line or the field appearing underneath?",
+  "youtube_short": {
+    "title": "How does Tottenham Hotspur slide its pitch past two steel columns?",
+    "description": "Tottenham Hotspur’s retractable pitch splits into three grass strips. Follow the trays past the South Stand columns and watch the halfway line fit back together.",
+    "hashtags": [
+      "TottenhamHotspur",
+      "RetractablePitch"
+    ],
+    "pair_indices": [
+      0,
+      3,
+      5,
+      7,
+      8
+    ],
+    "cover": {
+      "headline_lines": [
+        "WHERE SPURS",
+        "PARK GRASS"
+      ],
+      "label": "TOTTENHAM HOTSPUR"
+    }
+  },
+  "sound_design": {
+    "version": 1,
+    "cues": [
+      {
+        "line": "Now the three sections can roll towards the stand.",
+        "effect": "rail",
+        "offset_seconds": 0.12,
+        "action": "The model trays travel lengthwise past the fixed supports."
+      },
+      {
+        "line": "The two outside sections come back in sideways and the three pieces of white meet.",
+        "effect": "rustle",
+        "offset_seconds": 0.2,
+        "action": "The two paper sections slide inward to rejoin the line."
+      }
+    ],
+    "delivery": "measured"
+  }
+}

@@ -1,0 +1,584 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "at": [
+        0,
+        0
+      ],
+      "line": "How do you get a football pitch past these two pillars?",
+      "id": "pillar-opening",
+      "kind": "illustration",
+      "beat": "hook",
+      "action": "View the green pitch against the two fixed supports in the axonometric model. A narrow seam starts to show.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        1,
+        0
+      ],
+      "line": "Look at the grass beside the first pillar.",
+      "id": "first-clearance",
+      "kind": "illustration",
+      "beat": "clue",
+      "action": "Keep both fixed supports in view. Follow the first dark gap in the grass and then identify its twin at the second pillar.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        1,
+        3
+      ],
+      "line": "Those pillars hold up the South Stand at Tottenham.",
+      "id": "support-tree",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "From directly beneath the seats, follow the two steel stems to their branches.",
+      "sources": [
+        "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/tottenham-hotspur-stadium"
+      ]
+    },
+    {
+      "at": [
+        1,
+        4
+      ],
+      "line": "The grass is about to disappear underneath the seats.",
+      "id": "pillar-storage",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Return to the wide orientation and anticipate the storage opening under the bank of seats.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        2,
+        0
+      ],
+      "line": "I'd have pushed the whole pitch straight back.",
+      "id": "blocked-path",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Make the viewer's proposed straight push visible with a line that stops at the first fixed support.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        3,
+        0
+      ],
+      "line": "Trace a straight path from the halfway line towards the seats.",
+      "id": "trace-columns",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Trace one straight path from the halfway line to each fixed support. End on the second obstruction.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        3,
+        3
+      ],
+      "line": "Both branch out at the top to carry the weight of the stand.",
+      "id": "support-tree",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Follow the branches down from the seats to the fixed column bases.",
+      "sources": [
+        "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/tottenham-hotspur-stadium"
+      ],
+      "callback": "We know the obstructions; now identify their structural job."
+    },
+    {
+      "at": [
+        3,
+        4
+      ],
+      "line": "Look down at the two dark strips again.",
+      "id": "slices",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Register the three strips against the width of the pitch. The support bases remain fixed.",
+      "sources": [
+        "https://www.tottenhamhotspur.com/news/1047431/first-tray-for-retractable-pitch-delivered-to-new-stadium"
+      ]
+    },
+    {
+      "at": [
+        4,
+        0
+      ],
+      "line": "Three strips of turf?",
+      "id": "book-fields",
+      "kind": "book",
+      "beat": "development",
+      "action": "Open the scale model and inspect the turf standing above the second playing level.",
+      "sources": [
+        "https://www.tottenhamhotspur.com/news/1047431/first-tray-for-retractable-pitch-delivered-to-new-stadium"
+      ]
+    },
+    {
+      "at": [
+        5,
+        0
+      ],
+      "line": "Look along the edge of a strip, just below the grass.",
+      "id": "tray-layers",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Track the turf edge from living grass through attached roots and growing medium to the steel bed.",
+      "sources": [
+        "https://www.tottenhamhotspur.com/news/1047431/first-tray-for-retractable-pitch-delivered-to-new-stadium"
+      ]
+    },
+    {
+      "at": [
+        5,
+        3
+      ],
+      "line": "Get down to wheel height and you can see how much of the pitch goes along for the ride.",
+      "id": "wheel-height",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Drop the camera to a rail-height close-up of the wheels below the tray.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        5,
+        4
+      ],
+      "line": "A single long section is actually made from thirty-three smaller trays joined together.",
+      "id": "module-array",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Follow the array from the first small tray to the thirty-third; a single bracket groups them as one full-length section.",
+      "sources": [
+        "https://www.tottenhamhotspur.com/news/1047431/first-tray-for-retractable-pitch-delivered-to-new-stadium"
+      ]
+    },
+    {
+      "at": [
+        5,
+        5
+      ],
+      "line": "So the corner of the pitch stays a corner all the way into storage.",
+      "id": "paint-on-tray",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Follow the patch of white paint on top of the steel-supported terrace of soil.",
+      "sources": [
+        "https://www.tottenhamhotspur.com/news/1047431/first-tray-for-retractable-pitch-delivered-to-new-stadium"
+      ]
+    },
+    {
+      "at": [
+        6,
+        0
+      ],
+      "line": "Wait. If I cut a piece of paper in three and leave it lying there, it's still the same width.",
+      "id": "cut-paper",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Show the two cuts but keep the outside sections in place so there is still no passage.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        0
+      ],
+      "line": "Watch the middle section.",
+      "id": "centre-track",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Establish a fixed centre reference before either of the outside sections moves.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        2
+      ],
+      "line": "Now watch the outer two.",
+      "id": "outward",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Track both outside sections away from the centre while the overhead camera stays registered.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        4
+      ],
+      "line": "Look straight along either gap.",
+      "id": "sightline",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Follow both clearances up to the fixed columns that now align with them.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        6
+      ],
+      "line": "Now the three sections can roll towards the stand.",
+      "id": "through",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Move all three grass sections along their tracks; the column bases stay in the opened gaps.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        8
+      ],
+      "line": "From the seats it looks like the pitch is disappearing, but from down here you can see where every bit goes.",
+      "id": "storage-run",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Complete the travel in the oblique model and leave the synthetic surface in view.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        8,
+        0
+      ],
+      "line": "What pushes it sideways first, then all the way down the field?",
+      "id": "book-wheels",
+      "kind": "book",
+      "beat": "development",
+      "action": "Inspect the wheels and the support below the top layer on the book's lower cross-section.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        0
+      ],
+      "line": "Start with the sideways move.",
+      "id": "hydraulics",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Extend the piston in an explanatory section to distinguish the lateral movement.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        2
+      ],
+      "line": "For the long trip under the stand, electric motors do the driving.",
+      "id": "electric-drive",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Follow torque from the schematic motor to a rolling wheel during the long journey.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        4
+      ],
+      "line": "Follow one wheel for a moment.",
+      "id": "wheel-running",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Move to wheel height. Follow one rotating wheel and its rail while the tray rides above.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        6
+      ],
+      "line": "That's why a strip this long can go into storage without folding.",
+      "id": "tray-layers",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Keep the root zone riding flat on the tray as the whole assembly translates.",
+      "sources": [
+        "https://www.tottenhamhotspur.com/news/1047431/first-tray-for-retractable-pitch-delivered-to-new-stadium"
+      ],
+      "callback": "The cutaway first identified the layers. Now it demonstrates that they travel together."
+    },
+    {
+      "at": [
+        9,
+        7
+      ],
+      "line": "The change of direction happens between those two jobs.",
+      "id": "two-moves",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Compare the lateral jack stroke and electric wheel drive after each action has been explained.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        10,
+        0
+      ],
+      "line": "What's that other field we're uncovering?",
+      "id": "lower-grass",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Track the trailing edge of the sliding grass to discover the surface underneath.",
+      "sources": [
+        "https://www.tottenhamhotspur.com/news/998095/retractable-pitch-test-a-success-at-new-stadium"
+      ]
+    },
+    {
+      "at": [
+        11,
+        0
+      ],
+      "line": "It was under the grass the whole time.",
+      "id": "yard-markings",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Inspect the American football field's visible end zones, yard lines and hash marks.",
+      "sources": [
+        "https://www.tottenhamhotspur.com/news/998095/retractable-pitch-test-a-success-at-new-stadium"
+      ]
+    },
+    {
+      "at": [
+        11,
+        2
+      ],
+      "line": "Watch the edge of the grass tray pass over it.",
+      "id": "lower-grass",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Observe the upper grass actually pass over the lower field as the section retracts.",
+      "sources": [
+        "https://www.tottenhamhotspur.com/news/998095/retractable-pitch-test-a-success-at-new-stadium"
+      ],
+      "callback": "Return from the identified markings to the edge which uncovered them."
+    },
+    {
+      "at": [
+        11,
+        5
+      ],
+      "line": "The stands can stay where they are.",
+      "id": "empty-bowl",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Hold the fixed stand in view after the grass has moved clear.",
+      "sources": [
+        "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/tottenham-hotspur-stadium"
+      ]
+    },
+    {
+      "at": [
+        11,
+        7
+      ],
+      "line": "Imagine you're the next player coming out of the tunnel.",
+      "id": "tunnel-route",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Shift to the side view and follow the route a player takes from the tunnel mouth.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        12,
+        1
+      ],
+      "line": "How big a step are we talking about?",
+      "id": "height-difference",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Mark both surface levels and place the 1.65 m measurement between them.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        13,
+        2
+      ],
+      "line": "It's the route between them that has to change.",
+      "id": "ramp-change",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Lower the edge and rotate the schematic tunnel ramp to meet the active playing level.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        13,
+        4
+      ],
+      "line": "Follow that route from the tunnel mouth, across the edge and onto the field.",
+      "id": "tunnel-route",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Trace the entire connected route while the ramp and edge are aligned.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ],
+      "callback": "The alignment now provides a continuous route across both joins."
+    },
+    {
+      "at": [
+        14,
+        0
+      ],
+      "line": "So how do you put the grass back without catching it on a pillar on the way out?",
+      "id": "return-wide",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Reverse the oblique view. The three trays first emerge with both gaps still open.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        15,
+        2
+      ],
+      "line": "They've passed the pillars, but the far ends are still underneath the seats.",
+      "id": "last-clear",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Stay overhead until both trailing ends clear the pillars. Preserve the two gaps throughout.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        15,
+        4
+      ],
+      "line": "The trays take about twenty-five minutes to slide in or out.",
+      "id": "journey-time",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Fill a clock arc for the approximate 25-minute pitch movement; isolate the duration of that single operation.",
+      "sources": [
+        "https://www.tottenhamhotspur.com/news/998095/retractable-pitch-test-a-success-at-new-stadium"
+      ]
+    },
+    {
+      "at": [
+        16,
+        0
+      ],
+      "line": "Now the grass is out. Where do those gaps go before anyone plays football?",
+      "id": "seam-open",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Cut to the halfway line with its three painted pieces apart. Hold the middle piece fixed.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        17,
+        2
+      ],
+      "line": "The two outside sections come back in sideways and the three pieces of white meet.",
+      "id": "final-seam",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "Let the two outer pieces slide inward, completing the white stripe across both seams.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        17,
+        4
+      ],
+      "line": "There's your answer to the two pillars.",
+      "id": "sightline",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Recall the two yellow support markers lined up in the two dark channels before the trays can close.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ],
+      "callback": "The same overhead reference answers why the gaps had to stay open."
+    },
+    {
+      "at": [
+        17,
+        6
+      ],
+      "line": "Once it was clear, those lanes could close.",
+      "id": "final-line",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "Match-cut from the two channels to the restored halfway line and sustain that answer.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    },
+    {
+      "at": [
+        17,
+        7
+      ],
+      "line": "If you were watching from the stand, which would give the trick away first, the halfway line or the field appearing underneath?",
+      "id": "final-deck",
+      "kind": "illustration",
+      "beat": "outro",
+      "action": "Return to the full intact football pitch above the American football field for the closing question.",
+      "sources": [
+        "https://arx.co.uk/projects/tottenham-hotspur-fc/"
+      ]
+    }
+  ]
+}
