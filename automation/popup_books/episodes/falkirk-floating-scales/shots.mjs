@@ -66,17 +66,66 @@ function pan(g,x,y,w){line(g,[[x-w/2,y],[x+w/2,y]],silver,5);polygon(g,[[x-w/2,y
 function balance(g,y){const x=240;polygon(g,[[x-46,y+94],[x,y-2],[x+46,y+94]],'#ad8551');polygon(g,[[x-25,y+88],[x,y+28],[x+25,y+88]],deep);
  rounded(g,x-65,y+90,130,10,4,silver);line(g,[[91,y],[389,y]],brass,7);circle(g,x,y,10,ink);circle(g,x,y,5,silver);
  for(const k of [116,364]){line(g,[[k,y],[k,y-27]],silver,4);pan(g,k,y-28,163)}}
-function paired(g,id,p,t,ch){
+// All drop shots use seconds from the spoken cue. The soundtrack splashes at 0.90 s.
+const contactAt = .90;
+function dropOffset(age, height, dip) {
+  if(age < contactAt) {
+    const fall = clamp((age - .22) / (contactAt - .22));
+    return -height * (1 - fall * fall);
+  }
+  const wet = age - contactAt;
+  return dip * Math.exp(-4 * wet) * Math.sin(10 * wet);
+}
+function hullSplash(g, left, right, surface, age) {
+  const wet = age - contactAt;
+  if(wet < 0 || wet > 1.15) return;
+  const progress = wet / 1.15;
+  g.save();
+  for(const [edge,sign] of [[left,-1],[right,1]]) {
+    for(const [life,reach,peak] of [[.41,8,10],[.58,13,19],[.49,5,23]]) {
+      const u=wet/life;
+      if(u>=1) continue;
+      g.globalAlpha=1-u*u;
+      oval(g,edge+sign*reach*u,surface-4*peak*u*(1-u),1.5,2.6,'#c9f2e4');
+    }
+    const x=edge+sign*12*progress;
+    g.globalAlpha=(1-progress)*.9;
+    g.beginPath();g.ellipse(x,surface+1,2+9*progress,1+2*progress,0,0,Math.PI);
+    g.strokeStyle='#dcf8eb';g.lineWidth=1.5;g.stroke();
+  }
+  g.restore();
+}
+function waterInFront(g,x,w,y,t) {
+  rect(g,x,y,w,21,grad(g,y,y+21,['rgba(65,151,159,.50)','rgba(65,151,159,0)']));
+  wave(g,x,y,w,t,'rgba(202,243,224,.83)',1.1);
+}
+function tankOverflow(g, surface, age) {
+  const wet=age-contactAt;
+  if(wet<=0||wet>4.9)return;
+  const head=Math.min(1,wet*2.8), tail=clamp((wet-2.7)/2.2);
+  const ribbon=[];
+  for(let i=0;i<=16;i++){
+    const u=tail+(head-tail)*i/16;
+    ribbon.push([48-26*u,surface-3*Math.sin(u*Math.PI)+50*u*u]);
+  }
+  line(g,ribbon,aqua,3.4*(1-tail)+.4);
+}
+function paired(g,id,p,t,ch,age){
  const intro=id==='duel',flow=id==='trade',finish=id==='answer',level=id==='equal-datum';
- stage(g,'plan',intro?'Falkirk • Scotland':'Falkirk • the weigh-in',intro?'Which side is heavier?':flow?'The water moves first.':finish?'The scales stay level.':'Read the waterlines.',intro?'One boat. Two water-filled tanks.':flow?'Watch the opening on the left.':'Identical tanks, filled to the same level.');
+ stage(g,'plan',intro?'Falkirk • Scotland':'Falkirk • the weigh-in',intro?'Which side is heavier?':flow?'Where did the water go?':finish?'The scales stay level.':'Read the waterlines.',intro?'One boat. Two water-filled tanks.':flow?'Follow the water over the lip.':'Identical tanks, filled to the same level.');
  const y=348;balance(g,y+98);tank(g,39,y,155,66,t);tank(g,286,y,155,66,t+.8);
- const f=flow?ease(p*1.65):1;boat(g,ch,50-(1-f)*55,y+13,117);label(g,'WITH BOAT',116,y-30,12,pale,'center');label(g,'WATER ONLY',364,y-30,12,pale,'center');
+ const surface=y+13;
+ boat(g,ch,52,surface+(intro?dropOffset(age,94,12):0),117);
+ waterInFront(g,46,141,surface,t);
+ if(intro){hullSplash(g,58,159,surface,age);tankOverflow(g,surface,age)}
+ if(flow){tankOverflow(g,surface,t)}
+ label(g,'WITH BOAT',116,y+85,12,pale,'center');label(g,'WATER ONLY',364,y+85,12,pale,'center');
  if(flow){arrow(g,70,y+35,-39,0,brass);for(let i=0;i<4;i++)circle(g,70-(i*9+t*18)%40,y+33,2,brass)}
  if(level||finish){g.setLineDash([5,6]);line(g,[[27,y+13],[452,y+13]],'#faf1cb',1.5);g.setLineDash([])}
  label(g,intro?'?':'=',240,263,63,brass,'center','serif');
  if(intro)note(g,'Make your prediction','Does the cabin change the reading?');
  else if(finish)note(g,'Boat weight = displaced water weight','The gondola can turn again carrying only water.');
- else note(g,flow?'A floating boat replaces water':'Same height on both sides',flow?'The displaced water returns through the open entrance.':'The hull occupies the missing water’s space.');
+ else note(g,flow?'A floating boat replaces water':'Same height on both sides',flow?'The boat displaces water as it settles.':'The hull occupies the missing water’s space.');
 }
 function gauge(g,x,y,r,v){
  circle(g,x,y,r+5,'#263b3e');circle(g,x,y,r+2,'#ad8c59');circle(g,x,y,r,'#e9dcba');circle(g,x,y,r-4,'#f5e9cc');
@@ -102,17 +151,17 @@ function drops(g,t,intensity){
  const count=Math.ceil(intensity*11);
  for(let i=0;i<count;i++){const u=(i/count+t*1.15)%1, x=273+47*u,y=322+124*u*u;oval(g,x,y,1.8+u,2.7+u,aqua)}
 }
-function bench(g,id,p,t,ch){
- const titles={bench:['The kitchen test','Start with the bowl full to the lip.'],immersion:['Lower the toy boat.','The weighing pan supports the bowl alone.'],spill:['Follow the spill.','The jug sits on the table, outside the scales.'],together:['Move the jug.','Now the weighing platform includes both.'],'second-spill':['A bigger spill.','A heavier load settles deeper in the water.'],'last-jug':['What gave it away?','The water by the hull, or the water in the jug?']};
+function bench(g,id,p,t,ch,age){
+ const titles={bench:['The kitchen test','Start with the bowl full to the lip.'],immersion:['Drop the toy boat.','The weighing pan supports the bowl alone.'],spill:['Follow the spill.','The jug sits on the table, outside the scales.'],together:['Move the jug.','Now the weighing platform includes both.'],'second-spill':['A bigger spill.','A heavier load settles deeper in the water.'],'last-jug':['What gave it away?','The water by the hull, or the water in the jug?']};
  stage(g,'bench','Workshop • displacement',...titles[id]);const moving=id==='together';const collected=['together','last-jug'].includes(id)?1:id==='spill'?.2+.8*ease(p*1.3):id==='second-spill'?.5+.5*ease(p):0;
  const slide=moving?ease(p*1.45):0;const cast=moving?385:213;
  oval(g,171,528,130,14,'rgba(12,28,29,.4)');scale(g,155,443,210,slide);
  if(moving){pan(g,222,443,cast);bowl(g,t)}else bowl(g,t);
- if(id!=='bench'){const yy=id==='immersion'?238+86*ease(p):324;toy(g,103,yy,98,id==='second-spill')}
- if(id==='bench')toy(g,76,241,94);
+ if(id!=='bench'){const yy=324+(id==='immersion'?dropOffset(age,60,9):0);toy(g,103,yy,98,id==='second-spill')}
+ if(id==='bench')toy(g,103,264,98);
  const jy=369-60*slide;const jx=273-5*slide;jug(g,ch,jx,jy,165,collected*.6);
  if(id==='spill'||id==='second-spill')drops(g,t,Math.sin(Math.PI*clamp(p*1.17)));
- if(id==='immersion')drops(g,t,.45*ease((p-.55)*2.5));
+ if(id==='immersion'){waterInFront(g,60,192,326,t);hullSplash(g,112,189,326,age);drops(g,t,.6*ease((age-contactAt)*2))}
  if(id==='last-jug')note(g,'Collected water and boat weigh the same','The scales count only what is on their pan.');
  else if(moving)note(g,'Bowl + boat + collected water','With the jug on the pan, the pointer rises.');
  else note(g,id==='spill'?'Watch the pointer settle':'Bowl on scales • jug on table',id==='spill'?'The floating boat has replaced its own weight of water.':'Follow what crosses the edge of the weighing pan.');
@@ -171,15 +220,24 @@ function landscape(g,id,p,t){
  if(id==='counterturn'||id==='level-top'){g.setLineDash([6,5]);line(g,[[20,370+103*Math.sin(a)],[440,370+103*Math.sin(a)]],brass,1.6);g.setLineDash([])}
  const captions={site:['The Falkirk Wheel','Each end carries a level tank of water.'],field:['Forth & Clyde Canal • Scotland','A boat can enter through the open canal entrance.'],counterturn:['Level throughout the lift','The gondola rotates relative to its supporting arms.'],'level-top':['Same horizontal rim','The water stays in the tank through the turn.'],drive:['Rising load • descending load','The two ends help offset one another.'],align:['Stop. Align. Open.','The channel and the gondola must meet.']};note(g,...captions[id]);
 }
-function channel(g,id,p,t,ch){
- const leaving=id==='return'||id==='refill', sealing=id==='seal';const dx=id==='return'?30*ease(p):id==='refill'?30+140*ease(p*1.03):sealing?121:120*ease(p*1.4);
- stage(g,'field','Canal • side elevation',leaving?'Watch behind the stern.':sealing?'Now close the gate.':'Through the open gate.',leaving?'Water returns as the boat clears the tank.':'The tank is still connected to the canal.');
+function channel(g,id,p,t,ch,age){
+ const leaving=id==='return'||id==='refill', sealing=id==='seal';
+ stage(g,leaving?'field':'plan',leaving?'Canal • side elevation':'Working model • open gondola',leaving?'Watch behind the stern.':sealing?'Now close the gate.':'Drop the model boat.',leaving?'Water returns as the boat clears the tank.':'The open gate connects the tank to the canal.');
  polygon(g,[[0,411],[115,405],[174,387],[480,387],[480,511],[0,511]],'#566f67');
  rect(g,0,399,480,99,grad(g,399,498,['#58adae','#346f80','#254e61']));
  rect(g,177,479,247,14,'#b2b4a3');rect(g,419,377,11,115,'#9caaa0');
- if(leaving){g.save();g.translate(232-dx+173,0);g.scale(-1,1);boat(g,ch,0,405,173);g.restore()}else boat(g,ch,71+dx,405,173);
+ if(leaving){
+   const travel=id==='return'?30*ease(p):30+140*ease(p*1.03);
+   g.save();g.translate(232-travel+173,0);g.scale(-1,1);boat(g,ch,0,405,173);g.restore();
+ }else{
+   const offset=sealing?0:dropOffset(age,104,14);
+   boat(g,ch,192,405+offset,173);
+   waterInFront(g,177,240,405,t);
+   if(!sealing)hullSplash(g,201,353,405,age);
+ }
  const gate=sealing?ease(p*2.1):0;rect(g,172,488-gate*97,10,gate*97+4,'#d4ba82');
- wave(g,0,405,419,t,'#d2f1db');for(let i=0;i<4;i++){
+ wave(g,0,405,419,t,'#d2f1db');
+ if(leaving||(!sealing&&age>=contactAt))for(let i=0;i<4;i++){
  const x=leaving?145+(t*22+i*21)%115:185-(t*25+i*22)%100;arrow(g,x,437+(i%2)*14,leaving?21:-20,0,brass,2)}
  label(g,'CANAL',92,511,12,pale,'center');label(g,'GONDOLA',318,511,12,pale,'center');
  note(g,leaving?'The gap fills with canal water':sealing?'The exchange is already complete':'Watch the moving water',leaving?'As the hull leaves, canal water takes its place.':sealing?'With the level matched, the gondola is ready to move.':'Water can leave through the same open entrance.');
@@ -238,15 +296,16 @@ function heights(g,id,p,t){
  label(g,'BASIN',41,515,12,pale);label(g,'AQUEDUCT',173,305,12,pale);label(g,'LOCKS',294,237,12,pale);
  note(g,id==='rise'?'35 m across the route':'24 m on the wheel',id==='rise'?'The locks account for the remaining rise.':'A bridge carries the boat and the water away together.');
 }
-export function renderShot(g,id,p,{t,assetChoice:ch}){
+export function renderShot(g,id,p,{t,shot,assetChoice:ch}){
+ const age=t-shot.start;
  g.save();g.lineJoin='round';g.lineCap='round';
- if(['duel','trade','answer','equal-datum'].includes(id))paired(g,id,p,t,ch);
- else if(['bench','immersion','spill','together','second-spill','last-jug'].includes(id))bench(g,id,p,t,ch);
+ if(['duel','trade','answer','equal-datum'].includes(id))paired(g,id,p,t,ch,age);
+ else if(['bench','immersion','spill','together','second-spill','last-jug'].includes(id))bench(g,id,p,t,ch,age);
  else if(id==='equivalence')proportion(g,t,p,ch);
  else if(id==='bare-scale'){stage(g,'bench','Workshop • control','Start on dry land.','Put the boat directly on the pan.');scale(g,236,420,300,ease(p*1.4));boat(g,ch,121,420-43*(1-ease(p*1.4)),225);note(g,'The reading goes up','Now try the same boat floating in a full bowl.')}
  else if(['freeboard','load','glass'].includes(id))hull(g,id,p,t);
  else if(['site','field','counterturn','level-top','drive','align'].includes(id))landscape(g,id,p,t);
- else if(['entry','seal','return','refill'].includes(id))channel(g,id,p,t,ch);
+ else if(['entry','seal','return','refill'].includes(id))channel(g,id,p,t,ch,age);
  else if(id==='plan')top(g,p,t);
  else if(id==='gear'||id==='motor')mechanism(g,id,p,t);
  else if(id==='tea')tea(g,p,t);

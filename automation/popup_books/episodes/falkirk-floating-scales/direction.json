@@ -10,7 +10,7 @@
       ],
       "line": "Which side is heavier?",
       "beat": "hook",
-      "action": "Choose the heavier tank before the answer.",
+      "action": "Drop the model boat vertically into the left tank, show contact and let it settle before comparing the tanks.",
       "sources": [
         "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
         "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
@@ -26,7 +26,7 @@
       ],
       "line": "They can weigh the same.",
       "beat": "clue",
-      "action": "Compare identical tanks as the boat crosses the opening and water returns to the canal.",
+      "action": "Hold the settled boat in place and follow displaced water over the tank lip.",
       "sources": [
         "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
         "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
@@ -87,9 +87,9 @@
         3,
         3
       ],
-      "line": "Lower a toy boat into the bowl and let go.",
+      "line": "Drop the toy boat a short distance into the bowl.",
       "beat": "development",
-      "action": "Lower a toy boat into the brim-full bowl.",
+      "action": "Drop the toy boat straight into the full bowl; the hull dips, settles, and water runs through the spout.",
       "sources": [
         "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
         "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"
@@ -227,9 +227,9 @@
         9,
         3
       ],
-      "line": "A boat sails into one while its entrance is open to the canal.",
+      "line": "Drop the boat into our model gondola with its gate open.",
       "beat": "development",
-      "action": "Track the narrowboat sliding into the open gondola.",
+      "action": "In the labelled model, drop the narrowboat vertically into the open gondola and follow displaced water back towards the canal.",
       "sources": [
         "https://www.scottishcanals.co.uk/visit/canals/visit-the-forth-clyde-canal/attractions/the-falkirk-wheel",
         "https://www.asme.org/topics-resources/content/symbol-of-the-millennium-the-falkirk-wheel"

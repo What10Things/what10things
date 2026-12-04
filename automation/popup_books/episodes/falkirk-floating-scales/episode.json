@@ -4,7 +4,6 @@
     "Weighs Nothing?"
   ],
   "publication_date": "2026-12-04",
-  "opening_sound": "splash",
   "trend": {
     "query": "How does the Falkirk Wheel stay balanced?",
     "provider": "Evergreen engineering puzzle for an extra private production run",
@@ -12,7 +11,7 @@
     "note": "Different mechanism from the existing canal-lock episode. No organic rank claimed."
   },
   "research_note": "UK Google Trending Now RSS checked 4 December; the top TikTok Discovery terms were mostly GTA or Christmas. A Falkirk query was not present in the retrieved lists. Evergreen editorial choice for the asset trial.",
-  "analytics_note": "Test an observable answer by ten seconds: show displaced water leaving as the boat enters. This private preview has no viewer retention results.",
+  "analytics_note": "Show a vertical boat drop, contact and displaced water within the first two seconds. This private preview has no viewer retention results.",
   "hashtags": [
     "FalkirkWheel",
     "Scotland",
@@ -31,7 +30,7 @@
     ],
     [
       "They can weigh the same.",
-      "Watch the blue water slip out as the boat slides in.",
+      "See the blue water spilling out around the hull?",
       "This is the trick behind Scotland's Falkirk Wheel.",
       "One boat can be riding up while the other tank comes down carrying nothing but water.",
       "How does a machine that size get away with that?"
@@ -45,7 +44,7 @@
       "Let's try your scales.",
       "Start with a bowl filled right up to a spout.",
       "Put the bowl on the scales and put a little jug beside it, on the table.",
-      "Lower a toy boat into the bowl and let go.",
+      "Drop the toy boat a short distance into the bowl.",
       "A little stream runs out of the spout.",
       "When the dripping stops and the boat floats free, the scales are back where they started."
     ],
@@ -76,7 +75,7 @@
       "It's the canal itself.",
       "Look at the real wheel in this photograph.",
       "The two great tanks at opposite ends of its arms are called gondolas.",
-      "A boat sails into one while its entrance is open to the canal.",
+      "Drop the boat into our model gondola with its gate open.",
       "The displaced water can flow back out through that same opening.",
       "By the time the gate closes, the swap has already happened.",
       "The crew doesn't have to empty a bucket for every passenger."
@@ -151,16 +150,28 @@
     "delivery": "measured",
     "cues": [
       {
-        "line": "A little stream runs out of the spout.",
+        "line": "Which side is heavier?",
         "effect": "splash",
-        "action": "A stream leaves the spout into the jug.",
-        "offset_seconds": 0.12
+        "action": "The model hull touches the water in the left tank.",
+        "offset_seconds": 0.86
+      },
+      {
+        "line": "Drop the toy boat a short distance into the bowl.",
+        "effect": "splash",
+        "action": "The toy hull meets the surface of the bowl.",
+        "offset_seconds": 0.9
+      },
+      {
+        "line": "Drop the boat into our model gondola with its gate open.",
+        "effect": "splash",
+        "action": "The model narrowboat lands in the open gondola.",
+        "offset_seconds": 0.9
       }
     ]
   },
   "youtube_short": {
     "title": "Why does a boat add no weight to Scotland’s Falkirk Wheel?",
-    "description": "Watch water leave as a boat enters the Falkirk Wheel. A tabletop experiment shows how its two water-filled gondolas stay balanced.",
+    "description": "Drop a model boat into a full tank and watch the water spill out. The same principle keeps Scotland’s Falkirk Wheel balanced.",
     "hashtags": [
       "FalkirkWheel",
       "Engineering"
