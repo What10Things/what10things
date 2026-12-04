@@ -1,0 +1,15 @@
+{
+  "brief": {
+    "id": "hourglass-sand-flow",
+    "kind": "scene",
+    "query": "glass sand timer hourglass",
+    "action": "Sand slips through the pinched neck of a clear hourglass, forming a small cone in the lower bulb.",
+    "mustShow": ["two glass bulbs joined at a narrow waist", "falling golden sand", "a conical sand pile"],
+    "directions": [
+      "Full portrait scene: the complete upright hourglass on a dark wooden shelf. Use a light backdrop and show the two bulbs, wooden end caps, supporting posts and falling golden sand.",
+      "Extreme close-up of the clear pinched waist. The broad upper glass narrows to a tiny gap. A slim vertical stream falls into the lower bulb and builds a distinct triangular heap. Fill the portrait frame.",
+      "Low three-quarter tabletop view near the end of the timer. Make the large golden heap in the lower round glass dominate the foreground, with the almost-empty upper bulb receding behind it. Fill the portrait frame."
+    ],
+    "dataClass": "public"
+  }
+}
