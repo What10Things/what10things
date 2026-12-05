@@ -2152,9 +2152,9 @@
     },
     "summary.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-04T09:45:35.840295+00:00",
+      "checked_at": "2026-12-05T00:38:55.685283+00:00",
       "covers_applied_to_youtube": false,
-      "covers_prepared": 17,
+      "covers_prepared": 18,
       "issues": [],
       "records": [
         {
@@ -2203,23 +2203,39 @@
         {
           "attempted_at": "2026-12-01T11:15:10.627580+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-04T09:45:16.761666+00:00",
+          "checked_at": "2026-12-04T20:59:28.439661+00:00",
           "description": "How can a shadow reveal WASP-39 b? Explore how astronomers use a distant planet passing in front of its star to uncover clues about an exoplanet.\n\n#WASP39b #Exoplanets #Astronomy #What10Things #Shorts",
           "due_at": "2026-12-04T13:00:00.000Z",
-          "external_link": null,
+          "external_link": "https://www.youtube.com/shorts/gvij47b39Yc",
           "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-e6/wasp-39-b-e6d03ee46e3c1e29.mp4",
           "post_id": "6b0eac42db751e14bf51a92a",
+          "remote_status": "sent",
+          "sent_at": "2026-12-04T13:04:18.713Z",
+          "source_key": "backfill:6b0b56bc64285fb337413baf",
+          "status": "sent",
+          "title": "How can a shadow reveal the planet WASP-39 b?",
+          "version": 1
+        },
+        {
+          "attempted_at": "2026-12-05T00:38:17.951201+00:00",
+          "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+          "checked_at": "2026-12-05T00:38:32.726590+00:00",
+          "description": "A weather ensemble can put a dramatic freeze forecast in perspective. Lift the flap on a paper temperature chart and count which paths actually finish below zero.\n\n#EnsembleForecast #WeatherForecasting #What10Things #Shorts",
+          "due_at": "2026-12-06T19:00:00.000Z",
+          "external_link": null,
+          "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-8d/ensemble-freeze-forecast-youtube-short-8d91d419f154e1f5.mp4",
+          "post_id": "6b135cfd553e4aa09cd2f0f2",
           "remote_status": "scheduled",
           "sent_at": null,
-          "source_key": "backfill:6b0b56bc64285fb337413baf",
+          "source_key": "popup:2026-12-05:ensemble-freeze-forecast",
           "status": "queued",
-          "title": "How can a shadow reveal the planet WASP-39 b?",
+          "title": "Does one freezing forecast mean a cold snap? How weather ensembles work",
           "version": 1
         },
         {
           "attempted_at": "2026-12-01T11:15:24.075074+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-04T09:45:19.361364+00:00",
+          "checked_at": "2026-12-05T00:38:35.122721+00:00",
           "description": "How did economies develop from barter to digital markets? Explore five stages in this short animated look at economic history.\n\n#Economics #EconomicHistory #History #What10Things #Shorts",
           "due_at": "2026-12-05T13:00:00.000Z",
           "external_link": null,
@@ -2233,9 +2249,25 @@
           "version": 1
         },
         {
+          "attempted_at": "2026-12-05T00:38:27.074274+00:00",
+          "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+          "checked_at": "2026-12-05T00:38:37.564603+00:00",
+          "description": "Why do wrestling fans recognise the same performer under three different names? Explore Bronson Reed's wrestling identities in this short animated explainer.\n\n#BronsonReed #ProWrestling #WrestlingHistory #What10Things #Shorts",
+          "due_at": "2026-12-09T13:00:00.000Z",
+          "external_link": null,
+          "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-88/bronson-reed-88a6d1e8bb1a743f.mp4",
+          "post_id": "6b135d06a9e9f3efc0e8c935",
+          "remote_status": "scheduled",
+          "sent_at": null,
+          "source_key": "backfill:6b0bf30cd3271b9fa20923c5",
+          "status": "queued",
+          "title": "Why wrestling fans know Bronson Reed by three names",
+          "version": 1
+        },
+        {
           "attempted_at": "2026-12-01T11:15:34.984656+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-04T09:45:21.974258+00:00",
+          "checked_at": "2026-12-05T00:38:40.258276+00:00",
           "description": "What happened after Coventry City beat Leeds to reach their first FA Cup final? Revisit Coventry's historic 1987 FA Cup story in this animated football explainer.\n\n#CoventryCity #FACup #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-06T13:00:00.000Z",
           "external_link": null,
@@ -2251,7 +2283,7 @@
         {
           "attempted_at": "2026-12-04T00:21:17.983673+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-04T09:45:24.929213+00:00",
+          "checked_at": "2026-12-05T00:38:42.896129+00:00",
           "description": "Tottenham Hotspur’s retractable pitch splits into three grass strips. Follow the trays past the South Stand columns and watch the halfway line fit back together.\n\n#TottenhamHotspur #RetractablePitch #What10Things #Shorts",
           "due_at": "2026-12-05T19:00:00.000Z",
           "external_link": null,
@@ -2289,7 +2321,7 @@
         {
           "attempted_at": "2026-12-03T00:37:45.499104+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-04T09:45:27.436623+00:00",
+          "checked_at": "2026-12-05T00:38:45.271324+00:00",
           "description": "How could Ipswich Town lose the last game and still win the UEFA Cup? Explore the two-legged 1981 final against AZ in this animated football-history explainer.\n\n#IpswichTown #UEFACup #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-07T13:00:00.000Z",
           "external_link": null,
@@ -2305,16 +2337,16 @@
         {
           "attempted_at": "2026-12-03T00:37:35.244748+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-04T09:45:30.127081+00:00",
+          "checked_at": "2026-12-05T00:37:58.720707+00:00",
           "description": "The Atlantic Meridional Overturning Circulation moves heat through the ocean, but new modelling asks whether the speed of climate change matters as much as temperature. Follow the AMOC conveyor from warm surface water to its deep return flow.\n\n#AMOC #OceanCurrents #ClimateScience #What10Things #Shorts",
           "due_at": "2026-12-04T19:00:00.000Z",
-          "external_link": null,
+          "external_link": "https://www.youtube.com/shorts/KSVJwue3HLw",
           "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-92/amoc-ocean-current-youtube-short-9248e45a78d9e318.mp4",
           "post_id": "6b10b9d2cc18dc552b8b18fb",
-          "remote_status": "scheduled",
-          "sent_at": null,
+          "remote_status": "sent",
+          "sent_at": "2026-12-04T19:03:13.574Z",
           "source_key": "popup:2026-12-03:amoc-ocean-current",
-          "status": "queued",
+          "status": "sent",
           "title": "Could the Atlantic Ocean's Great Current Stall?",
           "version": 1
         },
@@ -2337,7 +2369,7 @@
         {
           "attempted_at": "2026-12-03T15:09:20.792330+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-04T09:45:33.200694+00:00",
+          "checked_at": "2026-12-05T00:38:47.846454+00:00",
           "description": "Why did an own goal end a European final before the clock ran out? Explore Liverpool versus Alaves in the 2001 UEFA Cup final and the golden-goal rule.\n\n#Liverpool #UEFACup #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-08T13:00:00.000Z",
           "external_link": null,
@@ -2353,9 +2385,9 @@
       ]
     }
   },
-  "generation": 197,
+  "generation": 198,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-05T00:38:53.818861+00:00",
+  "updated_at": "2026-12-05T00:38:55.923978+00:00",
   "writer_id": "4fbbab2801684ec0b50340ba1755502d"
 }
