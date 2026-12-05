@@ -1,0 +1,48 @@
+{
+  "series": "what10things-paper-shorts",
+  "episode": "economy",
+  "edition": "master",
+  "sha256": "fe116ce6782b22f6dc2d6bf99153df27a11835afc4e021a7f7d9f91f27f3531a",
+  "screened": [
+    0.3,
+    4,
+    9,
+    27.9,
+    53.3,
+    79.3,
+    85.3
+  ],
+  "duration_s": 87.333333,
+  "review_method": "Seven time-stamped frames decoded from the MP4 at opening, first exchange, middle and ending. Full-stream FFmpeg BS.1770 loudness scan.",
+  "audio_measurement": {
+    "input_i": -19.94,
+    "input_tp": -5.03,
+    "input_lra": 1.8
+  },
+  "limitations": [
+    "Sampled pictures only. Continuous pace, word-level synchrony, voice identity, delivery, pronunciation, sound-picture sync and live platform overlays unassessed. No comparable retention data. Visible captions used for dialogue observations."
+  ],
+  "decision": "release",
+  "brief_decision": "Retrospective editorial finding for the next eligible cut. This record makes no change to posting status.",
+  "findings": [
+    {
+      "id": "specific-answer",
+      "at_s": 4,
+      "role": "script",
+      "observed": "The first answer names production, distribution, trade and consumption.",
+      "viewer_effect": "The definition provides several concrete activities.",
+      "action": "Keep the plain-language list available in the caption.",
+      "disposition": "keep"
+    },
+    {
+      "id": "fragment-label",
+      "at_s": 85.3,
+      "role": "script",
+      "observed": "The closing card reads growing part played as the dialogue asks about daily choices.",
+      "viewer_effect": "The phrase has no subject and gives little help recalling the example.",
+      "action": "Use a standalone sourced label naming the services or activity.",
+      "disposition": "improve"
+    }
+  ],
+  "follow_up": []
+}

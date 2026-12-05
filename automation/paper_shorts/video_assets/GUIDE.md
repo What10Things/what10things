@@ -2,6 +2,8 @@
 
 Choose by the material in the brief. Use the local recipe first. The pinned source provides the full specialist workflow when deeper direction is needed. Keep creative authoring in the existing agent session. Routine jobs use local media and existing workers.
 
+For a paper-cutout explainer, read the [paper Shorts series brief](../../video_critique/briefs/what10things-paper-shorts.json). When the answer describes a physical change, keep a fixed reference in shot across that change. Screen the first answer muted and identify both the reference and the moving object.
+
 ## talking-head — Ghost Editor
 
 Mark the best complete take of each line. Cut false starts at breath boundaries, preserve reaction pauses, and place captions below the speaker’s face. Check a frame at each cut. Use these editing rules with the local renderer.

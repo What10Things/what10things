@@ -1,0 +1,48 @@
+{
+  "series": "what10things-paper-shorts",
+  "episode": "ipswich-az-two-legged-final",
+  "edition": "master",
+  "sha256": "4426332c81ef11fc385d30be0a2324826eee3903aec132df035cb9f2fc3e7966",
+  "screened": [
+    0.3,
+    4,
+    9,
+    26.3,
+    50.1,
+    74.2,
+    80.2
+  ],
+  "duration_s": 82.208333,
+  "review_method": "Seven time-stamped frames decoded from the MP4 at opening, first exchange, middle and ending. Full-stream FFmpeg BS.1770 loudness scan.",
+  "audio_measurement": {
+    "input_i": -19.89,
+    "input_tp": -4.61,
+    "input_lra": 2.0
+  },
+  "limitations": [
+    "Sampled pictures only. Continuous pace, word-level synchrony, voice identity, delivery, pronunciation, sound-picture sync and live platform overlays unassessed. No comparable retention data. Visible captions used for dialogue observations."
+  ],
+  "decision": "release",
+  "brief_decision": "Retrospective editorial finding for the next eligible cut. This record makes no change to posting status.",
+  "findings": [
+    {
+      "id": "specific-answer",
+      "at_s": 4,
+      "role": "script",
+      "observed": "The first answer explains that the scores of two legs are added together.",
+      "viewer_effect": "The viewer gets the rule behind the puzzle early.",
+      "action": "Keep the addition rule in the first answer.",
+      "disposition": "keep"
+    },
+    {
+      "id": "missing-score",
+      "at_s": 80.2,
+      "role": "script",
+      "observed": "The caption gives five goals to four across two matches, but the result card only says aggregate.",
+      "viewer_effect": "The graphic withholds the numbers that resolve the opening puzzle.",
+      "action": "Show the teams and 5–4 aggregate at the answer.",
+      "disposition": "improve"
+    }
+  ],
+  "follow_up": []
+}

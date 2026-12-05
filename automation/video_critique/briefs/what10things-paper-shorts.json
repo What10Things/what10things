@@ -1,0 +1,44 @@
+{
+  "series": "what10things-paper-shorts",
+  "instructions": [
+    {
+      "id": "standalone-card-label",
+      "role": "script",
+      "mode": "standard",
+      "instruction": "Write each paper-card title and value so the subject is identifiable at phone size. A phrase lifted from a source must still make sense on its own.",
+      "test": "Read the payoff card without the caption. Name the subject it conveys.",
+      "source": {
+        "episode": "economy",
+        "edition": "master",
+        "sha256": "fe116ce6782b22f6dc2d6bf99153df27a11835afc4e021a7f7d9f91f27f3531a",
+        "finding": "fragment-label"
+      }
+    },
+    {
+      "id": "answer-the-promised-question",
+      "role": "script",
+      "mode": "standard",
+      "instruction": "For a score, place, date or cause question, put the sourced answer of that same kind in the answer and on its result card. Preserve the source and verbatim value requirements.",
+      "test": "Compare the opening question with its answer and the final payoff card. For an aggregate score, verify both teams and the total in the answer or card context.",
+      "source": {
+        "episode": "ipswich-az-two-legged-final",
+        "edition": "master",
+        "sha256": "4426332c81ef11fc385d30be0a2324826eee3903aec132df035cb9f2fc3e7966",
+        "finding": "missing-score"
+      }
+    },
+    {
+      "id": "show-the-mechanism",
+      "role": "director",
+      "mode": "keep",
+      "instruction": "For a physical mechanism, preserve a common visual reference while the change happens, as in the planet crossing its star.",
+      "test": "At the first explanatory answer, identify the reference, the moving object and the observable change in sampled frames.",
+      "source": {
+        "episode": "wasp-39-b",
+        "edition": "master",
+        "sha256": "e6d03ee46e3c1e29a2947df05cdd004d214591845e23c110e170c0a5e48ebb07",
+        "finding": "visible-transit"
+      }
+    }
+  ]
+}
