@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "id": "ensemble-at-one-time",
+  "brief": {
+    "id": "ensemble-at-one-time",
+    "query": "weather ensemble temperature traces crossing freezing threshold",
+    "action": "Overlay member trajectories at one place on the same zero line and hold each member at the same future time, making colder and warmer possibilities separately countable.",
+    "kind": "cutout",
+    "queries": [
+      "forecast ensemble member spread crossing zero",
+      "temperature plot freezing threshold weather forecast model",
+      "ensemble forecast chart at one place"
+    ],
+    "mustShow": [
+      "multiple distinct temperature trajectories",
+      "marked freezing threshold",
+      "aligned forecast time"
+    ],
+    "dataClass": "public",
+    "directions": [
+      "Paper strips fan from near one starting value to different temperature endpoints on a marked zero line.",
+      "A cutaway forecast desk stacks tracing paper and reveals predictions over a frozen-time cursor.",
+      "Index cards pin several forecasts side by side against the same threshold and valid time."
+    ]
+  },
+  "directions": [
+    "Paper strips fan from near one starting value to different temperature endpoints on a marked zero line.",
+    "A cutaway forecast desk stacks tracing paper and reveals predictions over a frozen-time cursor.",
+    "Index cards pin several forecasts side by side against the same threshold and valid time."
+  ],
+  "status": "needs-artwork",
+  "candidates": [],
+  "sheet": null,
+  "rejection": "No bank match for the requested subject and asset type.",
+  "selection": null,
+  "batch": 0,
+  "previousSets": [],
+  "bankReview": null,
+  "awaitingArtist": true,
+  "artistMessage": "The free drawing worker could not complete view 2 (shape schema).",
+  "revision": "308aa2726f912151b738e13a13af17f13a29cb6608b529db11ab01c9f3a3e7ba"
+}

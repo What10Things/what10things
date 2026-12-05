@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "sounding-in-flight",
+  "brief": {
+    "id": "sounding-in-flight",
+    "query": "balloon sounding",
+    "action": "Show a weather balloon carrying measurement instruments up from a ground location as one sample of an atmosphere that cannot be measured everywhere.",
+    "kind": "scene",
+    "queries": [
+      "Instrument package and balloon rise",
+      "The radiosonde sends its observations"
+    ],
+    "mustShow": [
+      "balloon with payload",
+      "atmosphere being sampled at altitude"
+    ],
+    "dataClass": "local",
+    "directions": [
+      "Follow the rising balloon above the observing location.",
+      "Show the downwind drift and slanted flight path.",
+      "Show the radiosonde sending measured observations."
+    ]
+  },
+  "directions": [
+    "Follow the rising balloon above the observing location.",
+    "Show the downwind drift and slanted flight path.",
+    "Show the radiosonde sending measured observations."
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "id": "earthlab-balloon-launch",
+      "label": "A balloon sounding · Instrument package and balloon rise",
+      "view": "launch",
+      "kind": "scene",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things/tree/main/automation/asset_studio/expansion/earthscience",
+      "credit": "What10Things studio · Original editorial illustrations · Project artwork",
+      "width": 720,
+      "height": 1280,
+      "sha256": "cf33076d2c54c66fec997dafe9ee28a53843e6e6f0f8a869d9323163f89894df",
+      "ext": "svg",
+      "origin": "studio-vector"
+    },
+    {
+      "id": "earthlab-balloon-radio",
+      "label": "A balloon sounding · The radiosonde sends its observations",
+      "view": "radio",
+      "kind": "scene",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things/tree/main/automation/asset_studio/expansion/earthscience",
+      "credit": "What10Things studio · Original editorial illustrations · Project artwork",
+      "width": 720,
+      "height": 1280,
+      "sha256": "708d34a3362c16dabc691beacc3ee8f389ffdb04ef205568d859dfe7ae471c24",
+      "ext": "svg",
+      "origin": "studio-vector"
+    },
+    {
+      "id": "earthlab-balloon-drift",
+      "label": "A balloon sounding · Winds carry the balloon downwind",
+      "view": "drift",
+      "kind": "scene",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things/tree/main/automation/asset_studio/expansion/earthscience",
+      "credit": "What10Things studio · Original editorial illustrations · Project artwork",
+      "width": 720,
+      "height": 1280,
+      "sha256": "1e41db193e270bd502c5b5a5b3753a8578243454772a7b9f0b662e30d0cf732d",
+      "ext": "svg",
+      "origin": "studio-vector"
+    }
+  ],
+  "sheet": "files/2220022523b559cb4bced56ba685f2ae7d25015931268c1c2096e94220efed0f.png",
+  "rejection": null,
+  "selection": {
+    "candidateId": "earthlab-balloon-radio",
+    "assetId": "earthlab-balloon-radio",
+    "reason": "At phone size the payload clears the land silhouette in the right-hand sky and a radio mark shows which observation is reaching the chart. The launch blends into the ridge and the drift view only shows displacement.",
+    "from": "bank",
+    "reviewRevision": "8832467430e509bd4cc0358911870b2a484f98020c6a5c4d840edf765ad29408",
+    "sha256": "708d34a3362c16dabc691beacc3ee8f389ffdb04ef205568d859dfe7ae471c24"
+  },
+  "batch": 0,
+  "previousSets": [],
+  "revision": "d8915a06bd00d77bb70c6ee2f86cb5fb84bef53899da0095edbdbb1e1e5afded"
+}

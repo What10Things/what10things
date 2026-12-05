@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "source": {
+    "repository": "What10Things/what10things",
+    "branch": "asset-options/ensemble-freeze-forecast",
+    "requestCommit": "63c190bcd8b4adf08af720caf9cb97cbbbd8da47",
+    "requestPath": "automation/popup_books/asset-request.json",
+    "requestSha256": "ef53598ec824762604c5897e5779bd10199b573b98b2defeb90f15989f8c8476",
+    "codeCommit": "884376d29d92e8ae12563a73fc33263f992ba0d0",
+    "runId": "47452324695",
+    "runAttempt": "1"
+  },
+  "requestId": "ensemble-at-one-time",
+  "status": "needs-artwork",
+  "revision": "308aa2726f912151b738e13a13af17f13a29cb6608b529db11ab01c9f3a3e7ba",
+  "decision": {
+    "file": "asset-choices/ensemble-at-one-time/request.json",
+    "sha256": "2071b609c42c1c73f5d21d58ebf1890192d3b19e2b5a3d30b5d8deaa2126680d"
+  },
+  "sheet": null,
+  "candidates": []
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Ten cards on the desk",
+  "view": "Each panel keeps its own trajectory and labelled reading",
+  "kind": "cutout",
+  "width": 1760,
+  "height": 1280,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "weather ensemble temperature traces crossing freezing threshold",
+    "forecast ensemble member spread crossing zero",
+    "temperature plot freezing threshold weather forecast model",
+    "ensemble forecast chart at one place",
+    "Each panel keeps its own trajectory and labelled reading",
+    "Overlay member trajectories at one place on the same zero line and hold each member at the same future time, making colder and warmer possibilities separately countable.",
+    "multiple distinct temperature trajectories",
+    "marked freezing threshold",
+    "aligned forecast time"
+  ],
+  "source": "What10Things original forecast diagrams",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "id": "commissioned-9aa04ef50bdc228d0230c531599d599521a1eed546cf894c98fe33b170793c16",
+  "sha256": "9aa04ef50bdc228d0230c531599d599521a1eed546cf894c98fe33b170793c16",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-9aa04ef50bdc228d0230c531599d599521a1eed546cf894c98fe33b170793c16/art.png"
+}

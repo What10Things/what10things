@@ -1,0 +1,44 @@
+{
+  "decision": "release",
+  "run_id": 47453246337,
+  "run_attempt": 1,
+  "head_sha": "b7f768ef2e183f054732f5caaaa782b46ed05528",
+  "master_sha256": "7c49b696b66ad0fde0a13f84e98e60af4f7edd7792f26b92d98c4acf91dd9b43",
+  "short_sha256": "8d91d419f154e1f58a9971a4887c644826d126e463691891f899a53a0e8fa9f7",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 4.3,
+        "observed": "At frame one a single line is crossing the zero rule. At 4.30s the other lines emerge as the flap lifts. By 5.74s the family is visible and by 6.40s the eight warm and two cold endings are distinguishable."
+      },
+      "explanation": {
+        "at_s": 151.3,
+        "observed": "The time ruler changes while the Town A pin stays put. Changing place then moves the pin to Town B. Earlier at 96–104.75s one dot traverses one path through the ensemble."
+      },
+      "payoff": {
+        "at_s": 251.4,
+        "observed": "After the flap callback at 245–248s the individual temperature cards show eight warm members and two cold ones. The town and hour cards then present the closing choice."
+      },
+      "sound": "Independent offline transcription of this exact encoded mix confirmed the opening, eight warm members, both sub-zero values, two out of ten and the last question. Two phrases in the closing explanation were less distinct to the recognisers. Captions and cards also communicate the result. Headphone playback, character expression and phone-speaker balance were unobserved. Integrated -16.5 LUFS, peak -1.2 dBTP. Rustle onset 4.073s against the 3.973s flap cue.",
+      "captions": "The lower dialogue strip stays clear of the graph, scales and the artwork credit cards. Subject tags checked in the artifact caption. The final pair of choices remains legible.",
+      "warning_disposition": "Reviewed all sixteen upper-picture hold flags against decoded frames and dialogue. The opening count, instrument and balloon explanations, traced family, threshold and sorted values retain a useful reference. From 151.17–180.17 the map stays in place to isolate changes in time and then location. The 207–241s panel accumulates ten cards, labels two outcomes and holds the result for comparison. From 251–261.83s viewers can inspect the ten individual temperature cards."
+    },
+    "short": {
+      "hook": {
+        "at_s": 4.3,
+        "observed": "At frame one a single line is crossing the zero rule. At 4.30s the other lines emerge as the flap lifts. By 5.74s the family is visible and by 6.40s the eight warm and two cold endings are distinguishable."
+      },
+      "explanation": {
+        "at_s": 83.25,
+        "observed": "The ruler slides to dawn on the same ten lines, followed by the sort and 2/10=20% ticket by 107.75s."
+      },
+      "payoff": {
+        "at_s": 131.67,
+        "observed": "The callback restores the ensemble to the single path. The corresponding individual cards are visible at 127.03–137.58s. The final choice and credit appear at 137.90s."
+      },
+      "sound": "Independent offline transcription of this exact encoded mix confirmed the opening, eight warm members, both sub-zero values, two out of ten and the last question. Two phrases in the closing explanation were less distinct to the recognisers. Captions and cards also communicate the result. Headphone playback, character expression and phone-speaker balance were unobserved. Integrated -16.4 LUFS, peak -1.3 dBTP. Complete phrases and natural pauses at the 21.632s and 116.898s edit boundaries.",
+      "captions": "Separate lower strip clears the ruler, dots, temperature cards and credits. Checked both sides of the two edit joins, final choice and subject tags in caption.txt.",
+      "warning_disposition": "Reviewed all eight flagged holds. From 5.5–21.67 the lines remain available to count. The enlarged start points, single member, reference ruler and sorted trays allow comparison through 48.5–117s. The callback changes the isolated trace back into a family before the ten readable cards at 127–137.83s."
+    }
+  }
+}

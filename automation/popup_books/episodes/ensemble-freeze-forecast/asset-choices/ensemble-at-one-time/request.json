@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "id": "ensemble-at-one-time",
+  "brief": {
+    "id": "ensemble-at-one-time",
+    "query": "weather ensemble temperature traces crossing freezing threshold",
+    "action": "Overlay member trajectories at one place on the same zero line and hold each member at the same future time, making colder and warmer possibilities separately countable.",
+    "kind": "cutout",
+    "queries": [
+      "forecast ensemble member spread crossing zero",
+      "temperature plot freezing threshold weather forecast model",
+      "ensemble forecast chart at one place"
+    ],
+    "mustShow": [
+      "multiple distinct temperature trajectories",
+      "marked freezing threshold",
+      "aligned forecast time"
+    ],
+    "dataClass": "public",
+    "directions": [
+      "Paper strips fan from near one starting value to different temperature endpoints on a marked zero line.",
+      "A cutaway forecast desk stacks tracing paper and reveals predictions over a frozen-time cursor.",
+      "Index cards pin several forecasts side by side against the same threshold and valid time."
+    ]
+  },
+  "directions": [
+    "Paper strips fan from near one starting value to different temperature endpoints on a marked zero line.",
+    "A cutaway forecast desk stacks tracing paper and reveals predictions over a frozen-time cursor.",
+    "Index cards pin several forecasts side by side against the same threshold and valid time."
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "A paper fan, cut at dawn",
+      "view": "All trajectories on one chart, final dots show stacked members",
+      "ext": "png",
+      "source": "What10Things original forecast diagrams",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "5c8b939e9640b05aebedfcc8ad61ec69ec879da045d8a1e8296221feacce301f",
+      "id": "option-1",
+      "width": 1760,
+      "height": 1280,
+      "kind": "cutout",
+      "file": "files/5c8b939e9640b05aebedfcc8ad61ec69ec879da045d8a1e8296221feacce301f.png"
+    },
+    {
+      "label": "Ten cards on the desk",
+      "view": "Each panel keeps its own trajectory and labelled reading",
+      "ext": "png",
+      "source": "What10Things original forecast diagrams",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "9aa04ef50bdc228d0230c531599d599521a1eed546cf894c98fe33b170793c16",
+      "id": "option-2",
+      "width": 1760,
+      "height": 1280,
+      "kind": "cutout",
+      "file": "files/9aa04ef50bdc228d0230c531599d599521a1eed546cf894c98fe33b170793c16.png"
+    },
+    {
+      "label": "The dawn stamp ledger",
+      "view": "One row for each run with a dot on a common temperature ruler",
+      "ext": "png",
+      "source": "What10Things original forecast diagrams",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "92ed845e0ca913df35454bef8ee2bdd4a96e6c8d35917ec075df91cda0cd078e",
+      "id": "option-3",
+      "width": 1760,
+      "height": 1280,
+      "kind": "cutout",
+      "file": "files/92ed845e0ca913df35454bef8ee2bdd4a96e6c8d35917ec075df91cda0cd078e.png"
+    }
+  ],
+  "sheet": "files/b697e1a7724ffb1d7c8b02c602377b38e35708f21edc9d192faaade4272b3fd7.png",
+  "rejection": "No bank match for the requested subject and asset type.",
+  "selection": {
+    "candidateId": "option-2",
+    "assetId": "commissioned-9aa04ef50bdc228d0230c531599d599521a1eed546cf894c98fe33b170793c16",
+    "reason": "The two blue readings and eight warm readings each have their own card. Viewers can count coincident end temperatures without mistaking the two plus-three members for a single member, and can still see the route each one took.",
+    "from": "generated",
+    "reviewRevision": "75ca83c137d8be28cb0fd2f021698b008f9e0954ae80fc7b9fad33cf5f994714",
+    "sha256": "9aa04ef50bdc228d0230c531599d599521a1eed546cf894c98fe33b170793c16"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": null,
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "790576547b9d48c3faeb94c10152e3261c99f6218105c19b957f11ba42b89434"
+}
