@@ -685,13 +685,520 @@
           "run_url": "https://github.com/What10Things/what10things/actions/runs/47233763931",
           "slug": "spurs-sliding-pitch",
           "source_key": "popup:2026-12-04:spurs-sliding-pitch"
+        },
+        "popup:2026-12-05:ensemble-freeze-forecast": {
+          "episode": {
+            "analytics_note": {
+              "coverage": "Direct connected Accounts API screen at 00:09:24 UTC, 5 December. Age is calculated from TikTok create_time; Buffer sent confirmation can follow that timestamp. The figures describe the stated snapshot ages; an exact 48-hour reach figure is unavailable. Spurs was sent at 18:05:18 UTC on 4 December and remains too young for a 48-hour comparison.",
+              "editing_test": "Open with a single cold trace already crossing the zero line. Lift the paper flap on the first answer to expose the warmer alternatives by ten seconds. Keep the zero and dawn guides fixed. At a comparable post age inspect early retention either side of that precise visible change. Treat differences as descriptive.",
+              "spurs_screening": "Released Spurs master c84cd868f1f1b15c was sampled at 0, 3, 6 and 9 seconds. At 3 seconds the strips have moved towards the labelled South Stand as “Under the South Stand” appears; at 9 seconds the blue field is exposed. This is visible evidence of an early answer. The unequal-age retention readings do not explain its performance.",
+              "tiktok": [
+                {
+                  "age_h": 6.1,
+                  "duration_s": 270.019,
+                  "mean_watch_s": 6.66,
+                  "published": "2026-12-04T18:03:14.000Z",
+                  "reach_interpretation": "Unavailable at snapshot; views are positive. Excluded from reach comparisons.",
+                  "reported_reach": 0,
+                  "retained_pct_by_second": {
+                    "1": 63,
+                    "10": 12,
+                    "3": 38
+                  },
+                  "snapshot_utc": "2026-12-05T00:09:24Z",
+                  "source": "https://www.tiktok.com/@what10things/video/7715511079958449447",
+                  "video_id": "7715511079958449447",
+                  "views": 193
+                },
+                {
+                  "age_h": 30.09,
+                  "duration_s": 271.917,
+                  "mean_watch_s": 7.53,
+                  "published": "2026-12-03T18:03:53.000Z",
+                  "reported_reach": 159,
+                  "retained_pct_by_second": {
+                    "1": 85,
+                    "10": 11,
+                    "3": 42
+                  },
+                  "snapshot_utc": "2026-12-05T00:09:24Z",
+                  "source": "https://www.tiktok.com/@what10things/video/7715140147536350497",
+                  "video_id": "7715140147536350497",
+                  "views": 191
+                },
+                {
+                  "age_h": 54.09,
+                  "duration_s": 246.419,
+                  "mean_watch_s": 9.87,
+                  "published": "2026-12-02T18:03:46.000Z",
+                  "reported_reach": 187,
+                  "retained_pct_by_second": {
+                    "1": 66,
+                    "10": 21,
+                    "3": 43
+                  },
+                  "snapshot_utc": "2026-12-05T00:09:24Z",
+                  "source": "https://www.tiktok.com/@what10things/video/7714769029113711905",
+                  "video_id": "7714769029113711905",
+                  "views": 193
+                },
+                {
+                  "age_h": 87.15,
+                  "duration_s": 266.313,
+                  "mean_watch_s": 7.07,
+                  "published": "2026-12-01T09:00:22.000Z",
+                  "reported_reach": 6,
+                  "retained_pct_by_second": {
+                    "1": 85,
+                    "10": 23,
+                    "3": 38
+                  },
+                  "snapshot_utc": "2026-12-05T00:09:24Z",
+                  "source": "https://www.tiktok.com/@what10things/video/7714257899849125153",
+                  "video_id": "7714257899849125153",
+                  "views": 11
+                }
+              ],
+              "youtube": "Buffer returned views, reactions, comments and engagement rate. The post-publication Michael Caine snapshot (updated 4 December 04:08:13 UTC, about nine hours after its send) had 74 views. The AMOC snapshot was about one minute old. Neither had stayed-to-watch, engaged-view mean watch time or a reveal-level dip curve. No same-age Shorts comparison is supported."
+            },
+            "closing_question": "Which would you check next, another town or another hour?",
+            "dialogue": [
+              [
+                "Does one blue line mean a freeze?"
+              ],
+              [
+                "Watch it cross zero.",
+                "Now lift the flap.",
+                "Eight other lines finish above freezing.",
+                "And there's a second one down there with our blue line.",
+                "They're all forecasts for the same town at the same time.",
+                "I made this paper chart so we could take it apart.",
+                "Nothing on it tells us what this week's weather will be."
+              ],
+              [
+                "I thought a forecast started with the actual weather.",
+                "Surely we know how cold it is right now?"
+              ],
+              [
+                "We know the temperature where we've measured it.",
+                "Put a thermometer here and another over there.",
+                "What's the air doing halfway between them, or a mile above your head?",
+                "Weather stations, balloons and satellites give forecasters pieces of the picture.",
+                "A computer fits those observations together with an earlier forecast to estimate the atmosphere now.",
+                "However carefully you do that, some details of the starting picture are uncertain.",
+                "And those are the details we'll change."
+              ],
+              [
+                "If the computer gets ten goes, couldn't it just give you the same answer ten times?"
+              ],
+              [
+                "It could, if you gave it exactly the same instructions and starting picture.",
+                "Instead, make a set of slightly different starts, each plausible given what we know.",
+                "Run the weather forwards from each one.",
+                "Small differences can grow as time goes on.",
+                "Real forecasting centres also allow for uncertainty in how the model represents the atmosphere.",
+                "That family of possible futures is called an ensemble.",
+                "Each member follows its own weather from start to finish."
+              ],
+              [
+                "Which direction do I read this thing?",
+                "I nearly followed the coldest dot every time."
+              ],
+              [
+                "Choose one line and follow it to the right.",
+                "That's time passing for one possible version of the weather.",
+                "Up means warmer air, down means colder.",
+                "If you jump to whichever line is lowest, you've stitched together bits of different futures.",
+                "Now ask a different question.",
+                "What might the temperature be at dawn?",
+                "Stand a ruler upright at dawn and read the lines from bottom to top.",
+                "Now you're comparing the same moment across different futures."
+              ],
+              [
+                "So how many of our ten actually put this town below zero at dawn?"
+              ],
+              [
+                "Slide the two cold dots into this tray.",
+                "Minus three and minus one.",
+                "The other eight stay on the warm side.",
+                "Two out of ten is a fifth, so this little ensemble gives a rough estimate of twenty per cent.",
+                "The blue line on its own gave you a temperature.",
+                "It couldn't give you that fraction.",
+                "For that you needed the forecasts that missed the threshold as well as the ones that crossed it."
+              ],
+              [
+                "Does twenty per cent mean a fifth of Britain will freeze?",
+                "Or that it'll freeze for a fifth of the night?"
+              ],
+              [
+                "Neither follows from our count.",
+                "Put your finger on the town.",
+                "Every dot we counted belongs to that spot.",
+                "Keep your finger there and move the ruler along the time axis.",
+                "Pick another hour and you have to count the dots all over again.",
+                "Move to another town and you need its forecasts.",
+                "That innocuous little phrase, here at dawn, does a lot of work."
+              ],
+              [
+                "Why can't I just take the average and read one nice tidy number?"
+              ],
+              [
+                "Try that with just two slips from a different example.",
+                "One says minus three, the other plus three.",
+                "Bring them the same distance towards the middle and their average is zero.",
+                "Yet neither slip actually says zero.",
+                "An average can help describe the centre of a set.",
+                "If your question is whether the air goes below freezing, the average can hide the very split you're interested in."
+              ],
+              [
+                "Suppose the thermometer does fall below zero.",
+                "Would that make twenty per cent a bad forecast?"
+              ],
+              [
+                "A single cold morning can't settle that.",
+                "Keep the forecasts from lots of occasions when the chance given was twenty per cent.",
+                "Then check what actually happened on those occasions.",
+                "If that chance was well judged, you'd expect roughly one in five to have had the event.",
+                "Forecasters can use past results to improve the chances they give.",
+                "A handful of paper lines is a way to understand the calculation, not a promise from the weather."
+              ],
+              [
+                "Back to that first blue line.",
+                "Could I keep it and still tell the story fairly?"
+              ],
+              [
+                "Keep it, and open the flap.",
+                "The cold path was there all along.",
+                "So were eight milder possibilities and another cold one.",
+                "A single run can show how a freeze might happen.",
+                "Seeing the others tells you whether that outcome has much company.",
+                "Which would you check next, another town or another hour?"
+              ]
+            ],
+            "hashtags": [
+              "EnsembleForecasts",
+              "WeatherStations",
+              "Temperature"
+            ],
+            "opening_options": [
+              {
+                "line": "Does one blue line mean a freeze?",
+                "payoff": "Open the flap. Two of the ten paths finish cold at the same town and dawn; eight finish milder.",
+                "picture": "A bright blue trace is already crossing a fixed zero line. A flap hides all the other traces.",
+                "reason": "A viewer can inspect both the isolated claim and its missing context in the same physical chart.",
+                "selected": true
+              },
+              {
+                "line": "Where did zero come from?",
+                "payoff": "The mean reads zero although neither slip predicts zero.",
+                "picture": "Two slips marked minus three and plus three slide together."
+              },
+              {
+                "line": "Which way do you read the weather?",
+                "payoff": "Across follows one future. Up the ruler compares different futures at one moment.",
+                "picture": "A ruler stands upright through a paper temperature plume."
+              }
+            ],
+            "opening_sound": "click",
+            "publication_date": "2026-12-05",
+            "research_note": {
+              "google_selection": {
+                "choice": "Sheffield United vs West Ham was fixture interest; the channel has several recent football stories. “benjamin day” was a name with unclear intent. The weather query names a visual problem a viewer can test at the forecast desk. The game keywords were broad between platforms: “gta vi map” and “gta 6 news” did not establish demand for the individual TikTok gameplay tutorials. London Christmas Lights and Joanna Page were already covered.",
+                "coverage_rows": 287,
+                "ordering": "Compared all returned groups by descending approximate search volume. Buckets show lower bounds.",
+                "strongest_volume_groups": [
+                  {
+                    "displayed_searches": "50K+",
+                    "query": "sheffield united vs west ham"
+                  },
+                  {
+                    "displayed_searches": "50K+",
+                    "query": "benjamin day"
+                  },
+                  {
+                    "displayed_searches": "20K+",
+                    "query": "uk weather freeze ecmwf model"
+                  },
+                  {
+                    "displayed_searches": "20K+",
+                    "query": "joanna page"
+                  },
+                  {
+                    "displayed_searches": "20K+",
+                    "query": "paddington floating restaurant evacuation"
+                  },
+                  {
+                    "displayed_searches": "20K+",
+                    "query": "toulouse vs psg"
+                  },
+                  {
+                    "displayed_searches": "20K+",
+                    "query": "sarov"
+                  },
+                  {
+                    "displayed_searches": "20K+",
+                    "query": "celine dion tickets"
+                  }
+                ]
+              },
+              "other_sources": "No current owner export in Dropbox /What10Things. Studio Inspiration and Creator Search Insights were unavailable. The historical 29 November snapshot was excluded.",
+              "queue_at_research": "No TikTok booked or sent for 5 December. In YouTube Buffer, economy (6b0eac4f84130680c0a388e4) held 13:00 and Spurs (6b12078087adb08dd0aa48fb) held 19:00, both scheduled, leaving both slots occupied. Respect the worker’s existing overflow and duplicate protections.",
+              "search_workflow": {
+                "at": "2026-12-04T11:27:34Z",
+                "observed": "Latest completed paper-search.yml job returned no search terms, API code 40105. The direct Discovery integration returned terms this morning.",
+                "source": "https://github.com/What10Things/what10things/actions/runs/47325395347/job/145015130173"
+              },
+              "story_checks": {
+                "buffer_items_read_across_both_channels": 47,
+                "daily_batch_entries": 19,
+                "paper_release_assets_read": 27,
+                "public_releases_read": 43,
+                "public_tiktok_items_read": 29,
+                "published_popup_episode_directories": 5,
+                "result": "The prior warning-colours episode explains weather warning severity and likelihood. This episode demonstrates how to read an ensemble temperature plume at one place and hour. Two older #weatherreport public posts (7460873049286446368 and 7460872352331582753) have ski-scene thumbnails; neither caption or thumbnail identifies ensemble interpretation. No matching story in the reviewed titles, scripts, post records or release filenames.",
+                "source_commit": "884376d29d92e8ae12563a73fc33263f992ba0d0"
+              }
+            },
+            "search_phrase": "ensemble forecasts",
+            "sound_design": {
+              "cues": [
+                {
+                  "action": "The paper flap lifts to reveal the other nine possible paths.",
+                  "effect": "rustle",
+                  "line": "Now lift the flap.",
+                  "offset_seconds": 0.1
+                }
+              ],
+              "delivery": "measured",
+              "version": 1
+            },
+            "source_evidence": [
+              {
+                "source": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/why-probability-is-the-key-to-future-weather-forecasts",
+                "support": "Met Office diagram and accompanying account of ensembles show a temperature-versus-time graph in which members diverge. The exact ten curves, colours, dawn, town and endpoints are invented teaching graphics. Keep this illustrative label visible.",
+                "turns": [
+                  0,
+                  1,
+                  6,
+                  7,
+                  16,
+                  17
+                ]
+              },
+              {
+                "source": "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+                "support": "Ensemble members start from small variations around an analysis and also sample uncertainty in the model itself. Ten members are used solely to allow counting on a phone.",
+                "turns": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making",
+                "support": "Member proportion is a raw estimate for a specified threshold, location and time. Compare past issued probabilities with recorded outcomes over multiple cases for calibration. Arithmetic in the script is original: 2/10 = 0.2. In the separate pair, (-3+3)/2 = 0 although neither value is zero.",
+                "turns": [
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17
+                ]
+              },
+              {
+                "source": "https://weather.metoffice.gov.uk/learn-about/weather-forecasting-in-the-news/exact-date-weather-headlines",
+                "support": "An isolated weather chart cannot establish certainty about a future cold spell. This invented example makes no dated or UK-wide forecast.",
+                "turns": [
+                  0,
+                  1,
+                  16,
+                  17
+                ]
+              },
+              {
+                "source": "https://www.ecmwf.int/en/about/media-centre/science-blog/2022/predicting-impact-new-satellites-ecmwfs-forecasts",
+                "support": "The initial analysis combines recent observations with an earlier short-range forecast.",
+                "turns": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "https://www.ecmwf.int/en/research/data-assimilation/observations",
+                "support": "Operational inputs cover surface reports, satellites and terrestrial observing systems including radiosondes carried aloft. The two thermometers on our chart illustrate spatial gaps rather than a real station layout.",
+                "turns": [
+                  2,
+                  3
+                ]
+              }
+            ],
+            "sources": [
+              "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+              "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making",
+              "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/why-probability-is-the-key-to-future-weather-forecasts",
+              "https://weather.metoffice.gov.uk/learn-about/weather-forecasting-in-the-news/exact-date-weather-headlines",
+              "https://www.ecmwf.int/en/about/media-centre/science-blog/2022/predicting-impact-new-satellites-ecmwfs-forecasts",
+              "https://www.ecmwf.int/en/research/data-assimilation/observations"
+            ],
+            "title": [
+              "Ensemble Forecasts",
+              "One Cold Line?"
+            ],
+            "trend": {
+              "displayed_metric": "20K+ searches",
+              "metric_label": "searches",
+              "note": "Background explainer on interpreting one run. All ten paper traces are invented for the demonstration. They do not represent a current UK forecast.",
+              "observed_at": "2026-12-05T00:06:00Z",
+              "provider": "Google Trends GB Trending Now full table",
+              "query": "uk weather freeze ecmwf model",
+              "rank": null,
+              "ranking_note": "Joint second volume band. Two rows displayed 50K+ and six displayed 20K+. No unique volume rank is available within either band.",
+              "region": "GB",
+              "source_url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+              "volume": "20K+",
+              "window": "24 hours"
+            },
+            "trend_signals": [
+              {
+                "displayed_metric": "20K+ searches",
+                "metric_label": "searches",
+                "note": "Background explainer on interpreting one run. All ten paper traces are invented for the demonstration. They do not represent a current UK forecast.",
+                "observed_at": "2026-12-05T00:06:00Z",
+                "provider": "Google Trends GB Trending Now full table",
+                "query": "uk weather freeze ecmwf model",
+                "rank": null,
+                "ranking_note": "Joint second volume band. Two rows displayed 50K+ and six displayed 20K+. No unique volume rank is available within either band.",
+                "region": "GB",
+                "source_url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+                "volume": "20K+",
+                "window": "24 hours"
+              },
+              {
+                "items": [
+                  {
+                    "approx_traffic": "200+",
+                    "query": "hawks vs 76ers"
+                  },
+                  {
+                    "approx_traffic": "100+",
+                    "query": "jeffrey dahmer"
+                  },
+                  {
+                    "approx_traffic": "100+",
+                    "query": "xrp"
+                  },
+                  {
+                    "approx_traffic": "100+",
+                    "query": "ethereum price"
+                  },
+                  {
+                    "approx_traffic": "100+",
+                    "query": "coinbase"
+                  },
+                  {
+                    "approx_traffic": "2000+",
+                    "query": "presumed innocent"
+                  },
+                  {
+                    "approx_traffic": "500+",
+                    "query": "fiona shaw"
+                  },
+                  {
+                    "approx_traffic": "2000+",
+                    "query": "crypto"
+                  },
+                  {
+                    "approx_traffic": "200+",
+                    "query": "btc price usd"
+                  },
+                  {
+                    "approx_traffic": "100+",
+                    "query": "cane corso"
+                  }
+                ],
+                "observed_at": "2026-12-05T00:06:00Z",
+                "provider": "Google Trends GB Trending Now RSS",
+                "region": "GB",
+                "selected_query_present": false,
+                "source_url": "https://trends.google.com/trending/rss?geo=GB",
+                "window": "Recent searches; feed does not label the coverage window."
+              },
+              {
+                "note": "The authorisation returned these search strings without counts, geography, measurement window or numeric ranks. The weather query did not appear.",
+                "observed_at": "2026-12-05T00:09:06Z",
+                "provider": "TikTok for Business Discovery, non-personalised",
+                "queries": [
+                  "GTA 6 Early Game Tips",
+                  "GTA 6 Fishing Guide",
+                  "Normal Girl Trend",
+                  "GTA 6 Turnt Nipper Guide",
+                  "Go Auntie Go Auntie TikTok Trend",
+                  "Huss Huss Huss TikTok Dance Trend",
+                  "TikTok Look Alike Trend",
+                  "London Christmas Lights",
+                  "TikTok Shop Wrapped 2026 Guide",
+                  "GTA 6 Six Star Wanted Level Guide",
+                  "Normal Girl TikTok Trend",
+                  "1010 Snapmatic Post Guide",
+                  "Huss Huss Dance Tutorial",
+                  "GTA 6 Lucia Outfits Guide",
+                  "Huss Huss Dance Trend",
+                  "Azoides Faces Jacopo Bilardo",
+                  "Call Me Babuji TikTok Trend",
+                  "Black Friday Haul Australia",
+                  "VTVillan Trend",
+                  "Closer Dance Steps Guide"
+                ],
+                "rank": null,
+                "region": null,
+                "source_url": "https://business-api.tiktok.com/open_api/v1.3/discovery/trending/search/",
+                "volume": null,
+                "window": null
+              }
+            ],
+            "youtube_short": {
+              "cover": {
+                "headline_lines": [
+                  "ONE LINE,",
+                  "A FREEZE?"
+                ],
+                "label": "WEATHER FORECASTS"
+              },
+              "description": "A weather ensemble can put a dramatic freeze forecast in perspective. Lift the flap on a paper temperature chart and count which paths actually finish below zero.",
+              "hashtags": [
+                "EnsembleForecast",
+                "WeatherForecasting"
+              ],
+              "pair_indices": [
+                0,
+                2,
+                3,
+                4,
+                8
+              ],
+              "title": "Does one freezing forecast mean a cold snap? How weather ensembles work"
+            }
+          },
+          "head_sha": "c859b96899989b01161817f9ca6f8391d04c3e16",
+          "publication_date": "2026-12-05",
+          "run_id": 47455623803,
+          "run_url": "https://github.com/What10Things/what10things/actions/runs/47455623803",
+          "slug": "ensemble-freeze-forecast",
+          "source_key": "popup:2026-12-05:ensemble-freeze-forecast"
         }
       },
       "runs": {
         "46545244659": "popup:2026-12-01:planet-x2",
         "46778923661": "popup:2026-12-02:michael-caine-two-names",
         "47002516627": "popup:2026-12-03:amoc-ocean-current",
-        "47233763931": "popup:2026-12-04:spurs-sliding-pitch"
+        "47233763931": "popup:2026-12-04:spurs-sliding-pitch",
+        "47455623803": "popup:2026-12-05:ensemble-freeze-forecast"
       }
     },
     "items/0203db78af00ae13a2e2d2fd/buffer.json": {
@@ -1753,9 +2260,9 @@
       ]
     }
   },
-  "generation": 181,
+  "generation": 182,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-05T00:38:01.311124+00:00",
+  "updated_at": "2026-12-05T00:38:04.209736+00:00",
   "writer_id": "4fbbab2801684ec0b50340ba1755502d"
 }
