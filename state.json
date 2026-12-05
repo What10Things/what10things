@@ -1243,6 +1243,9 @@
       "uploaded_to_youtube": false,
       "width": 1080
     },
+    "items/0799e299186eea54aa179ac7/host.json": {
+      "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-8d/ensemble-freeze-forecast-youtube-short-8d91d419f154e1f5.mp4"
+    },
     "items/11367eb1454835e88deacfdb/buffer.json": {
       "attempted_at": "2026-12-01T11:15:10.627580+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
@@ -2260,9 +2263,9 @@
       ]
     }
   },
-  "generation": 182,
+  "generation": 183,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-05T00:38:04.209736+00:00",
+  "updated_at": "2026-12-05T00:38:13.079741+00:00",
   "writer_id": "4fbbab2801684ec0b50340ba1755502d"
 }
