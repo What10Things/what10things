@@ -1868,7 +1868,7 @@
     "items/aefc37e3929cb74b05d69b56/buffer.json": {
       "attempted_at": "2026-12-01T11:15:34.984656+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-05T15:47:00.672927+00:00",
+      "checked_at": "2026-12-05T15:47:30.525134+00:00",
       "description": "What happened after Coventry City beat Leeds to reach their first FA Cup final? Revisit Coventry's historic 1987 FA Cup story in this animated football explainer.\n\n#CoventryCity #FACup #FootballHistory #What10Things #Shorts",
       "due_at": "2026-12-06T13:00:00.000Z",
       "external_link": null,
@@ -2410,9 +2410,9 @@
       ]
     }
   },
-  "generation": 224,
+  "generation": 225,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-05T15:47:27.956883+00:00",
+  "updated_at": "2026-12-05T15:47:30.752073+00:00",
   "writer_id": "55c3c667448946548e1187f565898b34"
 }
