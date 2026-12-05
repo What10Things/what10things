@@ -1259,6 +1259,38 @@
       "title": "Does one freezing forecast mean a cold snap? How weather ensembles work",
       "version": 1
     },
+    "items/0799e299186eea54aa179ac7/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-7a/ensemble-freeze-forecast-7adae8808b33884e.png",
+      "bytes": 828294,
+      "headline_lines": [
+        "ONE LINE,",
+        "A FREEZE?"
+      ],
+      "height": 1920,
+      "input_hash": "8b487fce87c5ab8009deb97e242d462f4a7e25f4946766dc3ee1cec4b9ed3b21",
+      "label": "WEATHER FORECASTS",
+      "prepared_at": "2026-12-05T00:38:53.584171+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "7adae8808b33884ed40508604d1473db73d797aebd9338c52a790a5ceae4a6da",
+      "slug": "ensemble-freeze-forecast",
+      "source_key": "popup:2026-12-05:ensemble-freeze-forecast",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/ensemble-freeze-forecast/art.mjs",
+          "ref": "c859b96899989b01161817f9ca6f8391d04c3e16",
+          "sha256": "4aabce10cab519b0d537aaab8422698f57a047f681e50951750958df05e522db"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "c859b96899989b01161817f9ca6f8391d04c3e16",
+        "run_id": 47455623803,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/0799e299186eea54aa179ac7/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-8d/ensemble-freeze-forecast-youtube-short-8d91d419f154e1f5.mp4"
     },
@@ -2321,9 +2353,9 @@
       ]
     }
   },
-  "generation": 196,
+  "generation": 197,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-05T00:38:48.055393+00:00",
+  "updated_at": "2026-12-05T00:38:53.818861+00:00",
   "writer_id": "4fbbab2801684ec0b50340ba1755502d"
 }
