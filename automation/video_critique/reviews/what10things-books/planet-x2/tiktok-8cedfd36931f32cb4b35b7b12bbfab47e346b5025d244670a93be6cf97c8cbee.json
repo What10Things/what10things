@@ -1,0 +1,33 @@
+{
+  "series": "what10things-books",
+  "episode": "planet-x2",
+  "edition": "tiktok",
+  "sha256": "8cedfd36931f32cb4b35b7b12bbfab47e346b5025d244670a93be6cf97c8cbee",
+  "decision": "release",
+  "review_method": "Historical assessment of the already-distributed encode; release describes historical disposition. Verified full SHA-256 against release metadata. Inspected captioned frames at 200px width at 0.3, 4, 9, 85.2, 162.4, 258.3, 264.3 seconds; measured whole encoded audio with FFmpeg ebur128.",
+  "limitations": [
+    "Picture sampling cannot establish continuous motion or exact speech sync. Voice identity, intelligibility, delivery and perceived loudness were not independently auditioned. No audience effect was measured."
+  ],
+  "findings": [
+    {
+      "id": "visible-invisible",
+      "role": "director",
+      "disposition": "keep",
+      "at_s": 0.3,
+      "observed": "An orbit and diagonal connection place ‘seen’ beside one body and ‘not seen’ beside another.",
+      "viewer_effect": "The image makes the observational puzzle concrete.",
+      "action": "Retain a visible distinction between an observation and an inferred object."
+    },
+    {
+      "id": "scene-at-claim",
+      "role": "director",
+      "disposition": "improve",
+      "at_s": 162.4,
+      "observed": "The caption describes reflected light reaching telescopes. A row of planet cutouts occupies the open book without an identifiable telescope or light path.",
+      "viewer_effect": "The picture names the subject but gives the viewer little means to check this specific explanation.",
+      "action": "Draw the two model predictions or the light path on the relevant clause, then return to the book."
+    }
+  ],
+  "follow_up": [],
+  "brief_decision": "Protect the observed strength. Use the role-specific correction for the next applicable scene; historical media remain as distributed."
+}

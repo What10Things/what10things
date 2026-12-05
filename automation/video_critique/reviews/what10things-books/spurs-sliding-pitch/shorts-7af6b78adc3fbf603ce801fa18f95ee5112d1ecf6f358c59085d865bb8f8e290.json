@@ -1,0 +1,33 @@
+{
+  "series": "what10things-books",
+  "episode": "spurs-sliding-pitch",
+  "edition": "shorts",
+  "sha256": "7af6b78adc3fbf603ce801fa18f95ee5112d1ecf6f358c59085d865bb8f8e290",
+  "decision": "release",
+  "review_method": "Historical assessment of the already-distributed encode; release describes historical disposition. Verified full SHA-256 against release metadata. Inspected captioned frames at 200px width at 0.3, 4, 9, 41.1, 78.3, 120.3, 126.3 seconds; measured whole encoded audio with FFmpeg ebur128.",
+  "limitations": [
+    "Picture sampling cannot establish continuous motion or exact speech sync. Voice identity, intelligibility, delivery and perceived loudness were not independently auditioned. No audience effect was measured."
+  ],
+  "findings": [
+    {
+      "id": "fixed-reference",
+      "role": "director",
+      "disposition": "keep",
+      "at_s": 4,
+      "observed": "The three grass strips slide toward the labelled South Stand. Yellow columns stay in place as the blue surface appears.",
+      "viewer_effect": "A viewer can track what moves against a fixed landmark.",
+      "action": "Keep the landmark in frame through the explanatory move."
+    },
+    {
+      "id": "absent-columns",
+      "role": "edit",
+      "disposition": "improve",
+      "at_s": 120.3,
+      "observed": "The caption says the columns never moved. Only the rejoined pitch and white line are visible in this shot.",
+      "viewer_effect": "The viewer has to recall the fixed columns while checking the claim.",
+      "action": "Hold the columns in frame for this clause, then cut to the line rejoining."
+    }
+  ],
+  "follow_up": [],
+  "brief_decision": "Protect the observed strength. Use the role-specific correction for the next applicable scene; historical media remain as distributed."
+}

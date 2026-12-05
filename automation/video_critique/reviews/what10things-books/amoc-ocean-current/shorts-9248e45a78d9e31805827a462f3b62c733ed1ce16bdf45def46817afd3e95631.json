@@ -1,0 +1,42 @@
+{
+  "series": "what10things-books",
+  "episode": "amoc-ocean-current",
+  "edition": "shorts",
+  "sha256": "9248e45a78d9e31805827a462f3b62c733ed1ce16bdf45def46817afd3e95631",
+  "decision": "release",
+  "review_method": "Historical assessment of the already-distributed encode; release describes historical disposition. Verified full SHA-256 against release metadata. Inspected captioned frames at 200px width at 0.3, 4, 9, 48, 91.5, 142, 148 seconds; measured whole encoded audio with FFmpeg ebur128.",
+  "limitations": [
+    "Picture sampling cannot establish continuous motion or exact speech sync. Voice identity, intelligibility, delivery and perceived loudness were not independently auditioned. No audience effect was measured."
+  ],
+  "findings": [
+    {
+      "id": "two-depths",
+      "role": "set-design",
+      "disposition": "keep",
+      "at_s": 0.3,
+      "observed": "A warm red surface path and a blue deep return share one cross-section with a yellow junction.",
+      "viewer_effect": "The two depths can be compared before the explanation starts.",
+      "action": "Keep the colours and shared junction across the explanation."
+    },
+    {
+      "id": "scale-without-units",
+      "role": "set-design",
+      "disposition": "improve",
+      "at_s": 91.5,
+      "observed": "The sampled gauge reads WEAKENING / COLLAPSE with a pointer but no calibrated scale or stated measurement.",
+      "viewer_effect": "A pointer could imply a measured current position on a quantified collapse scale.",
+      "action": "Use two explicitly labelled scenarios or label the gauge as illustrative and explain its pointer."
+    },
+    {
+      "id": "short-true-peak",
+      "role": "sound",
+      "disposition": "improve",
+      "at_s": 0.7,
+      "observed": "FFmpeg ebur128 reports a 0.0 dBFS true peak in the interval ending at 0.700 s. The full master measured −1.3 dBTP.",
+      "viewer_effect": "The Short has less playback headroom. Audible distortion was not established.",
+      "action": "Measure both final encodes independently and audition the flagged interval on the exact edition."
+    }
+  ],
+  "follow_up": [],
+  "brief_decision": "Protect the observed strength. Use the role-specific correction for the next applicable scene; historical media remain as distributed."
+}

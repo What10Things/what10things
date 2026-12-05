@@ -1,0 +1,33 @@
+{
+  "series": "what10things-books",
+  "episode": "michael-caine-two-names",
+  "edition": "shorts",
+  "sha256": "49416bcafb7106eb7ee19069c24e0ce77dc10c23ac349bad841a62d68fbded30",
+  "decision": "release",
+  "review_method": "Historical assessment of the already-distributed encode; release describes historical disposition. Verified full SHA-256 against release metadata. Inspected captioned frames at 200px width at 0.3, 4, 9, 50.3, 95.8, 149.1, 155.1 seconds; measured whole encoded audio with FFmpeg ebur128.",
+  "limitations": [
+    "Picture sampling cannot establish continuous motion or exact speech sync. Voice identity, intelligibility, delivery and perceived loudness were not independently auditioned. No audience effect was measured."
+  ],
+  "findings": [
+    {
+      "id": "two-documents",
+      "role": "director",
+      "disposition": "keep",
+      "at_s": 0.3,
+      "observed": "Two contrasting documents labelled legal name and screen name sit on opposite sides of one figure.",
+      "viewer_effect": "The two identities are visually distinct at the opening.",
+      "action": "Preserve the paired documents when explaining the identity change."
+    },
+    {
+      "id": "unlabelled-date-range",
+      "role": "captions",
+      "disposition": "improve",
+      "at_s": 149.1,
+      "observed": "Under the figure and passport, the bare dates 1933 — 2026 occupy the last panel.",
+      "viewer_effect": "A conventional biographical date range can read as a lifespan, even when the subject is his name.",
+      "action": "Label what each date signifies and remove the second date if the story does not need it."
+    }
+  ],
+  "follow_up": [],
+  "brief_decision": "Protect the observed strength. Use the role-specific correction for the next applicable scene; historical media remain as distributed."
+}

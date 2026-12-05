@@ -1,0 +1,33 @@
+{
+  "series": "what10things-books",
+  "episode": "london-christmas-lights-second-edition",
+  "edition": "tiktok",
+  "sha256": "da6b857c8612b990cf0aba9839793ef532f6df07b8530b1615393ab2e7c4096e",
+  "decision": "release",
+  "review_method": "Historical assessment of the already-distributed encode; release describes historical disposition. Verified full SHA-256 against release metadata. Inspected captioned frames at 200px width at 0.3, 4, 9, 26.6, 50.7, 75.1, 81.1 seconds; measured whole encoded audio with FFmpeg ebur128.",
+  "limitations": [
+    "Picture sampling cannot establish continuous motion or exact speech sync. Voice identity, intelligibility, delivery and perceived loudness were not independently auditioned. No audience effect was measured."
+  ],
+  "findings": [
+    {
+      "id": "specific-landmark",
+      "role": "set-design",
+      "disposition": "keep",
+      "at_s": 75.1,
+      "observed": "Three landmark silhouettes sit below the large tree; Big Ben’s clock tower has a recognisable face.",
+      "viewer_effect": "Concrete objects give the closing landmark question a visual reference.",
+      "action": "Keep the recognisable silhouettes in the closing choice."
+    },
+    {
+      "id": "landmark-scale",
+      "role": "director",
+      "disposition": "improve",
+      "at_s": 75.1,
+      "observed": "The caption asks the viewer to look into the tree for a city in miniature. The landmarks are arrayed along the bottom foreground, separate from the tree.",
+      "viewer_effect": "The viewer searches one part of the frame while the intended evidence sits elsewhere.",
+      "action": "Show one ornament on its branch in close-up, then pull back to establish the tree."
+    }
+  ],
+  "follow_up": [],
+  "brief_decision": "Protect the observed strength. Use the role-specific correction for the next applicable scene; historical media remain as distributed."
+}

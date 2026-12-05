@@ -26,6 +26,19 @@
         "sha256": "8d91d419f154e1f58a9971a4887c644826d126e463691891f899a53a0e8fa9f7",
         "finding": "small-result-cards"
       }
+    },
+    {
+      "id": "show-the-named-evidence",
+      "role": "director",
+      "mode": "standard",
+      "instruction": "For an explanatory clause that names an object, location or comparison as proof, keep that evidence visibly identifiable through the clause. Cut to the resulting state after the proof is seen.",
+      "test": "Match one exact caption or spoken clause to a frame in each edition and name the visible evidence. Reframe any mismatch.",
+      "source": {
+        "episode": "spurs-sliding-pitch",
+        "edition": "shorts",
+        "sha256": "7af6b78adc3fbf603ce801fa18f95ee5112d1ecf6f358c59085d865bb8f8e290",
+        "finding": "absent-columns"
+      }
     }
   ]
 }

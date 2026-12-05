@@ -1,0 +1,33 @@
+{
+  "series": "what10things-books",
+  "episode": "london-christmas-lights",
+  "edition": "tiktok",
+  "sha256": "ca55b6e229fb9721231ed443947124279390f620803e90f49bb5cc57d2c9d5a0",
+  "decision": "release",
+  "review_method": "Historical assessment of the already-distributed encode; release describes historical disposition. Verified full SHA-256 against release metadata. Inspected captioned frames at 200px width at 0.3, 4, 9, 26.6, 50.7, 75.1, 81.1 seconds; measured whole encoded audio with FFmpeg ebur128.",
+  "limitations": [
+    "Picture sampling cannot establish continuous motion or exact speech sync. Voice identity, intelligibility, delivery and perceived loudness were not independently auditioned. No audience effect was measured."
+  ],
+  "findings": [
+    {
+      "id": "specific-landmark",
+      "role": "set-design",
+      "disposition": "keep",
+      "at_s": 75.1,
+      "observed": "Three small landmark cutouts appear below the tree on the same book spread.",
+      "viewer_effect": "Concrete objects give the closing landmark question a visual reference.",
+      "action": "Keep the recognisable silhouettes in the closing choice."
+    },
+    {
+      "id": "landmark-scale",
+      "role": "director",
+      "disposition": "improve",
+      "at_s": 75.1,
+      "observed": "The caption asks viewers to look into the tree. The tiny landmarks sit below it on the page and the lower labels are difficult to resolve at phone width.",
+      "viewer_effect": "The viewer searches one part of the frame while the intended evidence sits elsewhere.",
+      "action": "Show one ornament on its branch in close-up, then pull back to establish the tree."
+    }
+  ],
+  "follow_up": [],
+  "brief_decision": "Protect the observed strength. Use the role-specific correction for the next applicable scene; historical media remain as distributed."
+}

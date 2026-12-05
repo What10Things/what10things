@@ -1,0 +1,33 @@
+{
+  "series": "what10things-books",
+  "episode": "amoc-ocean-current",
+  "edition": "tiktok",
+  "sha256": "dde32368480062167460f240c935bdada64199f89645f54f7616a565713015e6",
+  "decision": "release",
+  "review_method": "Historical assessment of the already-distributed encode; release describes historical disposition. Verified full SHA-256 against release metadata. Inspected captioned frames at 200px width at 0.3, 4, 9, 87, 165.9, 263.9, 269.9 seconds; measured whole encoded audio with FFmpeg ebur128.",
+  "limitations": [
+    "Picture sampling cannot establish continuous motion or exact speech sync. Voice identity, intelligibility, delivery and perceived loudness were not independently auditioned. No audience effect was measured."
+  ],
+  "findings": [
+    {
+      "id": "two-depths",
+      "role": "set-design",
+      "disposition": "keep",
+      "at_s": 0.3,
+      "observed": "A warm red surface path and a blue deep return share one cross-section with a yellow junction.",
+      "viewer_effect": "The two depths can be compared before the explanation starts.",
+      "action": "Keep the colours and shared junction across the explanation."
+    },
+    {
+      "id": "scale-without-units",
+      "role": "set-design",
+      "disposition": "improve",
+      "at_s": 165.9,
+      "observed": "The sampled gauge reads WEAKENING / COLLAPSE with a pointer but no calibrated scale or stated measurement.",
+      "viewer_effect": "A pointer could imply a measured current position on a quantified collapse scale.",
+      "action": "Use two explicitly labelled scenarios or label the gauge as illustrative and explain its pointer."
+    }
+  ],
+  "follow_up": [],
+  "brief_decision": "Protect the observed strength. Use the role-specific correction for the next applicable scene; historical media remain as distributed."
+}
