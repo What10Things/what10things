@@ -1,0 +1,421 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "at": [
+        0,
+        0
+      ],
+      "line": "Does one blue line mean a freeze?",
+      "id": "one-blue-line",
+      "beat": "hook",
+      "kind": "illustration",
+      "action": "A blue temperature trace already crosses the labelled horizontal zero line while an index clip covers the other members. This is an illustrative graph.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making"
+      ]
+    },
+    {
+      "at": [
+        1,
+        1
+      ],
+      "line": "Now lift the flap.",
+      "id": "lift-the-flap",
+      "beat": "clue",
+      "kind": "illustration",
+      "action": "Lift the paper and expose the other members at the same dawn. The original blue line stays put, leaving two ends below the threshold and eight above.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making"
+      ]
+    },
+    {
+      "at": [
+        1,
+        4
+      ],
+      "line": "They're all forecasts for the same town at the same time.",
+      "id": "read-the-endpoints",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Hold all ten ends in the same time slice; keep the axis and the sample label visible.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making"
+      ]
+    },
+    {
+      "at": [
+        2,
+        0
+      ],
+      "line": "I thought a forecast started with the actual weather.",
+      "id": "book-starting-puzzle",
+      "beat": "development",
+      "kind": "book",
+      "action": "Pull back from the paper data to a spread in the series book as the questioning voice challenges the starting point.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty"
+      ]
+    },
+    {
+      "at": [
+        3,
+        0
+      ],
+      "line": "We know the temperature where we've measured it.",
+      "id": "missing-readings",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Separate observation sites horizontally and vertically, leaving a visible gap between the measured points.",
+      "sources": [
+        "https://www.ecmwf.int/en/about/media-centre/science-blog/2022/predicting-impact-new-satellites-ecmwfs-forecasts",
+        "https://www.ecmwf.int/en/research/data-assimilation/observations"
+      ]
+    },
+    {
+      "at": [
+        3,
+        3
+      ],
+      "line": "Weather stations, balloons and satellites give forecasters pieces of the picture.",
+      "id": "observation-net",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Look closer at the illustrated upper-air sounding. A balloon above the ground transmits a local sample; it supplies one part of the larger starting picture.",
+      "sources": [
+        "https://www.ecmwf.int/en/about/media-centre/science-blog/2022/predicting-impact-new-satellites-ecmwfs-forecasts",
+        "https://www.ecmwf.int/en/research/data-assimilation/observations"
+      ],
+      "assetChoice": "sounding-in-flight"
+    },
+    {
+      "at": [
+        4,
+        0
+      ],
+      "line": "If the computer gets ten goes, couldn't it just give you the same answer ten times?",
+      "id": "book-ten-starts",
+      "beat": "development",
+      "kind": "book",
+      "action": "Turn back to the desk to pose a new experiment with slightly different paper starting positions.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty"
+      ]
+    },
+    {
+      "at": [
+        5,
+        1
+      ],
+      "line": "Instead, make a set of slightly different starts, each plausible given what we know.",
+      "id": "start-spread",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Magnify neighbouring starting values so their small differences are visible before the forecast develops.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty"
+      ]
+    },
+    {
+      "at": [
+        5,
+        2
+      ],
+      "line": "Run the weather forwards from each one.",
+      "id": "advance-runs",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Let the same time marker move right and reveal the increasing separation of these illustrative members.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty"
+      ]
+    },
+    {
+      "at": [
+        6,
+        0
+      ],
+      "line": "Which direction do I read this thing?",
+      "id": "book-which-direction",
+      "beat": "development",
+      "kind": "book",
+      "action": "Show the alternative reading directions in the book before moving to the big graph.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty"
+      ]
+    },
+    {
+      "at": [
+        7,
+        0
+      ],
+      "line": "Choose one line and follow it to the right.",
+      "id": "follow-one-line",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Follow one fixed coloured member from left to right, preserving its identity even where other curves pass nearby.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty"
+      ]
+    },
+    {
+      "at": [
+        7,
+        6
+      ],
+      "line": "Stand a ruler upright at dawn and read the lines from bottom to top.",
+      "id": "slice-at-dawn",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Instead of travelling with one member, stop a vertical ruler at the labelled dawn. Mark the different members where they meet the same time slice.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty"
+      ]
+    },
+    {
+      "at": [
+        8,
+        0
+      ],
+      "line": "So how many of our ten actually put this town below zero at dawn?",
+      "id": "count-members",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Put two individual cold endpoint markers into the lower tray, maintaining the minus-three and minus-one readings.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making"
+      ]
+    },
+    {
+      "at": [
+        9,
+        2
+      ],
+      "line": "The other eight stay on the warm side.",
+      "id": "shade-eight",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Leave exactly eight warm endpoints visible in the other group so the denominator is all ten forecasts.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making"
+      ]
+    },
+    {
+      "at": [
+        10,
+        0
+      ],
+      "line": "Does twenty per cent mean a fifth of Britain will freeze?",
+      "id": "map-point",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Move from the proportion to the one town where it was calculated. The mark identifies a single place rather than a fraction of a country.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making",
+        "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/why-probability-is-the-key-to-future-weather-forecasts"
+      ]
+    },
+    {
+      "at": [
+        11,
+        3
+      ],
+      "line": "Keep your finger there and move the ruler along the time axis.",
+      "id": "grid-area",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Keep the town fixed as time changes; then compare the marked place with another. Changing either coordinate poses a different question.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making",
+        "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/why-probability-is-the-key-to-future-weather-forecasts"
+      ]
+    },
+    {
+      "at": [
+        12,
+        0
+      ],
+      "line": "Why can't I just take the average and read one nice tidy number?",
+      "id": "book-average",
+      "beat": "development",
+      "kind": "book",
+      "action": "Turn the book to a separate two-slip arithmetic example; its samples are different from the ten-member toy forecast.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making"
+      ]
+    },
+    {
+      "at": [
+        13,
+        0
+      ],
+      "line": "Try that with just two slips from a different example.",
+      "id": "alternate-outcomes",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Show two different outcomes, minus three and plus three, with equal distances on either side of the zero mark.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making"
+      ]
+    },
+    {
+      "at": [
+        13,
+        2
+      ],
+      "line": "Bring them the same distance towards the middle and their average is zero.",
+      "id": "average-zero",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Bring the pair towards the centre to mark their mean. Keep both original positions legible so neither member appears to have forecast zero.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making"
+      ]
+    },
+    {
+      "at": [
+        14,
+        0
+      ],
+      "line": "Suppose the thermometer does fall below zero.",
+      "id": "archive-forecasts",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Collect several paper records with the same issued event probability for different occasions. They are labelled illustrative.",
+      "sources": [
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making",
+        "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/why-probability-is-the-key-to-future-weather-forecasts"
+      ]
+    },
+    {
+      "at": [
+        15,
+        2
+      ],
+      "line": "Then check what actually happened on those occasions.",
+      "id": "check-outcomes",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Compare observations against the batch of issued probabilities; show a group frequency rather than judging a single cold morning.",
+      "sources": [
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making",
+        "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/why-probability-is-the-key-to-future-weather-forecasts"
+      ]
+    },
+    {
+      "at": [
+        16,
+        0
+      ],
+      "line": "Back to that first blue line.",
+      "id": "replay-blue",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Return to the original cold trace before the flap opens. It is now a member of the comparison the viewer has learned to read.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making"
+      ]
+    },
+    {
+      "at": [
+        17,
+        0
+      ],
+      "line": "Keep it, and open the flap.",
+      "id": "payoff-reveal",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Lift the original flap a final time, keep the cold member visible and let the other members settle around it.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making"
+      ]
+    },
+    {
+      "at": [
+        17,
+        2
+      ],
+      "line": "So were eight milder possibilities and another cold one.",
+      "id": "pin-the-ten-runs",
+      "beat": "payoff",
+      "kind": "illustration",
+      "action": "Pin the commissioned ten-member summary where the viewer can check it. Eight predicted endpoints finish above the zero rule, and two below.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making"
+      ],
+      "assetChoice": "ensemble-at-one-time"
+    },
+    {
+      "at": [
+        17,
+        5
+      ],
+      "line": "Which would you check next, another town or another hour?",
+      "id": "final-evidence",
+      "beat": "outro",
+      "kind": "illustration",
+      "action": "Hold the location mark and the time mark as the viewer chooses what to change next.",
+      "sources": [
+        "https://www.ecmwf.int/en/research/modelling-and-prediction/quantifying-forecast-uncertainty",
+        "https://www.metoffice.gov.uk/research/weather/ensemble-forecasting/decision-making"
+      ]
+    }
+  ],
+  "visible_bank_assets": {
+    "master": {
+      "ids": [
+        "earthlab-balloon-radio",
+        "commissioned-9aa04ef50bdc228d0230c531599d599521a1eed546cf894c98fe33b170793c16"
+      ],
+      "credits": [
+        {
+          "assetIds": [
+            "earthlab-balloon-radio"
+          ],
+          "credit": "What10Things studio · Original editorial illustrations · Project artwork",
+          "sourceUrl": "https://github.com/What10Things/what10things/tree/main/automation/asset_studio/expansion/earthscience",
+          "license": "Project artwork",
+          "licenseUrl": ""
+        },
+        {
+          "assetIds": [
+            "commissioned-9aa04ef50bdc228d0230c531599d599521a1eed546cf894c98fe33b170793c16"
+          ],
+          "credit": "What10Things original forecast diagrams · Commissioned editorial illustrations · Project artwork",
+          "sourceUrl": "https://github.com/What10Things/what10things",
+          "license": "Project artwork",
+          "licenseUrl": ""
+        }
+      ]
+    },
+    "short": {
+      "ids": [
+        "commissioned-9aa04ef50bdc228d0230c531599d599521a1eed546cf894c98fe33b170793c16"
+      ],
+      "credits": [
+        {
+          "assetIds": [
+            "commissioned-9aa04ef50bdc228d0230c531599d599521a1eed546cf894c98fe33b170793c16"
+          ],
+          "credit": "What10Things original forecast diagrams · Commissioned editorial illustrations · Project artwork",
+          "sourceUrl": "https://github.com/What10Things/what10things",
+          "license": "Project artwork",
+          "licenseUrl": ""
+        }
+      ]
+    }
+  }
+}
