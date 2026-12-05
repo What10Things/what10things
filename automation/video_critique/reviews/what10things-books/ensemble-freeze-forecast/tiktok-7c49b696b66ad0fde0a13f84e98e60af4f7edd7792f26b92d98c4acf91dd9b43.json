@@ -1,0 +1,43 @@
+{
+  "series": "what10things-books",
+  "episode": "ensemble-freeze-forecast",
+  "edition": "tiktok",
+  "sha256": "7c49b696b66ad0fde0a13f84e98e60af4f7edd7792f26b92d98c4acf91dd9b43",
+  "decision": "release",
+  "review_method": "Retrospective on the approved encode from GitHub Actions run 47453246337, attempt 1. Independently decoded 14 timecoded frames from this edition at 216 pixels wide and compared them with its hash-bound quality report, existing timed approval and dialogue cues.",
+  "limitations": [
+    "Sampled images support picture, caption and layout observations. Continuous motion and voice performance were not independently assessed in this pass.",
+    "The original approval records offline transcription and mix measurements. Phone-speaker balance and character expression remain unverified. No viewer retention outcome was used."
+  ],
+  "findings": [
+    {
+      "id": "early-reveal",
+      "role": "director",
+      "disposition": "keep",
+      "at_s": 5.74,
+      "observed": "One blue forecast crosses zero in the opening. The flap then reveals the other paths against the same scale; by 5.74 seconds the ensemble is visible.",
+      "viewer_effect": "The viewer can see why a single cold run gives an incomplete answer, even with dialogue muted.",
+      "action": "Keep the first concrete clue on the same visual reference as the opening question when that comparison explains the topic."
+    },
+    {
+      "id": "small-result-cards",
+      "role": "set-design",
+      "disposition": "improve",
+      "at_s": 251.4,
+      "observed": "The payoff puts ten mini charts into two rows of five. At a 216-pixel-wide preview the two coloured totals can be distinguished, but the individual temperatures and run labels take effort to read.",
+      "viewer_effect": "A viewer can grasp the eight-to-two result more easily than inspect the evidence behind it.",
+      "action": "Trial a close-up of one representative reading from each group before returning to the full tally. Verify the values, units and group totals at phone size with captions on."
+    },
+    {
+      "id": "one-variable",
+      "role": "script",
+      "disposition": "keep",
+      "at_s": 151.3,
+      "observed": "The caption asks whether twenty per cent means a fifth of Britain will freeze. The picture puts two towns on a map and time on a separate ruler.",
+      "viewer_effect": "The dialogue gives the explanation a specific misunderstanding to resolve.",
+      "action": "Give the questioning speaker a plausible wrong interpretation that the following shot can test."
+    }
+  ],
+  "follow_up": [],
+  "brief_decision": "Keep the early visual comparison in the director’s brief. Trial one change in set design for count-heavy payoffs. The script observation stays in the record for future comparable episodes."
+}

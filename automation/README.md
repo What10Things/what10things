@@ -58,3 +58,7 @@ unlisted/private pilot assembled with local/offline TTS, licensed/public-domain
 imagery and FFmpeg. Public upload remains a separate idempotent publishing job
 and requires What10Things YouTube OAuth.
 
+
+## Video critique
+
+For every edition intended for posting, screen the finished encode and carry its editorial findings into the next production brief. The daily TikTok and Shorts release checks both records. The [video critique guide](video_critique/README.md) includes the role rubric, the record format, and the worked forecast example.

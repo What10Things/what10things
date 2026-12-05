@@ -69,7 +69,10 @@ jobs:
         env:
           EPISODE: ${{ steps.release.outputs.slug }}
           DEST: ${{ steps.release.outputs.dir }}
-        run: python3 automation/popup_books/production/release_review.py verify "$EPISODE" --preview-checkout .review-source --folder "$DEST"
+        run: |
+          set -euo pipefail
+          python3 automation/popup_books/production/release_review.py verify "$EPISODE" --preview-checkout .review-source --folder "$DEST"
+          python3 automation/video_critique/critique.py daily "$EPISODE" .review-source "$DEST"
       - uses: actions/upload-artifact@v4
         with:
           name: what10things-popup-book-${{ github.run_id }}

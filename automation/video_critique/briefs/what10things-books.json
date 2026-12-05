@@ -1,0 +1,31 @@
+{
+  "series": "what10things-books",
+  "instructions": [
+    {
+      "id": "visible-first-clue",
+      "role": "director",
+      "mode": "keep",
+      "instruction": "For a visual puzzle, show a clue that changes the viewer’s answer in the opening exchange. Preserve a recognisable reference between question and reveal.",
+      "test": "Time the visible change in each final cut and state what a muted viewer could infer.",
+      "source": {
+        "episode": "ensemble-freeze-forecast",
+        "edition": "tiktok",
+        "sha256": "7c49b696b66ad0fde0a13f84e98e60af4f7edd7792f26b92d98c4acf91dd9b43",
+        "finding": "early-reveal"
+      }
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "role": "set-design",
+      "mode": "trial",
+      "instruction": "When a payoff compares several small items, show representative details large enough to read before returning to the complete count. Preserve the underlying values and totals.",
+      "test": "In each applicable cut, inspect the captioned payoff at phone size and record which values or details can be read on the close-up and which total can be checked in the wide shot.",
+      "source": {
+        "episode": "ensemble-freeze-forecast",
+        "edition": "shorts",
+        "sha256": "8d91d419f154e1f58a9971a4887c644826d126e463691891f899a53a0e8fa9f7",
+        "finding": "small-result-cards"
+      }
+    }
+  ]
+}
