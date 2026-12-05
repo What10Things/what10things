@@ -1930,16 +1930,16 @@
     "items/ce06389a97ba81717ac60da0/buffer.json": {
       "attempted_at": "2026-12-01T11:15:24.075074+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-05T03:42:19.667494+00:00",
+      "checked_at": "2026-12-05T15:47:03.250615+00:00",
       "description": "How did economies develop from barter to digital markets? Explore five stages in this short animated look at economic history.\n\n#Economics #EconomicHistory #History #What10Things #Shorts",
       "due_at": "2026-12-05T13:00:00.000Z",
-      "external_link": null,
+      "external_link": "https://www.youtube.com/shorts/B3qXe4TNjpQ",
       "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-fe/economy-fe116ce6782b22f6.mp4",
       "post_id": "6b0eac4f84130680c0a388e4",
-      "remote_status": "scheduled",
-      "sent_at": null,
+      "remote_status": "sent",
+      "sent_at": "2026-12-05T13:03:12.636Z",
       "source_key": "backfill:6b0c4f2c7409e3e8628fd28e",
-      "status": "queued",
+      "status": "sent",
       "title": "How the economy evolved: from barter to digital markets",
       "version": 1
     },
@@ -2385,9 +2385,9 @@
       ]
     }
   },
-  "generation": 215,
+  "generation": 216,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-05T15:47:00.904606+00:00",
+  "updated_at": "2026-12-05T15:47:03.502060+00:00",
   "writer_id": "55c3c667448946548e1187f565898b34"
 }
