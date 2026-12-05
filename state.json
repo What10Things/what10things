@@ -1246,11 +1246,16 @@
     "items/0799e299186eea54aa179ac7/buffer.json": {
       "attempted_at": "2026-12-05T00:38:17.951201+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+      "checked_at": "2026-12-05T00:38:21.175060+00:00",
       "description": "A weather ensemble can put a dramatic freeze forecast in perspective. Lift the flap on a paper temperature chart and count which paths actually finish below zero.\n\n#EnsembleForecast #WeatherForecasting #What10Things #Shorts",
-      "due_at": "2026-12-06T19:00:00+00:00",
+      "due_at": "2026-12-06T19:00:00.000Z",
+      "external_link": null,
       "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-8d/ensemble-freeze-forecast-youtube-short-8d91d419f154e1f5.mp4",
+      "post_id": "6b135cfd553e4aa09cd2f0f2",
+      "remote_status": "scheduled",
+      "sent_at": null,
       "source_key": "popup:2026-12-05:ensemble-freeze-forecast",
-      "status": "confirm_remote",
+      "status": "queued",
       "title": "Does one freezing forecast mean a cold snap? How weather ensembles work",
       "version": 1
     },
@@ -2291,9 +2296,9 @@
       ]
     }
   },
-  "generation": 185,
+  "generation": 186,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-05T00:38:18.152677+00:00",
+  "updated_at": "2026-12-05T00:38:21.360733+00:00",
   "writer_id": "4fbbab2801684ec0b50340ba1755502d"
 }
