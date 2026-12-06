@@ -2129,7 +2129,7 @@
     "items/58b0ad49b94f092e93e844b4/buffer.json": {
       "attempted_at": "2026-12-05T15:47:21.875530+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-06T00:40:29.860431+00:00",
+      "checked_at": "2026-12-06T00:41:07.600058+00:00",
       "description": "Why did Manchester United play home games at Manchester City's ground? Explore this unusual chapter in Manchester football history.\n\n#ManchesterUnited #ManchesterCity #FootballHistory #What10Things #Shorts",
       "due_at": "2026-12-10T13:00:00.000Z",
       "external_link": null,
@@ -2920,9 +2920,9 @@
       ]
     }
   },
-  "generation": 265,
+  "generation": 266,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-06T00:41:05.405352+00:00",
+  "updated_at": "2026-12-06T00:41:07.803592+00:00",
   "writer_id": "d15553b469df43ae8314ed4ee376543d"
 }
