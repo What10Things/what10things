@@ -2253,7 +2253,7 @@
     "items/91c3a59e023f571ae80ac888/buffer.json": {
       "attempted_at": "2026-12-06T00:40:51.592070+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-06T15:49:04.071009+00:00",
+      "checked_at": "2026-12-06T15:49:26.804177+00:00",
       "description": "Chelsea and Liverpool shared the Premier League lead after five matches in September 2021. Lay their scorecards side by side to see why the table still printed Chelsea first.\n\n#Chelsea #Liverpool #PremierLeague #What10Things #Shorts",
       "due_at": "2026-12-07T19:00:00.000Z",
       "external_link": null,
@@ -2968,9 +2968,9 @@
       ]
     }
   },
-  "generation": 284,
+  "generation": 285,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-06T15:49:24.208097+00:00",
+  "updated_at": "2026-12-06T15:49:27.125165+00:00",
   "writer_id": "428255e31dbb40959700f94c06a82986"
 }
