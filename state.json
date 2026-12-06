@@ -2322,7 +2322,7 @@
     "items/a5bd759f0d785fa0081ed3b1/buffer.json": {
       "attempted_at": "2026-12-03T00:37:45.499104+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-06T00:41:10.046971+00:00",
+      "checked_at": "2026-12-06T15:49:00.848209+00:00",
       "description": "How could Ipswich Town lose the last game and still win the UEFA Cup? Explore the two-legged 1981 final against AZ in this animated football-history explainer.\n\n#IpswichTown #UEFACup #FootballHistory #What10Things #Shorts",
       "due_at": "2026-12-07T13:00:00.000Z",
       "external_link": null,
@@ -2968,9 +2968,9 @@
       ]
     }
   },
-  "generation": 276,
+  "generation": 277,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-06T15:48:57.996041+00:00",
+  "updated_at": "2026-12-06T15:49:01.127204+00:00",
   "writer_id": "428255e31dbb40959700f94c06a82986"
 }
