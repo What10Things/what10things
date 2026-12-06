@@ -17,14 +17,14 @@
     {
       "id": "enlarge-the-evidence",
       "role": "set-design",
-      "mode": "trial",
+      "mode": "keep",
       "instruction": "When a payoff compares several small items, show representative details large enough to read before returning to the complete count. Preserve the underlying values and totals.",
       "test": "In each applicable cut, inspect the captioned payoff at phone size and record which values or details can be read on the close-up and which total can be checked in the wide shot.",
       "source": {
-        "episode": "ensemble-freeze-forecast",
+        "episode": "premier-league-table-tiebreak",
         "edition": "shorts",
-        "sha256": "8d91d419f154e1f58a9971a4887c644826d126e463691891f899a53a0e8fa9f7",
-        "finding": "small-result-cards"
+        "sha256": "7bbea7fbe0b7c29f5156d789e7c5bd49dd8537f5f2dcb13fad088b45e73eda96",
+        "finding": "comparison-before-full-table"
       }
     },
     {
@@ -38,6 +38,19 @@
         "edition": "shorts",
         "sha256": "7af6b78adc3fbf603ce801fa18f95ee5112d1ecf6f358c59085d865bb8f8e290",
         "finding": "absent-columns"
+      }
+    },
+    {
+      "id": "complete-closing-choice",
+      "role": "captions",
+      "mode": "trial",
+      "instruction": "When the result and credits share the final frame, write the viewer’s choice to fit one caption card or split it into phrases that each express a complete option.",
+      "test": "In each final encoded edition, inspect the first and last pages of the question at phone size with the credits displayed. Record the last page’s wording and duration, and rephrase if one or two orphaned words finish the choice.",
+      "source": {
+        "episode": "premier-league-table-tiebreak",
+        "edition": "shorts",
+        "sha256": "7bbea7fbe0b7c29f5156d789e7c5bd49dd8537f5f2dcb13fad088b45e73eda96",
+        "finding": "closing-caption-orphan"
       }
     }
   ]

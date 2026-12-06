@@ -1,0 +1,52 @@
+{
+  "run_id": 47587042787,
+  "run_attempt": 1,
+  "head_sha": "b029e55b7637bcbee2fa8364a63e5647382897ef",
+  "decision": "release",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 4.4,
+        "observed": "At frame one, Chelsea appears above Liverpool on a dated league table. A paper mask slides over the names on “Cover the names”; by 2.70s the aligned numbers remain exposed. At 4.40s, “Both rows say thirteen points” lands on the same two 13s. The top and bottom positions remain visible."
+      },
+      "explanation": {
+        "at_s": 101.65,
+        "observed": "On “Chelsea scored twelve and conceded one”, the Chelsea row shows 12 − 1 = +11. At 107.52s Liverpool has the same completed calculation in a separate row. At 57.28s the spoken “middle slip” is the highlighted third result in both five-game sequences, each reading 1–1."
+      },
+      "payoff": {
+        "at_s": 261.6,
+        "observed": "At 251.99s the clubs’ names return beside equal values. On “Put one bracket around both rows”, a single brace spans both names at 261.60s, with JOINT FIRST underneath. The closing choice ends with the caption “each club?” at 273.76s."
+      },
+      "sound": "Independent FFmpeg EBU measurement on this AAC encode gave -16.5 LUFS and −1.3 dBTP. The 100 ms maximum begins at 255.10s. A separate 192 kHz oversample located its crest at 255.148s during “Uncover the names. C for Chelsea comes before L for Liverpool.” Offline tiny.en and base.en transcriptions identify the opening, equal points, alphabetic explanation and ending. The larger of the two offline models also identified Rüdiger in the stoppage-time passage, which tiny.en spelled differently. The meters show headroom at the crest. Direct playback, perceived effect balance, voice performance and pronunciation could not be assessed by ear.",
+      "captions": "The lower dialogue panel leaves scorecards, the net-goals subtraction, the shared bracket and the closing credits clear. Each posting caption contains #Chelsea #Liverpool #PremierLeague. The two project-art credits are burned into the end card above the lower caption. The final question pages within its timed cue and its last two words are visible.",
+      "warning_disposition": "Decoded an upper-picture frame at the midpoint of every flagged hold and compared it with frames from adjoining spoken cues. The opening holds preserve the covered names and equal 13s. The 29–53s holds retain comparable match results then a two-wins summary. The central highlighted 1–1, four +3 cells plus one +1, the 3–point cards and two separately completed +11 calculations give the viewer evidence to count. The 119–218s examples distinguish invented equal differences, a hypothetical 0–2 from the actual 0–3, and a title-at-stake case. Later, the two-row table changes from masked, to named, to bracketed. All 19 flagged intervals were sampled.",
+      "bank_ids_visible": [
+        "painted-night-match-in-a-football-stadium",
+        "commissioned-b10d183a6bbebd8002de9ecd545b4b37ca84961dc48b390a5fc8f74000ed8630"
+      ]
+    },
+    "short": {
+      "hook": {
+        "at_s": 4.4,
+        "observed": "At frame one, Chelsea appears above Liverpool on a dated league table. A paper mask slides over the names on “Cover the names”; by 2.70s the aligned numbers remain exposed. At 4.40s, “Both rows say thirteen points” lands on the same two 13s. The top and bottom positions remain visible."
+      },
+      "explanation": {
+        "at_s": 101.65,
+        "observed": "On “Chelsea scored twelve and conceded one”, the Chelsea row shows 12 − 1 = +11. At 107.52s Liverpool has the same completed calculation in a separate row. At 57.28s the spoken “middle slip” is the highlighted third result in both five-game sequences, each reading 1–1."
+      },
+      "payoff": {
+        "at_s": 157.5,
+        "observed": "At 147.93s the clubs’ names return beside equal values. On “Put one bracket around both rows”, a single brace spans both names at 157.50s, with JOINT FIRST underneath. The closing choice ends with the caption “each club?” at 169.76s."
+      },
+      "sound": "Independent FFmpeg EBU measurement on this AAC encode gave -16.4 LUFS and −1.3 dBTP. The 100 ms maximum begins at 84.50s. A separate 192 kHz oversample located its crest at 84.572s during “What about the goals? If I win by three, surely that must count for more than scraping a win by one?” Offline tiny.en and base.en transcriptions identify the opening, equal points, alphabetic explanation and ending. The join at 114.50s follows the finished Liverpool comparison and starts the new question about the covered names. The meters show headroom at the crest. Direct playback, perceived effect balance, voice performance and pronunciation could not be assessed by ear.",
+      "captions": "The lower dialogue panel leaves scorecards, the net-goals subtraction, the shared bracket and the closing credits clear. Each posting caption contains #Chelsea #Liverpool #PremierLeague. The two project-art credits are burned into the end card above the lower caption. The final question pages within its timed cue and its last two words are visible.",
+      "warning_disposition": "Decoded an upper-picture frame at the midpoint of every flagged hold and compared it with frames from adjoining spoken cues. The opening holds preserve the covered names and equal 13s. The 29–53s holds retain comparable match results then a two-wins summary. The central highlighted 1–1, four +3 cells plus one +1, the 3–point cards and two separately completed +11 calculations give the viewer evidence to count. After the 114.50s splice, the side-by-side numbers, later names and final brace provide different information on returns to the table. All 13 flagged intervals were sampled.",
+      "bank_ids_visible": [
+        "painted-night-match-in-a-football-stadium",
+        "commissioned-b10d183a6bbebd8002de9ecd545b4b37ca84961dc48b390a5fc8f74000ed8630"
+      ]
+    }
+  },
+  "master_sha256": "7922b24344abb50e80fc8cec61b65224f15fc973f5525fbf97fc3e9d10cd21c8",
+  "short_sha256": "7bbea7fbe0b7c29f5156d789e7c5bd49dd8537f5f2dcb13fad088b45e73eda96"
+}

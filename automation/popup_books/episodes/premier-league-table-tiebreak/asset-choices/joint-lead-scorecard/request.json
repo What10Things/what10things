@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "id": "joint-lead-scorecard",
+  "brief": {
+    "id": "joint-lead-scorecard",
+    "query": "Chelsea Liverpool 2021 joint first identical points goal difference goals scored table",
+    "action": "Display Chelsea directly above Liverpool on two separate printed rows of a matchweek-five table. Both sides have 13 points, +11 goal difference and 12 goals for. Each label and separate value must be visibly legible even when identical.",
+    "kind": "cutout",
+    "queries": [
+      "football league table tied on points goal difference goals scored",
+      "paper scoreboard two rows",
+      "scoreboard"
+    ],
+    "mustShow": [
+      "Chelsea above Liverpool",
+      "two distinct rows of 13 points, +11 goal difference and 12 goals for",
+      "clear column headings",
+      "no different ranking numbers"
+    ],
+    "dataClass": "public",
+    "directions": [
+      "Horizontal framed press-box score strip with a row for each club and aligned headed number tiles.",
+      "Two parallel vertical team cards with their own labelled figures, Chelsea card slightly higher on the table.",
+      "Two separate team tickets clipped one above the other, each containing all three labelled figures."
+    ]
+  },
+  "directions": [
+    "Horizontal framed press-box score strip with a row for each club and aligned headed number tiles.",
+    "Two parallel vertical team cards with their own labelled figures, Chelsea card slightly higher on the table.",
+    "Two separate team tickets clipped one above the other, each containing all three labelled figures."
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Press-box table",
+      "view": "Front-on team rows with headed values",
+      "ext": "png",
+      "source": "What10Things original football-table illustrations",
+      "license": "Project artwork",
+      "source_url": "https://www.premierleague.com/en/news/2263305",
+      "credit": "Football table artwork by What10Things",
+      "sha256": "b10d183a6bbebd8002de9ecd545b4b37ca84961dc48b390a5fc8f74000ed8630",
+      "id": "option-1",
+      "width": 2112,
+      "height": 1320,
+      "kind": "cutout",
+      "file": "files/b10d183a6bbebd8002de9ecd545b4b37ca84961dc48b390a5fc8f74000ed8630.png"
+    },
+    {
+      "label": "Programme cards",
+      "view": "Paired tall team cards",
+      "ext": "png",
+      "source": "What10Things original football-table illustrations",
+      "license": "Project artwork",
+      "source_url": "https://www.premierleague.com/en/news/2263305",
+      "credit": "Football table artwork by What10Things",
+      "sha256": "fcaddb5f3ae8d42b16d300e90b384e868f398f6d97da3b014052613d14b321b6",
+      "id": "option-2",
+      "width": 2112,
+      "height": 1320,
+      "kind": "cutout",
+      "file": "files/fcaddb5f3ae8d42b16d300e90b384e868f398f6d97da3b014052613d14b321b6.png"
+    },
+    {
+      "label": "Table tickets",
+      "view": "Torn-off perforated club tickets",
+      "ext": "png",
+      "source": "What10Things original football-table illustrations",
+      "license": "Project artwork",
+      "source_url": "https://www.premierleague.com/en/news/2263305",
+      "credit": "Football table artwork by What10Things",
+      "sha256": "e584bb470aab21a984190050b315b4e0a5c08a17eac22701a7ac9b60b12dc1c6",
+      "id": "option-3",
+      "width": 2112,
+      "height": 1320,
+      "kind": "cutout",
+      "file": "files/e584bb470aab21a984190050b315b4e0a5c08a17eac22701a7ac9b60b12dc1c6.png"
+    }
+  ],
+  "sheet": "files/2e61c501d903f4f5e327853ac747f5927032f6e320e7da9337aada8d046098b4.png",
+  "rejection": "No bank match for the requested subject and asset type.",
+  "selection": {
+    "candidateId": "option-1",
+    "assetId": "commissioned-b10d183a6bbebd8002de9ecd545b4b37ca84961dc48b390a5fc8f74000ed8630",
+    "reason": "The shared headed columns align the two separate 13s, +11s and 12s when the sliding paper flap covers the names. The date and five matches remain legible. The parallel card obscures the original top-to-bottom order and the tickets lack the date.",
+    "from": "generated",
+    "reviewRevision": "1145580315eda6cd274aeafb947a84a5b98de7417e6d845bd6487d8d3f940d2a",
+    "sha256": "b10d183a6bbebd8002de9ecd545b4b37ca84961dc48b390a5fc8f74000ed8630"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": null,
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "102ed8e768d2199e4e69bbdb7aec2e3a11c090acbc7c9be9bea7a4350cb9f20d"
+}

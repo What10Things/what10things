@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "id": "joint-lead-scorecard",
+  "brief": {
+    "id": "joint-lead-scorecard",
+    "query": "Chelsea Liverpool 2021 joint first identical points goal difference goals scored table",
+    "action": "Display Chelsea directly above Liverpool on two separate printed rows of a matchweek-five table. Both sides have 13 points, +11 goal difference and 12 goals for. Each label and separate value must be visibly legible even when identical.",
+    "kind": "cutout",
+    "queries": [
+      "football league table tied on points goal difference goals scored",
+      "paper scoreboard two rows",
+      "scoreboard"
+    ],
+    "mustShow": [
+      "Chelsea above Liverpool",
+      "two distinct rows of 13 points, +11 goal difference and 12 goals for",
+      "clear column headings",
+      "no different ranking numbers"
+    ],
+    "dataClass": "public",
+    "directions": [
+      "Horizontal framed press-box score strip with a row for each club and aligned headed number tiles.",
+      "Two parallel vertical team cards with their own labelled figures, Chelsea card slightly higher on the table.",
+      "Two separate team tickets clipped one above the other, each containing all three labelled figures."
+    ]
+  },
+  "directions": [
+    "Horizontal framed press-box score strip with a row for each club and aligned headed number tiles.",
+    "Two parallel vertical team cards with their own labelled figures, Chelsea card slightly higher on the table.",
+    "Two separate team tickets clipped one above the other, each containing all three labelled figures."
+  ],
+  "status": "needs-artwork",
+  "candidates": [],
+  "sheet": null,
+  "rejection": "No bank match for the requested subject and asset type.",
+  "selection": null,
+  "batch": 0,
+  "previousSets": [],
+  "bankReview": null,
+  "awaitingArtist": true,
+  "artistMessage": "The free drawing worker could not complete view 3 (static SVG).",
+  "revision": "23e735d12c3916a92eddc2ef4769e28e6fff95988507746888736e08347beaf7"
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "source": {
+    "repository": "What10Things/what10things",
+    "branch": "asset-options/premier-league-table-tiebreak",
+    "requestCommit": "07f15c3d2ed1196f6fe69d310c8003b388069751",
+    "requestPath": "automation/popup_books/asset-request.json",
+    "requestSha256": "a541a577e2eb1e4a30a254f3cf1a6fe30fb8a5f9f8786e7269dea4992152ab9f",
+    "codeCommit": "1b71d87416159d4888a6aba938dc0b88c2fa5ac3",
+    "runId": "47586360636",
+    "runAttempt": "1"
+  },
+  "requestId": "joint-lead-scorecard",
+  "status": "needs-artwork",
+  "revision": "23e735d12c3916a92eddc2ef4769e28e6fff95988507746888736e08347beaf7",
+  "decision": {
+    "file": "asset-choices/joint-lead-scorecard/request.json",
+    "sha256": "35a24137df99a7abed1e661f76b6004fd9e51f464ec3e6059ef826c6b2605a38"
+  },
+  "sheet": null,
+  "candidates": []
+}

@@ -1,0 +1,64 @@
+{
+  "series": "what10things-books",
+  "episode": "premier-league-table-tiebreak",
+  "edition": "tiktok",
+  "sha256": "7922b24344abb50e80fc8cec61b65224f15fc973f5525fbf97fc3e9d10cd21c8",
+  "decision": "release",
+  "promise": "Understand how Chelsea could appear above Liverpool in a league table while both clubs shared first place.",
+  "review_method": "Inspected the exact 274.600s posting file, its native contact sheet, decoded phone-sized frames for every spoken cue, changing first/last states, comparison close-ups and all 19 upper-picture warning midpoints. Matched named clauses to captions, evidence and the corresponding independent audio transcript; checked both sides of the edit join where applicable. Checked the September 2021 official league report against the numbers. Read this edition’s caption.txt, verified both burned-in art credits, and separately measured this encoded audio stream and its loudest 100 ms interval.",
+  "limitations": [
+    "Sound was assessed by offline speech recognition and encoded-mix measurements. Acoustic playback, voice character, exact pronunciation, phone-speaker intelligibility and subjective foley balance were unobserved.",
+    "Decoded frames establish the sampled visual states. Continuous audiovisual playback and audience response were unavailable."
+  ],
+  "findings": [
+    {
+      "id": "equal-points-under-mask",
+      "role": "director",
+      "at_s": 4.4,
+      "observed": "At frame one, Chelsea appears above Liverpool on a dated league table. A paper mask slides over the names on “Cover the names”; by 2.70s the aligned numbers remain exposed. At 4.40s, “Both rows say thirteen points” lands on the same two 13s. The top and bottom positions remain visible.",
+      "viewer_effect": "A viewer who first predicts Chelsea led can challenge that prediction within the opening exchange.",
+      "action": "Retain one reference table through the first change and leave the compared values exposed.",
+      "disposition": "keep"
+    },
+    {
+      "id": "comparison-before-full-table",
+      "role": "set-design",
+      "at_s": 225.45,
+      "observed": "At 225.450s the full masked table is inset above a large 13 = 13 comparison. The next close-up shows +11 = +11, then at 230.250s 12 = 12. At 232.650s the full table again displays both rows and all six values.",
+      "viewer_effect": "The viewer can check each football measure before using the full table to establish that neither club earned a lead.",
+      "action": "Preserve real values, units and their order when enlarging an individual pair.",
+      "disposition": "keep"
+    },
+    {
+      "id": "closing-caption-orphan",
+      "role": "captions",
+      "at_s": 273.76,
+      "observed": "The end card keeps the tied clubs and both credits visible. The question’s final two words, “each club?”, move onto a separate caption page for roughly the last six-tenths of a second of speech.",
+      "viewer_effect": "Someone reading the result may have to move their eyes back for two words to complete the second choice.",
+      "action": "For the next closing choice, fit it on a single card or give each choice its own meaningful phrase. Check the first and last caption pages of each exact encode at phone size.",
+      "disposition": "improve"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "at_s": 4.4,
+      "evidence": "At frame one, Chelsea appears above Liverpool on a dated league table. A paper mask slides over the names on “Cover the names”; by 2.70s the aligned numbers remain exposed. At 4.40s, “Both rows say thirteen points” lands on the same two 13s. The top and bottom positions remain visible."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "at_s": 225.45,
+      "evidence": "At 225.450s the full masked table is inset above a large 13 = 13 comparison. The next close-up shows +11 = +11, then at 230.250s 12 = 12. At 232.650s the full table again displays both rows and all six values."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "at_s": 57.28,
+      "evidence": "The exact line “That’s the middle slip, the one with a goal on each side” coincides with the separately visible highlighted third 1–1 in both five-match rows. The final named club rows also persist while the shared bracket is added."
+    }
+  ],
+  "encoded_sound": "Independent FFmpeg EBU measurement on this AAC encode gave -16.5 LUFS and −1.3 dBTP. The 100 ms maximum begins at 255.10s. A separate 192 kHz oversample located its crest at 255.148s during “Uncover the names. C for Chelsea comes before L for Liverpool.” Offline tiny.en and base.en transcriptions identify the opening, equal points, alphabetic explanation and ending. The larger of the two offline models also identified Rüdiger in the stoppage-time passage, which tiny.en spelled differently. The meters show headroom at the crest. Direct playback, perceived effect balance, voice performance and pronunciation could not be assessed by ear.",
+  "brief_decision": "Keep the cue-matched comparison. Trial a closing-choice caption that can be read as a complete thought when the last end card contains both result and attribution. The question is complete in the released cut."
+}
