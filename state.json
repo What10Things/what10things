@@ -2266,6 +2266,38 @@
       "title": "Why did Chelsea appear above Liverpool when both were joint first in 2021?",
       "version": 1
     },
+    "items/91c3a59e023f571ae80ac888/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-c9/premier-league-table-tiebreak-c9becdc605ce8e3f.png",
+      "bytes": 775715,
+      "headline_lines": [
+        "TWO ROWS",
+        "ONE PLACE"
+      ],
+      "height": 1920,
+      "input_hash": "87e76236534b22e5b088b8e056d7be0556994ed5b506118708b6dc4210f86c3f",
+      "label": "CHELSEA & LIVERPOOL • 2021",
+      "prepared_at": "2026-12-06T00:41:20.654706+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "c9becdc605ce8e3ff9e7647708451f4bd366e5626adae423b6f28e0abed3c4ab",
+      "slug": "premier-league-table-tiebreak",
+      "source_key": "popup:2026-12-06:premier-league-table-tiebreak",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/premier-league-table-tiebreak/art.mjs",
+          "ref": "4bf52184fd4b52273ed21385a78bddc92ba77c90",
+          "sha256": "112555ce1060a82d9a42525a9cde8f19300f28a5f49e0299134700f8f0c4d2a2"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "4bf52184fd4b52273ed21385a78bddc92ba77c90",
+        "run_id": 47588910435,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/91c3a59e023f571ae80ac888/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-7b/premier-league-table-tiebreak-youtube-short-7bbea7fbe0b7c29f.mp4"
     },
@@ -2920,9 +2952,9 @@
       ]
     }
   },
-  "generation": 269,
+  "generation": 270,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-06T00:41:15.225143+00:00",
+  "updated_at": "2026-12-06T00:41:20.867029+00:00",
   "writer_id": "d15553b469df43ae8314ed4ee376543d"
 }
