@@ -2253,11 +2253,16 @@
     "items/91c3a59e023f571ae80ac888/buffer.json": {
       "attempted_at": "2026-12-06T00:40:51.592070+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+      "checked_at": "2026-12-06T00:40:54.849983+00:00",
       "description": "Chelsea and Liverpool shared the Premier League lead after five matches in September 2021. Lay their scorecards side by side to see why the table still printed Chelsea first.\n\n#Chelsea #Liverpool #PremierLeague #What10Things #Shorts",
-      "due_at": "2026-12-07T19:00:00+00:00",
+      "due_at": "2026-12-07T19:00:00.000Z",
+      "external_link": null,
       "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-7b/premier-league-table-tiebreak-youtube-short-7bbea7fbe0b7c29f.mp4",
+      "post_id": "6b14af161c202fc1dc3b9d1f",
+      "remote_status": "scheduled",
+      "sent_at": null,
       "source_key": "popup:2026-12-06:premier-league-table-tiebreak",
-      "status": "confirm_remote",
+      "status": "queued",
       "title": "Why did Chelsea appear above Liverpool when both were joint first in 2021?",
       "version": 1
     },
@@ -2915,9 +2920,9 @@
       ]
     }
   },
-  "generation": 260,
+  "generation": 261,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-06T00:40:51.875835+00:00",
+  "updated_at": "2026-12-06T00:40:55.053446+00:00",
   "writer_id": "d15553b469df43ae8314ed4ee376543d"
 }
