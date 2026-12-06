@@ -1370,11 +1370,16 @@
     "items/19c152570865165ee07ec53f/buffer.json": {
       "attempted_at": "2026-12-06T00:15:15.556250+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+      "checked_at": "2026-12-06T00:15:18.590985+00:00",
       "description": "Where have you heard Joanna Page without seeing her face? Discover another side of the Gavin and Stacey actor's work in this animated explainer.\n\n#JoannaPage #GavinAndStacey #BritishTV #What10Things #Shorts",
-      "due_at": "2026-12-11T13:00:00+00:00",
+      "due_at": "2026-12-11T13:00:00.000Z",
+      "external_link": null,
       "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-07/joanna-page-0725a39bdd31c247.mp4",
+      "post_id": "6b14a9166f7991d6c5f73ec3",
+      "remote_status": "scheduled",
+      "sent_at": null,
       "source_key": "backfill:6b0b5906c2c05b6cf4a9faf9",
-      "status": "confirm_remote",
+      "status": "queued",
       "title": "Where have you heard Joanna Page without seeing her face?",
       "version": 1
     },
@@ -2446,9 +2451,9 @@
       ]
     }
   },
-  "generation": 240,
+  "generation": 241,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-06T00:15:15.754171+00:00",
+  "updated_at": "2026-12-06T00:15:18.812752+00:00",
   "writer_id": "bfc0db73e76a4255b539774671823e12"
 }
