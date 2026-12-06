@@ -1,0 +1,555 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "at": [
+        0,
+        0
+      ],
+      "line": "Did Chelsea finish the weekend ahead?",
+      "id": "printed-order",
+      "beat": "hook",
+      "kind": "illustration",
+      "action": "In an original paper reconstruction a clip meets the two-row scorecard. Chelsea sits above Liverpool, with the visible September 2021 and after-five-games label; neither row gets a winner symbol.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ],
+      "assetChoice": "joint-lead-scorecard"
+    },
+    {
+      "at": [
+        1,
+        0
+      ],
+      "line": "Cover the names.",
+      "id": "cover-names",
+      "beat": "clue",
+      "kind": "illustration",
+      "action": "A paper mask slides over the club names. The two printed points values remain unmasked on the same horizontal guides, holding both 13s through the first answer.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ],
+      "assetChoice": "joint-lead-scorecard"
+    },
+    {
+      "at": [
+        1,
+        3
+      ],
+      "line": "Chelsea are on the top line of the table. Liverpool are underneath.",
+      "id": "lift-to-read",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Pull the mask away. Keep both club names and their actual vertical order legible while the narration names them; show the September 2021 label.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ],
+      "assetChoice": "joint-lead-scorecard"
+    },
+    {
+      "at": [
+        2,
+        0
+      ],
+      "line": "I'd start with the wins. Maybe Chelsea won a match that Liverpool only drew?",
+      "id": "book-test-wins",
+      "beat": "development",
+      "kind": "book",
+      "action": "Reopen the paper book at the five-match experiment; the questioning voice proposes a difference in wins.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ]
+    },
+    {
+      "at": [
+        3,
+        0
+      ],
+      "line": "Try the opening weekend.",
+      "id": "opening-weekend",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Enlarge the first pair of slips. Identify Chelsea versus Crystal Palace and Liverpool versus Norwich; scores are shown from each featured club’s perspective, 3–0 for each.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ]
+    },
+    {
+      "at": [
+        3,
+        2
+      ],
+      "line": "The next weekend, Chelsea beat Arsenal two nil. Liverpool beat Burnley two nil.",
+      "id": "second-weekend",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Switch to the second pair, Arsenal opposite Chelsea and Burnley opposite Liverpool, with the second-weekend 2–0 visible for each.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ]
+    },
+    {
+      "at": [
+        3,
+        3
+      ],
+      "line": "That's two wins apiece, and five goals each.",
+      "id": "two-wins",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Keep the two club tracks separate and add the first two score slips together: two wins and five goals each.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ]
+    },
+    {
+      "at": [
+        4,
+        0
+      ],
+      "line": "Hang on. What happened when they actually played each other?",
+      "id": "middle-slip",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Find the third game on the shared sequence. Put one 1–1 match between the two clubs so it can be recorded on each track.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ]
+    },
+    {
+      "at": [
+        5,
+        1
+      ],
+      "line": "At Anfield, Chelsea scored first and Liverpool equalised.",
+      "id": "anfield",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Identify Anfield and reveal the visitors’ goal before the Liverpool equaliser. Keep the final 1–1 in place as it enters both records.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305",
+        "https://www.liverpoolfc.com/news/first-team/442053-chelsea-premier-league-anfield-match-report"
+      ]
+    },
+    {
+      "at": [
+        5,
+        3
+      ],
+      "line": "Then came two more three-nil wins for each club.",
+      "id": "last-two",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Add the fourth and fifth wins to both tracks. Keep each result on its own distinguishable slip even when the numbers coincide.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ]
+    },
+    {
+      "at": [
+        5,
+        4
+      ],
+      "line": "Four wins at three points a win gives you twelve.",
+      "id": "points-count",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Group four wins worth three points each; add the one draw for thirteen on each club’s track.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305",
+        "https://www.premierleague.com/en/news/58905/premier-league-explained"
+      ]
+    },
+    {
+      "at": [
+        6,
+        0
+      ],
+      "line": "What about the goals? If I win by three, surely that must count for more than scraping a win by one?",
+      "id": "book-margin",
+      "beat": "development",
+      "kind": "book",
+      "action": "Return to the book with the new question written into the next spread: can the size of a win settle a tie?",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ]
+    },
+    {
+      "at": [
+        7,
+        0
+      ],
+      "line": "It gets you the same three points. The size of the win can still matter when two clubs finish a weekend level on points.",
+      "id": "margin-points",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Use one narrow win and one wider win to compare league points. Keep three points by each example and label the examples as explanatory.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305",
+        "https://www.premierleague.com/en/news/58905/premier-league-explained"
+      ]
+    },
+    {
+      "at": [
+        7,
+        2
+      ],
+      "line": "Take all the goals a team scored and subtract all the goals they let in.",
+      "id": "goal-difference",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Show goals for and goals against in separate columns. Chelsea’s 12 minus 1 gives +11; show the same calculation beside Liverpool. Hold both names and the 12s together before the Short leaves this beat.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ]
+    },
+    {
+      "at": [
+        8,
+        0
+      ],
+      "line": "Why does the table bother giving me goals scored as well? Haven't we just counted them?",
+      "id": "book-goals-scored",
+      "beat": "development",
+      "kind": "book",
+      "action": "Turn from the subtraction to a new question: what did calculating the difference conceal?",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ]
+    },
+    {
+      "at": [
+        9,
+        0
+      ],
+      "line": "We have, but we threw away a bit of information when we did the subtraction.",
+      "id": "imaginary-records",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Label both rows as an imaginary example, outside the September table. Compare 12 scored and 1 conceded against 13 scored and 2 conceded; retain the two +11 results.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305",
+        "https://www.premierleague.com/en/news/58905/premier-league-explained"
+      ]
+    },
+    {
+      "at": [
+        9,
+        3
+      ],
+      "line": "Put those teams level on points and the side that scored thirteen goes above the side that scored twelve.",
+      "id": "goals-scored-order",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Move the hypothetical 13-goal side above the 12-goal side while keeping their identical points and +11 values visible.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305",
+        "https://www.premierleague.com/en/news/58905/premier-league-explained"
+      ]
+    },
+    {
+      "at": [
+        9,
+        4
+      ],
+      "line": "So the goals-scored column really can separate two teams. Our two actual clubs? They both had twelve.",
+      "id": "actual-twelve",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Restore actual Chelsea and Liverpool labels. Each has 12 goals for after five games in the September table.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ],
+      "assetChoice": "joint-lead-scorecard"
+    },
+    {
+      "at": [
+        10,
+        0
+      ],
+      "line": "So which goal put these two clubs in such an awkward spot in the first place?",
+      "id": "book-last-goal",
+      "beat": "development",
+      "kind": "book",
+      "action": "Return to the book and ask for the single goal that brought the two actual records level.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ]
+    },
+    {
+      "at": [
+        11,
+        0
+      ],
+      "line": "Chelsea's last goal away to Tottenham.",
+      "id": "tottenham-goal",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Identify Tottenham against Chelsea and the team whose last goal changed the season totals.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305",
+        "https://www.dhakatribune.com/sport/football/258965/chelsea-crush-tottenham-to-go-joint-top"
+      ]
+    },
+    {
+      "at": [
+        11,
+        1
+      ],
+      "line": "Imagine stopping that match with Chelsea two nil up. If that had been the final score, Chelsea would still have taken three points.",
+      "id": "stop-clock",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Freeze a clearly hypothetical full-time score of 2–0 to Chelsea. Compare the implied +10 with Liverpool’s actual +11. Preserve a visible distinction between imagined and final scores.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305",
+        "https://www.dhakatribune.com/sport/football/258965/chelsea-crush-tottenham-to-go-joint-top"
+      ]
+    },
+    {
+      "at": [
+        11,
+        4
+      ],
+      "line": "Now let the clock run. In stoppage time Antonio Rüdiger made it three nil.",
+      "id": "stoppage-time",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Release the clock. Identify Rüdiger’s stoppage-time goal, move Chelsea from two goals to three against Tottenham, and update their league difference to +11. Their match points do not increase.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305",
+        "https://www.dhakatribune.com/sport/football/258965/chelsea-crush-tottenham-to-go-joint-top"
+      ]
+    },
+    {
+      "at": [
+        12,
+        0
+      ],
+      "line": "If that happened on the last day, could you really hand out a league title by reading the alphabet?",
+      "id": "book-title",
+      "beat": "development",
+      "kind": "book",
+      "action": "Introduce the separate end-of-season case as a hypothetical title decider. Keep the five-game historical example distinct.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ]
+    },
+    {
+      "at": [
+        13,
+        0
+      ],
+      "line": "No. Imagine the title depends on two teams that finish the season level on points, goal difference and goals scored.",
+      "id": "title-tie",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Show a hypothetical title on the line with both rows tied on points, difference and goals. Clear any implication that a trophy was decided in September.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305",
+        "https://www.premierleague.com/en/news/58905/premier-league-explained"
+      ]
+    },
+    {
+      "at": [
+        13,
+        1
+      ],
+      "line": "Now you take their two matches against each other and count the points they earned in those games alone.",
+      "id": "head-to-head",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Isolate the two games played against each other in the title example. Compare points earned in those two meetings.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305",
+        "https://www.premierleague.com/en/news/58905/premier-league-explained"
+      ]
+    },
+    {
+      "at": [
+        13,
+        2
+      ],
+      "line": "If they're still tied, compare the goals each scored away from home in those two matches.",
+      "id": "away-goals",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "In that same pair of matches identify the visiting side in each, then compare only the goals it scored away.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305",
+        "https://www.premierleague.com/en/news/58905/premier-league-explained"
+      ]
+    },
+    {
+      "at": [
+        13,
+        3
+      ],
+      "line": "Still level with the title at stake? The rules provide for a play-off at a neutral ground.",
+      "id": "neutral-playoff",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Keep the hypothetical title context; show the neutral-ground play-off as the next step only if all earlier tests remain equal.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305",
+        "https://www.premierleague.com/en/news/58905/premier-league-explained"
+      ]
+    },
+    {
+      "at": [
+        14,
+        0
+      ],
+      "line": "All right. Give me back the table, but keep the names hidden. Which row do I put first?",
+      "id": "blind-table",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Return from that example to September 2021. Cover only the clubs’ names; preserve both records on their original horizontal tracks.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ],
+      "assetChoice": "joint-lead-scorecard"
+    },
+    {
+      "at": [
+        15,
+        0
+      ],
+      "line": "Thirteen points beside thirteen. Plus eleven beside plus eleven. Twelve goals scored beside twelve.",
+      "id": "three-equal-columns",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Show each comparison at close scale: 13 and 13 points, +11 and +11 goal difference, then 12 and 12 goals for. Maintain labels and units as the view returns to the complete table.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ],
+      "assetChoice": "joint-lead-scorecard"
+    },
+    {
+      "at": [
+        16,
+        0
+      ],
+      "line": "Then what decided which name I saw first that September?",
+      "id": "hidden-initials",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Set up the last choice with both clubs still masked and their matching values visible, resetting the same physical clue for the shorter edit.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ],
+      "assetChoice": "joint-lead-scorecard"
+    },
+    {
+      "at": [
+        17,
+        0
+      ],
+      "line": "Uncover the names. C for Chelsea comes before L for Liverpool.",
+      "id": "alphabet-reveal",
+      "beat": "development",
+      "kind": "illustration",
+      "action": "Slide the paper mask back and show the initial C in Chelsea and L in Liverpool side by side with the two equal records. Keep the club names visible for the whole clause.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ],
+      "assetChoice": "joint-lead-scorecard"
+    },
+    {
+      "at": [
+        17,
+        2
+      ],
+      "line": "Put one bracket around both rows and write joint first.",
+      "id": "joint-first",
+      "beat": "payoff",
+      "kind": "illustration",
+      "action": "Span both separate club rows with a single bracket labelled Joint first. Maintain the historical date, both readable names and their identical 13, +11 and 12 values.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ],
+      "assetChoice": "joint-lead-scorecard"
+    },
+    {
+      "at": [
+        17,
+        4
+      ],
+      "line": "Would you show that tie with a bracket or put a one beside each club?",
+      "id": "final-choice",
+      "beat": "outro",
+      "kind": "illustration",
+      "action": "Keep the joint result settled while the two possible display conventions are compared. Carry visible illustration credits through the closing panel.",
+      "sources": [
+        "https://www.premierleague.com/en/news/2263305"
+      ],
+      "assetChoice": "joint-lead-scorecard"
+    }
+  ],
+  "screening_assignments": {
+    "director": [
+      "At original speed and muted in each encode, locate the first change under Cover the names and time when both printed 13s are legible.",
+      "Match named proof to the full clause in each edition, including actual club names, both 13 points, Rüdiger in the master and the C/L reveal in both."
+    ],
+    "set-design": [
+      "Compare the legibility of single paired details with both complete records at phone size. Check date, scores, headers and joint-first brace above y=640."
+    ],
+    "sound": [
+      "Measure each encoded true peak independently. For any flagged interval record its position within that edition, waveform, whether listening was possible and the decision. Bind the click to clip contact and both quiet rustles to the name mask."
+    ]
+  },
+  "visible_bank_assets": {
+    "master": {
+      "ids": [
+        "painted-night-match-in-a-football-stadium",
+        "commissioned-b10d183a6bbebd8002de9ecd545b4b37ca84961dc48b390a5fc8f74000ed8630"
+      ],
+      "credits": [
+        {
+          "assetIds": [
+            "painted-night-match-in-a-football-stadium"
+          ],
+          "credit": "What10Things studio · AI-generated editorial illustrations · Project artwork",
+          "sourceUrl": "https://github.com/What10Things/what10things",
+          "license": "Project artwork",
+          "licenseUrl": ""
+        },
+        {
+          "assetIds": [
+            "commissioned-b10d183a6bbebd8002de9ecd545b4b37ca84961dc48b390a5fc8f74000ed8630"
+          ],
+          "credit": "Football table artwork by What10Things · What10Things original football-table illustrations · Project artwork",
+          "sourceUrl": "https://www.premierleague.com/en/news/2263305",
+          "license": "Project artwork",
+          "licenseUrl": ""
+        }
+      ]
+    },
+    "short": {
+      "ids": [
+        "painted-night-match-in-a-football-stadium",
+        "commissioned-b10d183a6bbebd8002de9ecd545b4b37ca84961dc48b390a5fc8f74000ed8630"
+      ],
+      "credits": [
+        {
+          "assetIds": [
+            "painted-night-match-in-a-football-stadium"
+          ],
+          "credit": "What10Things studio · AI-generated editorial illustrations · Project artwork",
+          "sourceUrl": "https://github.com/What10Things/what10things",
+          "license": "Project artwork",
+          "licenseUrl": ""
+        },
+        {
+          "assetIds": [
+            "commissioned-b10d183a6bbebd8002de9ecd545b4b37ca84961dc48b390a5fc8f74000ed8630"
+          ],
+          "credit": "Football table artwork by What10Things · What10Things original football-table illustrations · Project artwork",
+          "sourceUrl": "https://www.premierleague.com/en/news/2263305",
+          "license": "Project artwork",
+          "licenseUrl": ""
+        }
+      ]
+    }
+  }
+}
