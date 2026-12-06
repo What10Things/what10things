@@ -2687,9 +2687,9 @@
     },
     "summary.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-06T00:15:38.501113+00:00",
+      "checked_at": "2026-12-06T00:41:22.817236+00:00",
       "covers_applied_to_youtube": false,
-      "covers_prepared": 18,
+      "covers_prepared": 19,
       "issues": [],
       "records": [
         {
@@ -2754,7 +2754,7 @@
         {
           "attempted_at": "2026-12-06T00:15:15.556250+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-06T00:15:21.275001+00:00",
+          "checked_at": "2026-12-06T00:40:57.719557+00:00",
           "description": "Where have you heard Joanna Page without seeing her face? Discover another side of the Gavin and Stacey actor's work in this animated explainer.\n\n#JoannaPage #GavinAndStacey #BritishTV #What10Things #Shorts",
           "due_at": "2026-12-11T13:00:00.000Z",
           "external_link": null,
@@ -2770,7 +2770,7 @@
         {
           "attempted_at": "2026-12-05T00:38:17.951201+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-06T00:15:23.948107+00:00",
+          "checked_at": "2026-12-06T00:41:00.162102+00:00",
           "description": "A weather ensemble can put a dramatic freeze forecast in perspective. Lift the flap on a paper temperature chart and count which paths actually finish below zero.\n\n#EnsembleForecast #WeatherForecasting #What10Things #Shorts",
           "due_at": "2026-12-06T19:00:00.000Z",
           "external_link": null,
@@ -2802,7 +2802,7 @@
         {
           "attempted_at": "2026-12-05T00:38:27.074274+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-06T00:15:26.662242+00:00",
+          "checked_at": "2026-12-06T00:41:02.622724+00:00",
           "description": "Why do wrestling fans recognise the same performer under three different names? Explore Bronson Reed's wrestling identities in this short animated explainer.\n\n#BronsonReed #ProWrestling #WrestlingHistory #What10Things #Shorts",
           "due_at": "2026-12-09T13:00:00.000Z",
           "external_link": null,
@@ -2818,7 +2818,7 @@
         {
           "attempted_at": "2026-12-01T11:15:34.984656+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-06T00:15:28.995213+00:00",
+          "checked_at": "2026-12-06T00:41:05.206251+00:00",
           "description": "What happened after Coventry City beat Leeds to reach their first FA Cup final? Revisit Coventry's historic 1987 FA Cup story in this animated football explainer.\n\n#CoventryCity #FACup #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-06T13:00:00.000Z",
           "external_link": null,
@@ -2872,7 +2872,7 @@
         {
           "attempted_at": "2026-12-05T15:47:21.875530+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-06T00:15:31.350820+00:00",
+          "checked_at": "2026-12-06T00:41:07.600058+00:00",
           "description": "Why did Manchester United play home games at Manchester City's ground? Explore this unusual chapter in Manchester football history.\n\n#ManchesterUnited #ManchesterCity #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-10T13:00:00.000Z",
           "external_link": null,
@@ -2888,7 +2888,7 @@
         {
           "attempted_at": "2026-12-03T00:37:45.499104+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-06T00:15:33.851334+00:00",
+          "checked_at": "2026-12-06T00:41:10.046971+00:00",
           "description": "How could Ipswich Town lose the last game and still win the UEFA Cup? Explore the two-legged 1981 final against AZ in this animated football-history explainer.\n\n#IpswichTown #UEFACup #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-07T13:00:00.000Z",
           "external_link": null,
@@ -2899,6 +2899,22 @@
           "source_key": "backfill:6b0c4a83f3fb62025645823d",
           "status": "queued",
           "title": "How Ipswich lost the final game but won the UEFA Cup",
+          "version": 1
+        },
+        {
+          "attempted_at": "2026-12-06T00:40:51.592070+00:00",
+          "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+          "checked_at": "2026-12-06T00:41:12.453271+00:00",
+          "description": "Chelsea and Liverpool shared the Premier League lead after five matches in September 2021. Lay their scorecards side by side to see why the table still printed Chelsea first.\n\n#Chelsea #Liverpool #PremierLeague #What10Things #Shorts",
+          "due_at": "2026-12-07T19:00:00.000Z",
+          "external_link": null,
+          "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-7b/premier-league-table-tiebreak-youtube-short-7bbea7fbe0b7c29f.mp4",
+          "post_id": "6b14af161c202fc1dc3b9d1f",
+          "remote_status": "scheduled",
+          "sent_at": null,
+          "source_key": "popup:2026-12-06:premier-league-table-tiebreak",
+          "status": "queued",
+          "title": "Why did Chelsea appear above Liverpool when both were joint first in 2021?",
           "version": 1
         },
         {
@@ -2936,7 +2952,7 @@
         {
           "attempted_at": "2026-12-03T15:09:20.792330+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-06T00:15:36.254440+00:00",
+          "checked_at": "2026-12-06T00:41:14.964796+00:00",
           "description": "Why did an own goal end a European final before the clock ran out? Explore Liverpool versus Alaves in the 2001 UEFA Cup final and the golden-goal rule.\n\n#Liverpool #UEFACup #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-08T13:00:00.000Z",
           "external_link": null,
@@ -2952,9 +2968,9 @@
       ]
     }
   },
-  "generation": 270,
+  "generation": 271,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-06T00:41:20.867029+00:00",
+  "updated_at": "2026-12-06T00:41:23.121983+00:00",
   "writer_id": "d15553b469df43ae8314ed4ee376543d"
 }
