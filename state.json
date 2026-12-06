@@ -1191,6 +1191,421 @@
           "run_url": "https://github.com/What10Things/what10things/actions/runs/47455623803",
           "slug": "ensemble-freeze-forecast",
           "source_key": "popup:2026-12-05:ensemble-freeze-forecast"
+        },
+        "popup:2026-12-06:premier-league-table-tiebreak": {
+          "episode": {
+            "analytics_note": {
+              "editing_test": "Keep both 13-point cells visible when the first answer masks the club names. Locate this clue by ten seconds in each actual cut; compare like-age 3s and 10s observations afterwards. Prior Spurs footage showed strips moving past fixed columns near 4s; its later explanation lost the columns.",
+              "measure_window": "Neither observation was made at exactly 48 hours. No exact 48-hour reach comparison or causal inference.",
+              "provider": "TikTok Accounts API; reported post-age snapshots",
+              "reach_note": "The newest forecast post returned zero reach with positive views. Its reach is recorded as unavailable.",
+              "recent_account_reads": [
+                {
+                  "age_h": 6.1,
+                  "mean_watch_s": 5.6,
+                  "reach": null,
+                  "retention_percent": {
+                    "1": 73,
+                    "10": 13,
+                    "3": 40
+                  },
+                  "snapshot": "2026-12-06T00:08:17Z",
+                  "video_id": "7715881883942374689",
+                  "views": 166
+                },
+                {
+                  "age_h": 30.08,
+                  "mean_watch_s": 6.77,
+                  "reach": 190,
+                  "retention_percent": {
+                    "1": 63,
+                    "10": 13,
+                    "3": 38
+                  },
+                  "snapshot": "2026-12-06T00:08:17Z",
+                  "video_id": "7715511079958449447",
+                  "views": 196
+                },
+                {
+                  "age_h": 54.07,
+                  "mean_watch_s": 7.43,
+                  "reach": 189,
+                  "retention_percent": {
+                    "1": 84,
+                    "10": 10,
+                    "3": 42
+                  },
+                  "snapshot": "2026-12-06T00:08:17Z",
+                  "video_id": "7715140147536350497",
+                  "views": 194
+                },
+                {
+                  "age_h": 78.08,
+                  "mean_watch_s": 9.65,
+                  "reach": 187,
+                  "retention_percent": {
+                    "1": 64,
+                    "10": 20,
+                    "3": 42
+                  },
+                  "snapshot": "2026-12-06T00:08:17Z",
+                  "video_id": "7714769029113711905",
+                  "views": 197
+                },
+                {
+                  "age_h": 111.13,
+                  "mean_watch_s": 6.52,
+                  "reach": 6,
+                  "retention_percent": {
+                    "1": 80,
+                    "10": 27,
+                    "3": 40
+                  },
+                  "snapshot": "2026-12-06T00:08:17Z",
+                  "video_id": "7714257899849125153",
+                  "views": 13
+                }
+              ],
+              "snapshot_utc": "2026-12-06T00:08:17Z",
+              "youtube": "YouTube stayed-to-watch, view-duration timeline and reveal-level retention were unavailable in connected Buffer analytics."
+            },
+            "closing_question": "Would you show that tie with a bracket or put a one beside each club?",
+            "dialogue": [
+              [
+                "Did Chelsea finish the weekend ahead?"
+              ],
+              [
+                "Cover the names.",
+                "Both rows say thirteen points.",
+                "This is September twenty twenty-one, five games into the Premier League season.",
+                "Chelsea are on the top line of the table. Liverpool are underneath.",
+                "I'll give you the results from those five games.",
+                "See if you can find anything that earns one club a place above the other."
+              ],
+              [
+                "I'd start with the wins. Maybe Chelsea won a match that Liverpool only drew?"
+              ],
+              [
+                "Try the opening weekend.",
+                "Chelsea beat Crystal Palace three nil. Liverpool beat Norwich by the very same score.",
+                "The next weekend, Chelsea beat Arsenal two nil. Liverpool beat Burnley two nil.",
+                "That's two wins apiece, and five goals each.",
+                "Different grounds, different opponents. If all you kept was a slip with the winning margin on it, you couldn't tell whose weekend you'd just read about."
+              ],
+              [
+                "Hang on. What happened when they actually played each other?"
+              ],
+              [
+                "That's the middle slip, the one with a goal on each side.",
+                "At Anfield, Chelsea scored first and Liverpool equalised.",
+                "That one draw goes on both records.",
+                "Then came two more three-nil wins for each club.",
+                "Four wins at three points a win gives you twelve.",
+                "The draw adds one more. So those two thirteens come from exactly the same run of results."
+              ],
+              [
+                "What about the goals? If I win by three, surely that must count for more than scraping a win by one?"
+              ],
+              [
+                "It gets you the same three points. The size of the win can still matter when two clubs finish a weekend level on points.",
+                "That's when you read the goal difference.",
+                "Take all the goals a team scored and subtract all the goals they let in.",
+                "Chelsea scored twelve and conceded one. Twelve minus one leaves plus eleven.",
+                "Liverpool scored twelve and conceded one as well. Try telling those two plus elevens apart."
+              ],
+              [
+                "Why does the table bother giving me goals scored as well? Haven't we just counted them?"
+              ],
+              [
+                "We have, but we threw away a bit of information when we did the subtraction.",
+                "Try two imaginary records. One side scores twelve and lets in one. Another scores thirteen and lets in two.",
+                "Both differences come to eleven.",
+                "Put those teams level on points and the side that scored thirteen goes above the side that scored twelve.",
+                "So the goals-scored column really can separate two teams. Our two actual clubs? They both had twelve."
+              ],
+              [
+                "So which goal put these two clubs in such an awkward spot in the first place?"
+              ],
+              [
+                "Chelsea's last goal away to Tottenham.",
+                "Imagine stopping that match with Chelsea two nil up. If that had been the final score, Chelsea would still have taken three points.",
+                "But they'd have scored eleven goals across their five games and let in one. Plus ten.",
+                "Liverpool's plus eleven would have kept them ahead.",
+                "Now let the clock run. In stoppage time Antonio Rüdiger made it three nil.",
+                "That extra goal bought Chelsea no extra points, and suddenly there was nothing between the clubs."
+              ],
+              [
+                "If that happened on the last day, could you really hand out a league title by reading the alphabet?"
+              ],
+              [
+                "No. Imagine the title depends on two teams that finish the season level on points, goal difference and goals scored.",
+                "Now you take their two matches against each other and count the points they earned in those games alone.",
+                "If they're still tied, compare the goals each scored away from home in those two matches.",
+                "Still level with the title at stake? The rules provide for a play-off at a neutral ground.",
+                "Nobody was awarding a title after five games."
+              ],
+              [
+                "All right. Give me back the table, but keep the names hidden. Which row do I put first?"
+              ],
+              [
+                "Thirteen points beside thirteen. Plus eleven beside plus eleven. Twelve goals scored beside twelve.",
+                "There's no football answer that puts just one of those rows first.",
+                "That's the bit you can miss if you read a table from the top down. The measurements run across the page.",
+                "Until you compare them, seeing one shirt colour above another doesn't tell you what separated the teams."
+              ],
+              [
+                "Then what decided which name I saw first that September?"
+              ],
+              [
+                "Uncover the names. C for Chelsea comes before L for Liverpool.",
+                "The Premier League listed them alphabetically because their records were tied.",
+                "Put one bracket around both rows and write joint first.",
+                "The list needed two lines. The clubs had earned the same place.",
+                "Would you show that tie with a bracket or put a one beside each club?"
+              ]
+            ],
+            "hashtags": [
+              "Chelsea",
+              "Liverpool",
+              "PremierLeague"
+            ],
+            "measured_voice_timing": {
+              "master_mix_seconds": 274.57,
+              "method": "Production Piper two-voice synthesis from the authored dialogue, measured delivery. Screen and probe encoded editions separately including credits.",
+              "selected_pairs_seconds": 170.505,
+              "spoken_words": 748
+            },
+            "opening_options": [
+              {
+                "line": "Did Chelsea finish the weekend ahead?",
+                "payoff": "The paper strip uncovers C and L, the equal numbers stay still and one joint-first bracket reaches both rows.",
+                "picture": "Two league-table rows clipped to an old match ledger, blue above red. A sliding card starts hiding the names.",
+                "reason": "The very chart that makes one club look higher can prove the clubs shared first. Its evidence fits in two large rows.",
+                "selected": true,
+                "voice_rehearsal": "The first draft’s opening contraction of “Why are” registered as “where” in two independent offline passes over the rehearsal mix. The revised weekend question and both 13-point readings came through in the base.en trial. This is a recognition observation; final encodes require separate checks."
+              },
+              {
+                "line": "What did that last goal buy Chelsea?",
+                "payoff": "Chelsea’s goal difference reaches +11 without a change in points.",
+                "picture": "Third Chelsea goal flips a score from 2–0 to 3–0; both points counters stay at 13."
+              },
+              {
+                "line": "Can eleven beat eleven?",
+                "payoff": "A clearly hypothetical 13 scored and 2 conceded beats 12 scored and 1 conceded on goals scored, given equal points.",
+                "picture": "Two different goals-for and goals-against cards reveal the same +11."
+              }
+            ],
+            "opening_sound": "click",
+            "publication_date": "2026-12-06",
+            "research_note": "Historical background to a current UK standings query. September 2021 appears from the opening frame. The reconstruction represents each score from the named club’s perspective. Identical scores do not imply identical opponents; the clubs met only in match three of these five. Original diagram, no archive game footage or actual historical broadcast graphics.",
+            "search_phrase": "Chelsea and Liverpool Premier League standings",
+            "sound_design": {
+              "cues": [
+                {
+                  "action": "The paper mask slides across the club names while the points figures remain in view.",
+                  "effect": "rustle",
+                  "line": "Cover the names.",
+                  "offset_seconds": 0.12
+                },
+                {
+                  "action": "The mask slides back from the initials of both clubs in the final table.",
+                  "effect": "rustle",
+                  "line": "Uncover the names. C for Chelsea comes before L for Liverpool.",
+                  "offset_seconds": 0.1
+                }
+              ],
+              "delivery": "measured",
+              "version": 1
+            },
+            "source_evidence": [
+              {
+                "source": "https://www.premierleague.com/en/news/2263305",
+                "support": "The official article dated 22 September 2021 gives both sequences from each team's perspective, including their five league results and each opponent, and explains the vertical alphabetical display. Our large scoreboard reconstructs only the two top records after five games, with 13 points, +11 difference and 12 scored apiece. No actual crests, footage or table design needed.",
+                "turns": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  14,
+                  15,
+                  16,
+                  17
+                ]
+              },
+              {
+                "source": "https://www.liverpoolfc.com/news/first-team/442053-chelsea-premier-league-anfield-match-report",
+                "support": "Both records share a single 1–1 match at Anfield. Chelsea took the lead and Liverpool equalised. Each team counts its one goal as a goal scored and the opponent’s as a goal conceded.",
+                "turns": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "https://www.premierleague.com/en/news/58905/premier-league-explained",
+                "support": "Rules: win 3 points, draw 1, loss 0. Compare points, then goals for minus goals against, then goals for. Example records 12–1 and 13–2 are intentionally invented, and both give +11. Never present the second record as Liverpool’s actual record.",
+                "turns": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "source": "https://www.premierleague.com/en/match/2210318",
+                "support": "The match record gives Chelsea’s 3–0 win on 19 September, their third goal by Antonio Rüdiger in stoppage time. The demonstrative alternate 2–0 result is explicitly conditional: Chelsea would have remained on 13, scored 11 and conceded 1, a +10 goal difference.",
+                "turns": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "source": "https://www.premierleague.com/en/news/4657245/202526-premier-league-relegation-faq",
+                "support": "Title-at-stake thought experiment: equal season points, goal difference and goals scored lead to points from the two head-to-head matches, then away goals only in those head-to-head matches. Finally a neutral-site play-off is possible. The September display settled no trophy.",
+                "turns": [
+                  12,
+                  13
+                ]
+              },
+              {
+                "source": "https://www.dhakatribune.com/sport/football/258965/chelsea-crush-tottenham-to-go-joint-top",
+                "support": "Independent match report confirms Chelsea and Liverpool each had 13 points from five games, 12 goals for and one against, after Chelsea won 3–0 at Spurs. Colour, paper covers, tokens and brackets are original explanatory marks.",
+                "turns": [
+                  1,
+                  5,
+                  7,
+                  11,
+                  15,
+                  17
+                ]
+              }
+            ],
+            "sources": [
+              "https://www.premierleague.com/en/news/2263305",
+              "https://www.premierleague.com/en/match/2210318",
+              "https://www.liverpoolfc.com/news/first-team/442053-chelsea-premier-league-anfield-match-report",
+              "https://www.premierleague.com/en/news/58905/premier-league-explained",
+              "https://www.premierleague.com/en/news/4657245/202526-premier-league-relegation-faq",
+              "https://www.dhakatribune.com/sport/football/258965/chelsea-crush-tottenham-to-go-joint-top"
+            ],
+            "title": [
+              "Chelsea & Liverpool, 2021",
+              "Two Rows, One Place"
+            ],
+            "trend": {
+              "displayed_volume": "200K+",
+              "inspiration": "No current Studio Inspiration or Creator Search Insights export available.",
+              "interpretation": "Single-source verified UK trend. Explain rules with the actual documented 2021 Chelsea/Liverpool case. No claim about the current fixture result.",
+              "metric": "approximate search volume",
+              "observed_date": "2026-12-06",
+              "position_by_volume": 2,
+              "provider": "Google Trends GB Trending Now",
+              "query": "chelsea f.c. vs liverpool f.c. standings",
+              "region": "GB",
+              "related_metric": null,
+              "related_query": "manchester united f.c. vs coventry city fc standings",
+              "rows_reviewed": 367,
+              "rss": {
+                "terms": [
+                  [
+                    "ewan mcgregor",
+                    "100+"
+                  ],
+                  [
+                    "joe hart",
+                    "100+"
+                  ],
+                  [
+                    "jamaica vs canada",
+                    "2000+"
+                  ],
+                  [
+                    "romeo lavia",
+                    "200+"
+                  ],
+                  [
+                    "im a celeb",
+                    "2000+"
+                  ],
+                  [
+                    "trainspotting",
+                    "2000+"
+                  ],
+                  [
+                    "kaizer chiefs",
+                    "200+"
+                  ],
+                  [
+                    "singer",
+                    "500+"
+                  ],
+                  [
+                    "jack lowden new series streaming rankings",
+                    "200+"
+                  ],
+                  [
+                    "jacky liang",
+                    "500+"
+                  ]
+                ],
+                "url": "https://trends.google.com/trending/rss?geo=GB"
+              },
+              "tiktok": {
+                "discovery_suggestions": {
+                  "qualification": "Seeded recommendations only. No daily organic rank, search count, geography or time window supplied.",
+                  "query": "Premier League standings",
+                  "recorded": "2026-12-06T00:09:58Z",
+                  "returned_examples": [
+                    "premier league standings",
+                    "premier league standings today 2026"
+                  ],
+                  "url": "https://business-api.tiktok.com/open_api/v1.3/discovery/search/recommend/"
+                },
+                "error": "TikTok returned no search terms, API code 40105",
+                "geography": null,
+                "observed": "2026-12-05T04:07:27Z",
+                "source": "https://github.com/What10Things/what10things/actions/runs/47476925459/job/145538478170"
+              },
+              "top_displayed_volume": "1M+",
+              "top_query": "man utd vs coventry",
+              "url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+              "window": "past 24 hours"
+            },
+            "youtube_short": {
+              "cover": {
+                "headline_lines": [
+                  "TWO ROWS",
+                  "ONE PLACE"
+                ],
+                "label": "CHELSEA & LIVERPOOL • 2021"
+              },
+              "description": "Chelsea and Liverpool shared the Premier League lead after five matches in September 2021. Lay their scorecards side by side to see why the table still printed Chelsea first.",
+              "hashtags": [
+                "Chelsea",
+                "Liverpool",
+                "PremierLeague"
+              ],
+              "pair_indices": [
+                0,
+                1,
+                2,
+                3,
+                7,
+                8
+              ],
+              "title": "Why did Chelsea appear above Liverpool when both were joint first in 2021?"
+            }
+          },
+          "head_sha": "4bf52184fd4b52273ed21385a78bddc92ba77c90",
+          "publication_date": "2026-12-06",
+          "run_id": 47588910435,
+          "run_url": "https://github.com/What10Things/what10things/actions/runs/47588910435",
+          "slug": "premier-league-table-tiebreak",
+          "source_key": "popup:2026-12-06:premier-league-table-tiebreak"
         }
       },
       "runs": {
@@ -1198,7 +1613,8 @@
         "46778923661": "popup:2026-12-02:michael-caine-two-names",
         "47002516627": "popup:2026-12-03:amoc-ocean-current",
         "47233763931": "popup:2026-12-04:spurs-sliding-pitch",
-        "47455623803": "popup:2026-12-05:ensemble-freeze-forecast"
+        "47455623803": "popup:2026-12-05:ensemble-freeze-forecast",
+        "47588910435": "popup:2026-12-06:premier-league-table-tiebreak"
       }
     },
     "items/0203db78af00ae13a2e2d2fd/buffer.json": {
@@ -2467,9 +2883,9 @@
       ]
     }
   },
-  "generation": 256,
+  "generation": 257,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-06T00:40:34.738760+00:00",
+  "updated_at": "2026-12-06T00:40:37.991623+00:00",
   "writer_id": "d15553b469df43ae8314ed4ee376543d"
 }
