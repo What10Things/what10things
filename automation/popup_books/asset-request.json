@@ -1,0 +1,29 @@
+{
+  "brief": {
+    "id": "whole-ball-goal-line",
+    "kind": "cutout",
+    "query": "football goal line whole ball crossing outside edge overhead",
+    "queries": [
+      "goal mouth ball over goal line",
+      "football on painted line",
+      "whole ball over exterior goal line"
+    ],
+    "action": "Make two teaching examples readable from overhead between the posts. Show the trailing rim still touching or overlapping the outer edge of the painted goal line in one, then an unbroken strip of green between the same rim and that edge in the other. This schematic does not reconstruct a match measurement.",
+    "mustShow": [
+      "a wide painted white line with a visible goal-side edge",
+      "one ball with a rim overlapping the paint",
+      "another same-size ball wholly beyond paint with visible green gap",
+      "two separately countable illustrative positions",
+      "above-caption composition"
+    ],
+    "dataClass": "public",
+    "directions": [
+      "Split overhead crop across the same vertical white stripe, with identical ball scale and an unmistakable gap in only the second case.",
+      "Stack two pitch sections vertically with arrowheads pointing toward the goal. Focus on the rear rim at the paint edge.",
+      "Present two enlarged circular inspection windows at equal scale with an inset overhead goal-mouth marker."
+    ],
+    "minWidth": 640,
+    "minHeight": 640
+  },
+  "rejectReason": "Subject, action and goal-mouth searches returned no two-state goal-line cutout. The panelled football is isolated from any calibrated paint edge and the stadium setting cannot show the rim."
+}
