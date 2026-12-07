@@ -2380,6 +2380,24 @@
     "items/1a80dc188ee63b79fb7a4287/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-59/north-london-derby-goal-line-youtube-short-5959e2f4eab7fdba.mp4"
     },
+    "items/1a80dc188ee63b79fb7a4287/ready.json": {
+      "description": "Goal-line technology helped settle Harry Kane’s close-range shot against Arsenal in 2016. Move a model football past the paint to see how David Ospina could be inside his goal and still make the save.\n\nWhat10Things studio · Original editorial illustrations · Project artwork · https://github.com/What10Things/what10things\nWhat10Things studio · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things\n\n#HarryKane #NorthLondonDerby #GoalLineTechnology #What10Things #Shorts",
+      "duration_seconds": 163.168,
+      "height": 1920,
+      "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-59/north-london-derby-goal-line-youtube-short-5959e2f4eab7fdba.mp4",
+      "selected_pairs": [
+        0,
+        1,
+        3,
+        5,
+        6,
+        8
+      ],
+      "source_key": "popup:2026-12-07:north-london-derby-goal-line",
+      "source_run": 47722640746,
+      "title": "Spurs vs Arsenal: why didn’t Harry Kane’s 2016 goal-line shot count?",
+      "width": 1080
+    },
     "items/21de333526c11d2f96cc5575/buffer.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
       "checked_at": "2026-12-03T00:36:47.627153+00:00",
@@ -3550,9 +3568,9 @@
       ]
     }
   },
-  "generation": 314,
+  "generation": 315,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-07T00:30:12.019346+00:00",
+  "updated_at": "2026-12-07T00:30:15.140258+00:00",
   "writer_id": "b53175f9e8a94b8ab3105139c89fa108"
 }
