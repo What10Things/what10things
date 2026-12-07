@@ -2712,7 +2712,7 @@
     },
     "summary.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-06T15:49:32.400166+00:00",
+      "checked_at": "2026-12-07T00:23:28.200070+00:00",
       "covers_applied_to_youtube": false,
       "covers_prepared": 19,
       "issues": [],
@@ -2779,7 +2779,7 @@
         {
           "attempted_at": "2026-12-06T00:15:15.556250+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-06T15:49:11.133121+00:00",
+          "checked_at": "2026-12-07T00:23:11.989928+00:00",
           "description": "Where have you heard Joanna Page without seeing her face? Discover another side of the Gavin and Stacey actor's work in this animated explainer.\n\n#JoannaPage #GavinAndStacey #BritishTV #What10Things #Shorts",
           "due_at": "2026-12-11T13:00:00.000Z",
           "external_link": null,
@@ -2795,16 +2795,16 @@
         {
           "attempted_at": "2026-12-05T00:38:17.951201+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-06T15:49:14.717863+00:00",
+          "checked_at": "2026-12-07T00:22:48.090218+00:00",
           "description": "A weather ensemble can put a dramatic freeze forecast in perspective. Lift the flap on a paper temperature chart and count which paths actually finish below zero.\n\n#EnsembleForecast #WeatherForecasting #What10Things #Shorts",
           "due_at": "2026-12-06T19:00:00.000Z",
-          "external_link": null,
+          "external_link": "https://www.youtube.com/shorts/0zgiqXHU-HA",
           "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-8d/ensemble-freeze-forecast-youtube-short-8d91d419f154e1f5.mp4",
           "post_id": "6b135cfd553e4aa09cd2f0f2",
-          "remote_status": "scheduled",
-          "sent_at": null,
+          "remote_status": "sent",
+          "sent_at": "2026-12-06T19:02:05.846Z",
           "source_key": "popup:2026-12-05:ensemble-freeze-forecast",
-          "status": "queued",
+          "status": "sent",
           "title": "Does one freezing forecast mean a cold snap? How weather ensembles work",
           "version": 1
         },
@@ -2827,7 +2827,7 @@
         {
           "attempted_at": "2026-12-05T00:38:27.074274+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-06T15:49:17.795835+00:00",
+          "checked_at": "2026-12-07T00:23:14.359879+00:00",
           "description": "Why do wrestling fans recognise the same performer under three different names? Explore Bronson Reed's wrestling identities in this short animated explainer.\n\n#BronsonReed #ProWrestling #WrestlingHistory #What10Things #Shorts",
           "due_at": "2026-12-09T13:00:00.000Z",
           "external_link": null,
@@ -2897,7 +2897,7 @@
         {
           "attempted_at": "2026-12-05T15:47:21.875530+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-06T15:49:20.759309+00:00",
+          "checked_at": "2026-12-07T00:23:16.690293+00:00",
           "description": "Why did Manchester United play home games at Manchester City's ground? Explore this unusual chapter in Manchester football history.\n\n#ManchesterUnited #ManchesterCity #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-10T13:00:00.000Z",
           "external_link": null,
@@ -2913,7 +2913,7 @@
         {
           "attempted_at": "2026-12-03T00:37:45.499104+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-06T15:49:23.890682+00:00",
+          "checked_at": "2026-12-07T00:23:18.841878+00:00",
           "description": "How could Ipswich Town lose the last game and still win the UEFA Cup? Explore the two-legged 1981 final against AZ in this animated football-history explainer.\n\n#IpswichTown #UEFACup #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-07T13:00:00.000Z",
           "external_link": null,
@@ -2929,7 +2929,7 @@
         {
           "attempted_at": "2026-12-06T00:40:51.592070+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-06T15:49:26.804177+00:00",
+          "checked_at": "2026-12-07T00:23:21.359234+00:00",
           "description": "Chelsea and Liverpool shared the Premier League lead after five matches in September 2021. Lay their scorecards side by side to see why the table still printed Chelsea first.\n\n#Chelsea #Liverpool #PremierLeague #What10Things #Shorts",
           "due_at": "2026-12-07T19:00:00.000Z",
           "external_link": null,
@@ -2959,6 +2959,22 @@
           "version": 1
         },
         {
+          "attempted_at": "2026-12-07T00:23:06.196950+00:00",
+          "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+          "checked_at": "2026-12-07T00:23:23.722593+00:00",
+          "description": "What did Leomie Anderson want to do before she stepped onto a catwalk? Explore the British model's earlier ambition in this short animated explainer.\n\n#LeomieAnderson #BritishFashion #Modelling #What10Things #Shorts",
+          "due_at": "2026-12-12T13:00:00.000Z",
+          "external_link": null,
+          "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-d8/leomie-anderson-d8f7ffb6ef4eb03a.mp4",
+          "post_id": "6b15fc6dae5ec0475a7e32dc",
+          "remote_status": "scheduled",
+          "sent_at": null,
+          "source_key": "backfill:6b0b57e25e276ead9fdc923a",
+          "status": "queued",
+          "title": "What did Leomie Anderson want to do before modelling?",
+          "version": 1
+        },
+        {
           "attempted_at": "2026-12-01T11:14:58.767227+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
           "checked_at": "2026-12-03T15:09:11.748790+00:00",
@@ -2977,7 +2993,7 @@
         {
           "attempted_at": "2026-12-03T15:09:20.792330+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-06T15:49:29.560455+00:00",
+          "checked_at": "2026-12-07T00:23:26.128757+00:00",
           "description": "Why did an own goal end a European final before the clock ran out? Explore Liverpool versus Alaves in the 2001 UEFA Cup final and the golden-goal rule.\n\n#Liverpool #UEFACup #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-08T13:00:00.000Z",
           "external_link": null,
@@ -2993,9 +3009,9 @@
       ]
     }
   },
-  "generation": 304,
+  "generation": 305,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-07T00:23:26.326986+00:00",
+  "updated_at": "2026-12-07T00:23:28.411595+00:00",
   "writer_id": "f66af765b6b242a2a9839d757385a55c"
 }
