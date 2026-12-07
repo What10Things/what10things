@@ -1606,6 +1606,543 @@
           "run_url": "https://github.com/What10Things/what10things/actions/runs/47588910435",
           "slug": "premier-league-table-tiebreak",
           "source_key": "popup:2026-12-06:premier-league-table-tiebreak"
+        },
+        "popup:2026-12-07:north-london-derby-goal-line": {
+          "episode": {
+            "analytics_note": {
+              "editing_test": "Keep the paint and patterned rim together on the first question while the ball reaches the glove. In each encoded edition locate the spoken word “line” against that visible overlap in the first two seconds and recheck it on “white paint” by ten seconds. Compare comparable post ages on each platform separately. The startup forecast observation was roughly 30 hours. The 48-hour look is due 7 December around 18:02 UTC. No estimate or causal ranking.",
+              "tiktok": [
+                {
+                  "age_hours_approximate": 6.03,
+                  "id": "7716252925294644513",
+                  "mean_watch_seconds": 8.39,
+                  "public_url": "https://www.tiktok.com/@what10things/video/7716252925294644513",
+                  "published_utc": "2026-12-06T18:01:59.000Z",
+                  "reach": null,
+                  "retention_percent_by_second": {
+                    "1": 85,
+                    "10": 13,
+                    "2": 69,
+                    "3": 56,
+                    "6": 28
+                  },
+                  "views": 184
+                },
+                {
+                  "age_hours_approximate": 30.03,
+                  "id": "7715881883942374689",
+                  "mean_watch_seconds": 5.94,
+                  "public_url": "https://www.tiktok.com/@what10things/video/7715881883942374689",
+                  "published_utc": "2026-12-05T18:02:06.000Z",
+                  "reach": null,
+                  "retention_percent_by_second": {
+                    "1": 71,
+                    "10": 14,
+                    "2": 49,
+                    "3": 39,
+                    "6": 23
+                  },
+                  "views": 192
+                },
+                {
+                  "age_hours_approximate": 54.01,
+                  "id": "7715511079958449447",
+                  "mean_watch_seconds": 6.67,
+                  "public_url": "https://www.tiktok.com/@what10things/video/7715511079958449447",
+                  "published_utc": "2026-12-04T18:03:14.000Z",
+                  "reach": 190,
+                  "retention_percent_by_second": {
+                    "1": 63,
+                    "10": 12,
+                    "2": 47,
+                    "3": 37,
+                    "6": 19
+                  },
+                  "views": 199
+                },
+                {
+                  "age_hours_approximate": 78.0,
+                  "id": "7715140147536350497",
+                  "mean_watch_seconds": 7.31,
+                  "public_url": "https://www.tiktok.com/@what10things/video/7715140147536350497",
+                  "published_utc": "2026-12-03T18:03:53.000Z",
+                  "reach": 189,
+                  "retention_percent_by_second": {
+                    "1": 83,
+                    "10": 10,
+                    "2": 60,
+                    "3": 42,
+                    "6": 17
+                  },
+                  "views": 197
+                },
+                {
+                  "age_hours_approximate": 102.0,
+                  "id": "7714769029113711905",
+                  "mean_watch_seconds": 9.5,
+                  "public_url": "https://www.tiktok.com/@what10things/video/7714769029113711905",
+                  "published_utc": "2026-12-02T18:03:46.000Z",
+                  "reach": 189,
+                  "retention_percent_by_second": {
+                    "1": 65,
+                    "10": 20,
+                    "2": 48,
+                    "3": 41,
+                    "6": 26
+                  },
+                  "views": 200
+                },
+                {
+                  "age_hours_approximate": 135.06,
+                  "id": "7714257899849125153",
+                  "mean_watch_seconds": 5.95,
+                  "public_url": "https://www.tiktok.com/@what10things/video/7714257899849125153",
+                  "published_utc": "2026-12-01T09:00:22.000Z",
+                  "reach": 6,
+                  "retention_percent_by_second": {
+                    "1": 76,
+                    "10": 24,
+                    "2": 47,
+                    "3": 41,
+                    "6": 24
+                  },
+                  "views": 14
+                }
+              ],
+              "tiktok_source": "Connected TikTok Accounts API. Snapshot at approximately 2026-12-07 00:04 UTC. Ages use the recorded public creation times and that observation minute. A zero reach reading with nonzero views is stored as unavailable.",
+              "youtube_source": "Connected Buffer analytics at startup. Spurs Short: 154 views at 11h55. AMOC Short: 92 views at 35h55. Forecast: 0 views at two minutes. No Shorts stayed-to-watch, mean-watch, search terms or reveal-level curves available in the source."
+            },
+            "closing_question": "Side view or overhead?",
+            "deduplication": {
+              "buffer_post_count": 54,
+              "connected_tiktok_posts": 31,
+              "known_prior": [
+                "Moon tidal locking",
+                "canal locks",
+                "WASP-39 b"
+              ],
+              "live_main": "4bf52184fd4b52273ed21385a78bddc92ba77c90",
+              "public_release_count": 49,
+              "public_release_mp4_count": 31,
+              "result": "No prior Ospina/Kane 2016 goal-line clearance or decision-technology episode. Previous North London stories use other underlying mechanisms and historical events."
+            },
+            "dialogue": [
+              [
+                "Is that ball still on the line?"
+              ],
+              [
+                "Look at the rim of the ball.",
+                "A sliver still hangs over the white paint.",
+                "Hide the glove for a moment and you can see it.",
+                "That's the puzzle in a north London derby on the fifth of March, twenty sixteen.",
+                "Here's a model you can turn in your hands."
+              ],
+              [
+                "I'd have given a goal. The keeper's behind the line. What's he doing back there?"
+              ],
+              [
+                "Reaching towards the pitch. That's David Ospina in the real game, Harry Kane is the man trying to score.",
+                "It's the second half at White Hart Lane. Arsenal lead one nil.",
+                "Tottenham have a corner. The ball comes to Kane close to goal, he shoots, and Ospina blocks it.",
+                "Put the keeper back in the picture. You can have your feet inside the goal and still have your hands in front of you.",
+                "Which bit counts?"
+              ],
+              [
+                "The ball, then. I'd check where it touches the grass. That spot looks well inside."
+              ],
+              [
+                "Put a dot under the centre of our model ball.",
+                "Now look straight down. The dot has gone past the paint, but the round outline sticks out on either side of it.",
+                "Picture an orange on a chopping board. From above you see almost none of the little patch where it touches the wood.",
+                "The law asks where the whole football is. A dot tells you where just one part of it is.",
+                "Try rolling it backwards until the dot sits exactly on the edge nearest the net.",
+                "Stop there. Half of our ball sticks out towards the pitch. The dot would give you the wrong answer by half a ball."
+              ],
+              [
+                "That stripe has two edges. Which one am I aiming for?"
+              ],
+              [
+                "Take the edge nearer the net.",
+                "The paint itself belongs to the pitch. If you stop at the middle of the stripe, you've still got white paint to cross.",
+                "Stand a clear sheet upright along that back edge, like a gate across the goalmouth.",
+                "Roll the ball through it. The front breaks through. Then the centre goes through.",
+                "Only when the back of the ball clears the sheet has the whole ball crossed."
+              ],
+              [
+                "What if the ball's up in the air? There's no dot on the grass to check."
+              ],
+              [
+                "Lift it without rolling it forwards.",
+                "From above, the rim still hangs over the same patch of paint. From the side, there's now daylight under the ball.",
+                "That daylight tells you it's off the ground. It tells you nothing about whether it's past the line.",
+                "Our imaginary gate works all the way up to the crossbar.",
+                "Try moving the ball towards the net while it's in the air. The part to watch is still the very last bit to go through."
+              ],
+              [
+                "I can see a gap from my seat. How can you still have the ball on the line?"
+              ],
+              [
+                "Leave the ball where it is and move your eye.",
+                "From an angle, you're seeing the ball up here and a stripe on the grass beyond it.",
+                "They're at different distances from you. Move sideways and one seems to slide against the other.",
+                "Come back overhead, looking squarely down at the stripe. There's our overlap again.",
+                "The ball hasn't moved. Only your view of it has changed."
+              ],
+              [
+                "During a match there's no time to walk round for a better look. Who gets that view?"
+              ],
+              [
+                "Seven cameras watch each goal in the Premier League system.",
+                "They pick out the ball in their pictures. The software uses the different views to work out where it is relative to the line.",
+                "If the whole ball goes across, a signal reaches the match officials' watches within a second.",
+                "The referee can feel a vibration and see the goal signal."
+              ],
+              [
+                "Could the watch settle every goal argument, then?"
+              ],
+              [
+                "Give it a narrower job. It's checking the crossing at the goal.",
+                "Slide the ball past the outside of a post. It's crossed the end of the pitch, but it's missed the goal.",
+                "Lift it above the bar and that doesn't score either. The ball must go through the opening.",
+                "Even when it does, the referee can still rule out a goal for an attacking foul. That's a different question from where the ball went."
+              ],
+              [
+                "So what would it have taken for Kane's shot to count?"
+              ],
+              [
+                "Come back to the save. That last sliver still overlaps the stripe. Move our model ball just far enough to leave clear grass between ball and paint.",
+                "That's the difference. In the derby, goal-line technology showed Kane's shot had stayed out. The keeper could be inside and still make a save.",
+                "Kane did score later. That was a different shot, and the match ended two all.",
+                "Side view or overhead?"
+              ]
+            ],
+            "hashtags": [
+              "HarryKane",
+              "Arsenal",
+              "GoalLineTechnology"
+            ],
+            "measured_voice_timing": {
+              "closing_question_seconds": [
+                259.279,
+                261.433
+              ],
+              "first_answer_starts_seconds": 1.805,
+              "first_question_seconds": [
+                0.04,
+                1.565
+              ],
+              "master_mix_seconds": 262.023,
+              "method": "Pinned production Piper northern_english_male and alba, measured delivery; Short planned by the actual shorts_edit.plan_edit using the original measured turns. Final encoded runtimes and peak measurements are verified separately.",
+              "selected_pairs_seconds": 163.091,
+              "spoken_words": 782
+            },
+            "opening_options": [
+              {
+                "line": "Is that ball still on the line?",
+                "payoff": "Return to that stopped model and move only the ball until green turf appears between rim and paint. Hold the two positions side by side.",
+                "picture": "From above, a gloved hand stops a football mostly on the net side. Its trailing rim still touches the white stripe.",
+                "reason": "The first question names the visible line. The same positions let viewers test both their prediction and the match ruling.",
+                "selected": true
+              },
+              {
+                "line": "Would you give a goal for that dot?",
+                "payoff": "Lift away the ball to show the dot represented only the contact point, then reveal the overhanging rim.",
+                "picture": "A black dot passes off the paint; the edge of a patterned ball still covers part of the stripe.",
+                "reason": "Clear geometry, but the dot needs an explanation before the football question makes sense."
+              },
+              {
+                "line": "Who moved the ball?",
+                "payoff": "Return overhead to see the overlap unchanged while the camera markers have changed place.",
+                "picture": "One stationary ball viewed from two camera positions appears to move relative to the painted stripe.",
+                "reason": "Useful mid-story perspective test; the opening would initially hide the physical rule."
+              }
+            ],
+            "opening_sound": "thud",
+            "publication_date": "2026-12-07",
+            "research_note": "The 7 December search names the two clubs. This historical incident was at White Hart Lane on 5 March 2016. The glove, reach, ball contact, transparent sheet, sightlines and angles are original teaching models. Their positions and sizes do not supply a measured ball margin or a historical track. Omit precise distance estimates. The later goal by Kane was a different shot.",
+            "search_phrase": "Harry Kane David Ospina goal-line save",
+            "sound_design": {
+              "cues": [
+                {
+                  "action": "A dot appears under the model ball.",
+                  "effect": "click",
+                  "line": "Put a dot under the centre of our model ball.",
+                  "offset_seconds": 0.14
+                },
+                {
+                  "action": "A paper pointer folds out and touches the net-side edge of the stripe.",
+                  "effect": "rustle",
+                  "line": "Take the edge nearer the net.",
+                  "offset_seconds": 0.15
+                }
+              ],
+              "delivery": "measured",
+              "version": 1
+            },
+            "source_evidence": [
+              {
+                "source": "https://www.theguardian.com/football/live/2016/mar/05/tottenham-v-arsenal-premier-league-live?page=with%3Ablock-56dae68de4b0fd1a8c7d0b7b",
+                "support": "Match log at 57 minutes. Kane shoots from close range after a corner, and Ospina blocks with his body behind the line. The replay establishes that only part of the ball crossed. It does not establish an exact clearance for this diagram.",
+                "turns": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  16,
+                  17
+                ]
+              },
+              {
+                "source": "https://www.itv.com/news/2016-03-05/premier-league-match-report-tottenham-2-2-arsenal",
+                "support": "Independent 5 March 2016 report. Arsenal led through Ramsey; after the interval Ospina kept out Kane’s close-range effort. The technology showed that the entire ball had not crossed. A later Kane shot scored. Final result 2–2.",
+                "turns": [
+                  1,
+                  2,
+                  3,
+                  16,
+                  17
+                ]
+              },
+              {
+                "source": "https://www.tottenhamhotspur.com/news/1057226/spurs-2-2-arsenal-match-gallery",
+                "support": "The club records the 5 March 2016 north London derby at White Hart Lane and the sequence of legitimate goals in the 2–2 draw. The missed shot and Kane’s scoring shot must stay distinct.",
+                "turns": [
+                  1,
+                  3,
+                  17
+                ]
+              },
+              {
+                "source": "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+                "support": "A legal goal requires the entire ball to go beyond the goal line through the opening bounded by the posts and bar, subject to any scoring-side offence. The paper gate, lift, outside-post case and two-state payoff isolate those conditions in separate model tests.",
+                "turns": [
+                  0,
+                  1,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  14,
+                  15,
+                  16,
+                  17
+                ]
+              },
+              {
+                "source": "https://www.footballrules.com/game-events/scoring-a-goal/",
+                "support": "IFAB’s explanation explicitly includes parts of a ball hanging in the air above the line. The idealised circular outline extends farther towards the pitch than the contact point beneath its centre. The orange is an analogy, never a historical prop.",
+                "turns": [
+                  0,
+                  1,
+                  4,
+                  5,
+                  8,
+                  9,
+                  17
+                ]
+              },
+              {
+                "source": "https://www.theifab.com/laws/latest/the-field-of-play/",
+                "support": "Lines belong to the areas they enclose. Erect the teaching plane at the net-side edge of the goal-line marking, not its centre or front edge. The referee’s watch signals a goal visually and by vibration.",
+                "turns": [
+                  6,
+                  7,
+                  8,
+                  9,
+                  13,
+                  15
+                ]
+              },
+              {
+                "source": "https://www.khanacademy.org/partner-content/nasa/measuringuniverse/measure-the-solarsystem/a/intro-to-parallax",
+                "support": "A nearer object appears to shift relative to a distant reference as the observation point changes. The oblique and overhead diagrams hold the ball position and the ground line constant while the observer moves.",
+                "turns": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "source": "https://www.premierleague.com/en/news/60515",
+                "support": "Seven cameras at either end focus on the corresponding goal; software identifies and tracks the ball from their images. The watch receives the goal indication within a second. Camera icons indicate number and differing views, not exact White Hart Lane installations.",
+                "turns": [
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              },
+              {
+                "source": "https://inside.fifa.com/innovation/standards/goal-line-technology/fifa-quality-programme-for-goal-line-technology",
+                "support": "The camera-based system combines its views to locate the ball and sends the crossing result to officials. The referee still judges other offences. A match signal and a public broadcast animation are separate things.",
+                "turns": [
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ],
+            "sources": [
+              "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+              "https://www.theifab.com/laws/latest/the-field-of-play/",
+              "https://www.footballrules.com/game-events/scoring-a-goal/",
+              "https://www.premierleague.com/en/news/60515",
+              "https://inside.fifa.com/innovation/standards/goal-line-technology/fifa-quality-programme-for-goal-line-technology",
+              "https://www.theguardian.com/football/live/2016/mar/05/tottenham-v-arsenal-premier-league-live?page=with%3Ablock-56dae68de4b0fd1a8c7d0b7b",
+              "https://www.itv.com/news/2016-03-05/premier-league-match-report-tottenham-2-2-arsenal",
+              "https://www.tottenhamhotspur.com/news/1057226/spurs-2-2-arsenal-match-gallery",
+              "https://www.khanacademy.org/partner-content/nasa/measuringuniverse/measure-the-solarsystem/a/intro-to-parallax"
+            ],
+            "title": [
+              "Spurs vs Arsenal, 2016",
+              "Still on the Line?"
+            ],
+            "trend": {
+              "discovery_workflow": {
+                "latest_completed_url": "https://github.com/What10Things/what10things/actions/runs/47604689491/job/145940525014",
+                "observed_utc": "2026-12-06T03:43:31Z",
+                "result": "TikTok returned no search terms, API code 40105; next scheduled search not yet due at capture."
+              },
+              "displayed_volume": "500K+",
+              "interpretation": "GB top-volume query spurs vs arsenal, 500K+ approximate. The current query names the two clubs; the specific incident occurred on 5 March 2016. TikTok returned no football goal-line term. GTA VI search leads shared the game entity but Google PC-platform queries and TikTok fishing/aim-assist guides did not corroborate one factual question. Christmas lights already covered.",
+              "metric": "approximate search volume",
+              "next_search_by_volume": {
+                "approximate_volume_lower_bound": 100000,
+                "search": "newcastle united f.c. vs sunderland a.f.c. standings",
+                "trend_began_utc": "2026-12-06T14:40:00+00:00",
+                "volume_sort_position": 2
+              },
+              "observed_utc": "2026-12-07T00:05Z",
+              "position_by_volume": 1,
+              "provider": "Google Trends GB Trending Now",
+              "query": "spurs vs arsenal",
+              "region": "GB",
+              "rows_reviewed": 350,
+              "rss": {
+                "items": [
+                  {
+                    "approximate_volume": "200+",
+                    "published": "Sun, 6 Dec 2026 15:50:00 -0800",
+                    "search": "timberwolves vs clippers"
+                  },
+                  {
+                    "approximate_volume": "200+",
+                    "published": "Sun, 6 Dec 2026 15:50:00 -0800",
+                    "search": "tim sweeney"
+                  },
+                  {
+                    "approximate_volume": "100+",
+                    "published": "Sun, 6 Dec 2026 15:30:00 -0800",
+                    "search": "cavaliers vs magic"
+                  },
+                  {
+                    "approximate_volume": "100+",
+                    "published": "Sun, 6 Dec 2026 15:30:00 -0800",
+                    "search": "the last of us"
+                  },
+                  {
+                    "approximate_volume": "200+",
+                    "published": "Sun, 6 Dec 2026 15:30:00 -0800",
+                    "search": "kelly cates"
+                  },
+                  {
+                    "approximate_volume": "200+",
+                    "published": "Sun, 6 Dec 2026 15:20:00 -0800",
+                    "search": "thunder vs lakers"
+                  },
+                  {
+                    "approximate_volume": "200+",
+                    "published": "Sun, 6 Dec 2026 15:20:00 -0800",
+                    "search": "peter thornley"
+                  },
+                  {
+                    "approximate_volume": "200+",
+                    "published": "Sun, 6 Dec 2026 15:20:00 -0800",
+                    "search": "toby alderweireld"
+                  },
+                  {
+                    "approximate_volume": "100+",
+                    "published": "Sun, 6 Dec 2026 15:20:00 -0800",
+                    "search": "bbc news world"
+                  },
+                  {
+                    "approximate_volume": "100+",
+                    "published": "Sun, 6 Dec 2026 15:20:00 -0800",
+                    "search": "martinelli"
+                  }
+                ],
+                "observed_utc": "2026-12-07T00:05Z",
+                "region": "GB",
+                "source_window": "recent RSS items, not the full 24-hour table",
+                "url": "https://trends.google.com/trending/rss?geo=GB"
+              },
+              "studio_and_owner_exports": "No authorised Studio Inspiration observation or current owner export found in recursive Dropbox /What10Things listing. No Studio ranks, hashtags or views used.",
+              "tiktok": {
+                "is_personalized": false,
+                "observed_utc": "2026-12-07T00:07:07Z",
+                "region": null,
+                "result": "20 actual organic trending search keywords. Array order preserved. No explicit rank or volume.",
+                "source": "https://business-api.tiktok.com/open_api/v1.3/discovery/trending/search/",
+                "terms": [
+                  "GTA 6 Fishing Guide",
+                  "Normal Girl Trend",
+                  "I Miss X Not My Ex XXXTentacion",
+                  "GTA 6 Aim Assist Settings",
+                  "TikTok Shop Wrapped 2026 Guide",
+                  "1010 Snapmatic Post Guide",
+                  "TikTok Look Alike Trend",
+                  "Walmart Holiday Ham Basket",
+                  "Huss Huss Dance Trend Tutorial",
+                  "November Dump trend",
+                  "TikTok Wrapped Guide",
+                  "The Emily Program Faces Zero Tip on 190 Items",
+                  "Normal Girl TikTok Trend",
+                  "London Christmas Lights",
+                  "Elf on Shelf Ideas",
+                  "Roblox Christmas Tree Event Guide",
+                  "GTA 6 How To Fish",
+                  "Closer Dance Steps Guide",
+                  "Baby Doll Dance Trend",
+                  "GTA 6 bunker location codes goes viral"
+                ],
+                "window": null
+              },
+              "url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+              "window": "past 24 hours"
+            },
+            "youtube_short": {
+              "cover": {
+                "headline_lines": [
+                  "STILL ON",
+                  "THE LINE?"
+                ],
+                "label": "NORTH LONDON DERBY • 2016"
+              },
+              "description": "Goal-line technology helped settle Harry Kane’s close-range shot against Arsenal in 2016. Move a model football past the paint to see how David Ospina could be inside his goal and still make the save.\n\nWhat10Things studio · Original editorial illustrations · Project artwork · https://github.com/What10Things/what10things\nWhat10Things studio · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+              "hashtags": [
+                "HarryKane",
+                "NorthLondonDerby",
+                "GoalLineTechnology"
+              ],
+              "pair_indices": [
+                0,
+                1,
+                3,
+                5,
+                6,
+                8
+              ],
+              "title": "Spurs vs Arsenal: why didn’t Harry Kane’s 2016 goal-line shot count?"
+            }
+          },
+          "head_sha": "073c03eca46d46f6056cdd53014ee8b662a2fc22",
+          "publication_date": "2026-12-07",
+          "run_id": 47722640746,
+          "run_url": "https://github.com/What10Things/what10things/actions/runs/47722640746",
+          "slug": "north-london-derby-goal-line",
+          "source_key": "popup:2026-12-07:north-london-derby-goal-line"
         }
       },
       "runs": {
@@ -1614,7 +2151,8 @@
         "47002516627": "popup:2026-12-03:amoc-ocean-current",
         "47233763931": "popup:2026-12-04:spurs-sliding-pitch",
         "47455623803": "popup:2026-12-05:ensemble-freeze-forecast",
-        "47588910435": "popup:2026-12-06:premier-league-table-tiebreak"
+        "47588910435": "popup:2026-12-06:premier-league-table-tiebreak",
+        "47722640746": "popup:2026-12-07:north-london-derby-goal-line"
       }
     },
     "items/0203db78af00ae13a2e2d2fd/buffer.json": {
@@ -3009,9 +3547,9 @@
       ]
     }
   },
-  "generation": 312,
+  "generation": 313,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-07T00:29:57.164861+00:00",
+  "updated_at": "2026-12-07T00:30:01.170153+00:00",
   "writer_id": "b53175f9e8a94b8ab3105139c89fa108"
 }
