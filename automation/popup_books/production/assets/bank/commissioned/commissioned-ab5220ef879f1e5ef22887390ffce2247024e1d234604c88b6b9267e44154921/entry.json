@@ -1,0 +1,29 @@
+{
+  "title": "One stripe, two rims",
+  "view": "Wide cross-pitch comparison facing towards the top",
+  "kind": "cutout",
+  "width": 1024,
+  "height": 1024,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "football goal line whole ball crossing outside edge overhead",
+    "goal mouth ball over goal line",
+    "football on painted line",
+    "whole ball over exterior goal line",
+    "Wide cross-pitch comparison facing towards the top",
+    "Make two teaching examples readable from overhead between the posts. Show the trailing rim still touching or overlapping the outer edge of the painted goal line in one, then an unbroken strip of green between the same rim and that edge in the other. This schematic does not reconstruct a match measurement.",
+    "a wide painted white line with a visible goal-side edge",
+    "one ball with a rim overlapping the paint",
+    "another same-size ball wholly beyond paint with visible green gap",
+    "two separately countable illustrative positions",
+    "above-caption composition"
+  ],
+  "source": "What10Things studio",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "id": "commissioned-ab5220ef879f1e5ef22887390ffce2247024e1d234604c88b6b9267e44154921",
+  "sha256": "ab5220ef879f1e5ef22887390ffce2247024e1d234604c88b6b9267e44154921",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-ab5220ef879f1e5ef22887390ffce2247024e1d234604c88b6b9267e44154921/art.png"
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "source": {
+    "repository": "What10Things/what10things",
+    "branch": "asset-options/north-london-derby-goal-line",
+    "requestCommit": "1f7b1f60c011de30937a3e8e0f247289368e5cf7",
+    "requestPath": "automation/popup_books/asset-request.json",
+    "requestSha256": "806bb2430a8854211679facebe772daef636e5b4ff2706534437a0b437e57d86",
+    "codeCommit": "4bf52184fd4b52273ed21385a78bddc92ba77c90",
+    "runId": "47720377572",
+    "runAttempt": "1"
+  },
+  "requestId": "whole-ball-goal-line",
+  "status": "needs-artwork",
+  "revision": "f1416e96a123485e4fa6d24922703ea971a4bd2bb2667ba8fa27379f10fcdc4f",
+  "decision": {
+    "file": "asset-choices/whole-ball-goal-line/request.json",
+    "sha256": "f78c686c2531ed901704700301731982e5f72b03b63e3daeac23f45370646c77"
+  },
+  "sheet": null,
+  "candidates": []
+}

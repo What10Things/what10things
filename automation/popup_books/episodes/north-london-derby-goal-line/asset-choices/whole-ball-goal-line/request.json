@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "id": "whole-ball-goal-line",
+  "brief": {
+    "id": "whole-ball-goal-line",
+    "query": "football goal line whole ball crossing outside edge overhead",
+    "action": "Make two teaching examples readable from overhead between the posts. Show the trailing rim still touching or overlapping the outer edge of the painted goal line in one, then an unbroken strip of green between the same rim and that edge in the other. This schematic does not reconstruct a match measurement.",
+    "kind": "cutout",
+    "queries": [
+      "goal mouth ball over goal line",
+      "football on painted line",
+      "whole ball over exterior goal line"
+    ],
+    "mustShow": [
+      "a wide painted white line with a visible goal-side edge",
+      "one ball with a rim overlapping the paint",
+      "another same-size ball wholly beyond paint with visible green gap",
+      "two separately countable illustrative positions",
+      "above-caption composition"
+    ],
+    "dataClass": "public",
+    "directions": [
+      "Split overhead crop across the same vertical white stripe, with identical ball scale and an unmistakable gap in only the second case.",
+      "Stack two pitch sections vertically with arrowheads pointing toward the goal. Focus on the rear rim at the paint edge.",
+      "Present two enlarged circular inspection windows at equal scale with an inset overhead goal-mouth marker."
+    ],
+    "minWidth": 640,
+    "minHeight": 640
+  },
+  "directions": [
+    "Split overhead crop across the same vertical white stripe, with identical ball scale and an unmistakable gap in only the second case.",
+    "Stack two pitch sections vertically with arrowheads pointing toward the goal. Focus on the rear rim at the paint edge.",
+    "Present two enlarged circular inspection windows at equal scale with an inset overhead goal-mouth marker."
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Matched pitch strips",
+      "view": "Overhead replay strips at equal scale",
+      "ext": "png",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "sha256": "d7764a32a8d949c2fbabdd69636daf1dc7c9448b25293aef06fce1493d22dd5f",
+      "id": "option-1",
+      "width": 1024,
+      "height": 1024,
+      "kind": "cutout",
+      "file": "files/d7764a32a8d949c2fbabdd69636daf1dc7c9448b25293aef06fce1493d22dd5f.png"
+    },
+    {
+      "label": "Inspection glasses",
+      "view": "Two magnifiers of the line edge",
+      "ext": "png",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "sha256": "b966f5177640a4a6e5361977845e42f4c2db594fd983dd6177987c80317b8067",
+      "id": "option-2",
+      "width": 1024,
+      "height": 1024,
+      "kind": "cutout",
+      "file": "files/b966f5177640a4a6e5361977845e42f4c2db594fd983dd6177987c80317b8067.png"
+    },
+    {
+      "label": "One stripe, two rims",
+      "view": "Wide cross-pitch comparison facing towards the top",
+      "ext": "png",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "sha256": "ab5220ef879f1e5ef22887390ffce2247024e1d234604c88b6b9267e44154921",
+      "id": "option-3",
+      "width": 1024,
+      "height": 1024,
+      "kind": "cutout",
+      "file": "files/ab5220ef879f1e5ef22887390ffce2247024e1d234604c88b6b9267e44154921.png"
+    }
+  ],
+  "sheet": "files/9a8f2b9600bf42bd449adb065f2d533145a1138fbbae147994c33fa67c28ea53.png",
+  "rejection": "Subject, action and goal-mouth searches returned no two-state goal-line cutout. The panelled football is isolated from any calibrated paint edge and the stadium setting cannot show the rim.",
+  "selection": {
+    "candidateId": "option-3",
+    "assetId": "commissioned-ab5220ef879f1e5ef22887390ffce2247024e1d234604c88b6b9267e44154921",
+    "reason": "One unbroken white stripe puts both back rims on the same baseline at equal scale. On the left the patterned ball covers the paint and on the right a strip of green separates the rim from the paint. The two arrows and labels stay distinct above captions; the first layout loses label contrast at the stripe and the loupe crops make the balls smaller.",
+    "from": "generated",
+    "reviewRevision": "4abec56e5fe31e43adedd93dd173cd56cc7f2e5908ae284a197029b1eb33045e",
+    "sha256": "ab5220ef879f1e5ef22887390ffce2247024e1d234604c88b6b9267e44154921"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": null,
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "b8e2aadc5cc635e1f01a09af8157f57a316635ecf30bf98716b9b0cdb3882207"
+}

@@ -1,0 +1,675 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "at": [
+        0,
+        0
+      ],
+      "line": "Is that ball still on the line?",
+      "kind": "illustration",
+      "id": "hook",
+      "beat": "hook",
+      "action": "Overhead, glove meets the advancing ball. A slice remains over the net-side edge, which stays aligned between two amber chevrons.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/",
+        "https://www.theguardian.com/football/live/2016/mar/05/tottenham-v-arsenal-premier-league-live?page=with%3Ablock-56dae68de4b0fd1a8c7d0b7b"
+      ]
+    },
+    {
+      "at": [
+        1,
+        0
+      ],
+      "line": "Look at the rim of the ball.",
+      "kind": "illustration",
+      "id": "rim",
+      "beat": "clue",
+      "action": "Pin the trailing rim, then trace from that marker to the unbroken back edge of the paint.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        1,
+        2
+      ],
+      "line": "Hide the glove for a moment and you can see it.",
+      "kind": "illustration",
+      "id": "hidden-glove",
+      "beat": "development",
+      "action": "The glove fades out, leaving the identical outline over the same stripe.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        1,
+        3
+      ],
+      "line": "That's the puzzle in a north London derby on the fifth of March, twenty sixteen.",
+      "kind": "illustration",
+      "id": "match",
+      "beat": "development",
+      "action": "The dated match card establishes White Hart Lane and identifies the fixture.",
+      "sources": [
+        "https://www.theguardian.com/football/live/2016/mar/05/tottenham-v-arsenal-premier-league-live?page=with%3Ablock-56dae68de4b0fd1a8c7d0b7b",
+        "https://www.itv.com/news/2016-03-05/premier-league-match-report-tottenham-2-2-arsenal"
+      ]
+    },
+    {
+      "at": [
+        1,
+        4
+      ],
+      "line": "Here's a model you can turn in your hands.",
+      "kind": "book",
+      "id": "book-model",
+      "beat": "development",
+      "action": "Open the paper goal-line model; the reference line from the overhead diagram becomes its pop-up plane.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        2,
+        0
+      ],
+      "line": "I'd have given a goal. The keeper's behind the line. What's he doing back there?",
+      "kind": "illustration",
+      "id": "keeper",
+      "beat": "development",
+      "action": "A simplified overhead keeper reaches out from behind the goal line. Body, arm, glove and ball occupy different places.",
+      "sources": [
+        "https://www.theguardian.com/football/live/2016/mar/05/tottenham-v-arsenal-premier-league-live?page=with%3Ablock-56dae68de4b0fd1a8c7d0b7b",
+        "https://www.itv.com/news/2016-03-05/premier-league-match-report-tottenham-2-2-arsenal"
+      ]
+    },
+    {
+      "at": [
+        3,
+        1
+      ],
+      "line": "It's the second half at White Hart Lane. Arsenal lead one nil.",
+      "kind": "illustration",
+      "id": "match",
+      "beat": "development",
+      "action": "Now read the score at the time of the save: Tottenham 0, Arsenal 1.",
+      "sources": [
+        "https://www.theguardian.com/football/live/2016/mar/05/tottenham-v-arsenal-premier-league-live?page=with%3Ablock-56dae68de4b0fd1a8c7d0b7b",
+        "https://www.itv.com/news/2016-03-05/premier-league-match-report-tottenham-2-2-arsenal"
+      ],
+      "callback": "Now read the score at the time of the save: Tottenham 0, Arsenal 1."
+    },
+    {
+      "at": [
+        3,
+        2
+      ],
+      "line": "Tottenham have a corner. The ball comes to Kane close to goal, he shoots, and Ospina blocks it.",
+      "kind": "illustration",
+      "id": "corner",
+      "beat": "development",
+      "action": "A corner marker travels to Kane and towards the waiting Ospina marker in an explicitly schematic pitch inset.",
+      "sources": [
+        "https://www.theguardian.com/football/live/2016/mar/05/tottenham-v-arsenal-premier-league-live?page=with%3Ablock-56dae68de4b0fd1a8c7d0b7b"
+      ]
+    },
+    {
+      "at": [
+        3,
+        3
+      ],
+      "line": "Put the keeper back in the picture. You can have your feet inside the goal and still have your hands in front of you.",
+      "kind": "illustration",
+      "id": "keeper",
+      "beat": "development",
+      "action": "Return with the whole body visible; the extended arm puts the glove nearer the pitch than the feet.",
+      "sources": [
+        "https://www.theguardian.com/football/live/2016/mar/05/tottenham-v-arsenal-premier-league-live?page=with%3Ablock-56dae68de4b0fd1a8c7d0b7b",
+        "https://www.itv.com/news/2016-03-05/premier-league-match-report-tottenham-2-2-arsenal"
+      ],
+      "callback": "Return with the whole body visible; the extended arm puts the glove nearer the pitch than the feet."
+    },
+    {
+      "at": [
+        4,
+        0
+      ],
+      "line": "The ball, then. I'd check where it touches the grass. That spot looks well inside.",
+      "kind": "illustration",
+      "id": "shadow",
+      "beat": "development",
+      "action": "The side section puts the turf contact below the sphere; the low shadow sits beyond the painted strip.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        5,
+        0
+      ],
+      "line": "Put a dot under the centre of our model ball.",
+      "kind": "illustration",
+      "id": "contact",
+      "beat": "development",
+      "action": "A click accompanies the amber dot under the centre. Its horizontal position remains fixed.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        5,
+        1
+      ],
+      "line": "Now look straight down. The dot has gone past the paint, but the round outline sticks out on either side of it.",
+      "kind": "illustration",
+      "id": "dot-overhead",
+      "beat": "development",
+      "action": "A labelled cutaway carries the centre dot through the overhead ball. The real outline projects farther towards the pitch.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        5,
+        2
+      ],
+      "line": "Picture an orange on a chopping board. From above you see almost none of the little patch where it touches the wood.",
+      "kind": "illustration",
+      "id": "orange",
+      "beat": "development",
+      "action": "A whole orange seen from above covers the small patch underneath on a wooden board.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        5,
+        3
+      ],
+      "line": "The law asks where the whole football is. A dot tells you where just one part of it is.",
+      "kind": "illustration",
+      "id": "rim-section",
+      "beat": "development",
+      "action": "A side elevation marks both the round rim and its ground contact.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        5,
+        4
+      ],
+      "line": "Try rolling it backwards until the dot sits exactly on the edge nearest the net.",
+      "kind": "illustration",
+      "id": "centre-test",
+      "beat": "development",
+      "action": "Roll the model ball backwards until its centre lands exactly on the goal-side edge. Hold for the half-ball comparison.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        6,
+        0
+      ],
+      "line": "That stripe has two edges. Which one am I aiming for?",
+      "kind": "illustration",
+      "id": "two-edges",
+      "beat": "development",
+      "action": "Widen the paint to expose its two edges. The viewer can trace the full stripe.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-field-of-play/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        0
+      ],
+      "line": "Take the edge nearer the net.",
+      "kind": "illustration",
+      "id": "net-edge",
+      "beat": "development",
+      "action": "A paper pointer folds out against the edge nearer the net as the rustle sounds.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-field-of-play/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        1
+      ],
+      "line": "The paint itself belongs to the pitch. If you stop at the middle of the stripe, you've still got white paint to cross.",
+      "kind": "illustration",
+      "id": "middle",
+      "beat": "development",
+      "action": "A dashed centre mark leaves an entire half-stripe between it and the end of the pitch.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-field-of-play/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        2
+      ],
+      "line": "Stand a clear sheet upright along that back edge, like a gate across the goalmouth.",
+      "kind": "illustration",
+      "id": "gate",
+      "beat": "development",
+      "action": "The thin edge of an imaginary plane rises straight up from the net-side edge of the paint.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.theifab.com/laws/latest/the-field-of-play/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        3
+      ],
+      "line": "Roll the ball through it. The front breaks through. Then the centre goes through.",
+      "kind": "illustration",
+      "id": "front-centre",
+      "beat": "development",
+      "action": "The ball advances through the translucent sheet; its front and centre cross while the back is still on the pitch side.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        4
+      ],
+      "line": "Only when the back of the ball clears the sheet has the whole ball crossed.",
+      "kind": "illustration",
+      "id": "rear-clear",
+      "beat": "development",
+      "action": "Carry the same motion on until the marked rear rim clears the sheet.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        8,
+        0
+      ],
+      "line": "What if the ball's up in the air? There's no dot on the grass to check.",
+      "kind": "book",
+      "id": "air-question",
+      "beat": "development",
+      "action": "A brief book view re-establishes the pitch and vertical plane before the model rises.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.theifab.com/laws/latest/the-field-of-play/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        0
+      ],
+      "line": "Lift it without rolling it forwards.",
+      "kind": "illustration",
+      "id": "airborne",
+      "beat": "development",
+      "action": "Lift the sphere vertically, leaving its horizontal centre fixed relative to the stripe.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        1
+      ],
+      "line": "From above, the rim still hangs over the same patch of paint. From the side, there's now daylight under the ball.",
+      "kind": "illustration",
+      "id": "air-pair",
+      "beat": "development",
+      "action": "Simultaneous views show the same overhang from above and the air between the ball and the turf from the side.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        3
+      ],
+      "line": "Our imaginary gate works all the way up to the crossbar.",
+      "kind": "illustration",
+      "id": "crossbar",
+      "beat": "development",
+      "action": "The translucent opening rises visibly to the level of the crossbar, between both posts.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.theifab.com/laws/latest/the-field-of-play/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        4
+      ],
+      "line": "Try moving the ball towards the net while it's in the air. The part to watch is still the very last bit to go through.",
+      "kind": "illustration",
+      "id": "air-pass",
+      "beat": "development",
+      "action": "An airborne ball crosses horizontally; its rear rim is highlighted as it clears the net-side edge.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        10,
+        0
+      ],
+      "line": "I can see a gap from my seat. How can you still have the ball on the line?",
+      "kind": "illustration",
+      "id": "oblique",
+      "beat": "development",
+      "action": "An oblique sightline makes the rim look clear. The camera indicator sits away from the overhead position.",
+      "sources": [
+        "https://www.khanacademy.org/partner-content/nasa/measuringuniverse/measure-the-solarsystem/a/intro-to-parallax",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        11,
+        0
+      ],
+      "line": "Leave the ball where it is and move your eye.",
+      "kind": "illustration",
+      "id": "eye-moves",
+      "beat": "development",
+      "action": "Change the viewing position while keeping the ball and the goal line fixed in the model.",
+      "sources": [
+        "https://www.khanacademy.org/partner-content/nasa/measuringuniverse/measure-the-solarsystem/a/intro-to-parallax",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        11,
+        2
+      ],
+      "line": "They're at different distances from you. Move sideways and one seems to slide against the other.",
+      "kind": "illustration",
+      "id": "slide",
+      "beat": "development",
+      "action": "Reposition the camera laterally. The true foreground rim slides against the more distant painted edge.",
+      "sources": [
+        "https://www.khanacademy.org/partner-content/nasa/measuringuniverse/measure-the-solarsystem/a/intro-to-parallax",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        11,
+        3
+      ],
+      "line": "Come back overhead, looking squarely down at the stripe. There's our overlap again.",
+      "kind": "illustration",
+      "id": "back-overhead",
+      "beat": "development",
+      "action": "Return towards the overhead angle until the same ball visibly covers the far edge of the stripe.",
+      "sources": [
+        "https://www.khanacademy.org/partner-content/nasa/measuringuniverse/measure-the-solarsystem/a/intro-to-parallax",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    },
+    {
+      "at": [
+        12,
+        0
+      ],
+      "line": "During a match there's no time to walk round for a better look. Who gets that view?",
+      "kind": "book",
+      "id": "cameras-book",
+      "beat": "development",
+      "action": "The book model provides the visual bridge from one eye to multiple independent viewpoints.",
+      "sources": [
+        "https://www.premierleague.com/en/news/60515",
+        "https://inside.fifa.com/innovation/standards/goal-line-technology/fifa-quality-programme-for-goal-line-technology"
+      ]
+    },
+    {
+      "at": [
+        13,
+        0
+      ],
+      "line": "Seven cameras watch each goal in the Premier League system.",
+      "kind": "illustration",
+      "id": "seven",
+      "beat": "development",
+      "action": "Show the seven separately numbered camera symbols around one goal; the lines of sight converge on the ball.",
+      "sources": [
+        "https://www.premierleague.com/en/news/60515"
+      ]
+    },
+    {
+      "at": [
+        13,
+        1
+      ],
+      "line": "They pick out the ball in their pictures. The software uses the different views to work out where it is relative to the line.",
+      "kind": "illustration",
+      "id": "triangulate",
+      "beat": "development",
+      "action": "All seven sights converge on the ball inside the pair of post markers. Camera locations are explicitly illustrative.",
+      "sources": [
+        "https://www.premierleague.com/en/news/60515",
+        "https://inside.fifa.com/innovation/standards/goal-line-technology/fifa-quality-programme-for-goal-line-technology"
+      ]
+    },
+    {
+      "at": [
+        13,
+        2
+      ],
+      "line": "If the whole ball goes across, a signal reaches the match officials' watches within a second.",
+      "kind": "illustration",
+      "id": "watch",
+      "beat": "development",
+      "action": "After the hypothetical crossing the blank wrist display changes to the word GOAL.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-field-of-play/",
+        "https://www.premierleague.com/en/news/60515",
+        "https://inside.fifa.com/innovation/standards/goal-line-technology/fifa-quality-programme-for-goal-line-technology"
+      ]
+    },
+    {
+      "at": [
+        13,
+        3
+      ],
+      "line": "The referee can feel a vibration and see the goal signal.",
+      "kind": "illustration",
+      "id": "pulse",
+      "beat": "development",
+      "action": "Keep the GOAL display readable as small vibration marks radiate from its case.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-field-of-play/",
+        "https://www.premierleague.com/en/news/60515"
+      ]
+    },
+    {
+      "at": [
+        14,
+        0
+      ],
+      "line": "Could the watch settle every goal argument, then?",
+      "kind": "illustration",
+      "id": "narrow",
+      "beat": "development",
+      "action": "Return to the still GOAL display to ask what that signal establishes.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.theifab.com/laws/latest/the-field-of-play/",
+        "https://inside.fifa.com/innovation/standards/goal-line-technology/fifa-quality-programme-for-goal-line-technology"
+      ]
+    },
+    {
+      "at": [
+        15,
+        1
+      ],
+      "line": "Slide the ball past the outside of a post. It's crossed the end of the pitch, but it's missed the goal.",
+      "kind": "illustration",
+      "id": "outside",
+      "beat": "development",
+      "action": "Follow the ball to a position beyond the left post, outside the mouth.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/"
+      ]
+    },
+    {
+      "at": [
+        15,
+        2
+      ],
+      "line": "Lift it above the bar and that doesn't score either. The ball must go through the opening.",
+      "kind": "illustration",
+      "id": "above",
+      "beat": "development",
+      "action": "The ball moves to a second outside position, this time over the crossbar.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/"
+      ]
+    },
+    {
+      "at": [
+        15,
+        3
+      ],
+      "line": "Even when it does, the referee can still rule out a goal for an attacking foul. That's a different question from where the ball went.",
+      "kind": "illustration",
+      "id": "foul",
+      "beat": "development",
+      "action": "The ball appears inside the opening. Two separate labels distinguish the crossing check and the referee’s foul decision.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.theifab.com/laws/latest/the-field-of-play/"
+      ]
+    },
+    {
+      "at": [
+        16,
+        0
+      ],
+      "line": "So what would it have taken for Kane's shot to count?",
+      "kind": "illustration",
+      "id": "return",
+      "beat": "development",
+      "action": "Re-establish the original illustrated save in close-up, with the same reference edge and rim as in the opening.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/",
+        "https://www.theguardian.com/football/live/2016/mar/05/tottenham-v-arsenal-premier-league-live?page=with%3Ablock-56dae68de4b0fd1a8c7d0b7b"
+      ]
+    },
+    {
+      "at": [
+        17,
+        0
+      ],
+      "line": "Come back to the save. That last sliver still overlaps the stripe. Move our model ball just far enough to leave clear grass between ball and paint.",
+      "kind": "illustration",
+      "id": "two-states",
+      "beat": "payoff",
+      "action": "Cut to two equally sized overhead balls on a single stripe; the pointer moves from overhang to visible green clearance. Arrows orient this rotated view.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/",
+        "https://www.theguardian.com/football/live/2016/mar/05/tottenham-v-arsenal-premier-league-live?page=with%3Ablock-56dae68de4b0fd1a8c7d0b7b"
+      ],
+      "assetChoice": "whole-ball-goal-line"
+    },
+    {
+      "at": [
+        17,
+        1
+      ],
+      "line": "That's the difference. In the derby, goal-line technology showed Kane's shot had stayed out. The keeper could be inside and still make a save.",
+      "kind": "illustration",
+      "id": "keeper",
+      "beat": "development",
+      "action": "Show the keeper and the overlap together when the commentary returns to the real save.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/",
+        "https://www.theguardian.com/football/live/2016/mar/05/tottenham-v-arsenal-premier-league-live?page=with%3Ablock-56dae68de4b0fd1a8c7d0b7b",
+        "https://www.itv.com/news/2016-03-05/premier-league-match-report-tottenham-2-2-arsenal"
+      ],
+      "callback": "Show the keeper and the overlap together when the commentary returns to the real save."
+    },
+    {
+      "at": [
+        17,
+        2
+      ],
+      "line": "Kane did score later. That was a different shot, and the match ended two all.",
+      "kind": "illustration",
+      "id": "final",
+      "beat": "outro",
+      "action": "The separate final-score card gives Tottenham 2 Arsenal 2, after Kane scored later. Both bank credits appear below.",
+      "sources": [
+        "https://www.theguardian.com/football/live/2016/mar/05/tottenham-v-arsenal-premier-league-live?page=with%3Ablock-56dae68de4b0fd1a8c7d0b7b",
+        "https://www.itv.com/news/2016-03-05/premier-league-match-report-tottenham-2-2-arsenal",
+        "https://www.tottenhamhotspur.com/news/1057226/spurs-2-2-arsenal-match-gallery"
+      ]
+    },
+    {
+      "at": [
+        17,
+        3
+      ],
+      "line": "Side view or overhead?",
+      "kind": "illustration",
+      "id": "viewer-choice",
+      "beat": "outro",
+      "action": "Side and overhead model thumbnails carry the closing question; both complete artwork credit lines remain above the caption band.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/determining-the-outcome-of-a-match/",
+        "https://www.footballrules.com/game-events/scoring-a-goal/"
+      ]
+    }
+  ]
+}
