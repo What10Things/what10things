@@ -2393,6 +2393,38 @@
       "title": "Spurs vs Arsenal: why didn’t Harry Kane’s 2016 goal-line shot count?",
       "version": 1
     },
+    "items/1a80dc188ee63b79fb7a4287/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-8b/north-london-derby-goal-line-8bdd04ab00d90f0f.png",
+      "bytes": 781554,
+      "headline_lines": [
+        "STILL ON",
+        "THE LINE?"
+      ],
+      "height": 1920,
+      "input_hash": "3bbb4e16f977a817f2576a1cd8ba82f78a13e5ee198db99d5efa7d7a19beb4db",
+      "label": "NORTH LONDON DERBY • 2016",
+      "prepared_at": "2026-12-07T00:30:52.541299+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "8bdd04ab00d90f0fc9cc5340e0de0dcef22239a36086a5eb1e8f689c95d0301f",
+      "slug": "north-london-derby-goal-line",
+      "source_key": "popup:2026-12-07:north-london-derby-goal-line",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/north-london-derby-goal-line/art.mjs",
+          "ref": "073c03eca46d46f6056cdd53014ee8b662a2fc22",
+          "sha256": "5bc6b3f4f3740d64e08622a031cee093990357629c9b890bb068693c45cf5410"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "073c03eca46d46f6056cdd53014ee8b662a2fc22",
+        "run_id": 47722640746,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/1a80dc188ee63b79fb7a4287/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-59/north-london-derby-goal-line-youtube-short-5959e2f4eab7fdba.mp4"
     },
@@ -3584,9 +3616,9 @@
       ]
     }
   },
-  "generation": 325,
+  "generation": 326,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-07T00:30:46.377838+00:00",
+  "updated_at": "2026-12-07T00:30:52.872277+00:00",
   "writer_id": "b53175f9e8a94b8ab3105139c89fa108"
 }
