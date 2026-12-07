@@ -43,14 +43,27 @@
     {
       "id": "complete-closing-choice",
       "role": "captions",
-      "mode": "trial",
+      "mode": "keep",
       "instruction": "When the result and credits share the final frame, write the viewer’s choice to fit one caption card or split it into phrases that each express a complete option.",
       "test": "In each final encoded edition, inspect the first and last pages of the question at phone size with the credits displayed. Record the last page’s wording and duration, and rephrase if one or two orphaned words finish the choice.",
       "source": {
-        "episode": "premier-league-table-tiebreak",
+        "episode": "north-london-derby-goal-line",
         "edition": "shorts",
-        "sha256": "7bbea7fbe0b7c29f5156d789e7c5bd49dd8537f5f2dcb13fad088b45e73eda96",
-        "finding": "closing-caption-orphan"
+        "sha256": "5959e2f4eab7fdbaad9c6a7a55d145c3769348b267c6105467715d67064ccbc8",
+        "finding": "two-complete-options"
+      }
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "role": "script",
+      "mode": "trial",
+      "instruction": "For a visual puzzle where the decisive feature can be shown immediately, try naming that feature in the opening two seconds. Give the director the exact words and the detail that needs to be visible.",
+      "test": "In each final edition record the time of the spoken feature name and a matching phone-sized frame. Check that a muted viewer can point to it. Compare comparable same-age results within the same platform when available.",
+      "source": {
+        "episode": "north-london-derby-goal-line",
+        "edition": "shorts",
+        "sha256": "5959e2f4eab7fdbaad9c6a7a55d145c3769348b267c6105467715d67064ccbc8",
+        "finding": "name-the-clue-earlier"
       }
     }
   ]

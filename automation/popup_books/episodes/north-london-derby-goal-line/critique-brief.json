@@ -1,0 +1,57 @@
+{
+  "series": "what10things-books",
+  "instructions": [
+    {
+      "id": "visible-first-clue",
+      "role": "director",
+      "mode": "keep",
+      "instruction": "For a visual puzzle, show a clue that changes the viewer’s answer in the opening exchange. Preserve a recognisable reference between question and reveal.",
+      "test": "Time the visible change in each final cut and state what a muted viewer could infer.",
+      "source": {
+        "episode": "ensemble-freeze-forecast",
+        "edition": "tiktok",
+        "sha256": "7c49b696b66ad0fde0a13f84e98e60af4f7edd7792f26b92d98c4acf91dd9b43",
+        "finding": "early-reveal"
+      }
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "role": "set-design",
+      "mode": "keep",
+      "instruction": "When a payoff compares several small items, show representative details large enough to read before returning to the complete count. Preserve the underlying values and totals.",
+      "test": "In each applicable cut, inspect the captioned payoff at phone size and record which values or details can be read on the close-up and which total can be checked in the wide shot.",
+      "source": {
+        "episode": "premier-league-table-tiebreak",
+        "edition": "shorts",
+        "sha256": "7bbea7fbe0b7c29f5156d789e7c5bd49dd8537f5f2dcb13fad088b45e73eda96",
+        "finding": "comparison-before-full-table"
+      }
+    },
+    {
+      "id": "show-the-named-evidence",
+      "role": "director",
+      "mode": "standard",
+      "instruction": "For an explanatory clause that names an object, location or comparison as proof, keep that evidence visibly identifiable through the clause. Cut to the resulting state after the proof is seen.",
+      "test": "Match one exact caption or spoken clause to a frame in each edition and name the visible evidence. Reframe any mismatch.",
+      "source": {
+        "episode": "spurs-sliding-pitch",
+        "edition": "shorts",
+        "sha256": "7af6b78adc3fbf603ce801fa18f95ee5112d1ecf6f358c59085d865bb8f8e290",
+        "finding": "absent-columns"
+      }
+    },
+    {
+      "id": "complete-closing-choice",
+      "role": "captions",
+      "mode": "trial",
+      "instruction": "When the result and credits share the final frame, write the viewer’s choice to fit one caption card or split it into phrases that each express a complete option.",
+      "test": "In each final encoded edition, inspect the first and last pages of the question at phone size with the credits displayed. Record the last page’s wording and duration, and rephrase if one or two orphaned words finish the choice.",
+      "source": {
+        "episode": "premier-league-table-tiebreak",
+        "edition": "shorts",
+        "sha256": "7bbea7fbe0b7c29f5156d789e7c5bd49dd8537f5f2dcb13fad088b45e73eda96",
+        "finding": "closing-caption-orphan"
+      }
+    }
+  ]
+}

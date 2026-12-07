@@ -1,0 +1,88 @@
+{
+  "series": "what10things-books",
+  "episode": "north-london-derby-goal-line",
+  "edition": "shorts",
+  "sha256": "5959e2f4eab7fdbaad9c6a7a55d145c3769348b267c6105467715d67064ccbc8",
+  "decision": "release",
+  "review_method": "Read the immutable preview manifest and matched the film and technical report SHA-256. Inspected muted, captioned 300-pixel-wide decoded frames in running order at each spoken cue, the opening transitions, all timed hold warnings and the last question, then compared those pictures against the matching encoded audio transcription and cue clock. Read the actual posting caption and the rendered contact sheet. Sound independently measured the decoded AAC using EBU R128 plus 192 kHz peak location and transcribed the encode offline with base.en and tiny.en. Checked each of the three actual Shorts splice boundaries on both sides.",
+  "limitations": [
+    "The posted film was decoded at phone viewing size without continuous audiovisual playback. Listening by ear, pronunciation, perceived effect/voice balance and voice performance were unavailable. Word-level times are offline recogniser estimates. Pictures were sampled through the cut rather than inspected on every frame.",
+    "No same-age outcome data exists for this unpublished cut. These choices do not establish a retention effect."
+  ],
+  "brief_decision": "Keep the two-option closing card. Trial an earlier spoken name for the visible evidence on the next comparable puzzle, and let the director and reviewer check it against the encoded frame.",
+  "findings": [
+    {
+      "id": "fixed-edge-reveal",
+      "role": "director",
+      "at_s": 4.92,
+      "observed": "The same back edge stays on screen from the opening to the named sliver. The separate rim leader touches the ball over the paint. At 7.96s the glove has gone and the overlap remains.",
+      "viewer_effect": "A viewer can remove the keeper from the decision and still point to the evidence.",
+      "action": "Retain the same boundary when moving from a prediction to its visual test.",
+      "disposition": "keep"
+    },
+    {
+      "id": "name-the-clue-earlier",
+      "role": "script",
+      "at_s": 1.9,
+      "observed": "The overhang label and ball are visible at 0.80s while the question asks about the line. At 1.90s the answer caption already includes “rim”; the encoded word “rim” begins about 2.30s.",
+      "viewer_effect": "A viewer who follows the voices may find the specific edge later than one who reads its label. This is an editorial hypothesis.",
+      "action": "On the next applicable puzzle try naming the decisive feature in the first two seconds while the director exposes it. Check the actual word and a matching phone-sized frame in both encodes.",
+      "disposition": "improve"
+    },
+    {
+      "id": "two-complete-options",
+      "role": "captions",
+      "at_s": 161.42,
+      "observed": "Both angle drawings and both studio art credits are legible above the complete one-page “Side view or overhead?” caption. This page runs 160.35–162.50s (2.15s).",
+      "viewer_effect": "Both choices can be read in the same glance with the two angle diagrams.",
+      "action": "Keep a one-card final choice when it leaves room for the relevant picture and credits.",
+      "disposition": "keep"
+    },
+    {
+      "id": "same-paint-two-outcomes",
+      "role": "set-design",
+      "at_s": 139.73,
+      "observed": "Two equal-scale balls sit beside each other on one continuous horizontal stripe. On “leave clear grass between ball and paint” the right-hand example has a green gap. The left rim still covers paint. The frame identifies the goal side as towards the top. The yellow pointer below the panel travels from left to right. A full-time card then shows 2–2 and identifies the later shot as a different one.",
+      "viewer_effect": "A viewer can test the result against the same baseline on both sides.",
+      "action": "Use the shared physical reference when displaying two outcomes.",
+      "disposition": "keep"
+    },
+    {
+      "id": "answer-before-second-splice",
+      "role": "edit",
+      "at_s": 77.77,
+      "observed": "At 77.77s the marked trailing edge is entirely across the labelled plane and “ball crossed.” completes the answer. At 78.17s the spectator asks about the apparent gap from a seat.",
+      "viewer_effect": "The angle question has a solved model example to challenge.",
+      "action": "Retain the final proof frame and complete sentence ahead of an edit between questions.",
+      "disposition": "keep"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "at_s": 1.19,
+      "evidence": "In the opening overhead view a gloved hand stops the ball. Its field-side rim covers white paint. At 0.80s the amber overhang label and guide are visible. At 1.19s the ball, paint edge and opening question share one frame while the voice says “line?” (1.02–1.28s in the independent transcription). At 1.90s the returning outline has separate pointers for the rim and back edge. The voice says “rim” at 2.30–2.46s. At 4.92s a thin slice still covers white and by 7.96s the glove has disappeared while ball and stripe stay put."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "at_s": 139.73,
+      "evidence": "After the single-ball close-up two equal-size positions share a wide stripe. Both rims are readable, one touching paint and one separated by green."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "at_s": 75.56,
+      "evidence": "At 75.56s the clear upright plane meets the back edge of the white stripe. The ball has passed to the right, with a dot on its trailing edge, under “Only when the back of the ball clears the sheet”."
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "at_s": 161.42,
+      "evidence": "Both angle drawings and both studio art credits are legible above the complete one-page “Side view or overhead?” caption. This page runs 160.35–162.50s (2.15s)."
+    }
+  ],
+  "sound_evidence": "Independent short-only EBU R128 scan measured −16.5 LUFS and −0.8 dBTP. The maximum 100 ms window is 1.10–1.20s and the 192 kHz crest is at 1.18955s (−0.804 dBTP), on “line?” with the overhang visible. No full-scale oversamples. On opening thud the glove and ball meet; the edge pointer folds out at the decoded rustle (53.318s). The master’s dot click is outside this edit. Both offline transcriptions recover the clear-grass comparison and closing choice. Direct listening and subjective balance were unavailable.",
+  "technical_warnings": "Inspected all seven flagged upper-picture holds at their midpoints and adjacent cue frames. The goalkeeper’s reach and tactical route locate the save; the edge diagram distinguishes front, middle and back; numbered camera sightlines converge; the second comparison holds both rims for inspection; and the keeper reference reappears after the rule has been established. The three edits at 49.44, 78.07 and 132.45s move from the keeper to the stripe, the completed plane crossing to the spectator’s angle, and the watch to the historical save."
+}

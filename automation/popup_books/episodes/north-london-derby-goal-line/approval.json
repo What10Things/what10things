@@ -1,0 +1,52 @@
+{
+  "run_id": 47721079284,
+  "run_attempt": 1,
+  "head_sha": "9d51d3757bf1cf7520df6c63fe12a414307a8195",
+  "master_sha256": "32b22e3e6a0472506d063dab8e4907b521eabb6429c4a45c7dc48f8097a7e9e7",
+  "short_sha256": "5959e2f4eab7fdbaad9c6a7a55d145c3769348b267c6105467715d67064ccbc8",
+  "decision": "release",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 1.19,
+        "observed": "In the opening overhead view a gloved hand stops the ball. Its field-side rim covers white paint. At 0.80s the amber overhang label and guide are visible. At 1.19s the ball, paint edge and opening question share one frame while the voice says “line?” (1.02–1.28s in the independent transcription). At 1.90s the returning outline has separate pointers for the rim and back edge. The voice says “rim” at 2.30–2.46s. At 4.92s a thin slice still covers white and by 7.96s the glove has disappeared while ball and stripe stay put."
+      },
+      "explanation": {
+        "at_s": 116.27,
+        "observed": "At 116.27s the clear upright plane meets the back edge of the white stripe. The ball has passed to the right, with a dot on its trailing edge, under “Only when the back of the ball clears the sheet”. At 184.32s seven numbered cameras around the goal are separately countable. The converging rays meet a ball on the line in the following shot."
+      },
+      "payoff": {
+        "at_s": 238.67,
+        "observed": "Two equal-scale balls sit beside each other on one continuous horizontal stripe. On “leave clear grass between ball and paint” the right-hand example has a green gap. The left rim still covers paint. The frame identifies the goal side as towards the top. The yellow pointer below the panel travels from left to right. A full-time card then shows 2–2 and identifies the later shot as a different one."
+      },
+      "sound": "Independent master-only EBU R128 scan measured −16.5 LUFS and −1.2 dBTP. The maximum 100 ms window is 237.60–237.70s. Oversampling to 192 kHz located the crest at 237.62681s (−1.241 dBTP) on “overlaps” as both rims remain visible. No full-scale oversamples. The opening thud coincides with glove and ball; at 54.76s the contact dot reappears at the click and at 94.02s the ribbon opens at the rustle. Both offline transcriptions recover the clear-grass comparison, later goal and closing choice. They differ on some proper names and “had stayed out”. Direct listening and subjective balance were unavailable.",
+      "captions": "Both angle drawings and both studio art credits are legible above the complete one-page “Side view or overhead?” caption. This page runs 259.28–261.43s (2.15s). The TikTok caption contains #What10Things #HarryKane #Arsenal #GoalLineTechnology. The original and commissioned project-art attributions are on the end cards.",
+      "warning_disposition": "Inspected the midpoint of all 13 held-picture warnings and adjacent spoken-cue frames. The reaching keeper and corner route locate the save. The dot comparison, orange on its board, two paint edges and split elevation/plan view hold their references while the speaker explains them. Later examples show the camera rays, limits of a watch decision, a miss beside the post and the referee’s separate foul decision. The two-state comparison and keeper callback make the final distinction visible. These are chiefly still diagrams. Only the separately coloured states and arrow change during parts of the payoff.",
+      "bank_ids_visible": [
+        "props-panelled-football",
+        "commissioned-ab5220ef879f1e5ef22887390ffce2247024e1d234604c88b6b9267e44154921"
+      ]
+    },
+    "short": {
+      "hook": {
+        "at_s": 1.19,
+        "observed": "In the opening overhead view a gloved hand stops the ball. Its field-side rim covers white paint. At 0.80s the amber overhang label and guide are visible. At 1.19s the ball, paint edge and opening question share one frame while the voice says “line?” (1.02–1.28s in the independent transcription). At 1.90s the returning outline has separate pointers for the rim and back edge. The voice says “rim” at 2.30–2.46s. At 4.92s a thin slice still covers white and by 7.96s the glove has disappeared while ball and stripe stay put."
+      },
+      "explanation": {
+        "at_s": 75.56,
+        "observed": "At 75.56s the clear upright plane meets the back edge of the white stripe. The ball has passed to the right, with a dot on its trailing edge, under “Only when the back of the ball clears the sheet”. At 113.6s seven numbered cameras around the goal are separately countable. The converging rays meet a ball on the line in the following shot."
+      },
+      "payoff": {
+        "at_s": 139.73,
+        "observed": "Two equal-scale balls sit beside each other on one continuous horizontal stripe. On “leave clear grass between ball and paint” the right-hand example has a green gap. The left rim still covers paint. The frame identifies the goal side as towards the top. The yellow pointer below the panel travels from left to right. A full-time card then shows 2–2 and identifies the later shot as a different one."
+      },
+      "sound": "Independent short-only EBU R128 scan measured −16.5 LUFS and −0.8 dBTP. The maximum 100 ms window is 1.10–1.20s and the 192 kHz crest is at 1.18955s (−0.804 dBTP), on “line?” with the overhang visible. No full-scale oversamples. On opening thud the glove and ball meet; the edge pointer folds out at the decoded rustle (53.318s). The master’s dot click is outside this edit. Both offline transcriptions recover the clear-grass comparison and closing choice. Direct listening and subjective balance were unavailable.",
+      "captions": "Both angle drawings and both studio art credits are legible above the complete one-page “Side view or overhead?” caption. This page runs 160.35–162.50s (2.15s). The actual Shorts description includes the original and commissioned illustration credit lines with their source link, plus #HarryKane #NorthLondonDerby #GoalLineTechnology #What10Things #Shorts.",
+      "warning_disposition": "Inspected all seven flagged upper-picture holds at their midpoints and adjacent cue frames. The goalkeeper’s reach and tactical route locate the save; the edge diagram distinguishes front, middle and back; numbered camera sightlines converge; the second comparison holds both rims for inspection; and the keeper reference reappears after the rule has been established. The three edits at 49.44, 78.07 and 132.45s move from the keeper to the stripe, the completed plane crossing to the spectator’s angle, and the watch to the historical save.",
+      "bank_ids_visible": [
+        "props-panelled-football",
+        "commissioned-ab5220ef879f1e5ef22887390ffce2247024e1d234604c88b6b9267e44154921"
+      ]
+    }
+  }
+}
