@@ -1,0 +1,25 @@
+{
+  "brief": {
+    "id": "virga-clear-gap",
+    "kind": "scene",
+    "queries": [
+      "virga",
+      "rain shaft",
+      "weather radar",
+      "rain cloud street"
+    ],
+    "query": "virga dry gap rain street",
+    "dataClass": "public",
+    "action": "Show a side-on atmospheric section: falling rain streaks end in mid-air over a clearly dry street; an oblique radar sample intersects the rain above the dry gap.",
+    "mustShow": [
+      "rain ending above pavement",
+      "uninterrupted clear gap between last drops and street",
+      "radar sample aloft"
+    ],
+    "directions": [
+      "A continuous side elevation across a town with radar at left, a rain curtain above the roofs and a dry pavement below.",
+      "A gauge observer's close view of an empty collector under the evaporating streaks, with an inset side section of the radar sample.",
+      "A weather illustrator's cut-paper landscape, radar dish on a hill and a section window magnifying the clear gap above a street."
+    ]
+  }
+}
