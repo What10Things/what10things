@@ -2143,6 +2143,447 @@
           "run_url": "https://github.com/What10Things/what10things/actions/runs/47722640746",
           "slug": "north-london-derby-goal-line",
           "source_key": "popup:2026-12-07:north-london-derby-goal-line"
+        },
+        "popup:2026-12-08:rain-radar-virga": {
+          "episode": {
+            "analytics_note": {
+              "decision": "Make the first question identify the clear gap. Keep the shelter roof in view for scale while the first answer shows why the falling streak ends. Inspect the final frames and align them to the spoken phrase in both cuts.",
+              "evidence": "Dated private TikTok Accounts snapshot captured 2026-12-07T19:45:49Z. Forecast age 179023 seconds. Use the same-length Spurs sliding-pitch cut from the previous production observation at about 54.01 hours as a comparison. No simultaneous 48-hour measurement. The current goal-line post is only six hours old.",
+              "youtube": "Recent Buffer posts exposed views and interactions. Stayed-to-watch, mean watch time and a reveal-level audience curve were unavailable for the observed cuts."
+            },
+            "closing_question": "Radar sweep or rain gauge?",
+            "deduplication": {
+              "buffer_sent_and_queue_records_reviewed": 52,
+              "main": "073c03eca46d46f6056cdd53014ee8b662a2fc22",
+              "result": "Original rain-radar and virga story. Prior ensemble-forecast and warning-colour episodes explain different mechanisms.",
+              "tiktok_public_posts_reviewed": 32
+            },
+            "dialogue": [
+              [
+                "Why's there a gap under that rain?"
+              ],
+              [
+                "The drops are disappearing in dry air.",
+                "See the grey streak hanging from the cloud?",
+                "Follow its edge down towards the bus stop.",
+                "An empty rain gauge stands beside the shelter.",
+                "There's still clear air between the end of the streak and the shelter roof.",
+                "On a rain radar map that same street can sit under a coloured patch.",
+                "I'd keep my umbrella folded for a moment."
+              ],
+              [
+                "I'd have opened mine.",
+                "If the radar can put rain over my bus stop, surely it knows what's hitting the roof?"
+              ],
+              [
+                "Let's turn the map on its side.",
+                "Keep your finger on the bus stop.",
+                "Up on the hill, a radar sends out a short pulse of radio waves.",
+                "Part of that pulse scatters back from falling drops.",
+                "The same aerial picks up the echo.",
+                "What it's found is water out along the beam.",
+                "Slide your finger straight up from the shelter and you'll meet those drops some way above the roof."
+              ],
+              [
+                "How does the radar know which street to colour in?",
+                "The echo doesn't come back with an address."
+              ],
+              [
+                "Start the clock when the pulse leaves the dish.",
+                "Stop it when the echo comes back.",
+                "The pulse has made two journeys, out and back.",
+                "A longer wait puts the drops further along the beam.",
+                "Then you need the direction the dish was pointing.",
+                "Turn it a little and the next pulse samples a different stretch of sky.",
+                "Build up those echoes around the dish and you have the beginnings of a rain map."
+              ],
+              [
+                "But when I look straight down at that map, I lose the height.",
+                "Is it always measuring the same distance above my head?"
+              ],
+              [
+                "Imagine stretching a ribbon out from the dish at a shallow upward angle.",
+                "Close to the dish, it's fairly low.",
+                "Follow that ribbon away over the curved Earth.",
+                "The distance between it and the ground gets bigger.",
+                "Now put a shallow shower underneath the far end.",
+                "Rain can be hitting the road below while the radar beam passes over the top.",
+                "That's the opposite of our dry bus stop.",
+                "Here the beam really did meet falling rain."
+              ],
+              [
+                "All right.",
+                "The radar caught it in the act.",
+                "What's happening to one of those drops on its way down?"
+              ],
+              [
+                "Take this drop just below the cloud.",
+                "It's falling into a layer of drier air.",
+                "Water leaves its surface as vapour, so the drop gets smaller as it falls.",
+                "If it evaporates completely, there's no drop left to splash on the roof.",
+                "The water is still there as an invisible gas in the air.",
+                "The streak you can actually see is made of falling particles that are still there, before they've disappeared."
+              ],
+              [
+                "Does that tail hanging under the cloud have a name?",
+                "I might have walked past one without realising."
+              ],
+              [
+                "It's called virga.",
+                "From the side it can look like a curtain with a ragged hem suspended above the ground.",
+                "Trace that hem with your finger.",
+                "There's no shelf there catching the rain.",
+                "You're following the place where the falling streak fades from view.",
+                "If you're standing well off to one side, you can see the clear gap beneath it.",
+                "From a map viewed from above, you can't inspect that gap at all."
+              ],
+              [
+                "Could we put something beside the bus stop that answers the question my umbrella actually cares about?"
+              ],
+              [
+                "Set a rain gauge on the ground.",
+                "A funnel guides rain into one of two little buckets balanced on a pivot.",
+                "Watch what happens when we pour water into the funnel.",
+                "Once the first bucket fills enough, it tips, empties, and brings the other one into place.",
+                "The instrument counts the tips.",
+                "It samples what lands in that opening.",
+                "The radar, meanwhile, can see across places where there's no gauge at all."
+              ],
+              [
+                "So if the gauge hasn't tipped, can I look at the radar map and announce I've spotted virga?"
+              ],
+              [
+                "One coloured patch and a quiet gauge leave the cause open.",
+                "Think about that bucket.",
+                "A little rain could have landed without filling it enough to tip.",
+                "And the gauge sits in one spot.",
+                "The radar is sampling part of the sky.",
+                "Forecasters can compare the two measurements, but they're answering different questions.",
+                "In our drawing we get an extra piece of evidence.",
+                "We can turn the street sideways and watch the drops themselves."
+              ],
+              [
+                "What's the evidence that settles it at this bus stop?"
+              ],
+              [
+                "Follow the streak from the cloud to its ragged end.",
+                "The last drop shrinks away above the shelter.",
+                "Now pull back and leave the roof in view.",
+                "The radar found falling water up here.",
+                "The gauge caught none down here.",
+                "Both observations fit the same moment.",
+                "The gap under the rain is where the drops have already evaporated.",
+                "Radar sweep or rain gauge?"
+              ]
+            ],
+            "editing_trial": "Name the visible gap above the roof in the opening question. Inspect each encoded edition at the spoken word and during the first answer. Compare comparable ages within each platform. Different ages, missing Shorts retention and small samples preclude a causal conclusion.",
+            "hashtags": [
+              "RainRadar",
+              "Virga",
+              "RainGauge"
+            ],
+            "measured_voice_timing": {
+              "closing_line_start_seconds": 263.256,
+              "first_answer_start_seconds": 1.763,
+              "first_question_start_seconds": 0.04,
+              "master_mix_seconds": 266.259,
+              "method": "Production Piper northern_english_male and alba, measured delivery, directed_audio.render. Short from shorts_edit.plan_edit using complete original turns. Final encoded streams are checked separately.",
+              "selected_pairs_seconds": 141.102,
+              "spoken_words": 795
+            },
+            "opening_options": [
+              {
+                "line": "Why's there a gap under that rain?",
+                "payoff": "Track one evaporating drop above the fixed roof, then pull back to see the radar intersect the curtain and a dry gauge beneath.",
+                "picture": "A cut-paper rain curtain ends in open air above a dry bus shelter roof; a lifted paper edge reveals the gap.",
+                "reason": "The word gap names a shape visible on frame one, and the model preserves the roof as a reference.",
+                "selected": true
+              },
+              {
+                "line": "Why is this bucket still empty?",
+                "payoff": "The tipping bucket responds to a controlled pour; no drops reach it during the model shower.",
+                "picture": "Tip a model rain gauge towards the viewer; both buckets sit still while a rain patch covers the same street on a map.",
+                "reason": "A still bucket alone cannot establish that no water entered it."
+              },
+              {
+                "line": "How high up is this blue patch?",
+                "payoff": "Trace a vertical line between the coloured map pixel and the elevated sample, then let the drops disappear before the road.",
+                "picture": "Rotate a weather map on a paper hinge to show a radar beam passing above a street.",
+                "reason": "The map needs a key and the height has no single numerical answer."
+              }
+            ],
+            "opening_sound": "rustle",
+            "publication_date": "2026-12-08",
+            "research_note": "Original schematic of a fictional bus stop viewed at one instant, not an observation or forecast for a place or date. Left-to-right beam, model streak, distances, drop sizes and tower shapes are illustrative. A plan-view pixel above a dry spot does not diagnose virga by itself. An empty model gauge here means no drops arrived; generally a zero tip count alone need not mean zero precipitation. Timed water pour is a separate gauge demonstration.",
+            "search_phrase": "why weather radar shows rain that evaporates before reaching the ground",
+            "sound_design": {
+              "cues": [
+                {
+                  "action": "The plan view of the model street turns on its paper hinge to show height.",
+                  "effect": "rustle",
+                  "line": "Let's turn the map on its side.",
+                  "offset_seconds": 0.12
+                },
+                {
+                  "action": "The first full model bucket tips into its opposite position.",
+                  "effect": "click",
+                  "line": "Once the first bucket fills enough, it tips, empties, and brings the other one into place.",
+                  "offset_seconds": 0.4
+                }
+              ],
+              "delivery": "measured",
+              "version": 1
+            },
+            "source_evidence": [
+              {
+                "source": "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+                "support": "Met Office radar factsheet 15: Figure 2 and accompanying text describe pulse, backscatter, detection and range from the return time. Figures 16–17 illustrate the rising beam relative to curved Earth, shallow precipitation below it and evaporation below the sampled area. Shapes are explanatory rather than measured.",
+                "turns": [
+                  1,
+                  3,
+                  5,
+                  7,
+                  15,
+                  17
+                ]
+              },
+              {
+                "source": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+                "support": "Virga description identifies streaks descending from a cloud, and precipitation evaporating in a layer of drier air below. Liquid rain is the case shown here; evaporation is invisible.",
+                "turns": [
+                  1,
+                  9,
+                  11,
+                  17
+                ]
+              },
+              {
+                "source": "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html",
+                "support": "WMO definition and illustrations specify precipitation attached to a cloud’s underside that does not reach the Earth’s surface. The ragged hanging edge and visible clear interval are based on the side view.",
+                "turns": [
+                  9,
+                  11,
+                  17
+                ]
+              },
+              {
+                "source": "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather",
+                "support": "The Met Office description and tipping-bucket picture show rain collected by a funnel and two buckets alternating as sufficient water tips each one. Between tips a bucket can hold a partial measure.",
+                "turns": [
+                  13,
+                  15,
+                  17
+                ]
+              },
+              {
+                "source": "https://www.metoffice.gov.uk/research/weather/observations-research/radar-products",
+                "support": "Met Office describes adjustment and assessment of rainfall estimates using radar and rain-gauge observations.",
+                "turns": [
+                  13,
+                  15
+                ]
+              }
+            ],
+            "sources": [
+              "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+              "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+              "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html",
+              "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather",
+              "https://www.metoffice.gov.uk/research/weather/observations-research/radar-products"
+            ],
+            "title": [
+              "Rain on the Radar",
+              "Dry at the Bus Stop"
+            ],
+            "trend": {
+              "connection": "Highest-volume Google-only background story. No query overlap for radar or virga. No current Creator Search Insights or Studio signal. The broad weather query motivates the background question. It supplies no measured search volume for virga.",
+              "displayed_volume": "200K+",
+              "highest_volume_queries": [
+                {
+                  "approx_volume_floor": 200000,
+                  "query": "weather tomorrow",
+                  "start_utc": "2026-12-07T20:40:00+00:00"
+                },
+                {
+                  "approx_volume_floor": 100000,
+                  "query": "hibernian vs rangers",
+                  "start_utc": "2026-12-07T19:00:00+00:00"
+                },
+                {
+                  "approx_volume_floor": 100000,
+                  "query": "chloe burrows",
+                  "start_utc": "2026-12-07T21:10:00+00:00"
+                },
+                {
+                  "approx_volume_floor": 50000,
+                  "query": "bradford multi faith festive tree",
+                  "start_utc": "2026-12-07T13:30:00+00:00"
+                },
+                {
+                  "approx_volume_floor": 50000,
+                  "query": "fa cup draw today",
+                  "start_utc": "2026-12-07T09:00:00+00:00"
+                },
+                {
+                  "approx_volume_floor": 20000,
+                  "query": "jordan pickford fined",
+                  "start_utc": "2026-12-07T16:20:00+00:00"
+                },
+                {
+                  "approx_volume_floor": 20000,
+                  "query": "golden globes",
+                  "start_utc": "2026-12-07T13:00:00+00:00"
+                },
+                {
+                  "approx_volume_floor": 20000,
+                  "query": "guiseley vs notts county",
+                  "start_utc": "2026-12-07T18:40:00+00:00"
+                },
+                {
+                  "approx_volume_floor": 20000,
+                  "query": "uk warship drone interception red sea",
+                  "start_utc": "2026-12-07T11:20:00+00:00"
+                },
+                {
+                  "approx_volume_floor": 10000,
+                  "query": "gk barry",
+                  "start_utc": "2026-12-07T17:50:00+00:00"
+                }
+              ],
+              "metric": "approximate search volume, lower-bound traffic buckets",
+              "observed_utc": "2026-12-08T00:04Z",
+              "paper_search": {
+                "error": "TikTok returned no search terms, API code 40105",
+                "job_url": "https://github.com/What10Things/what10things/actions/runs/47746546302/job/146389540000",
+                "observed_log_timestamp": "2026-12-07T04:03:38.7647171Z"
+              },
+              "position_by_volume": 1,
+              "provider": "Google Trends GB Trending Now",
+              "query": "weather tomorrow",
+              "region": "GB",
+              "rows_reviewed": 285,
+              "rss": {
+                "items": [
+                  {
+                    "approx_volume": "100+",
+                    "published": "Mon, 7 Dec 2026 15:50:00 -0800",
+                    "query": "paul rudd"
+                  },
+                  {
+                    "approx_volume": "100+",
+                    "published": "Mon, 7 Dec 2026 15:50:00 -0800",
+                    "query": "when does doomsday come out"
+                  },
+                  {
+                    "approx_volume": "200+",
+                    "published": "Mon, 7 Dec 2026 15:40:00 -0800",
+                    "query": "pacers vs heat"
+                  },
+                  {
+                    "approx_volume": "200+",
+                    "published": "Mon, 7 Dec 2026 15:40:00 -0800",
+                    "query": "doomsday release date"
+                  },
+                  {
+                    "approx_volume": "100+",
+                    "published": "Mon, 7 Dec 2026 15:40:00 -0800",
+                    "query": "katherine ryan"
+                  },
+                  {
+                    "approx_volume": "200+",
+                    "published": "Mon, 7 Dec 2026 15:30:00 -0800",
+                    "query": "ivan toney"
+                  },
+                  {
+                    "approx_volume": "100+",
+                    "published": "Mon, 7 Dec 2026 15:30:00 -0800",
+                    "query": "game awards 2026"
+                  },
+                  {
+                    "approx_volume": "100+",
+                    "published": "Mon, 7 Dec 2026 15:30:00 -0800",
+                    "query": "liam neeson"
+                  },
+                  {
+                    "approx_volume": "1000+",
+                    "published": "Mon, 7 Dec 2026 15:20:00 -0800",
+                    "query": "florence pugh"
+                  },
+                  {
+                    "approx_volume": "200+",
+                    "published": "Mon, 7 Dec 2026 15:10:00 -0800",
+                    "query": "social media ban"
+                  }
+                ],
+                "observed_utc": "2026-12-08T00:04Z",
+                "region": "GB",
+                "url": "https://trends.google.com/trending/rss?geo=GB"
+              },
+              "tiktok_discovery": {
+                "geography": null,
+                "observed_utc": "2026-12-08T00:05:45Z",
+                "personalized": false,
+                "rank": null,
+                "request_id": "20261208000545EA23A889822FDFA900F7",
+                "search_keywords": [
+                  "GTA 6 Fishing Guide",
+                  "GTA 6 bunker location codes goes viral",
+                  "1010 Snapmatic Post Guide",
+                  "GTA 6 Legendary Weapons Guide",
+                  "Normal Girl Trend",
+                  "TikTok Shop Wrapped 2026 Guide",
+                  "Boys Ask Girls TikTok Trend",
+                  "Huss Huss Huss TikTok Dance Trend",
+                  "Baby Name Wrenleigh",
+                  "GTA 6 How To Fish",
+                  "Huss Huss Dance Tutorial",
+                  "I Miss X Not My Ex XXXTentacion",
+                  "TikTok Look Alike Trend",
+                  "GTA 6 Two Apples TikTok Trend",
+                  "GTA 6 XXTentacion Tribute",
+                  "TikTok Shop Australia Launch",
+                  "Men of Fajr Viral Trend",
+                  "London Christmas Lights",
+                  "TikTok Wrapped Guide",
+                  "Huss Huss Dance Trend Tutorial"
+                ],
+                "url": "https://business-api.tiktok.com/open_api/v1.3/discovery/trending/search/",
+                "volume": null,
+                "window": null
+              },
+              "url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+              "window": "24 hours"
+            },
+            "youtube_short": {
+              "cover": {
+                "headline_lines": [
+                  "RAIN ABOVE",
+                  "DRY BELOW"
+                ],
+                "label": "WEATHER RADAR"
+              },
+              "description": "Weather radar can pick up falling rain that never reaches a bus stop. Follow a drop through dry air and see why a rain gauge below can tell a different story.",
+              "hashtags": [
+                "WeatherRadar",
+                "Virga",
+                "RainGauge"
+              ],
+              "pair_indices": [
+                0,
+                1,
+                4,
+                5,
+                8
+              ],
+              "title": "Virga: why can weather radar show rain over a dry street?"
+            }
+          },
+          "head_sha": "fe7e83c31a709b75cd07f9728e1e875a9f8a7e6c",
+          "publication_date": "2026-12-08",
+          "run_id": 47956500549,
+          "run_url": "https://github.com/What10Things/what10things/actions/runs/47956500549",
+          "slug": "rain-radar-virga",
+          "source_key": "popup:2026-12-08:rain-radar-virga"
         }
       },
       "runs": {
@@ -2152,7 +2593,8 @@
         "47233763931": "popup:2026-12-04:spurs-sliding-pitch",
         "47455623803": "popup:2026-12-05:ensemble-freeze-forecast",
         "47588910435": "popup:2026-12-06:premier-league-table-tiebreak",
-        "47722640746": "popup:2026-12-07:north-london-derby-goal-line"
+        "47722640746": "popup:2026-12-07:north-london-derby-goal-line",
+        "47956500549": "popup:2026-12-08:rain-radar-virga"
       }
     },
     "items/0203db78af00ae13a2e2d2fd/buffer.json": {
@@ -3632,9 +4074,9 @@
       ]
     }
   },
-  "generation": 338,
+  "generation": 339,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-08T00:46:09.950757+00:00",
+  "updated_at": "2026-12-08T00:46:14.047782+00:00",
   "writer_id": "2929654926324a17990b547a4ff6a6b5"
 }
