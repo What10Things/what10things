@@ -1,0 +1,107 @@
+{
+  "series": "what10things-books",
+  "episode": "rain-radar-virga",
+  "edition": "shorts",
+  "sha256": "434bae428e53c48a03468441f914af56fd6ba936ef0b67aa720a82f1185b3d2d",
+  "review_method": "Each exact MP4 was decoded independently at phone size across the opening, claims, warnings, close and Short splice boundaries; offline English ASR, AAC measurements and timed frame checks were used to assess the dialogue against the picture.",
+  "decision": "revise",
+  "preview_commit": "15ac5568153ad808d0815b6262a81449e5f42cb3",
+  "preview_run": 47952424893,
+  "attempt": 1,
+  "brief_decision": "Hold this first version and repair the map fold. Keep the timed bracket and use a single heading through the transition.",
+  "limitations": [
+    "Phone-sized decoded frames, review contact sheets, timed captions and separate offline ASR on the exact mix were available. No audio playback was available for a perceptual sound-picture synchrony, delivery or pronunciation judgement.",
+    "The evidence was sampled around cues, joins and warnings. It does not constitute continuous real-time audiovisual playback.",
+    "Whisper rendered the term virga as “Verger”; the exact pronunciation cannot be judged from ASR."
+  ],
+  "findings": [
+    {
+      "id": "bracket-names-dry-gap",
+      "at_s": 0.5,
+      "role": "director",
+      "observed": "Rain stops above the shelter and the bracket marks exactly the gap named by the opening question. The shelter stays in place when the magnified drop vanishes.",
+      "viewer_effect": "The opening clue can be located on a muted phone-sized frame before the viewer has to learn the word virga.",
+      "action": "Keep the bracket, matching spoken noun and fixed visual reference at the change of scale.",
+      "disposition": "keep"
+    },
+    {
+      "id": "overlapping-map-headings",
+      "at_s": 31.05,
+      "role": "director",
+      "observed": "At 30.30, 30.72 and 31.05 s the turning map and the incoming street draw both upper headings in the same position. A clean single heading is visible at 31.30 s. The road and the caption remain visible throughout.",
+      "viewer_effect": "The viewer can follow the change of viewpoint but cannot comfortably read the overprinted title during the turn.",
+      "action": "Repair the overlapping headings on the review branch. Recheck the outgoing view, fold and incoming view in both new encodes.",
+      "disposition": "improve"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "at_s": 2.0,
+      "evidence": "The shelter stays in the same position. Inside a new ring above it a cyan drop is large at 2.00 s, a speck at 3.50 s and gone by 4.50 s. Independent ASR places “The drops are disappearing in dry air” at 1.96–4.26 s. A muted viewer can see that the drop disappears before reaching the roof."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "at_s": 129.3333,
+      "evidence": "At 129.33 s the inset makes the two empty buckets identifiable. The subsequent wide at 133.54 s reconciles the high radar observation and the street below; there is no numerical total in this story."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "at_s": 127.8333,
+      "evidence": "At 124.96 s the wide shot locates the street below the hanging rain. At 127.83 s the beam intersects the distinct patch labelled Rain aloft during “The radar found falling water up here.” At 129.33 s an enlarged Empty buckets inset is linked to the gauge beside the shelter during “The gauge caught none down here.” At 133.54 s the credited wide presents sky and dry street together."
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "at_s": 139.2917,
+      "evidence": "The credit panel is above the complete single caption “Radar sweep or rain gauge?” at 139.29 s; the card spans roughly 2.41 s and both illustrated options stay visible."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "at_s": 0.5,
+      "evidence": "ASR on this exact encode places “gap” at 0.44–0.58 s. The 0.50 s frame shows the bracket touching the limits of the section labelled Dry gap. This is an observation of cue placement; this critique does not make a retention prediction."
+    }
+  ],
+  "sound_review": {
+    "sha256": "434bae428e53c48a03468441f914af56fd6ba936ef0b67aa720a82f1185b3d2d",
+    "sound": "Exact AAC decode: -16.48 LUFS integrated, -1.23 dBTP. The independent 192 kHz scan located the maximum at 46.425 s and found zero full-scale crossings, including the 200 ms window centred there. The maximum fell during “What it's found is water out along the beam.” The two segment joins at 54.254 and 113.738 s retained the intended material: six 750 ms waveform windows around the three segment starts/ends matched the master at zero sample lag (correlations 0.9918–1.0000). ASR preserved the closing choice through 139.88 s. The only interval below −45 dB for at least 0.8 s was the tail at 140.290–141.161 s after the last word. Offline, unprompted English Whisper aligned “gap” at 0.44–0.58 s and “The drops are disappearing in dry air” at 1.96–4.26 s; these are ASR estimates. No playback was available to assess voice identity, pronunciation, expressive delivery, perceived masking or subjective sound-picture synchrony.",
+    "warnings": [],
+    "observed_limitation": "Whisper rendered the term virga as “Verger”; the exact pronunciation cannot be judged from ASR.",
+    "closure_seconds": 139.88,
+    "hook_gap_asr_seconds": [
+      0.44,
+      0.58
+    ],
+    "first_answer_asr_seconds": [
+      1.96,
+      4.26
+    ],
+    "peak_window": {
+      "start": 46.3245,
+      "end": 46.5245,
+      "peak_dB": -1.2312,
+      "peak_time_s": 46.42451,
+      "rms_dB": -12.52
+    },
+    "held_art_audio": [
+      {
+        "start_s": 63.833,
+        "end_s": 70.667,
+        "independent_asr": "layer of dryer air. Water leaves its surface as vapor, so the drop gets smaller as it falls. If it"
+      },
+      {
+        "start_s": 131.333,
+        "end_s": 138.167,
+        "independent_asr": "Both observations fit the same moment. The gap under the rain is where the drops have already evaporated,"
+      }
+    ],
+    "matched_words": 411,
+    "expected_words": 422,
+    "asr_words": 422
+  },
+  "picture_warnings": "63.833–70.667 s: the close-up tracks the drop decreasing in diameter in drier air above the roof. 131.333–138.167 s: the credited wide keeps beam, shower and clear air beneath the shower together as the verdict is spoken. Both near-still warnings are cleared. At 53.92/54.58 s the first splice takes the beam over the shelter to the side view; at 113.38/114.00 s the second returns from the map to the side view that answers the final question. The change of viewpoint preserves the bus stop on each side of both joins."
+}
