@@ -1,0 +1,894 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "at": [
+        0,
+        0
+      ],
+      "line": "Why's there a gap under that rain?",
+      "kind": "illustration",
+      "id": "street--gap",
+      "beat": "hook",
+      "action": "Open on the illuminated, empty gap between the last moving streaks and the shelter roof. A bracket marks the interval immediately.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        1,
+        0
+      ],
+      "line": "The drops are disappearing in dry air.",
+      "kind": "illustration",
+      "id": "street--macro",
+      "beat": "clue",
+      "action": "Enlarge a drop against its fixed roof reference; it dwindles to nothing in the dry air.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        1,
+        1
+      ],
+      "line": "See the grey streak hanging from the cloud?",
+      "kind": "illustration",
+      "id": "cloud--side",
+      "beat": "development",
+      "action": "Return outside to the visible fall streak below the cloud.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        1,
+        2
+      ],
+      "line": "Follow its edge down towards the bus stop.",
+      "kind": "illustration",
+      "id": "street--trace",
+      "beat": "development",
+      "action": "Trace the ragged ending with a moving pointer above the bus shelter.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        1,
+        3
+      ],
+      "line": "An empty rain gauge stands beside the shelter.",
+      "kind": "illustration",
+      "id": "street--gauge",
+      "beat": "development",
+      "action": "Show the empty gauge beside the shelter with a leader to its mouth.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        1,
+        4
+      ],
+      "line": "There's still clear air between the end of the streak and the shelter roof.",
+      "kind": "illustration",
+      "id": "street--empty",
+      "beat": "development",
+      "action": "Measure off the unbroken clear air above the shelter roof.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        1,
+        5
+      ],
+      "line": "On a rain radar map that same street can sit under a coloured patch.",
+      "kind": "illustration",
+      "id": "map--map",
+      "beat": "development",
+      "action": "Reveal the coloured plan-view patch over the marked bus stop.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://www.metoffice.gov.uk/research/weather/observations-research/radar-products"
+      ]
+    },
+    {
+      "at": [
+        1,
+        6
+      ],
+      "line": "I'd keep my umbrella folded for a moment.",
+      "kind": "illustration",
+      "id": "street--umbrella",
+      "beat": "development",
+      "action": "Place the folded umbrella in the dry street.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        2,
+        1
+      ],
+      "line": "If the radar can put rain over my bus stop, surely it knows what's hitting the roof?",
+      "kind": "illustration",
+      "id": "map--locator",
+      "beat": "development",
+      "action": "Show the coloured patch and bus-stop marker directly below it in plan.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://www.metoffice.gov.uk/research/weather/observations-research/radar-products"
+      ]
+    },
+    {
+      "at": [
+        3,
+        0
+      ],
+      "line": "Let's turn the map on its side.",
+      "kind": "illustration",
+      "id": "model--hinge",
+      "beat": "development",
+      "action": "Fold the map up at the street on the rustle, showing the same shelter in elevation.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        3,
+        2
+      ],
+      "line": "Up on the hill, a radar sends out a short pulse of radio waves.",
+      "kind": "illustration",
+      "id": "radar--pulse",
+      "beat": "development",
+      "action": "Transmit a pulse from the radar on the hill along the beam to rain aloft.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf"
+      ]
+    },
+    {
+      "at": [
+        3,
+        3
+      ],
+      "line": "Part of that pulse scatters back from falling drops.",
+      "kind": "illustration",
+      "id": "radar--back",
+      "beat": "development",
+      "action": "Follow the small echo travelling back towards the very same tower.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf"
+      ]
+    },
+    {
+      "at": [
+        3,
+        5
+      ],
+      "line": "What it's found is water out along the beam.",
+      "kind": "illustration",
+      "id": "radar--range",
+      "beat": "development",
+      "action": "Put the detected drops on the beam above the stop; keep the clear air below.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf"
+      ]
+    },
+    {
+      "at": [
+        3,
+        6
+      ],
+      "line": "Slide your finger straight up from the shelter and you'll meet those drops some way above the roof.",
+      "kind": "illustration",
+      "id": "radar--vertical",
+      "beat": "development",
+      "action": "Trace from the shelter roof straight up into the sampled drops.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf"
+      ]
+    },
+    {
+      "at": [
+        4,
+        0
+      ],
+      "line": "How does the radar know which street to colour in?",
+      "kind": "illustration",
+      "id": "map--direction",
+      "beat": "development",
+      "action": "Take the aerial's bearing across the map to locate the patch at the surface.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://www.metoffice.gov.uk/research/weather/observations-research/radar-products"
+      ]
+    },
+    {
+      "at": [
+        5,
+        0
+      ],
+      "line": "Start the clock when the pulse leaves the dish.",
+      "kind": "illustration",
+      "id": "radar--start-clock",
+      "beat": "development",
+      "action": "Start the clock as the outbound pulse leaves the tower.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf"
+      ]
+    },
+    {
+      "at": [
+        5,
+        1
+      ],
+      "line": "Stop it when the echo comes back.",
+      "kind": "illustration",
+      "id": "radar--stop-clock",
+      "beat": "development",
+      "action": "Freeze the dial when the echo returns to the same tower.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf"
+      ]
+    },
+    {
+      "at": [
+        5,
+        2
+      ],
+      "line": "The pulse has made two journeys, out and back.",
+      "kind": "illustration",
+      "id": "routes--two",
+      "beat": "development",
+      "action": "Use divided tracks to show the outgoing and returning signals on one round trip.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf"
+      ]
+    },
+    {
+      "at": [
+        5,
+        3
+      ],
+      "line": "A longer wait puts the drops further along the beam.",
+      "kind": "illustration",
+      "id": "radar--longer",
+      "beat": "development",
+      "action": "Show the moving hand against the same clock face to illustrate a longer round trip.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf"
+      ]
+    },
+    {
+      "at": [
+        5,
+        4
+      ],
+      "line": "Then you need the direction the dish was pointing.",
+      "kind": "illustration",
+      "id": "map--direction",
+      "beat": "development",
+      "action": "Superimpose the sampling direction on the location map.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://www.metoffice.gov.uk/research/weather/observations-research/radar-products"
+      ],
+      "callback": "Superimpose the sampling direction on the location map."
+    },
+    {
+      "at": [
+        5,
+        5
+      ],
+      "line": "Turn it a little and the next pulse samples a different stretch of sky.",
+      "kind": "illustration",
+      "id": "map--sweep",
+      "beat": "development",
+      "action": "Turn a narrow wedge about the fixed radar site to sample a new direction.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://www.metoffice.gov.uk/research/weather/observations-research/radar-products"
+      ]
+    },
+    {
+      "at": [
+        5,
+        6
+      ],
+      "line": "Build up those echoes around the dish and you have the beginnings of a rain map.",
+      "kind": "illustration",
+      "id": "map--filled",
+      "beat": "development",
+      "action": "Hold the resulting area of returns with the bus-stop location visible.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://www.metoffice.gov.uk/research/weather/observations-research/radar-products"
+      ]
+    },
+    {
+      "at": [
+        6,
+        0
+      ],
+      "line": "But when I look straight down at that map, I lose the height.",
+      "kind": "book",
+      "id": "book--height",
+      "beat": "development",
+      "action": "Return to the book's native side elevation to introduce the missing height.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        7,
+        0
+      ],
+      "line": "Imagine stretching a ribbon out from the dish at a shallow upward angle.",
+      "kind": "illustration",
+      "id": "earth--near",
+      "beat": "development",
+      "action": "Draw the upward beam; bracket the small clearance near the radar.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf"
+      ]
+    },
+    {
+      "at": [
+        7,
+        2
+      ],
+      "line": "Follow that ribbon away over the curved Earth.",
+      "kind": "illustration",
+      "id": "earth--far",
+      "beat": "development",
+      "action": "Travel out along the beam; compare the increasing clearance with the curved ground.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf"
+      ]
+    },
+    {
+      "at": [
+        7,
+        4
+      ],
+      "line": "Now put a shallow shower underneath the far end.",
+      "kind": "illustration",
+      "id": "earth--low-shower",
+      "beat": "development",
+      "action": "Place a low shower entirely underneath the distant beam, reaching the road.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf"
+      ]
+    },
+    {
+      "at": [
+        7,
+        6
+      ],
+      "line": "That's the opposite of our dry bus stop.",
+      "kind": "illustration",
+      "id": "radar--vertical",
+      "beat": "development",
+      "action": "Return to the original comparison where the upper rain actually intersects the beam.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf"
+      ],
+      "callback": "Return to the original comparison where the upper rain actually intersects the beam."
+    },
+    {
+      "at": [
+        8,
+        0
+      ],
+      "line": "All right.",
+      "kind": "illustration",
+      "id": "cloud--side",
+      "beat": "development",
+      "action": "Re-establish the cloud and the falling drops above the same shelter roof.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ],
+      "callback": "Re-establish the cloud and the falling drops above the same shelter roof."
+    },
+    {
+      "at": [
+        8,
+        2
+      ],
+      "line": "What's happening to one of those drops on its way down?",
+      "kind": "illustration",
+      "id": "macro--start",
+      "beat": "development",
+      "action": "Pick out one enlarged drop just below the cloud.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        9,
+        1
+      ],
+      "line": "It's falling into a layer of drier air.",
+      "kind": "illustration",
+      "id": "macro--drier",
+      "beat": "development",
+      "action": "Follow its path down into the drier layer.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        9,
+        2
+      ],
+      "line": "Water leaves its surface as vapour, so the drop gets smaller as it falls.",
+      "kind": "illustration",
+      "id": "macro--shrink",
+      "beat": "development",
+      "action": "Shrink the falling drop as surface water evaporates. The roof stays below it.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        9,
+        3
+      ],
+      "line": "If it evaporates completely, there's no drop left to splash on the roof.",
+      "kind": "illustration",
+      "id": "macro--gone",
+      "beat": "development",
+      "action": "Finish the shrinking movement and leave the roof visibly dry.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        9,
+        4
+      ],
+      "line": "The water is still there as an invisible gas in the air.",
+      "kind": "illustration",
+      "id": "macro--gas",
+      "beat": "development",
+      "action": "Leave the air visually clear where the liquid drop was; vapour is invisible.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        9,
+        5
+      ],
+      "line": "The streak you can actually see is made of falling particles that are still there, before they've disappeared.",
+      "kind": "illustration",
+      "id": "cloud--finger",
+      "beat": "development",
+      "action": "Trace the lowest visible liquid streak with a pointer, leaving clear air below.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        10,
+        0
+      ],
+      "line": "Does that tail hanging under the cloud have a name?",
+      "kind": "book",
+      "id": "book--tail",
+      "beat": "development",
+      "action": "Return to the signature book for the question about the name of the hanging feature.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        11,
+        0
+      ],
+      "line": "It's called virga.",
+      "kind": "illustration",
+      "id": "cloud--name",
+      "beat": "development",
+      "action": "Identify the trailing material as virga; move a pointer across its uneven hem.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        11,
+        3
+      ],
+      "line": "There's no shelf there catching the rain.",
+      "kind": "illustration",
+      "id": "cloud--side",
+      "beat": "development",
+      "action": "Remove the pointer so the empty air underneath the fall streak is visible.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ],
+      "callback": "Remove the pointer so the empty air underneath the fall streak is visible."
+    },
+    {
+      "at": [
+        11,
+        6
+      ],
+      "line": "From a map viewed from above, you can't inspect that gap at all.",
+      "kind": "illustration",
+      "id": "map--filled",
+      "beat": "development",
+      "action": "Return to the patch seen from above; this view hides the vertical gap.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://www.metoffice.gov.uk/research/weather/observations-research/radar-products"
+      ],
+      "callback": "Return to the patch seen from above; this view hides the vertical gap."
+    },
+    {
+      "at": [
+        12,
+        0
+      ],
+      "line": "Could we put something beside the bus stop that answers the question my umbrella actually cares about?",
+      "kind": "illustration",
+      "id": "street--gauge",
+      "beat": "development",
+      "action": "Pick out the ground instrument beside the stop after the plan view.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ],
+      "callback": "Pick out the ground instrument beside the stop after the plan view."
+    },
+    {
+      "at": [
+        13,
+        0
+      ],
+      "line": "Set a rain gauge on the ground.",
+      "kind": "illustration",
+      "id": "gauge--whole",
+      "beat": "development",
+      "action": "Reveal its collecting mouth at the top of the cutaway.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather"
+      ]
+    },
+    {
+      "at": [
+        13,
+        1
+      ],
+      "line": "A funnel guides rain into one of two little buckets balanced on a pivot.",
+      "kind": "illustration",
+      "id": "gauge--mechanism",
+      "beat": "development",
+      "action": "Open the model to expose the funnel above the two opposed buckets on one pivot.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather"
+      ]
+    },
+    {
+      "at": [
+        13,
+        2
+      ],
+      "line": "Watch what happens when we pour water into the funnel.",
+      "kind": "illustration",
+      "id": "gauge--pour",
+      "beat": "development",
+      "action": "Trace water through the funnel into the filling bucket.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather"
+      ]
+    },
+    {
+      "at": [
+        13,
+        3
+      ],
+      "line": "Once the first bucket fills enough, it tips, empties, and brings the other one into place.",
+      "kind": "illustration",
+      "id": "gauge--tip",
+      "beat": "development",
+      "action": "Tip the full bucket on the quiet click and release its water into the drain.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather"
+      ]
+    },
+    {
+      "at": [
+        13,
+        4
+      ],
+      "line": "The instrument counts the tips.",
+      "kind": "illustration",
+      "id": "gauge--count",
+      "beat": "development",
+      "action": "Advance the count to one and hold the changed position.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather"
+      ]
+    },
+    {
+      "at": [
+        13,
+        5
+      ],
+      "line": "It samples what lands in that opening.",
+      "kind": "illustration",
+      "id": "gauge--opening",
+      "beat": "development",
+      "action": "Trace the mouth of the gauge to show its limited sampling footprint.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather"
+      ]
+    },
+    {
+      "at": [
+        13,
+        6
+      ],
+      "line": "The radar, meanwhile, can see across places where there's no gauge at all.",
+      "kind": "illustration",
+      "id": "map--sweep",
+      "beat": "development",
+      "action": "Return to the rotating radar bearing across streets far beyond the gauge.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://www.metoffice.gov.uk/research/weather/observations-research/radar-products"
+      ],
+      "callback": "Return to the rotating radar bearing across streets far beyond the gauge."
+    },
+    {
+      "at": [
+        14,
+        0
+      ],
+      "line": "So if the gauge hasn't tipped, can I look at the radar map and announce I've spotted virga?",
+      "kind": "illustration",
+      "id": "sites--uncertain",
+      "beat": "development",
+      "action": "Show one gauge under one indicated patch as an incomplete diagnosis.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather",
+        "https://www.metoffice.gov.uk/research/weather/observations-research/radar-products"
+      ]
+    },
+    {
+      "at": [
+        15,
+        1
+      ],
+      "line": "Think about that bucket.",
+      "kind": "illustration",
+      "id": "gauge--partial",
+      "beat": "development",
+      "action": "Show some liquid in the bucket without a tip. One point of observation cannot identify virga.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather"
+      ]
+    },
+    {
+      "at": [
+        15,
+        3
+      ],
+      "line": "And the gauge sits in one spot.",
+      "kind": "illustration",
+      "id": "sites--uncertain",
+      "beat": "development",
+      "action": "Compare the tiny gauge location against the area of radar coverage.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather",
+        "https://www.metoffice.gov.uk/research/weather/observations-research/radar-products"
+      ],
+      "callback": "Compare the tiny gauge location against the area of radar coverage."
+    },
+    {
+      "at": [
+        15,
+        6
+      ],
+      "line": "In our drawing we get an extra piece of evidence.",
+      "kind": "illustration",
+      "id": "model--hinge",
+      "beat": "development",
+      "action": "Fold back the street map to inspect the missing vertical dimension.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ],
+      "callback": "Fold back the street map to inspect the missing vertical dimension."
+    },
+    {
+      "at": [
+        16,
+        0
+      ],
+      "line": "What's the evidence that settles it at this bus stop?",
+      "kind": "illustration",
+      "id": "street--trace",
+      "beat": "development",
+      "action": "Revisit the original gap and trace the falling streak to its edge.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ],
+      "callback": "Revisit the original gap and trace the falling streak to its edge."
+    },
+    {
+      "at": [
+        17,
+        0
+      ],
+      "line": "Follow the streak from the cloud to its ragged end.",
+      "kind": "illustration",
+      "id": "cloud--finger",
+      "beat": "payoff",
+      "action": "Follow the ragged lower edge from left to right.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ],
+      "callback": "Follow the ragged lower edge from left to right."
+    },
+    {
+      "at": [
+        17,
+        1
+      ],
+      "line": "The last drop shrinks away above the shelter.",
+      "kind": "illustration",
+      "id": "macro--last",
+      "beat": "payoff",
+      "action": "Enlarge the final drop as it shrinks away above the same shelter.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        17,
+        2
+      ],
+      "line": "Now pull back and leave the roof in view.",
+      "kind": "illustration",
+      "id": "section--wide",
+      "beat": "payoff",
+      "action": "Pull back to the selected, complete atmospheric section; keep the roof in view.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html",
+        "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather"
+      ],
+      "assetChoice": "virga-clear-gap"
+    },
+    {
+      "at": [
+        17,
+        3
+      ],
+      "line": "The radar found falling water up here.",
+      "kind": "illustration",
+      "id": "radar--range",
+      "beat": "payoff",
+      "action": "Follow the beam to its intersection with falling drops above the dry street.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf"
+      ],
+      "callback": "Follow the beam to its intersection with falling drops above the dry street."
+    },
+    {
+      "at": [
+        17,
+        4
+      ],
+      "line": "The gauge caught none down here.",
+      "kind": "illustration",
+      "id": "street--dry-gauge",
+      "beat": "payoff",
+      "action": "Follow the ground gauge leader to an enlarged dry funnel and empty buckets on the clause naming what it caught.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html"
+      ]
+    },
+    {
+      "at": [
+        17,
+        5
+      ],
+      "line": "Both observations fit the same moment.",
+      "kind": "illustration",
+      "id": "section--both",
+      "beat": "payoff",
+      "action": "Return to the full plate so both heights remain visible together; add the final art credit.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/unusual-cloud-formations",
+        "https://cloudatlas.wmo.int/en/clouds-supplementary-features-virga.html",
+        "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather"
+      ],
+      "assetChoice": "virga-clear-gap"
+    },
+    {
+      "at": [
+        17,
+        7
+      ],
+      "line": "Radar sweep or rain gauge?",
+      "kind": "illustration",
+      "id": "choice--instruments",
+      "beat": "outro",
+      "action": "Show the radar and gauge as the two complete options above the captions, with the credit reading on.",
+      "sources": [
+        "https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/research/library-and-archive/library/publications/factsheets/factsheet_15-weather-radar-2020_2023.pdf",
+        "https://weather.metoffice.gov.uk/learn-about/met-office-for-schools/other-content/other-resources/how-to-measure-the-weather"
+      ]
+    }
+  ]
+}

@@ -65,6 +65,19 @@
         "sha256": "5959e2f4eab7fdbaad9c6a7a55d145c3769348b267c6105467715d67064ccbc8",
         "finding": "name-the-clue-earlier"
       }
+    },
+    {
+      "id": "single-heading-through-fold",
+      "role": "director",
+      "mode": "keep",
+      "instruction": "When two labelled views fold into one another, give the transition one heading at a time. Keep the evidence and shared caption legible throughout the change of viewpoint.",
+      "test": "Decode phone-sized frames just before the fold, at its midpoint and immediately after it in each edition. Read the heading and name what changes in the picture at each point.",
+      "source": {
+        "episode": "rain-radar-virga",
+        "edition": "shorts",
+        "sha256": "434bae428e53c48a03468441f914af56fd6ba936ef0b67aa720a82f1185b3d2d",
+        "finding": "overlapping-map-headings"
+      }
     }
   ]
 }

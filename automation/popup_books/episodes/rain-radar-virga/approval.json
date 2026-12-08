@@ -1,0 +1,44 @@
+{
+  "decision": "release",
+  "run_id": 47954487995,
+  "run_attempt": 1,
+  "head_sha": "5f22ca57f73b8edbd3d98b22ebbd8e809eba8f9e",
+  "master_sha256": "4cf0e3f32059960d805c9f5bb3a2607c99b38d1e2ccd85ba937df97fc806f497",
+  "short_sha256": "d77ba55d140ea6451c3debc848144fc6b4b1e6bdc4917c6e708f2ef7a9d41972",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 0.5,
+        "observed": "At 0.00 s, falling streaks stop above the bus shelter; a yellow vertical bracket spans the clear air between the rain and roof. At 0.50 s both the “Dry gap” label and the complete opening question are legible. Independent offline ASR places “gap” at 0.44–0.58 s."
+      },
+      "explanation": {
+        "at_s": 2.0,
+        "observed": "The shelter stays in the same position. Inside a new ring above it a cyan drop is large at 2.00 s, a speck at 3.50 s and gone by 4.50 s. Independent ASR places “The drops are disappearing in dry air” at 1.96–4.26 s. A muted viewer can see that the drop disappears before reaching the roof."
+      },
+      "payoff": {
+        "at_s": 255.2917,
+        "observed": "At 250.12 s the wide shot locates the street below the hanging rain. At 252.96 s the beam intersects the distinct patch labelled Rain aloft during “The radar found falling water up here.” At 255.29 s an enlarged Empty buckets inset is linked to the gauge beside the shelter during “The gauge caught none down here.” At 259.92 s the credited wide presents sky and dry street together."
+      },
+      "captions": "The lower captions sit below the diagrams, including the inset gauge and the final two labelled instrument cards. The uninterrupted closing caption reads “Radar sweep or rain gauge?” in both the first and last question pages, one card for approximately 2.41 s. Both the choices and the artwork credit remain visible at 264.46 s. Read the actual caption.txt: TikTok includes #What10Things #RainRadar #Virga #RainGauge. The artwork credit is carried in the end frames.",
+      "warning_disposition": "89.167–96.833 s: angled ribbon anchored at the radar and the near-distance marker establish the comparison. 125.667–132.500 s: the cyan drop shrinks on the dashed trajectory over the dry shelter. 206.500–215.167 s: one map patch and one collection point stay visible during the caveat that their difference leaves the cause open. 215.167–221.500 s: the water remains below the tipping point in the cutaway. 221.500–231.833 s: map holds both the one gauge and the area observed aloft while their measurements are distinguished. 256.500–263.333 s: the credited wide holds both elevations through the resolution. The near-still warnings are cleared for these specific demonstrations. The 30.13 s “Locate the echo” title changes to a single “The street stays dry” heading on the 30.45, 30.72, 31.05 and 31.33 s frames as the map folds and reveals the shelter. On the second fold “One patch, one point” at 231.78 s gives way to one clean heading at 232.00, 232.35, 232.60 and 232.90 s.",
+      "sound": "Exact AAC payload, packet timing with per-packet hashes and decoded PCM all equal independently for this edition in both previews; original sound measurements, ASR and listening limitations apply to these new film bytes. Final QC integrated loudness -16.6 LUFS and true peak -1.2 dBTP. Exact AAC decode: -16.60 LUFS integrated, -1.23 dBTP. The independent 192 kHz scan located the maximum at 188.242 s and found zero full-scale crossings, including the 200 ms window centred there. The maximum fell during “Watch what happens when we pour water into the funnel.” The full-master ASR independently recovered the revised caveat “One coloured patch and a quiet gauge leave the cause open” at 211.42–214.50 s and both halves of the final radar/gauge proof at 251.90–256.02 s. The only interval below −45 dB for at least 0.8 s was the tail at 265.447–266.302 s after the last word. Offline, unprompted English Whisper aligned “gap” at 0.44–0.58 s and “The drops are disappearing in dry air” at 1.96–4.26 s; these are ASR estimates. No playback was available to assess voice identity, pronunciation, expressive delivery, perceived masking or subjective sound-picture synchrony."
+    },
+    "short": {
+      "hook": {
+        "at_s": 0.5,
+        "observed": "At 0.00 s, falling streaks stop above the bus shelter; a yellow vertical bracket spans the clear air between the rain and roof. At 0.50 s both the “Dry gap” label and the complete opening question are legible. Independent offline ASR places “gap” at 0.44–0.58 s."
+      },
+      "explanation": {
+        "at_s": 2.0,
+        "observed": "The shelter stays in the same position. Inside a new ring above it a cyan drop is large at 2.00 s, a speck at 3.50 s and gone by 4.50 s. Independent ASR places “The drops are disappearing in dry air” at 1.96–4.26 s. A muted viewer can see that the drop disappears before reaching the roof."
+      },
+      "payoff": {
+        "at_s": 129.3333,
+        "observed": "At 124.96 s the wide shot locates the street below the hanging rain. At 127.83 s the beam intersects the distinct patch labelled Rain aloft during “The radar found falling water up here.” At 129.33 s an enlarged Empty buckets inset is linked to the gauge beside the shelter during “The gauge caught none down here.” At 133.54 s the credited wide presents sky and dry street together."
+      },
+      "captions": "The lower captions sit below the diagrams, including the inset gauge and the final two labelled instrument cards. The uninterrupted closing caption reads “Radar sweep or rain gauge?” in both the first and last question pages, one card for approximately 2.41 s. Both the choices and the artwork credit remain visible at 139.29 s. Read the actual caption.txt: Shorts includes #WeatherRadar #Virga #RainGauge #What10Things #Shorts. The artwork credit is carried in the end frames.",
+      "warning_disposition": "63.833–70.667 s: the close-up tracks the drop decreasing in diameter in drier air above the roof. 131.333–138.167 s: the credited wide keeps beam, shower and clear air beneath the shower together as the verdict is spoken. Both near-still warnings are cleared. At 53.92/54.58 s the first splice takes the beam over the shelter to the side view; at 113.38/114.00 s the second returns from the map to the side view that answers the final question. The change of viewpoint preserves the bus stop on each side of both joins. The 30.13 s “Locate the echo” title changes to a single “The street stays dry” heading on the 30.45, 30.72, 31.05 and 31.33 s frames as the map folds and reveals the shelter.The pair selection omits the second master fold; the map at 113.45 s cuts directly to the dry street at 113.75 s. No title collision appeared at that splice.",
+      "sound": "Exact AAC payload, packet timing with per-packet hashes and decoded PCM all equal independently for this edition in both previews; original sound measurements, ASR and listening limitations apply to these new film bytes. Final QC integrated loudness -16.4 LUFS and true peak -1.2 dBTP. Exact AAC decode: -16.48 LUFS integrated, -1.23 dBTP. The independent 192 kHz scan located the maximum at 46.425 s and found zero full-scale crossings, including the 200 ms window centred there. The maximum fell during “What it's found is water out along the beam.” The two segment joins at 54.254 and 113.738 s retained the intended material: six 750 ms waveform windows around the three segment starts/ends matched the master at zero sample lag (correlations 0.9918–1.0000). ASR preserved the closing choice through 139.88 s. The only interval below −45 dB for at least 0.8 s was the tail at 140.290–141.161 s after the last word. Offline, unprompted English Whisper aligned “gap” at 0.44–0.58 s and “The drops are disappearing in dry air” at 1.96–4.26 s; these are ASR estimates. No playback was available to assess voice identity, pronunciation, expressive delivery, perceived masking or subjective sound-picture synchrony."
+    }
+  }
+}

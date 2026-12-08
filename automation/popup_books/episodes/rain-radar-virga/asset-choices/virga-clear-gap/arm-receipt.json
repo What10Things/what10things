@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "source": {
+    "repository": "What10Things/what10things",
+    "branch": "asset-options/rain-radar-virga",
+    "requestCommit": "1d33796d1735bb2a9835c0f4c042c71bac528200",
+    "requestPath": "automation/popup_books/asset-request.json",
+    "requestSha256": "845e202d1c49e97ca2d752e668b3c83c8840aa8e12533f37514b93551cc45fb8",
+    "codeCommit": "073c03eca46d46f6056cdd53014ee8b662a2fc22",
+    "runId": "47950738629",
+    "runAttempt": "1"
+  },
+  "requestId": "virga-clear-gap",
+  "status": "needs-artwork",
+  "revision": "75ce67e35ac9a786b862df02d24d453a2766e289a7d2a9d49f648b21c3e23b05",
+  "decision": {
+    "file": "asset-choices/virga-clear-gap/request.json",
+    "sha256": "7d23d42015899ea833c84a7b79cf514d6fd01fbd3ae83b7ae587711e5090b015"
+  },
+  "sheet": null,
+  "candidates": []
+}

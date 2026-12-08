@@ -1,0 +1,145 @@
+{
+  "series": "what10things-books",
+  "episode": "rain-radar-virga",
+  "edition": "tiktok",
+  "sha256": "4cf0e3f32059960d805c9f5bb3a2607c99b38d1e2ccd85ba937df97fc806f497",
+  "review_method": "Independently decoded each final MP4 at phone size across the opening, claims, folds, visual warnings, closing credits and relevant edit boundaries. Compared exact speech alignment and independent encoded audio measurements against the decoded picture.",
+  "limitations": [
+    "Phone-sized decoded frames, review contact sheets, timed captions and separate offline ASR on the exact mix were available. No audio playback was available for a perceptual sound-picture synchrony, delivery or pronunciation judgement.",
+    "The evidence was sampled around cues, joins and warnings. It does not constitute continuous real-time audiovisual playback.",
+    "Whisper rendered the term virga as “Verger”; the exact pronunciation cannot be judged from ASR.",
+    "Physical playback was unavailable. Perceived voice performance, pronunciation and sound-picture synchrony were unobserved. Comparable Short retention and reveal dips were unavailable."
+  ],
+  "decision": "release",
+  "brief_decision": "Preserve the bracket matching the first spoken clue. Continue the script trial until multiple comparable episodes have audience evidence. The director now has an explicit one-heading check for viewpoint transitions based on the held rain-radar fold.",
+  "findings": [
+    {
+      "id": "bracket-names-dry-gap",
+      "at_s": 0.5,
+      "role": "director",
+      "observed": "Rain stops above the shelter and the bracket marks exactly the gap named by the opening question. The shelter stays in place when the magnified drop vanishes.",
+      "viewer_effect": "The opening clue can be located on a muted phone-sized frame before the viewer has to learn the word virga.",
+      "action": "Keep the bracket, matching spoken noun and fixed visual reference at the change of scale.",
+      "disposition": "keep"
+    },
+    {
+      "id": "one-heading-through-the-fold",
+      "at_s": 31.05,
+      "role": "director",
+      "observed": "The 30.13 s “Locate the echo” title changes to a single “The street stays dry” heading on the 30.45, 30.72, 31.05 and 31.33 s frames as the map folds and reveals the shelter. On the second fold “One patch, one point” at 231.78 s gives way to one clean heading at 232.00, 232.35, 232.60 and 232.90 s.",
+      "viewer_effect": "The viewer can read the upper title at the same time as the lower caption while following the map into the street view.",
+      "action": "Keep one title layer through each animated change of viewpoint. Check phone frames before, midway through and after the fold on each surviving edition.",
+      "disposition": "keep"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "at_s": 2.0,
+      "evidence": "The shelter stays in the same position. Inside a new ring above it a cyan drop is large at 2.00 s, a speck at 3.50 s and gone by 4.50 s. Independent ASR places “The drops are disappearing in dry air” at 1.96–4.26 s. A muted viewer can see that the drop disappears before reaching the roof."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "at_s": 255.2917,
+      "evidence": "At 255.29 s the inset makes the two empty buckets identifiable. The subsequent wide at 259.92 s reconciles the high radar observation and the street below; there is no numerical total in this story."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "at_s": 252.9583,
+      "evidence": "At 250.12 s the wide shot locates the street below the hanging rain. At 252.96 s the beam intersects the distinct patch labelled Rain aloft during “The radar found falling water up here.” At 255.29 s an enlarged Empty buckets inset is linked to the gauge beside the shelter during “The gauge caught none down here.” At 259.92 s the credited wide presents sky and dry street together."
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "at_s": 264.4583,
+      "evidence": "The credit panel is above the complete single caption “Radar sweep or rain gauge?” at 264.46 s; the card spans roughly 2.41 s and both illustrated options stay visible."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "at_s": 0.5,
+      "evidence": "ASR on this exact encode places “gap” at 0.44–0.58 s. The 0.50 s frame shows the bracket touching the limits of the section labelled Dry gap. This is an observation of cue placement; this critique does not make a retention prediction."
+    }
+  ],
+  "sound_review": {
+    "sha256": "4cf0e3f32059960d805c9f5bb3a2607c99b38d1e2ccd85ba937df97fc806f497",
+    "sound": "Exact AAC payload, packet timing with per-packet hashes and decoded PCM all equal independently for this edition in both previews; original sound measurements, ASR and listening limitations apply to these new film bytes. Final QC integrated loudness -16.6 LUFS and true peak -1.2 dBTP. Exact AAC decode: -16.60 LUFS integrated, -1.23 dBTP. The independent 192 kHz scan located the maximum at 188.242 s and found zero full-scale crossings, including the 200 ms window centred there. The maximum fell during “Watch what happens when we pour water into the funnel.” The full-master ASR independently recovered the revised caveat “One coloured patch and a quiet gauge leave the cause open” at 211.42–214.50 s and both halves of the final radar/gauge proof at 251.90–256.02 s. The only interval below −45 dB for at least 0.8 s was the tail at 265.447–266.302 s after the last word. Offline, unprompted English Whisper aligned “gap” at 0.44–0.58 s and “The drops are disappearing in dry air” at 1.96–4.26 s; these are ASR estimates. No playback was available to assess voice identity, pronunciation, expressive delivery, perceived masking or subjective sound-picture synchrony.",
+    "warnings": [],
+    "observed_limitation": "Whisper rendered the term virga as “Verger”; the exact pronunciation cannot be judged from ASR.",
+    "closure_seconds": 265.04,
+    "hook_gap_asr_seconds": [
+      0.44,
+      0.58
+    ],
+    "first_answer_asr_seconds": [
+      1.96,
+      4.26
+    ],
+    "peak_window": {
+      "start": 188.142,
+      "end": 188.342,
+      "peak_dB": -1.2305,
+      "peak_time_s": 188.242,
+      "rms_dB": -16.204
+    },
+    "held_art_audio": [
+      {
+        "start_s": 89.167,
+        "end_s": 96.833,
+        "independent_asr": "Imagine stretching a ribbon out from the dish at a shallow upward angle. Close to the dish, it's fairly low. Follow the"
+      },
+      {
+        "start_s": 125.667,
+        "end_s": 132.5,
+        "independent_asr": "layer of dryer air. Water leaves its surface as vapor, so the drop gets smaller as it falls. If"
+      },
+      {
+        "start_s": 206.5,
+        "end_s": 215.167,
+        "independent_asr": "if the gauge hasn't tipped can I look at the radar map and announce a spot of Vergir. One coloured patch and a quiet gauge leave the cause open."
+      },
+      {
+        "start_s": 215.167,
+        "end_s": 221.5,
+        "independent_asr": "Think about that bucket. A little rain could have landed without filling it enough to tip,"
+      },
+      {
+        "start_s": 221.5,
+        "end_s": 231.833,
+        "independent_asr": "and the gauge sits in one spot. The radar is sampling part of the sky. Forecasters can compare the two measurements, but they're answering different questions."
+      },
+      {
+        "start_s": 256.5,
+        "end_s": 263.333,
+        "independent_asr": "Both observations fit the same moment. The gap under the rain is where the drops have already evaporated. radar"
+      }
+    ],
+    "matched_words": 776,
+    "expected_words": 795,
+    "asr_words": 796,
+    "original_edition_sha256": "82739607bf58d7ce99c4ac4c0efb76a582107b6747d29ccde63d467d43d27ab1",
+    "original_audio": {
+      "aac_sha256": "50d6ab34d07c2dfc9924a2a188a7fc801522e18448f0c4bb07090b735ce7d39c",
+      "packet_timing_and_hashes_sha256": "7a2d33e7d30766a84d3967ac036425cb8e6461a87d6fb88879a7d3dc499a8dcb",
+      "packet_count": 12482,
+      "decoded_float32_pcm_sha256": "9eb378dd2745a188de6a22a4ed3a47be66110ec4f898e33433b41c576ca2a90b"
+    },
+    "final_audio": {
+      "aac_sha256": "50d6ab34d07c2dfc9924a2a188a7fc801522e18448f0c4bb07090b735ce7d39c",
+      "packet_timing_and_hashes_sha256": "7a2d33e7d30766a84d3967ac036425cb8e6461a87d6fb88879a7d3dc499a8dcb",
+      "packet_count": 12482,
+      "decoded_float32_pcm_sha256": "9eb378dd2745a188de6a22a4ed3a47be66110ec4f898e33433b41c576ca2a90b"
+    },
+    "source_review_commit": "5f22ca57f73b8edbd3d98b22ebbd8e809eba8f9e",
+    "verification": "Exact AAC payload, packet timing with per-packet hashes and decoded PCM all equal independently for this edition in both previews; original sound measurements, ASR and listening limitations apply to these new film bytes. Final QC integrated loudness -16.6 LUFS and true peak -1.2 dBTP."
+  },
+  "publisher_caption": "Rain on the Radar Dry at the Bus Stop — Why's there a gap under that rain? #What10Things #RainRadar #Virga #RainGauge",
+  "preview_run": 47954487995,
+  "preview_attempt": 1,
+  "preview_commit": "5f22ca57f73b8edbd3d98b22ebbd8e809eba8f9e",
+  "opening_trial_context": "The private forecast snapshot was read at 19:45:49 UTC on 7 December, with the forecast aged 49h 43m 43s, 1h 43m 43s beyond 48 hours. The sliding-pitch observation from about 00:04 UTC that day is aged approximately 54.01 hours; its published source records the read only to the minute. These different ages and audiences were used to choose a cue to inspect; they do not establish an effect of the edit.",
+  "no_weakness_reason": "The prior heading collision has been repaired on this encode. The sampled clue, evidence, geometry, captions, credits and closing choice were identifiable. Sound playback and on-platform audience response remain separate limitations."
+}
