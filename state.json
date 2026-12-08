@@ -3070,6 +3070,38 @@
       "title": "Virga: why can weather radar show rain over a dry street?",
       "version": 1
     },
+    "items/4329fd2beb276fdc074f3fcc/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-1e/rain-radar-virga-1e844a3bb7ade2e8.png",
+      "bytes": 762395,
+      "headline_lines": [
+        "RAIN ABOVE",
+        "DRY BELOW"
+      ],
+      "height": 1920,
+      "input_hash": "fa8131b8f6eceab2e20478dafb02c4d827fb5cd8b800d7b10de4889d9e08d2e3",
+      "label": "WEATHER RADAR",
+      "prepared_at": "2026-12-08T00:47:02.063335+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "1e844a3bb7ade2e89e7e484336f0a1e9983a7d641be490ac127a9fc56fe310c4",
+      "slug": "rain-radar-virga",
+      "source_key": "popup:2026-12-08:rain-radar-virga",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/rain-radar-virga/art.mjs",
+          "ref": "fe7e83c31a709b75cd07f9728e1e875a9f8a7e6c",
+          "sha256": "d5fe28259864fa3c3fe61a1cccdaafed846559a42271414f45f3173cffea35ff"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "fe7e83c31a709b75cd07f9728e1e875a9f8a7e6c",
+        "run_id": 47956500549,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/4329fd2beb276fdc074f3fcc/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-d7/rain-radar-virga-youtube-short-d77ba55d140ea645.mp4"
     },
@@ -4110,9 +4142,9 @@
       ]
     }
   },
-  "generation": 350,
+  "generation": 351,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-08T00:46:55.814904+00:00",
+  "updated_at": "2026-12-08T00:47:02.420758+00:00",
   "writer_id": "2929654926324a17990b547a4ff6a6b5"
 }
