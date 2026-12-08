@@ -196,7 +196,6 @@ function hinge(g,p,t){
   wideStreet(g,p,t,'trace');
   const h=Math.cos(ease(t/.95)*Math.PI/2);
   if(h>.01){g.save();g.translate(0,570);g.scale(1,h);g.translate(0,-570);mapLayer(g,0,'map');g.restore()}
-  if(h>.15)plate(g,'Turn the map','ONE STREET   /   PAPER SECTION');
 }
 function curved(g,p,mode){
   wash(g,C.dark,'#567383','#bec1a5');
