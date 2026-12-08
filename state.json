@@ -3054,6 +3054,17 @@
       "title": "How can a narrowboat go uphill without a crane?",
       "width": 720
     },
+    "items/4329fd2beb276fdc074f3fcc/buffer.json": {
+      "attempted_at": "2026-12-08T00:46:29.764886+00:00",
+      "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+      "description": "Weather radar can pick up falling rain that never reaches a bus stop. Follow a drop through dry air and see why a rain gauge below can tell a different story.\n\n#WeatherRadar #Virga #RainGauge #What10Things #Shorts",
+      "due_at": "2026-12-09T19:00:00+00:00",
+      "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-d7/rain-radar-virga-youtube-short-d77ba55d140ea645.mp4",
+      "source_key": "popup:2026-12-08:rain-radar-virga",
+      "status": "confirm_remote",
+      "title": "Virga: why can weather radar show rain over a dry street?",
+      "version": 1
+    },
     "items/4329fd2beb276fdc074f3fcc/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-d7/rain-radar-virga-youtube-short-d77ba55d140ea645.mp4"
     },
@@ -4094,9 +4105,9 @@
       ]
     }
   },
-  "generation": 341,
+  "generation": 342,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-08T00:46:26.279494+00:00",
+  "updated_at": "2026-12-08T00:46:30.101726+00:00",
   "writer_id": "2929654926324a17990b547a4ff6a6b5"
 }
