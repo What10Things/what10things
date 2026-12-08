@@ -3057,7 +3057,7 @@
     "items/4329fd2beb276fdc074f3fcc/buffer.json": {
       "attempted_at": "2026-12-08T00:46:29.764886+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-08T00:46:33.464852+00:00",
+      "checked_at": "2026-12-08T00:46:45.908763+00:00",
       "description": "Weather radar can pick up falling rain that never reaches a bus stop. Follow a drop through dry air and see why a rain gauge below can tell a different story.\n\n#WeatherRadar #Virga #RainGauge #What10Things #Shorts",
       "due_at": "2026-12-09T19:00:00.000Z",
       "external_link": null,
@@ -4110,9 +4110,9 @@
       ]
     }
   },
-  "generation": 346,
+  "generation": 347,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-08T00:46:43.206245+00:00",
+  "updated_at": "2026-12-08T00:46:46.242628+00:00",
   "writer_id": "2929654926324a17990b547a4ff6a6b5"
 }
