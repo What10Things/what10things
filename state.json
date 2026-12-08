@@ -3153,7 +3153,7 @@
     "items/d7712fc8aeeeebd9cf06ad8f/buffer.json": {
       "attempted_at": "2026-12-03T15:09:20.792330+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-07T00:30:43.167569+00:00",
+      "checked_at": "2026-12-08T00:46:06.512801+00:00",
       "description": "Why did an own goal end a European final before the clock ran out? Explore Liverpool versus Alaves in the 2001 UEFA Cup final and the golden-goal rule.\n\n#Liverpool #UEFACup #FootballHistory #What10Things #Shorts",
       "due_at": "2026-12-08T13:00:00.000Z",
       "external_link": null,
@@ -3632,9 +3632,9 @@
       ]
     }
   },
-  "generation": 336,
+  "generation": 337,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-08T00:46:03.632266+00:00",
+  "updated_at": "2026-12-08T00:46:06.849567+00:00",
   "writer_id": "2929654926324a17990b547a4ff6a6b5"
 }
