@@ -3829,7 +3829,7 @@
     },
     "summary.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-08T07:47:00.338022+00:00",
+      "checked_at": "2026-12-08T23:38:36.168446+00:00",
       "covers_applied_to_youtube": false,
       "covers_prepared": 21,
       "issues": [],
@@ -3896,7 +3896,7 @@
         {
           "attempted_at": "2026-12-06T00:15:15.556250+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-08T07:46:42.809855+00:00",
+          "checked_at": "2026-12-08T23:38:22.259722+00:00",
           "description": "Where have you heard Joanna Page without seeing her face? Discover another side of the Gavin and Stacey actor's work in this animated explainer.\n\n#JoannaPage #GavinAndStacey #BritishTV #What10Things #Shorts",
           "due_at": "2026-12-11T13:00:00.000Z",
           "external_link": null,
@@ -3944,7 +3944,7 @@
         {
           "attempted_at": "2026-12-05T00:38:27.074274+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-08T07:46:45.340743+00:00",
+          "checked_at": "2026-12-08T23:38:25.035934+00:00",
           "description": "Why do wrestling fans recognise the same performer under three different names? Explore Bronson Reed's wrestling identities in this short animated explainer.\n\n#BronsonReed #ProWrestling #WrestlingHistory #What10Things #Shorts",
           "due_at": "2026-12-09T13:00:00.000Z",
           "external_link": null,
@@ -4014,7 +4014,7 @@
         {
           "attempted_at": "2026-12-05T15:47:21.875530+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-08T07:46:47.885579+00:00",
+          "checked_at": "2026-12-08T23:38:27.919555+00:00",
           "description": "Why did Manchester United play home games at Manchester City's ground? Explore this unusual chapter in Manchester football history.\n\n#ManchesterUnited #ManchesterCity #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-10T13:00:00.000Z",
           "external_link": null,
@@ -4078,7 +4078,7 @@
         {
           "attempted_at": "2026-12-08T00:46:29.764886+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-08T07:46:50.329386+00:00",
+          "checked_at": "2026-12-08T23:38:30.511478+00:00",
           "description": "Weather radar can pick up falling rain that never reaches a bus stop. Follow a drop through dry air and see why a rain gauge below can tell a different story.\n\n#WeatherRadar #Virga #RainGauge #What10Things #Shorts",
           "due_at": "2026-12-09T19:00:00.000Z",
           "external_link": null,
@@ -4094,7 +4094,7 @@
         {
           "attempted_at": "2026-12-07T00:23:06.196950+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-08T07:46:52.705518+00:00",
+          "checked_at": "2026-12-08T23:38:33.566951+00:00",
           "description": "What did Leomie Anderson want to do before she stepped onto a catwalk? Explore the British model's earlier ambition in this short animated explainer.\n\n#LeomieAnderson #BritishFashion #Modelling #What10Things #Shorts",
           "due_at": "2026-12-12T13:00:00.000Z",
           "external_link": null,
@@ -4126,41 +4126,41 @@
         {
           "attempted_at": "2026-12-03T15:09:20.792330+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-08T07:46:55.246863+00:00",
+          "checked_at": "2026-12-08T23:38:15.251044+00:00",
           "description": "Why did an own goal end a European final before the clock ran out? Explore Liverpool versus Alaves in the 2001 UEFA Cup final and the golden-goal rule.\n\n#Liverpool #UEFACup #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-08T13:00:00.000Z",
-          "external_link": null,
+          "external_link": "https://www.youtube.com/shorts/AZzPh5-_D_U",
           "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-60/alaves-liverpool-golden-goal-606b5a1e2311c536.mp4",
           "post_id": "6b1186240e91d24230d82f1c",
-          "remote_status": "scheduled",
-          "sent_at": null,
+          "remote_status": "sent",
+          "sent_at": "2026-12-08T13:04:50.741Z",
           "source_key": "backfill:6b0c483d7409e3e8628c5a10",
-          "status": "queued",
+          "status": "sent",
           "title": "How an own goal ended the 2001 UEFA Cup final",
           "version": 1
         },
         {
           "attempted_at": "2026-12-07T00:30:18.444262+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-08T07:46:57.802278+00:00",
+          "checked_at": "2026-12-08T23:38:18.068619+00:00",
           "description": "Goal-line technology helped settle Harry Kane’s close-range shot against Arsenal in 2016. Move a model football past the paint to see how David Ospina could be inside his goal and still make the save.\n\nWhat10Things studio · Original editorial illustrations · Project artwork · https://github.com/What10Things/what10things\nWhat10Things studio · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things\n\n#HarryKane #NorthLondonDerby #GoalLineTechnology #What10Things #Shorts",
           "due_at": "2026-12-08T19:00:00.000Z",
-          "external_link": null,
+          "external_link": "https://www.youtube.com/shorts/n7WTvPlYFMs",
           "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-59/north-london-derby-goal-line-youtube-short-5959e2f4eab7fdba.mp4",
           "post_id": "6b15fe1de64ea5ccb4f8dfec",
-          "remote_status": "scheduled",
-          "sent_at": null,
+          "remote_status": "sent",
+          "sent_at": "2026-12-08T19:04:17.756Z",
           "source_key": "popup:2026-12-07:north-london-derby-goal-line",
-          "status": "queued",
+          "status": "sent",
           "title": "Spurs vs Arsenal: why didn’t Harry Kane’s 2016 goal-line shot count?",
           "version": 1
         }
       ]
     }
   },
-  "generation": 379,
+  "generation": 380,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-08T23:38:33.815599+00:00",
+  "updated_at": "2026-12-08T23:38:36.412739+00:00",
   "writer_id": "bfb0543996644fc68b0fa4ac45f35eef"
 }
