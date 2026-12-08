@@ -3054,6 +3054,9 @@
       "title": "How can a narrowboat go uphill without a crane?",
       "width": 720
     },
+    "items/4329fd2beb276fdc074f3fcc/host.json": {
+      "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-d7/rain-radar-virga-youtube-short-d77ba55d140ea645.mp4"
+    },
     "items/48b435df89936c12e7d64193/buffer.json": {
       "attempted_at": "2026-12-05T00:38:27.074274+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
@@ -4074,9 +4077,9 @@
       ]
     }
   },
-  "generation": 339,
+  "generation": 340,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-08T00:46:14.047782+00:00",
+  "updated_at": "2026-12-08T00:46:23.537365+00:00",
   "writer_id": "2929654926324a17990b547a4ff6a6b5"
 }
