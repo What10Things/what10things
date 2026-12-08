@@ -1,0 +1,28 @@
+{
+  "title": "Echo above the street",
+  "view": "Single section with the sampled shaft over the town",
+  "kind": "scene",
+  "width": 1080,
+  "height": 1920,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "virga dry gap rain street",
+    "virga",
+    "rain shaft",
+    "weather radar",
+    "rain cloud street",
+    "Single section with the sampled shaft over the town",
+    "Show a side-on atmospheric section: falling rain streaks end in mid-air over a clearly dry street; an oblique radar sample intersects the rain above the dry gap.",
+    "rain ending above pavement",
+    "uninterrupted clear gap between last drops and street",
+    "radar sample aloft"
+  ],
+  "source": "What10Things original production artwork",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "id": "commissioned-893664568cabe57489b57f88f969e76bd4dfe59970d9199e61298c58e1840457",
+  "sha256": "893664568cabe57489b57f88f969e76bd4dfe59970d9199e61298c58e1840457",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-893664568cabe57489b57f88f969e76bd4dfe59970d9199e61298c58e1840457/art.svg"
+}

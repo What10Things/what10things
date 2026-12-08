@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "id": "virga-clear-gap",
+  "brief": {
+    "id": "virga-clear-gap",
+    "query": "virga dry gap rain street",
+    "action": "Show a side-on atmospheric section: falling rain streaks end in mid-air over a clearly dry street; an oblique radar sample intersects the rain above the dry gap.",
+    "kind": "scene",
+    "queries": [
+      "virga",
+      "rain shaft",
+      "weather radar",
+      "rain cloud street"
+    ],
+    "mustShow": [
+      "rain ending above pavement",
+      "uninterrupted clear gap between last drops and street",
+      "radar sample aloft"
+    ],
+    "dataClass": "public",
+    "directions": [
+      "A continuous side elevation across a town with radar at left, a rain curtain above the roofs and a dry pavement below.",
+      "A gauge observer's close view of an empty collector under the evaporating streaks, with an inset side section of the radar sample.",
+      "A weather illustrator's cut-paper landscape, radar dish on a hill and a section window magnifying the clear gap above a street."
+    ]
+  },
+  "directions": [
+    "A continuous side elevation across a town with radar at left, a rain curtain above the roofs and a dry pavement below.",
+    "A gauge observer's close view of an empty collector under the evaporating streaks, with an inset side section of the radar sample.",
+    "A weather illustrator's cut-paper landscape, radar dish on a hill and a section window magnifying the clear gap above a street."
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Echo above the street",
+      "view": "Single section with the sampled shaft over the town",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "893664568cabe57489b57f88f969e76bd4dfe59970d9199e61298c58e1840457",
+      "id": "option-1",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/893664568cabe57489b57f88f969e76bd4dfe59970d9199e61298c58e1840457.svg"
+    },
+    {
+      "label": "The empty collector",
+      "view": "Ground observer with radar inset",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "3183f8aec68cd643146aafdfb6159dd4ef8b3fd89bd87e22cdbd31d3fc1f4e28",
+      "id": "option-2",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/3183f8aec68cd643146aafdfb6159dd4ef8b3fd89bd87e22cdbd31d3fc1f4e28.svg"
+    },
+    {
+      "label": "Reading the gap",
+      "view": "Town section with enlarged ground-to-shaft inset",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "459ab99d934636a16ce6970d583328bf258876cad9ea1d892d6d18040cb46004",
+      "id": "option-3",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/459ab99d934636a16ce6970d583328bf258876cad9ea1d892d6d18040cb46004.svg"
+    }
+  ],
+  "sheet": "files/bfeb4c04fb6c700fc34bc32b3fcdaf76fca8dd1ad01a766dccfb44fb15f9bc88.png",
+  "rejection": "No bank match for the requested subject and asset type.",
+  "selection": {
+    "candidateId": "option-1",
+    "assetId": "commissioned-893664568cabe57489b57f88f969e76bd4dfe59970d9199e61298c58e1840457",
+    "reason": "The amber line runs from the radar dome into the rain shaft. Both its ragged lower edge and the empty collector beside the shelter stay visible in one section. The second view shrinks the radar to an inset; the third covers the air gap with its loupe.",
+    "from": "generated",
+    "reviewRevision": "c7502d7ecde926a2a03255c7f39fb7860e8b56c03d4ed296c5af0abbff899d47",
+    "sha256": "893664568cabe57489b57f88f969e76bd4dfe59970d9199e61298c58e1840457"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": null,
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "9fbdd1c5b7dc665651dc91dbb99546b7665342aaa79fc8047ee02bee545b292b"
+}
