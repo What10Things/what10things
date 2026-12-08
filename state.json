@@ -3829,9 +3829,9 @@
     },
     "summary.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-07T00:30:55.322754+00:00",
+      "checked_at": "2026-12-08T00:47:04.939098+00:00",
       "covers_applied_to_youtube": false,
-      "covers_prepared": 20,
+      "covers_prepared": 21,
       "issues": [],
       "records": [
         {
@@ -3896,7 +3896,7 @@
         {
           "attempted_at": "2026-12-06T00:15:15.556250+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-07T00:30:24.843598+00:00",
+          "checked_at": "2026-12-08T00:46:36.547157+00:00",
           "description": "Where have you heard Joanna Page without seeing her face? Discover another side of the Gavin and Stacey actor's work in this animated explainer.\n\n#JoannaPage #GavinAndStacey #BritishTV #What10Things #Shorts",
           "due_at": "2026-12-11T13:00:00.000Z",
           "external_link": null,
@@ -3944,7 +3944,7 @@
         {
           "attempted_at": "2026-12-05T00:38:27.074274+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-07T00:30:28.144649+00:00",
+          "checked_at": "2026-12-08T00:46:39.598554+00:00",
           "description": "Why do wrestling fans recognise the same performer under three different names? Explore Bronson Reed's wrestling identities in this short animated explainer.\n\n#BronsonReed #ProWrestling #WrestlingHistory #What10Things #Shorts",
           "due_at": "2026-12-09T13:00:00.000Z",
           "external_link": null,
@@ -4014,7 +4014,7 @@
         {
           "attempted_at": "2026-12-05T15:47:21.875530+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-07T00:30:31.441281+00:00",
+          "checked_at": "2026-12-08T00:46:42.886624+00:00",
           "description": "Why did Manchester United play home games at Manchester City's ground? Explore this unusual chapter in Manchester football history.\n\n#ManchesterUnited #ManchesterCity #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-10T13:00:00.000Z",
           "external_link": null,
@@ -4030,32 +4030,32 @@
         {
           "attempted_at": "2026-12-03T00:37:45.499104+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-07T00:30:34.441893+00:00",
+          "checked_at": "2026-12-07T19:55:23.106900+00:00",
           "description": "How could Ipswich Town lose the last game and still win the UEFA Cup? Explore the two-legged 1981 final against AZ in this animated football-history explainer.\n\n#IpswichTown #UEFACup #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-07T13:00:00.000Z",
-          "external_link": null,
+          "external_link": "https://www.youtube.com/shorts/SghAhVh5OcI",
           "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-44/ipswich-az-two-legged-final-4426332c81ef11fc.mp4",
           "post_id": "6b10b9dccc18dc552b8b1b1f",
-          "remote_status": "scheduled",
-          "sent_at": null,
+          "remote_status": "sent",
+          "sent_at": "2026-12-07T13:04:39.940Z",
           "source_key": "backfill:6b0c4a83f3fb62025645823d",
-          "status": "queued",
+          "status": "sent",
           "title": "How Ipswich lost the final game but won the UEFA Cup",
           "version": 1
         },
         {
           "attempted_at": "2026-12-06T00:40:51.592070+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-07T00:30:37.152112+00:00",
+          "checked_at": "2026-12-08T00:46:00.371595+00:00",
           "description": "Chelsea and Liverpool shared the Premier League lead after five matches in September 2021. Lay their scorecards side by side to see why the table still printed Chelsea first.\n\n#Chelsea #Liverpool #PremierLeague #What10Things #Shorts",
           "due_at": "2026-12-07T19:00:00.000Z",
-          "external_link": null,
+          "external_link": "https://www.youtube.com/shorts/CP2VETS7V80",
           "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-7b/premier-league-table-tiebreak-youtube-short-7bbea7fbe0b7c29f.mp4",
           "post_id": "6b14af161c202fc1dc3b9d1f",
-          "remote_status": "scheduled",
-          "sent_at": null,
+          "remote_status": "sent",
+          "sent_at": "2026-12-07T19:04:19.324Z",
           "source_key": "popup:2026-12-06:premier-league-table-tiebreak",
-          "status": "queued",
+          "status": "sent",
           "title": "Why did Chelsea appear above Liverpool when both were joint first in 2021?",
           "version": 1
         },
@@ -4076,9 +4076,25 @@
           "version": 1
         },
         {
+          "attempted_at": "2026-12-08T00:46:29.764886+00:00",
+          "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+          "checked_at": "2026-12-08T00:46:45.908763+00:00",
+          "description": "Weather radar can pick up falling rain that never reaches a bus stop. Follow a drop through dry air and see why a rain gauge below can tell a different story.\n\n#WeatherRadar #Virga #RainGauge #What10Things #Shorts",
+          "due_at": "2026-12-09T19:00:00.000Z",
+          "external_link": null,
+          "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-d7/rain-radar-virga-youtube-short-d77ba55d140ea645.mp4",
+          "post_id": "6b17536947d203cbe2cb68ff",
+          "remote_status": "scheduled",
+          "sent_at": null,
+          "source_key": "popup:2026-12-08:rain-radar-virga",
+          "status": "queued",
+          "title": "Virga: why can weather radar show rain over a dry street?",
+          "version": 1
+        },
+        {
           "attempted_at": "2026-12-07T00:23:06.196950+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-07T00:30:39.933413+00:00",
+          "checked_at": "2026-12-08T00:46:48.914591+00:00",
           "description": "What did Leomie Anderson want to do before she stepped onto a catwalk? Explore the British model's earlier ambition in this short animated explainer.\n\n#LeomieAnderson #BritishFashion #Modelling #What10Things #Shorts",
           "due_at": "2026-12-12T13:00:00.000Z",
           "external_link": null,
@@ -4110,7 +4126,7 @@
         {
           "attempted_at": "2026-12-03T15:09:20.792330+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-07T00:30:43.167569+00:00",
+          "checked_at": "2026-12-08T00:46:52.117637+00:00",
           "description": "Why did an own goal end a European final before the clock ran out? Explore Liverpool versus Alaves in the 2001 UEFA Cup final and the golden-goal rule.\n\n#Liverpool #UEFACup #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-08T13:00:00.000Z",
           "external_link": null,
@@ -4126,7 +4142,7 @@
         {
           "attempted_at": "2026-12-07T00:30:18.444262+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-07T00:30:46.043129+00:00",
+          "checked_at": "2026-12-08T00:46:55.413201+00:00",
           "description": "Goal-line technology helped settle Harry Kane’s close-range shot against Arsenal in 2016. Move a model football past the paint to see how David Ospina could be inside his goal and still make the save.\n\nWhat10Things studio · Original editorial illustrations · Project artwork · https://github.com/What10Things/what10things\nWhat10Things studio · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things\n\n#HarryKane #NorthLondonDerby #GoalLineTechnology #What10Things #Shorts",
           "due_at": "2026-12-08T19:00:00.000Z",
           "external_link": null,
@@ -4142,9 +4158,9 @@
       ]
     }
   },
-  "generation": 351,
+  "generation": 352,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-08T00:47:02.420758+00:00",
+  "updated_at": "2026-12-08T00:47:05.308473+00:00",
   "writer_id": "2929654926324a17990b547a4ff6a6b5"
 }
