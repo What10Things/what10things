@@ -1,0 +1,1575 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "at": [
+        0,
+        0
+      ],
+      "id": "field-0-0",
+      "line": "A throw-in. Surely she's offside?",
+      "kind": "illustration",
+      "beat": "hook",
+      "scene": {
+        "title": "Direct from the hands",
+        "lens": "hands",
+        "flight": "opening",
+        "footer": "One opponent beyond number 9"
+      },
+      "action": "Overhead restart in the inset above a live play diagram. Number 9 stands beyond the second-last opponent before the ball crosses the line.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ],
+      "assetChoice": "two-hands-at-touchline"
+    },
+    {
+      "at": [
+        1,
+        0
+      ],
+      "id": "field-1-0",
+      "line": "Watch who touches it.",
+      "kind": "illustration",
+      "beat": "clue",
+      "scene": {
+        "title": "Direct from the hands",
+        "lens": "hands",
+        "flight": "opening",
+        "footer": "Trace the pass to the receiver"
+      },
+      "action": "On the exact same field, the ball moves from touchline to number 9. Keep the frozen hands as a release reference.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ],
+      "assetChoice": "two-hands-at-touchline"
+    },
+    {
+      "at": [
+        1,
+        1
+      ],
+      "id": "field-1-1",
+      "line": "Straight from the thrower to her boot.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Direct from the hands",
+        "lens": "hands",
+        "flight": "opening",
+        "footer": "Straight to number 9"
+      },
+      "action": "Continue the ball on the same continuous timebase; no intervening touch.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ],
+      "assetChoice": "two-hands-at-touchline"
+    },
+    {
+      "at": [
+        1,
+        2
+      ],
+      "id": "field-1-2",
+      "line": "She can play on.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Play continues",
+        "lens": "trap",
+        "flight": "original",
+        "footer": "Direct throw-in",
+        "annotate": "shirt"
+      },
+      "action": "Direct throw-in. Play continues. Show the trap detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        1,
+        4
+      ],
+      "id": "field-1-4",
+      "line": "There's only the keeper between her and the goal.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Count towards goal",
+        "lens": "count",
+        "flight": "arrived",
+        "footer": "Only the keeper is nearer the goal"
+      },
+      "action": "Only the keeper is nearer the goal. Count towards goal. Show the count detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        1,
+        5
+      ],
+      "id": "field-1-5",
+      "line": "The defender she's just slipped behind wants a flag.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Where is the defender?",
+        "lens": "gone",
+        "flight": "arrived",
+        "footer": "Blue 4 is behind red 9"
+      },
+      "action": "Blue 4 is behind red 9. Where is the defender?. Show the gone detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        1,
+        6
+      ],
+      "id": "field-1-6",
+      "line": "But if the ball comes to her directly from a throw-in, there's no offside offence.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "A direct throw",
+        "lens": "hands",
+        "flight": "original",
+        "footer": "No offside offence from this throw"
+      },
+      "action": "No offside offence from this throw. A direct throw. Show the hands detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ],
+      "assetChoice": "two-hands-at-touchline"
+    },
+    {
+      "at": [
+        1,
+        7
+      ],
+      "id": "field-1-7",
+      "line": "Keep an eye on that red boot.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Keep the red boot here",
+        "lens": "grass",
+        "flight": "arrived",
+        "footer": "Same receiver. Same spot."
+      },
+      "action": "Same receiver. Same spot.. Keep the red boot here. Show the grass detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        2,
+        0
+      ],
+      "id": "book-2-0",
+      "line": "Let's see the throw properly.",
+      "kind": "book",
+      "beat": "development",
+      "action": "Open the book on the overhead thrower to reconstruct the restart.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/",
+        "https://www.theifab.com/laws/latest/the-throw-in/"
+      ]
+    },
+    {
+      "at": [
+        3,
+        0
+      ],
+      "id": "field-3-0",
+      "line": "The ball went out across the touchline off a blue player.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "The last blue touch",
+        "lens": null,
+        "flight": null,
+        "footer": "The whole ball crosses the line",
+        "detail": "restart",
+        "mode": "out"
+      },
+      "action": "The whole ball crosses the line. Keep the white line fixed through the change of state.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-throw-in/"
+      ]
+    },
+    {
+      "at": [
+        3,
+        1
+      ],
+      "id": "field-3-1",
+      "line": "Red get to bring it back from the spot where it went out.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "The restart spot",
+        "lens": null,
+        "flight": null,
+        "footer": "Red restart where it went out",
+        "detail": "restart",
+        "mode": "spot"
+      },
+      "action": "Red restart where it went out. Keep the white line fixed through the change of state.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-throw-in/"
+      ]
+    },
+    {
+      "at": [
+        3,
+        2
+      ],
+      "id": "field-3-2",
+      "line": "Our thrower faces the pitch.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Facing the pitch",
+        "lens": null,
+        "flight": null,
+        "footer": "The thrower faces the field",
+        "detail": "restart",
+        "mode": "hands"
+      },
+      "action": "The thrower faces the field. Keep the white line fixed through the change of state.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-throw-in/"
+      ],
+      "assetChoice": "two-hands-at-touchline"
+    },
+    {
+      "at": [
+        3,
+        3
+      ],
+      "id": "field-3-3",
+      "line": "Both feet have some part touching the line or the ground outside it.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Both feet grounded",
+        "lens": null,
+        "flight": null,
+        "footer": "Part of each foot is on the line",
+        "detail": "restart",
+        "mode": "feet"
+      },
+      "action": "Part of each foot is on the line. Keep the white line fixed through the change of state.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-throw-in/"
+      ]
+    },
+    {
+      "at": [
+        3,
+        4
+      ],
+      "id": "field-3-4",
+      "line": "She takes the ball behind her head and sends it over with both hands.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Over the head",
+        "lens": null,
+        "flight": null,
+        "footer": "Both hands deliver the throw",
+        "detail": "restart",
+        "mode": "over"
+      },
+      "action": "Both hands deliver the throw. Keep the white line fixed through the change of state.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-throw-in/"
+      ]
+    },
+    {
+      "at": [
+        3,
+        5
+      ],
+      "id": "field-3-5",
+      "line": "Follow the ball across the white line.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Across the touchline",
+        "lens": null,
+        "flight": null,
+        "footer": "Follow the ball into the pitch",
+        "detail": "restart",
+        "mode": "cross"
+      },
+      "action": "Follow the ball into the pitch. Keep the white line fixed through the change of state.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-throw-in/"
+      ]
+    },
+    {
+      "at": [
+        3,
+        6
+      ],
+      "id": "field-3-6",
+      "line": "It's in play as soon as it enters the pitch.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Back in play",
+        "lens": null,
+        "flight": null,
+        "footer": "The ball enters the field",
+        "detail": "restart",
+        "mode": "in"
+      },
+      "action": "The ball enters the field. Keep the white line fixed through the change of state.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-throw-in/"
+      ]
+    },
+    {
+      "at": [
+        3,
+        7
+      ],
+      "id": "field-3-7",
+      "line": "Our striker doesn't have to wait for it to bounce.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "It can be taken first time",
+        "lens": "trap",
+        "flight": "arrived",
+        "footer": "No bounce required"
+      },
+      "action": "No bounce required. It can be taken first time. Show the trap detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        4,
+        0
+      ],
+      "id": "book-4-0",
+      "line": "Hang on. If she's allowed to stand there, what would change if her mate kicked it?",
+      "kind": "book",
+      "beat": "development",
+      "action": "Turn from an overhead throw to an ordinary foot pass in the book.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/",
+        "https://www.theifab.com/laws/latest/the-throw-in/"
+      ]
+    },
+    {
+      "at": [
+        5,
+        0
+      ],
+      "id": "field-5-0",
+      "line": "Put the ball just inside the pitch instead.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Move the ball inside",
+        "lens": "boot",
+        "flight": "ball",
+        "footer": "Now the ball starts on the pitch",
+        "pass": true
+      },
+      "action": "Now the ball starts on the pitch. Move the ball inside. Show the boot detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        5,
+        2
+      ],
+      "id": "field-5-2",
+      "line": "Same striker, same defender, same keeper.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Keep the players fixed",
+        "lens": "stadium",
+        "flight": "ball",
+        "footer": "Change only the delivery",
+        "pass": true
+      },
+      "action": "Change only the delivery. Keep the players fixed. Show the stadium detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        5,
+        3
+      ],
+      "id": "field-5-3",
+      "line": "Her team-mate plays a pass with her foot.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Open-play pass",
+        "lens": "boot",
+        "flight": "ball",
+        "footer": "Number 2 plays the ball",
+        "pass": true
+      },
+      "action": "Number 2 plays the ball. Open-play pass. Show the boot detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        5,
+        4
+      ],
+      "id": "field-5-4",
+      "line": "Freeze it as her boot first touches the ball.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Freeze at contact",
+        "lens": "contact",
+        "flight": "ball",
+        "footer": "First contact with the boot",
+        "frozen": true,
+        "pass": true
+      },
+      "action": "First contact with the boot. Freeze at contact. Show the contact detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        5,
+        5
+      ],
+      "id": "field-5-5",
+      "line": "The striker is in the blue team's half.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Attacking half",
+        "lens": "gone",
+        "flight": "ball",
+        "footer": "Blue defend the right-hand goal",
+        "frozen": true,
+        "annotate": "goal",
+        "pass": true
+      },
+      "action": "Blue defend the right-hand goal. Attacking half. Show the gone detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        5,
+        6
+      ],
+      "id": "field-5-6",
+      "line": "She's nearer their goal line than the ball and the second-last opponent.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Compare their positions",
+        "lens": "gone",
+        "flight": "ball",
+        "footer": "Nearer goal than ball and blue 4",
+        "frozen": true,
+        "pass": true
+      },
+      "action": "Nearer goal than ball and blue 4. Compare their positions. Show the gone detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        5,
+        8
+      ],
+      "id": "field-5-8",
+      "line": "When she plays the pass, she's committed an offside offence.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Now she plays it",
+        "lens": "trap",
+        "flight": "travel",
+        "footer": "Number 9 plays the pass",
+        "pass": true
+      },
+      "action": "Number 9 plays the pass. Now she plays it. Show the trap detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        5,
+        9
+      ],
+      "id": "field-5-9",
+      "line": "The defending side get an indirect free kick.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Indirect free kick",
+        "lens": "restart-kick",
+        "flight": "arrived",
+        "footer": "Offside offence",
+        "pass": true
+      },
+      "action": "Offside offence. Indirect free kick. Show the restart-kick detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        6,
+        0
+      ],
+      "id": "book-6-0",
+      "line": "Why say second-last opponent?",
+      "kind": "book",
+      "beat": "development",
+      "action": "Turn the book to a comparison of the two opposing players.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/",
+        "https://www.theifab.com/laws/latest/the-throw-in/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        0
+      ],
+      "id": "field-7-0",
+      "line": "Count back from the goal line with me.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Count from the goal",
+        "lens": "count",
+        "flight": "ball",
+        "footer": "Start nearest the goal line",
+        "annotate": "goal",
+        "pass": true
+      },
+      "action": "Start nearest the goal line. Count from the goal. Show the count detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        1
+      ],
+      "id": "field-7-1",
+      "line": "In our drawing the first blue shirt belongs to the keeper.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "First: the goalkeeper",
+        "lens": "count",
+        "flight": "ball",
+        "footer": "Blue 1 is nearest to goal",
+        "pass": true
+      },
+      "action": "Blue 1 is nearest to goal. First: the goalkeeper. Show the count detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        2
+      ],
+      "id": "field-7-2",
+      "line": "The next blue shirt belongs to the defender.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Next: the defender",
+        "lens": "count",
+        "flight": "ball",
+        "footer": "Blue 4 sets the second-last line",
+        "pass": true
+      },
+      "action": "Blue 4 sets the second-last line. Next: the defender. Show the count detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        3
+      ],
+      "id": "field-7-3",
+      "line": "Now swap their jobs in the picture.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Swap their positions",
+        "lens": "swap",
+        "flight": "ball",
+        "footer": "Defender covers. Keeper comes out.",
+        "swap": true,
+        "swapMotion": true,
+        "pass": true
+      },
+      "action": "Defender covers. Keeper comes out.. Swap their positions. Show the swap detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        7,
+        5
+      ],
+      "id": "field-7-5",
+      "line": "The keeper is now the second-last opponent.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Still second-last",
+        "lens": "swap",
+        "flight": "ball",
+        "footer": "The line now runs through blue 1",
+        "swap": true,
+        "pass": true
+      },
+      "action": "The line now runs through blue 1. Still second-last. Show the swap detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        8,
+        0
+      ],
+      "id": "book-8-0",
+      "line": "So the photograph I need is the one where the striker gets the ball?",
+      "kind": "book",
+      "beat": "development",
+      "action": "A new page compares two moments from a foot pass.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/",
+        "https://www.theifab.com/laws/latest/the-throw-in/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        0
+      ],
+      "id": "field-9-0",
+      "line": "Try these two pictures.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Two moments",
+        "lens": "wait",
+        "flight": "ball",
+        "footer": "First look at the moment of the pass",
+        "receiver": "level",
+        "pass": true
+      },
+      "action": "First look at the moment of the pass. Two moments. Show the wait detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        1
+      ],
+      "id": "field-9-1",
+      "line": "In the first, the passer's boot meets the ball.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "At the first touch",
+        "lens": "contact",
+        "flight": "ball",
+        "footer": "Number 9 is level at first contact",
+        "receiver": "level",
+        "frozen": true,
+        "pass": true
+      },
+      "action": "Number 9 is level at first contact. At the first touch. Show the contact detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        2
+      ],
+      "id": "field-9-2",
+      "line": "The striker is level with the second-last opponent.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Level at the pass",
+        "lens": "wait",
+        "flight": "ball",
+        "footer": "Match the two shirt positions",
+        "receiver": "level",
+        "pass": true
+      },
+      "action": "Match the two shirt positions. Level at the pass. Show the wait detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        3
+      ],
+      "id": "field-9-3",
+      "line": "In the next, she's sprinted clear to collect it.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Then runs clear",
+        "lens": "trap",
+        "flight": "travel",
+        "footer": "Number 9 overtakes the line",
+        "receiver": "run",
+        "pass": true
+      },
+      "action": "Number 9 overtakes the line. Then runs clear. Show the trap detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        4
+      ],
+      "id": "field-9-4",
+      "line": "If you only saw picture two you'd think she'd stolen a yard.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "The finishing picture",
+        "lens": "gone",
+        "flight": "arrived",
+        "footer": "Arrival alone cannot settle this",
+        "frozen": true,
+        "pass": true
+      },
+      "action": "Arrival alone cannot settle this. The finishing picture. Show the gone detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        5
+      ],
+      "id": "field-9-5",
+      "line": "Slide back to the first touch of that pass.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Back to first touch",
+        "lens": "wait",
+        "flight": "ball",
+        "footer": "Level when her team-mate played it",
+        "receiver": "level",
+        "frozen": true,
+        "pass": true
+      },
+      "action": "Level when her team-mate played it. Back to first touch. Show the wait detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        6
+      ],
+      "id": "field-9-6",
+      "line": "She was level then, so she can run onto it.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Run onto the pass",
+        "lens": "boot",
+        "flight": "travel",
+        "footer": "The ball takes time to arrive",
+        "receiver": "run",
+        "pass": true
+      },
+      "action": "The ball takes time to arrive. Run onto the pass. Show the boot detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        9,
+        8
+      ],
+      "id": "field-9-8",
+      "line": "The players don't have to hold their poses until it arrives.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Nobody has to stand still",
+        "lens": "trap",
+        "flight": "arrived",
+        "footer": "Red 9 finishes clear",
+        "pass": true
+      },
+      "action": "Red 9 finishes clear. Nobody has to stand still. Show the trap detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        10,
+        0
+      ],
+      "id": "field-10-0",
+      "line": "And if the pass goes to somebody else?",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Someone else receives",
+        "lens": "stadium",
+        "flight": "ball",
+        "footer": "A different receiving player",
+        "winger": true,
+        "pass": true
+      },
+      "action": "A different receiving player. Someone else receives. Show the stadium detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        11,
+        0
+      ],
+      "id": "field-11-0",
+      "line": "Imagine the ball rolling away from her to a winger who was onside.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "The winger receives",
+        "lens": "boot",
+        "flight": "rolled",
+        "footer": "Red 11 starts onside",
+        "winger": true,
+        "pass": true
+      },
+      "action": "Red 11 starts onside. The winger receives. Show the boot detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        11,
+        1
+      ],
+      "id": "field-11-1",
+      "line": "The striker stands clear, challenges nobody and blocks nobody's view.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Number 9 stands clear",
+        "lens": "grass",
+        "flight": "rolled",
+        "footer": "No challenge. Clear sight line.",
+        "winger": "hold",
+        "pass": true
+      },
+      "action": "No challenge. Clear sight line.. Number 9 stands clear. Show the grass detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        11,
+        3
+      ],
+      "id": "field-11-3",
+      "line": "The winger can carry on.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "The winger continues",
+        "lens": "stadium",
+        "flight": "rolled",
+        "footer": "The ball stays with red 11",
+        "winger": "run",
+        "pass": true
+      },
+      "action": "The ball stays with red 11. The winger continues. Show the stadium detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        11,
+        4
+      ],
+      "id": "field-11-4",
+      "line": "Now send our original pass back to the striker and let her trap it.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Send it to the striker",
+        "lens": "trap",
+        "flight": "travel",
+        "footer": "This time number 9 plays it",
+        "pass": true
+      },
+      "action": "This time number 9 plays it. Send it to the striker. Show the trap detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        11,
+        5
+      ],
+      "id": "field-11-5",
+      "line": "You can point to the moment she gets involved.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Involvement",
+        "lens": "trap",
+        "flight": "arrived",
+        "footer": "The ball rests against her boot",
+        "frozen": true,
+        "pass": true
+      },
+      "action": "The ball rests against her boot. Involvement. Show the trap detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        11,
+        6
+      ],
+      "id": "field-11-6",
+      "line": "That's why we kept the freeze of the pass and the picture of the red boot.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Before and after",
+        "lens": "contact",
+        "flight": "ball",
+        "footer": "At first contact: position",
+        "frozen": true,
+        "pass": true
+      },
+      "action": "At first contact: position. Before and after. Show the contact detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        11,
+        7
+      ],
+      "id": "field-11-7",
+      "line": "One shows her position and the other shows what she did.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Now the touch",
+        "lens": "trap",
+        "flight": "arrived",
+        "footer": "On reception: involvement",
+        "frozen": true,
+        "pass": true
+      },
+      "action": "On reception: involvement. Now the touch. Show the trap detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        12,
+        0
+      ],
+      "id": "field-12-0",
+      "line": "Back to our throw-in.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Another touch",
+        "lens": "hands",
+        "flight": "ball",
+        "footer": "Look between thrower and receiver",
+        "relay": true
+      },
+      "action": "Look between thrower and receiver. Another touch. Show the hands detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ],
+      "assetChoice": "two-hands-at-touchline"
+    },
+    {
+      "at": [
+        13,
+        0
+      ],
+      "id": "field-13-0",
+      "line": "Watch the red player underneath the flight of the throw.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Watch number 7",
+        "lens": "head",
+        "flight": "tohead",
+        "footer": "A red team-mate is under the flight",
+        "relay": true
+      },
+      "action": "A red team-mate is under the flight. Watch number 7. Show the head detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        13,
+        1
+      ],
+      "id": "field-13-1",
+      "line": "The ball brushes her head on its way to the striker.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "The glancing header",
+        "lens": "head",
+        "flight": "header",
+        "footer": "The ball touches number 7",
+        "relay": true
+      },
+      "action": "The ball touches number 7. The glancing header. Show the head detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        13,
+        3
+      ],
+      "id": "field-13-3",
+      "line": "Freeze it right there.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Freeze the header",
+        "lens": "head",
+        "flight": "header",
+        "footer": "Check the line at this touch",
+        "relay": true,
+        "frozen": true
+      },
+      "action": "Check the line at this touch. Freeze the header. Show the head detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        13,
+        4
+      ],
+      "id": "field-13-4",
+      "line": "Our striker is still beyond the ball and the second-last opponent.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Beyond at the touch",
+        "lens": "gone",
+        "flight": "header",
+        "footer": "Number 9 beyond ball and blue 4",
+        "relay": true,
+        "frozen": true
+      },
+      "action": "Number 9 beyond ball and blue 4. Beyond at the touch. Show the gone detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        13,
+        5
+      ],
+      "id": "field-13-5",
+      "line": "This time she isn't receiving the throw directly.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "An indirect route",
+        "lens": "head",
+        "flight": "afterhead",
+        "footer": "A team-mate touched the throw",
+        "relay": true
+      },
+      "action": "A team-mate touched the throw. An indirect route. Show the head detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        13,
+        6
+      ],
+      "id": "field-13-6",
+      "line": "When she takes the ball on her boot, the decision is offside.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Offside on reception",
+        "lens": "trap",
+        "flight": "after",
+        "footer": "Number 9 plays the headed ball",
+        "relay": true
+      },
+      "action": "Number 9 plays the headed ball. Offside on reception. Show the trap detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        13,
+        7
+      ],
+      "id": "field-13-7",
+      "line": "Nobody had to move the striker.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "The striker stayed put",
+        "lens": "grass",
+        "flight": "after",
+        "footer": "Only the intervening touch changed",
+        "relay": true
+      },
+      "action": "Only the intervening touch changed. The striker stayed put. Show the grass detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        14,
+        0
+      ],
+      "id": "book-14-0",
+      "line": "Could the same header set her free if she timed the run differently?",
+      "kind": "book",
+      "beat": "development",
+      "action": "Turn the book back to the header to test a later run.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/",
+        "https://www.theifab.com/laws/latest/the-throw-in/"
+      ]
+    },
+    {
+      "at": [
+        15,
+        0
+      ],
+      "id": "field-15-0",
+      "line": "Wind back to just before the header.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Before the header",
+        "lens": "head",
+        "flight": "tohead",
+        "footer": "Watch the receiver this time",
+        "relay": true,
+        "receiver": "level"
+      },
+      "action": "Watch the receiver this time. Before the header. Show the head detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        15,
+        1
+      ],
+      "id": "field-15-1",
+      "line": "Let the striker wait level with the second-last opponent.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Wait level",
+        "lens": "wait",
+        "flight": "header",
+        "footer": "Match the second-last opponent",
+        "relay": true,
+        "receiver": "level"
+      },
+      "action": "Match the second-last opponent. Wait level. Show the wait detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        15,
+        2
+      ],
+      "id": "field-15-2",
+      "line": "Now the ball meets her team-mate's head.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "At the header",
+        "lens": "head",
+        "flight": "header",
+        "footer": "Still level when head meets ball",
+        "relay": true,
+        "receiver": "level",
+        "frozen": true
+      },
+      "action": "Still level when head meets ball. At the header. Show the head detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        15,
+        3
+      ],
+      "id": "field-15-3",
+      "line": "Only then does she go past the blue shirt and bring the ball down.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Run after the touch",
+        "lens": "trap",
+        "flight": "afterhead",
+        "footer": "Number 9 runs clear",
+        "relay": true,
+        "receiver": "run"
+      },
+      "action": "Number 9 runs clear. Run after the touch. Show the trap detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        15,
+        4
+      ],
+      "id": "field-15-4",
+      "line": "She was level at the touch that mattered.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Back to the header",
+        "lens": "wait",
+        "flight": "header",
+        "footer": "Level at this touch",
+        "relay": true,
+        "receiver": "level",
+        "frozen": true
+      },
+      "action": "Level at this touch. Back to the header. Show the wait detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        15,
+        5
+      ],
+      "id": "field-15-5",
+      "line": "Look at the two finishing pictures side by side.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Same finish",
+        "lens": null,
+        "flight": null,
+        "footer": "Both strikers finish beyond blue 4",
+        "detail": "pair",
+        "mode": "finish"
+      },
+      "action": "Show both arrivals side by side, with number 9 ahead and the ball at her feet.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        15,
+        7
+      ],
+      "id": "field-15-7",
+      "line": "To tell them apart you need the earlier frame, when head and ball met.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Different starts",
+        "lens": null,
+        "flight": null,
+        "footer": "Look at the moment of the header",
+        "detail": "pair",
+        "mode": "start"
+      },
+      "action": "Show both headers at the same size. In one panel red 9 is level; in the other she is beyond blue 4.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        16,
+        0
+      ],
+      "id": "field-16-0",
+      "line": "Give me the original decision again.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Back to the throw",
+        "lens": "hands",
+        "flight": "ball",
+        "footer": "Follow it from the hands"
+      },
+      "action": "Follow it from the hands. Back to the throw. Show the hands detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ],
+      "assetChoice": "two-hands-at-touchline"
+    },
+    {
+      "at": [
+        17,
+        0
+      ],
+      "id": "field-17-0",
+      "line": "Follow the ball all the way from the thrower's hands.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "scene": {
+        "title": "Trace the direct route",
+        "lens": "hands",
+        "flight": "travel",
+        "footer": "No intervening player"
+      },
+      "action": "No intervening player. Trace the direct route. Show the hands detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ],
+      "assetChoice": "two-hands-at-touchline"
+    },
+    {
+      "at": [
+        17,
+        1
+      ],
+      "id": "field-17-1",
+      "line": "Straight to the red boot, play on.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "scene": {
+        "title": "Straight to the boot",
+        "lens": "trap",
+        "flight": "original",
+        "footer": "Direct throw-in: play on"
+      },
+      "action": "Direct throw-in: play on. Straight to the boot. Show the trap detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        17,
+        2
+      ],
+      "id": "field-17-2",
+      "line": "Put a red head in the middle and you need one more picture.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Insert a header",
+        "lens": "head",
+        "flight": "tohead",
+        "footer": "One new touch to judge",
+        "relay": true
+      },
+      "action": "One new touch to judge. Insert a header. Show the head detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        17,
+        3
+      ],
+      "id": "field-17-3",
+      "line": "Stop at the header and check where the striker was.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "The decisive frame",
+        "lens": "head",
+        "flight": "header",
+        "footer": "Freeze as red 7 meets the ball",
+        "relay": true,
+        "frozen": true
+      },
+      "action": "Freeze as red 7 meets the ball. The decisive frame. Show the head detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        17,
+        4
+      ],
+      "id": "field-17-4",
+      "line": "In our first version she was already beyond the ball and the second-last opponent.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Beyond at the header",
+        "lens": "gone",
+        "flight": "header",
+        "footer": "Red 9 was already beyond blue 4",
+        "relay": true,
+        "frozen": true
+      },
+      "action": "Red 9 was already beyond blue 4. Beyond at the header. Show the gone detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        17,
+        5
+      ],
+      "id": "field-17-5",
+      "line": "In our second she waited level and ran after the touch.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "scene": {
+        "title": "Level at the header",
+        "lens": "wait",
+        "flight": "afterhead",
+        "footer": "Red 9 waits, then runs",
+        "relay": true,
+        "receiver": "run"
+      },
+      "action": "Red 9 waits, then runs. Level at the header. Show the wait detail above the plan and hold the receiver and second-last opponent on shared pitch coordinates.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        17,
+        6
+      ],
+      "id": "field-17-6",
+      "line": "Same boot, same finish.",
+      "kind": "illustration",
+      "beat": "development",
+      "scene": {
+        "title": "Same finish",
+        "lens": null,
+        "flight": null,
+        "footer": "",
+        "detail": "pair",
+        "mode": "finish",
+        "credits": true
+      },
+      "action": "Compare matching finishing positions. The two marked beginnings explain the different calls.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    },
+    {
+      "at": [
+        17,
+        7
+      ],
+      "id": "field-17-7",
+      "line": "Which frame would you freeze?",
+      "kind": "illustration",
+      "beat": "outro",
+      "scene": {
+        "title": "Which frame?",
+        "lens": null,
+        "flight": null,
+        "footer": "",
+        "detail": "pair",
+        "mode": "start",
+        "credits": true
+      },
+      "action": "End on the earlier two header frames; preserve the closing caption and credit lines.",
+      "sources": [
+        "https://www.theifab.com/laws/latest/offside/"
+      ]
+    }
+  ]
+}

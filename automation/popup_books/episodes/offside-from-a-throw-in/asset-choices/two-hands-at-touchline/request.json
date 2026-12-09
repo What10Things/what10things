@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "two-hands-at-touchline",
+  "brief": {
+    "id": "two-hands-at-touchline",
+    "query": "football",
+    "action": "Identify the football throw-in before the ball leaves the hands. Show a footballer holding a football above the head in both hands, clear of the head. The rest of the pitch can be animated independently.",
+    "kind": "cutout",
+    "queries": [
+      "football throw-in overhead two hands",
+      "football player throw ball from touchline",
+      "hands overhead football"
+    ],
+    "mustShow": [
+      "two bent arms reaching up to the SAME football",
+      "a recognisable stitched football above the head",
+      "hands, ball and head legible in silhouette"
+    ],
+    "dataClass": "public",
+    "directions": [
+      "A straight-on cropped portrait with two arms forming a strong arch beneath the ball",
+      "A wide three-quarter full-length throwing stance with both feet on the ground",
+      "A large close detail from behind with the ball and both hands framing the top of the head"
+    ]
+  },
+  "directions": [
+    "A straight-on cropped portrait with two arms forming a strong arch beneath the ball",
+    "A wide three-quarter full-length throwing stance with both feet on the ground",
+    "A large close detail from behind with the ball and both hands framing the top of the head"
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "The arch of two arms",
+      "view": "Straight-on waist-up paper portrait",
+      "ext": "svg",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "89c228a0bd0f5250bb9b571f3185a59ff2052db355df36074857b528b821a690",
+      "id": "option-1",
+      "width": 1152,
+      "height": 1152,
+      "kind": "cutout",
+      "file": "files/89c228a0bd0f5250bb9b571f3185a59ff2052db355df36074857b528b821a690.svg"
+    },
+    {
+      "label": "Feet and throw",
+      "view": "Slightly oblique full figure with grounded boots",
+      "ext": "svg",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "cdb6bf082772fe588125396a9c55c7d23ca99d834cbe97842ac73340bb12bfd7",
+      "id": "option-2",
+      "width": 1152,
+      "height": 1152,
+      "kind": "cutout",
+      "file": "files/cdb6bf082772fe588125396a9c55c7d23ca99d834cbe97842ac73340bb12bfd7.svg"
+    },
+    {
+      "label": "Behind the throw",
+      "view": "Tight rear view across the upper back",
+      "ext": "svg",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "dc14397a566b5547faae5efad69993299b37216f362f2b308438e51457b9b994",
+      "id": "option-3",
+      "width": 1152,
+      "height": 1152,
+      "kind": "cutout",
+      "file": "files/dc14397a566b5547faae5efad69993299b37216f362f2b308438e51457b9b994.svg"
+    }
+  ],
+  "sheet": "files/5d1ec0607611b90c3ded469903bf7064a721a8ec07f99255f8ee0d5d8e11e2f7.png",
+  "rejection": "Isolated panelled ball and supporter with separate empty hands cannot show the spoken throw-in cue.",
+  "selection": {
+    "candidateId": "option-1",
+    "assetId": "commissioned-89c228a0bd0f5250bb9b571f3185a59ff2052db355df36074857b528b821a690",
+    "reason": "The front view shows each hand on a different edge of the same panelled ball with daylight above the forehead. The waist crop keeps the grip large beside the pitch diagram and still shows the red shirt.",
+    "from": "generated",
+    "reviewRevision": "4492b98389dc8f0009831922894f460d42f122ff7ad442c5ba4729d65721051d",
+    "sha256": "89c228a0bd0f5250bb9b571f3185a59ff2052db355df36074857b528b821a690"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": {
+    "sheet": "files/db254f1e8d167305a5f3649b003b732473c425ef40d99db37d58e252c3663ca5.png",
+    "ids": [
+      "props-panelled-football",
+      "commissioned-b10d183a6bbebd8002de9ecd545b4b37ca84961dc48b390a5fc8f74000ed8630",
+      "commissioned-ab5220ef879f1e5ef22887390ffce2247024e1d234604c88b6b9267e44154921",
+      "people-referee-whistle",
+      "people-supporter-arms-up",
+      "people-sports-fan-section"
+    ],
+    "reason": "Isolated panelled ball and supporter with separate empty hands cannot show the spoken throw-in cue."
+  },
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "885230b7c71fa04270ffd68efe8680886cd3ef35c5928070476e691e42084525"
+}
