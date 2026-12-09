@@ -1,0 +1,44 @@
+{
+  "head_sha": "03f254af8d319c469391a066d1f9cf2a9e2c465b",
+  "run_id": 48196296938,
+  "run_attempt": 1,
+  "decision": "release",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 0.5,
+        "observed": "On frame one, a red thrower has both hands on the ball over her head. On the pitch red 9 is beyond blue 4 with blue 1 between her and the goal. At 0.50 s the thrower's inset, ball and opening caption are visible together. Offline transcription places the words ‘throw in’ at 0.12–0.52 s on this encode."
+      },
+      "explanation": {
+        "at_s": 4.5,
+        "observed": "At 1.00 s the ball has left the touchline. At 2.50 s its dotted trail curves across the same pitch. At 3.50 s it is approaching the striker and at 4.50 s the trace reaches red 9 directly on ‘Straight from the thrower to her boot.’ At 8.00 s the upper inset shows the red boot and ball, with ‘Play continues’ above the pitch. Independent ASR finishes ‘she can play on’ by 7.76 s."
+      },
+      "payoff": {
+        "at_s": 268.375,
+        "observed": "At 200.54 s ‘The ball brushes her head’ coincides with the enlarged ball at red 7’s forehead. At 215.79 s red 9 receives beyond blue 4 in the first version. At 234.21 s the header is frozen with 9 level with 4 in the second version, before 9 runs. At 268.38 s ‘Stop at the header’ coincides with red 7’s contact and the marked position of 9. At 280.08 s both comparison columns show 9 beyond 4 at arrival. The final question changes those same columns to the instant of the header: beyond on the left, level on the right."
+      },
+      "captions": "The whole question ‘Which frame would you freeze?’ remains on one lower card for its 1.904 s cue, legible at 281.96 and 282.96 s. The labelled comparisons and end-card credits sit above the captions. The publisher's actual caption.txt contains #What10Things #ThrowIn #Offside #AThrowInBeyondTheDefence. End frames contain all three catalogue credits: What10Things studio commissioned, original and AI-generated editorial illustrations, each marked Project artwork.",
+      "warning_disposition": "21.667–28.333 s: boot, grass reference and fixed receiver hold while the viewer is asked to remember this location. 79.833–86.500 s: frozen red 9 beyond ball and blue 4 while their positions are compared. 114.333–124.667 s: keeper and covering defender change places, then hold while the line through blue 1 identifies the new second-last opponent. 155.833–162.167 s: the wide shows the winger and stationary striker as two possible receivers. 165.833–174.333 s: the pass reaches the other red player while 9 stands clear, leaving the challenge and sight line unobstructed. These frames convey the position or comparison named in the dialogue.",
+      "sound": "Decoded this edition independently. Integrated -16.60 LUFS, true peak -1.30 dBTP at 257.873s on ‘ball’. The 192kHz scan of 257.773–257.973s measured -1.298 dBTP and -11.96 dB RMS; zero full-scale samples anywhere. No interval below −45 dB for 800 ms before the closing tail. Unprompted full-file ASR independently located ‘throw in’ at 0.12–0.52s, ‘Straight from the thrower to her boot’ at 4.36–6.10s and ‘She can play on’ ending at 7.76s. Both independent local excerpt transcriptions recovered ‘Which frame would you freeze?’. Full-file ASR placed the final word endpoint near 282.60s. Timing maps the opening rustle to frame zero and replay clicks to 73.840 and 204.810s. No speaker or headphone playback. Pronunciation, prosody, naturalness, voice identity, audible masking and perceived foley synchrony remain unobserved. Both offline models agreed on the substantive first answer and final question. The models disagreed on offside/outside in the opening and misread ‘Watch who touches it’. ASR supports word timing but cannot settle how those words sounded."
+    },
+    "short": {
+      "hook": {
+        "at_s": 0.5,
+        "observed": "On frame one, a red thrower has both hands on the ball over her head. On the pitch red 9 is beyond blue 4 with blue 1 between her and the goal. At 0.50 s the thrower's inset, ball and opening caption are visible together. Offline transcription places the words ‘throw in’ at 0.12–0.52 s on this encode."
+      },
+      "explanation": {
+        "at_s": 4.5,
+        "observed": "At 1.00 s the ball has left the touchline. At 2.50 s its dotted trail curves across the same pitch. At 3.50 s it is approaching the striker and at 4.50 s the trace reaches red 9 directly on ‘Straight from the thrower to her boot.’ At 8.00 s the upper inset shows the red boot and ball, with ‘Play continues’ above the pitch. Independent ASR finishes ‘she can play on’ by 7.76 s."
+      },
+      "payoff": {
+        "at_s": 141.0833,
+        "observed": "At 73.25 s ‘The ball brushes her head’ coincides with the enlarged ball at red 7’s forehead. At 88.50 s red 9 receives beyond blue 4 in the first version. At 106.88 s the header is frozen with 9 level with 4 in the second version, before 9 runs. At 141.08 s ‘Stop at the header’ coincides with red 7’s contact and the marked position of 9. At 152.79 s both comparison columns show 9 beyond 4 at arrival. The final question changes those same columns to the instant of the header: beyond on the left, level on the right."
+      },
+      "captions": "The whole question ‘Which frame would you freeze?’ remains on one lower card for its 1.904 s cue, legible at 154.67 and 155.67 s. The labelled comparisons and end-card credits sit above the captions. The publisher's actual caption.txt contains #ThrowIn #Offside #FootballRules #What10Things #Shorts. End frames contain all three catalogue credits: What10Things studio commissioned, original and AI-generated editorial illustrations, each marked Project artwork.",
+      "warning_disposition": "21.667–28.333 s: boot, grass reference and fixed receiver hold while the viewer is asked to remember this location. 50.000–56.667 s: the freeze shows red 9 beyond the ball and blue 4 when the ball is passed. Both stills preserve the comparison. The 28.23 s splice goes from the fixed boot at 27.88 to the pop-up thrower at 28.58 s before the new question. The 64.35 s splice cuts from the blue restart at 64.00 to the thrower at 64.71 s as the narration returns to the throw-in. No overlapping titles visible across these joins.",
+      "sound": "Decoded this edition independently. Integrated -16.54 LUFS, true peak -1.04 dBTP at 24.527s on ‘back’. The 192kHz scan of 24.427–24.627s measured -1.043 dBTP and -12.69 dB RMS; zero full-scale samples anywhere. No interval below −45 dB for 800 ms before the closing tail. Unprompted full-file ASR independently located ‘throw in’ at 0.12–0.52s, ‘Straight from the thrower to her boot’ at 4.34–6.10s and ‘She can play on’ ending at 7.76s. Both independent local excerpt transcriptions recovered ‘Which frame would you freeze?’. Full-file ASR placed the final word endpoint near 155.58s. Timing maps the opening rustle to frame zero and replay clicks to 43.945 and 77.505s. Both joins at 28.232 and 64.346s preserve the start of the next source segment; 750ms decoded windows from 60ms after each boundary correlated 1.000 and 0.996 with their source. No speaker or headphone playback. Pronunciation, prosody, naturalness, voice identity, audible masking and perceived foley synchrony remain unobserved. Both offline models agreed on the substantive first answer and final question. The models disagreed on offside/outside in the opening and misread ‘Watch who touches it’. ASR supports word timing but cannot settle how those words sounded."
+    }
+  },
+  "master_sha256": "91a72431484f64eccaffe47495afe52b536549aa59de1dcc9501bc9739ad4e43",
+  "short_sha256": "7c74fa2ef07aec1dbb25ada91af02f9f95c7cbcf72b32d47b42be7068d23bd38"
+}

@@ -78,6 +78,19 @@
         "sha256": "434bae428e53c48a03468441f914af56fd6ba936ef0b67aa720a82f1185b3d2d",
         "finding": "overlapping-map-headings"
       }
+    },
+    {
+      "id": "keep-football-terms-together",
+      "role": "captions",
+      "mode": "trial",
+      "instruction": "For a rule or action explained over two caption cards, keep its decisive noun or verb phrase together. Break the preceding clause at a natural pause if the last card would contain a single word.",
+      "test": "Inspect the last two caption pages of the proof in each encoded edition at phone size. Read them consecutively and record whether the decisive phrase stays intact.",
+      "source": {
+        "episode": "offside-from-a-throw-in",
+        "edition": "tiktok",
+        "sha256": "91a72431484f64eccaffe47495afe52b536549aa59de1dcc9501bc9739ad4e43",
+        "finding": "avoid-single-word-carryovers"
+      }
     }
   ]
 }
