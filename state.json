@@ -4018,6 +4018,38 @@
       "title": "Offside from a throw-in? The touch that changes the decision",
       "version": 1
     },
+    "items/ba9259e671daa04a343ce30b/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-10/offside-from-a-throw-in-101edff11867b6a6.png",
+      "bytes": 784802,
+      "headline_lines": [
+        "OFFSIDE FROM",
+        "A THROW-IN?"
+      ],
+      "height": 1920,
+      "input_hash": "e1498329139ffc34dc0525052baab50b0533788f06e296ab3dcbb208aa3d0f79",
+      "label": "FOOTBALL",
+      "prepared_at": "2026-12-09T00:57:03.246538+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "101edff11867b6a65192b6f81c1c035fe3458f88d6f63384660352377dace7b5",
+      "slug": "offside-from-a-throw-in",
+      "source_key": "popup:2026-12-09:offside-from-a-throw-in",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/offside-from-a-throw-in/art.mjs",
+          "ref": "49776b55ed37418ce01c5ed75f0bd60ff7ae1a0e",
+          "sha256": "c73f9302edb53fe41d5a4c4d128341adcc588873c6844a4c5595b12e4e9e9171"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "49776b55ed37418ce01c5ed75f0bd60ff7ae1a0e",
+        "run_id": 48200274259,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/ba9259e671daa04a343ce30b/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-7c/offside-from-a-throw-in-youtube-short-7c74fa2ef07aec1d.mp4"
     },
@@ -4592,9 +4624,9 @@
       ]
     }
   },
-  "generation": 396,
+  "generation": 397,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-09T00:56:58.673881+00:00",
+  "updated_at": "2026-12-09T00:57:03.526879+00:00",
   "writer_id": "958178a5afbd4faca82578dc6781e2e7"
 }
