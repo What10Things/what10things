@@ -1,0 +1,25 @@
+{
+  "brief": {
+    "id": "two-hands-at-touchline",
+    "kind": "cutout",
+    "query": "football",
+    "queries": [
+      "football throw-in overhead two hands",
+      "football player throw ball from touchline",
+      "hands overhead football"
+    ],
+    "action": "Identify the football throw-in before the ball leaves the hands. Show a footballer holding a football above the head in both hands, clear of the head. The rest of the pitch can be animated independently.",
+    "mustShow": [
+      "two bent arms reaching up to the SAME football",
+      "a recognisable stitched football above the head",
+      "hands, ball and head legible in silhouette"
+    ],
+    "directions": [
+      "A straight-on cropped portrait with two arms forming a strong arch beneath the ball",
+      "A wide three-quarter full-length throwing stance with both feet on the ground",
+      "A large close detail from behind with the ball and both hands framing the top of the head"
+    ],
+    "dataClass": "public"
+  },
+  "rejectReason": "Isolated panelled ball and supporter with separate empty hands cannot show the spoken throw-in cue."
+}
