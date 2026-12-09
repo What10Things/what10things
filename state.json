@@ -2584,6 +2584,403 @@
           "run_url": "https://github.com/What10Things/what10things/actions/runs/47956500549",
           "slug": "rain-radar-virga",
           "source_key": "popup:2026-12-08:rain-radar-virga"
+        },
+        "popup:2026-12-09:offside-from-a-throw-in": {
+          "episode": {
+            "analytics_note": {
+              "decision": "Hold a single reference board during the throw, so first-clue recognition and the change by roughly five seconds can be judged separately. Different ages and observational metrics do not establish cause.",
+              "tiktok": "Used private snapshot captured 7 December at 19:45:49 UTC. Freeze forecast was 49h43m43s old. On 9 December at 00:09:52 UTC the goal-line and league-table cuts were aged 30h06m08s and 54h07m53s. Rain radar was only 6h06m10s, so its comparison around 48 hours is outstanding. Zero reach with positive views omitted.",
+              "youtube": "Buffer exposes views and interactions; no Shorts stayed-to-watch, mean watch time or reveal-level dips available."
+            },
+            "closing_question": "Which frame would you freeze?",
+            "deduplication": {
+              "main": "fe7e83c31a709b75cd07f9728e1e875a9f8a7e6c",
+              "result": "Football throw-in and intervening touch are distinct from the goal-line technology, table tiebreak and sliding-pitch stories."
+            },
+            "dialogue": [
+              [
+                "A throw-in. Surely she's offside?"
+              ],
+              [
+                "Watch who touches it.",
+                "Straight from the thrower to her boot.",
+                "She can play on.",
+                "Look at the striker in red.",
+                "There's only the keeper between her and the goal.",
+                "The defender she's just slipped behind wants a flag.",
+                "But if the ball comes to her directly from a throw-in, there's no offside offence.",
+                "Keep an eye on that red boot.",
+                "We'll put it back on the very same blade of grass and get a different decision."
+              ],
+              [
+                "Let's see the throw properly.",
+                "What makes this a throw-in in the first place?"
+              ],
+              [
+                "The ball went out across the touchline off a blue player.",
+                "Red get to bring it back from the spot where it went out.",
+                "Our thrower faces the pitch.",
+                "Both feet have some part touching the line or the ground outside it.",
+                "She takes the ball behind her head and sends it over with both hands.",
+                "Follow the ball across the white line.",
+                "It's in play as soon as it enters the pitch.",
+                "Our striker doesn't have to wait for it to bounce."
+              ],
+              [
+                "Hang on. If she's allowed to stand there, what would change if her mate kicked it?"
+              ],
+              [
+                "Put the ball just inside the pitch instead.",
+                "We're in open play now.",
+                "Same striker, same defender, same keeper.",
+                "Her team-mate plays a pass with her foot.",
+                "Freeze it as her boot first touches the ball.",
+                "The striker is in the blue team's half.",
+                "She's nearer their goal line than the ball and the second-last opponent.",
+                "That's an offside position.",
+                "When she plays the pass, she's committed an offside offence.",
+                "The defending side get an indirect free kick."
+              ],
+              [
+                "Why say second-last opponent?",
+                "I'd normally draw the line through the last defender."
+              ],
+              [
+                "Count back from the goal line with me.",
+                "In our drawing the first blue shirt belongs to the keeper.",
+                "The next blue shirt belongs to the defender.",
+                "Now swap their jobs in the picture.",
+                "The keeper has rushed out and the defender is covering the goal.",
+                "The keeper is now the second-last opponent.",
+                "She sets that part of our comparison.",
+                "Being allowed to use her hands in her penalty area doesn't take her out of the count."
+              ],
+              [
+                "So the photograph I need is the one where the striker gets the ball?"
+              ],
+              [
+                "Try these two pictures.",
+                "In the first, the passer's boot meets the ball.",
+                "The striker is level with the second-last opponent.",
+                "In the next, she's sprinted clear to collect it.",
+                "If you only saw picture two you'd think she'd stolen a yard.",
+                "Slide back to the first touch of that pass.",
+                "She was level then, so she can run onto it.",
+                "The ball takes time to travel.",
+                "The players don't have to hold their poses until it arrives."
+              ],
+              [
+                "And if the pass goes to somebody else?",
+                "Does the striker still spoil it just by standing beyond that line?"
+              ],
+              [
+                "Imagine the ball rolling away from her to a winger who was onside.",
+                "The striker stands clear, challenges nobody and blocks nobody's view.",
+                "She hasn't played the ball or affected an opponent here.",
+                "The winger can carry on.",
+                "Now send our original pass back to the striker and let her trap it.",
+                "You can point to the moment she gets involved.",
+                "That's why we kept the freeze of the pass and the picture of the red boot.",
+                "One shows her position and the other shows what she did."
+              ],
+              [
+                "Back to our throw-in.",
+                "What if someone gets a tiny touch in the middle?"
+              ],
+              [
+                "Watch the red player underneath the flight of the throw.",
+                "The ball brushes her head on its way to the striker.",
+                "That's a touch by another team-mate.",
+                "Freeze it right there.",
+                "Our striker is still beyond the ball and the second-last opponent.",
+                "This time she isn't receiving the throw directly.",
+                "When she takes the ball on her boot, the decision is offside.",
+                "Nobody had to move the striker.",
+                "That little touch changed which moment mattered."
+              ],
+              [
+                "Could the same header set her free if she timed the run differently?"
+              ],
+              [
+                "Wind back to just before the header.",
+                "Let the striker wait level with the second-last opponent.",
+                "Now the ball meets her team-mate's head.",
+                "Only then does she go past the blue shirt and bring the ball down.",
+                "She was level at the touch that mattered.",
+                "Look at the two finishing pictures side by side.",
+                "Both show her clear of the defence.",
+                "To tell them apart you need the earlier frame, when head and ball met."
+              ],
+              [
+                "Give me the original decision again.",
+                "What should I watch when those hands go up?"
+              ],
+              [
+                "Follow the ball all the way from the thrower's hands.",
+                "Straight to the red boot, play on.",
+                "Put a red head in the middle and you need one more picture.",
+                "Stop at the header and check where the striker was.",
+                "In our first version she was already beyond the ball and the second-last opponent.",
+                "In our second she waited level and ran after the touch.",
+                "Same boot, same finish.",
+                "Which frame would you freeze?"
+              ]
+            ],
+            "editing_trial": "Match the opening words “A throw-in” with the two-handed release at the touchline, then show direct travel to the striker on the same board by around five seconds. Screen each exact cut separately.",
+            "hashtags": [
+              "ThrowIn",
+              "Offside",
+              "FootballRules"
+            ],
+            "measured_voice_timing": {
+              "closing_line_start_seconds": 281.457,
+              "direct_path_phrase_start_seconds": 4.273,
+              "first_answer_start_seconds": 2.397,
+              "first_question_start_seconds": 0.04,
+              "master_mix_seconds": 283.951,
+              "method": "Production Piper northern_english_male and alba, directed measured delivery; Short calculated using shorts_edit.plan_edit on the original turns.",
+              "play_on_phrase_start_seconds": 6.757,
+              "selected_pairs_seconds": 156.646,
+              "spoken_words": 829
+            },
+            "opening_options": [
+              {
+                "line": "A throw-in. Surely she's offside?",
+                "payoff": "Add one glancing touch on the identical route and replay the decision.",
+                "picture": "Both hands release from the touchline towards the red boot beyond the second-last opponent; keep all reference players stationary.",
+                "reason": "The word throw-in identifies the restart immediately; the uninterrupted path provides visible evidence on the same board.",
+                "selected": true
+              },
+              {
+                "line": "Which boot is offside?",
+                "payoff": "Rewind both to the first contact of the pass and see where red stood.",
+                "picture": "Two end frames show the same red boot receiving beyond blue.",
+                "reason": "Two views divide the available phone width before the viewer knows the players."
+              },
+              {
+                "line": "Can the keeper be the line?",
+                "payoff": "Count blue shirts from the goal line in the two orders.",
+                "picture": "Blue keeper runs past the covering defender, changing which player marks the line.",
+                "reason": "It resolves a secondary point before the throw-in puzzle is clear."
+              }
+            ],
+            "opening_sound": "rustle",
+            "publication_date": "2026-12-09",
+            "research_note": "Original paper-board reconstruction of the IFAB laws. Red attack the blue goal in the opponents’ half in all relevant examples. Player spacing is illustrative. The fictional move is independent of any match incident.",
+            "search_phrase": "can you be offside directly from a throw-in",
+            "sound_design": {
+              "cues": [
+                {
+                  "action": "The pass is pinned at first boot contact.",
+                  "effect": "click",
+                  "line": "Freeze it as her boot first touches the ball.",
+                  "offset_seconds": 0.08
+                },
+                {
+                  "action": "Paper replay catches the intervening red header.",
+                  "effect": "click",
+                  "line": "Freeze it right there.",
+                  "offset_seconds": 0.08
+                }
+              ],
+              "delivery": "measured",
+              "version": 1
+            },
+            "source_evidence": [
+              {
+                "source": "https://www.theifab.com/laws/latest/offside/",
+                "support": "Law 11.1–4. Offside position compares attacker with ball and second-last opponent in opponents’ half. Level is onside. First contact for a kick or header, involvement required. Direct throw-in exemption. Indirect free kick. Red boot level/beyond blue and ball at first contact. Pitch limited to attacking half, comparisons parallel to goal line. Two distinct blue opponents, one keeper. Clear path with and without intervening red header.",
+                "turns": [
+                  1,
+                  5,
+                  7,
+                  9,
+                  11,
+                  13,
+                  15,
+                  17
+                ]
+              },
+              {
+                "source": "https://www.theifab.com/laws/latest/the-throw-in/",
+                "support": "Law 15.1. Last touch determines which team gets the restart; legal hand and foot placement, location, ball enters play. Thrower faces field, part of each foot on or outside line, delivers with both hands from behind and over head, defenders clear of restart.",
+                "turns": [
+                  1,
+                  3
+                ]
+              }
+            ],
+            "sources": [
+              "https://www.theifab.com/laws/latest/offside/",
+              "https://www.theifab.com/laws/latest/the-throw-in/"
+            ],
+            "title": [
+              "A Throw-In",
+              "Beyond the Defence"
+            ],
+            "trend": {
+              "connection": "Two joint-highest UK queries concern football fixtures. The chosen law is an independently sourced explanation within that topic; no measured throw-in query rank or incident in either match. Suggestions seeded with either fixture do not independently verify overlap.",
+              "displayed_volume": "200K+",
+              "highest_volume_queries": [
+                {
+                  "approximate_search_floor": 200000,
+                  "query": "man utd vs rb leipzig",
+                  "start_utc": "2026-12-08T17:30:00+00:00"
+                },
+                {
+                  "approximate_search_floor": 200000,
+                  "query": "barcelona vs man city",
+                  "start_utc": "2026-12-08T15:30:00+00:00"
+                },
+                {
+                  "approximate_search_floor": 100000,
+                  "query": "aston villa vs psg",
+                  "start_utc": "2026-12-08T18:40:00+00:00"
+                },
+                {
+                  "approximate_search_floor": 50000,
+                  "query": "west ham vs middlesbrough",
+                  "start_utc": "2026-12-08T19:00:00+00:00"
+                },
+                {
+                  "approximate_search_floor": 20000,
+                  "query": "frank miller",
+                  "start_utc": "2026-12-08T16:00:00+00:00"
+                },
+                {
+                  "approximate_search_floor": 20000,
+                  "query": "bayern vs slavia praha",
+                  "start_utc": "2026-12-08T19:00:00+00:00"
+                },
+                {
+                  "approximate_search_floor": 20000,
+                  "query": "qpr vs wolves",
+                  "start_utc": "2026-12-08T18:50:00+00:00"
+                },
+                {
+                  "approximate_search_floor": 20000,
+                  "query": "west brom vs cardiff city",
+                  "start_utc": "2026-12-08T18:50:00+00:00"
+                },
+                {
+                  "approximate_search_floor": 20000,
+                  "query": "barcelona",
+                  "start_utc": "2026-12-08T19:50:00+00:00"
+                },
+                {
+                  "approximate_search_floor": 10000,
+                  "query": "perijove covid variant",
+                  "start_utc": "2026-12-08T06:00:00+00:00"
+                }
+              ],
+              "observed_utc": "2026-12-09T00:10Z",
+              "owner_export": "Only MP4 files beneath /What10Things. No search export present.",
+              "position_by_volume": "joint highest",
+              "provider": "Google Trends GB Trending Now",
+              "query": "man utd vs rb leipzig",
+              "region": "GB",
+              "rows_reviewed": 315,
+              "rss": {
+                "observed_utc": "2026-12-09T00:09Z",
+                "region": "GB",
+                "rows": [
+                  {
+                    "query": "hawks vs celtics",
+                    "start": "Tue, 8 Dec 2026 15:40:00 -0800",
+                    "volume": "200+"
+                  },
+                  {
+                    "query": "euromillions jackpot",
+                    "start": "Tue, 8 Dec 2026 15:20:00 -0800",
+                    "volume": "5000+"
+                  },
+                  {
+                    "query": "cole palmer",
+                    "start": "Tue, 8 Dec 2026 15:20:00 -0800",
+                    "volume": "200+"
+                  },
+                  {
+                    "query": "megan fox",
+                    "start": "Tue, 8 Dec 2026 15:20:00 -0800",
+                    "volume": "100+"
+                  },
+                  {
+                    "query": "gregor townsend",
+                    "start": "Tue, 8 Dec 2026 15:00:00 -0800",
+                    "volume": "200+"
+                  },
+                  {
+                    "query": "mark kelly",
+                    "start": "Tue, 8 Dec 2026 14:50:00 -0800",
+                    "volume": "200+"
+                  },
+                  {
+                    "query": "pakistan vs west indies",
+                    "start": "Tue, 8 Dec 2026 14:40:00 -0800",
+                    "volume": "1000+"
+                  },
+                  {
+                    "query": "turki alalshikh",
+                    "start": "Tue, 8 Dec 2026 14:40:00 -0800",
+                    "volume": "200+"
+                  },
+                  {
+                    "query": "malin akerman",
+                    "start": "Tue, 8 Dec 2026 14:40:00 -0800",
+                    "volume": "200+"
+                  },
+                  {
+                    "query": "carrie hope fletcher stage door comments",
+                    "start": "Tue, 8 Dec 2026 14:40:00 -0800",
+                    "volume": "200+"
+                  }
+                ],
+                "url": "https://trends.google.com/trending/rss?geo=GB"
+              },
+              "tiktok_discovery": {
+                "explanation": "Both queried strings echoed in unpersonalised suggestion results. No independent volume/rank, region or daily window.",
+                "job_error": "ValueError: TikTok returned no search terms, API code 40105",
+                "latest_job": "https://github.com/What10Things/what10things/actions/runs/48015812983/job/147304461079",
+                "organic_endpoint": "https://business-api.tiktok.com/open_api/v1.3/discovery/trending/search/",
+                "seed_suggestions_endpoint": "https://business-api.tiktok.com/open_api/v1.3/discovery/search/recommend/",
+                "seeded_terms": [
+                  "man utd vs rb leipzig",
+                  "barcelona vs man city"
+                ]
+              },
+              "url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+              "window": "24 hours"
+            },
+            "youtube_short": {
+              "cover": {
+                "headline_lines": [
+                  "OFFSIDE FROM",
+                  "A THROW-IN?"
+                ],
+                "label": "FOOTBALL"
+              },
+              "description": "A football throw-in can reach a striker standing beyond the defence. Watch how a team-mate’s glancing header changes the offside decision on the same patch of grass.",
+              "hashtags": [
+                "ThrowIn",
+                "Offside",
+                "FootballRules"
+              ],
+              "pair_indices": [
+                0,
+                2,
+                6,
+                7,
+                8
+              ],
+              "title": "Offside from a throw-in? The touch that changes the decision"
+            }
+          },
+          "head_sha": "49776b55ed37418ce01c5ed75f0bd60ff7ae1a0e",
+          "publication_date": "2026-12-09",
+          "run_id": 48200274259,
+          "run_url": "https://github.com/What10Things/what10things/actions/runs/48200274259",
+          "slug": "offside-from-a-throw-in",
+          "source_key": "popup:2026-12-09:offside-from-a-throw-in"
         }
       },
       "runs": {
@@ -2594,7 +2991,8 @@
         "47455623803": "popup:2026-12-05:ensemble-freeze-forecast",
         "47588910435": "popup:2026-12-06:premier-league-table-tiebreak",
         "47722640746": "popup:2026-12-07:north-london-derby-goal-line",
-        "47956500549": "popup:2026-12-08:rain-radar-virga"
+        "47956500549": "popup:2026-12-08:rain-radar-virga",
+        "48200274259": "popup:2026-12-09:offside-from-a-throw-in"
       }
     },
     "items/0203db78af00ae13a2e2d2fd/buffer.json": {
@@ -4158,9 +4556,9 @@
       ]
     }
   },
-  "generation": 385,
+  "generation": 386,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-09T00:56:23.440818+00:00",
+  "updated_at": "2026-12-09T00:56:27.033556+00:00",
   "writer_id": "958178a5afbd4faca82578dc6781e2e7"
 }
