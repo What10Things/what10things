@@ -1,0 +1,5 @@
+{
+ "version":"minas-cafe-1","art":"art_v1.py","backdrop":"cafe",
+ "cast":{"Mina":{"x":145,"y":468,"side":0,"voice":"Chanel","voice_id":"uO2qImlncuC6UpLz8UZU"},"Karen":{"x":385,"y":468,"side":1,"voice":"Lily","voice_id":"pFZP5JQG7iQjIQuC4Bku"}},
+ "layers":["background","Mina","counter_and_till","Karen"],"props":{"till":{"position":[79,566],"anchor":"counter","movable":false},"photo_wall":{"position":[248,330],"anchor":"background"},"phone":{"owner":"Karen","initial_state":"pocket"}}
+}
