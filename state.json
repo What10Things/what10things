@@ -4295,9 +4295,9 @@
     },
     "summary.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-08T23:38:36.168446+00:00",
+      "checked_at": "2026-12-09T00:57:05.835898+00:00",
       "covers_applied_to_youtube": false,
-      "covers_prepared": 21,
+      "covers_prepared": 22,
       "issues": [],
       "records": [
         {
@@ -4344,6 +4344,22 @@
           "version": 1
         },
         {
+          "attempted_at": "2026-12-09T00:56:39.160913+00:00",
+          "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+          "checked_at": "2026-12-09T00:56:45.129708+00:00",
+          "description": "A football throw-in can reach a striker standing beyond the defence. Watch how a team-mate’s glancing header changes the offside decision on the same patch of grass.\n\n#ThrowIn #Offside #FootballRules #What10Things #Shorts",
+          "due_at": "2026-12-10T19:00:00.000Z",
+          "external_link": null,
+          "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-7c/offside-from-a-throw-in-youtube-short-7c74fa2ef07aec1d.mp4",
+          "post_id": "6b18a74aafaac1d090c031f3",
+          "remote_status": "scheduled",
+          "sent_at": null,
+          "source_key": "popup:2026-12-09:offside-from-a-throw-in",
+          "status": "queued",
+          "title": "Offside from a throw-in? The touch that changes the decision",
+          "version": 1
+        },
+        {
           "attempted_at": "2026-12-01T11:15:10.627580+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
           "checked_at": "2026-12-04T20:59:28.439661+00:00",
@@ -4362,7 +4378,7 @@
         {
           "attempted_at": "2026-12-06T00:15:15.556250+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-08T23:38:22.259722+00:00",
+          "checked_at": "2026-12-09T00:56:47.938762+00:00",
           "description": "Where have you heard Joanna Page without seeing her face? Discover another side of the Gavin and Stacey actor's work in this animated explainer.\n\n#JoannaPage #GavinAndStacey #BritishTV #What10Things #Shorts",
           "due_at": "2026-12-11T13:00:00.000Z",
           "external_link": null,
@@ -4410,7 +4426,7 @@
         {
           "attempted_at": "2026-12-05T00:38:27.074274+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-08T23:38:25.035934+00:00",
+          "checked_at": "2026-12-09T00:56:50.363054+00:00",
           "description": "Why do wrestling fans recognise the same performer under three different names? Explore Bronson Reed's wrestling identities in this short animated explainer.\n\n#BronsonReed #ProWrestling #WrestlingHistory #What10Things #Shorts",
           "due_at": "2026-12-09T13:00:00.000Z",
           "external_link": null,
@@ -4480,7 +4496,7 @@
         {
           "attempted_at": "2026-12-05T15:47:21.875530+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-08T23:38:27.919555+00:00",
+          "checked_at": "2026-12-09T00:56:53.273811+00:00",
           "description": "Why did Manchester United play home games at Manchester City's ground? Explore this unusual chapter in Manchester football history.\n\n#ManchesterUnited #ManchesterCity #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-10T13:00:00.000Z",
           "external_link": null,
@@ -4544,7 +4560,7 @@
         {
           "attempted_at": "2026-12-08T00:46:29.764886+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-08T23:38:30.511478+00:00",
+          "checked_at": "2026-12-09T00:56:55.756565+00:00",
           "description": "Weather radar can pick up falling rain that never reaches a bus stop. Follow a drop through dry air and see why a rain gauge below can tell a different story.\n\n#WeatherRadar #Virga #RainGauge #What10Things #Shorts",
           "due_at": "2026-12-09T19:00:00.000Z",
           "external_link": null,
@@ -4560,7 +4576,7 @@
         {
           "attempted_at": "2026-12-07T00:23:06.196950+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-08T23:38:33.566951+00:00",
+          "checked_at": "2026-12-09T00:56:58.371460+00:00",
           "description": "What did Leomie Anderson want to do before she stepped onto a catwalk? Explore the British model's earlier ambition in this short animated explainer.\n\n#LeomieAnderson #BritishFashion #Modelling #What10Things #Shorts",
           "due_at": "2026-12-12T13:00:00.000Z",
           "external_link": null,
@@ -4624,9 +4640,9 @@
       ]
     }
   },
-  "generation": 397,
+  "generation": 398,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-09T00:57:03.526879+00:00",
+  "updated_at": "2026-12-09T00:57:06.087877+00:00",
   "writer_id": "958178a5afbd4faca82578dc6781e2e7"
 }
