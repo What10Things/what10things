@@ -171,17 +171,21 @@ function reverse(g,s,t){
   ticket(g,other?'Liverpool':'Club Brugge',other?'AWAY':'HOME',38,366,389,90);
   g.restore();strip(g,'Club Brugge host Liverpool');
 }
-function association(g,s){
+function association(g,s,t){
   setting(g,'The association check','DRAW RULES  •  EXAMPLE');
-  let labels=s==='own'?['Liverpool','English club']:['Club A','Club B','Club C'];
+  let labels=s==='own'?['Liverpool','English club']:s==='two'?['Club A','Club B']:['Club A','Club B','Club C'];
   for(let i=0;i<labels.length;i++){
     let y=211+i*92;
-    sheet(g,40,y,371,70,i===labels.length-1?'#ffcbb1':'#e9e4c9');
+    const third=s==='third'&&i===2;
+    if(third&&t<4.0)continue;
+    const appear=third?ease((t-4.0)/.65):1;
+    g.save();g.globalAlpha=appear;y+=14*(1-appear);
+    sheet(g,40,y,371,70,(s==='own'&&i===1)||third?'#ffcbb1':'#e9e4c9');
     letters(g,labels[i],57,y+35,23,ink,'left','serif',136);
     const assoc=s==='own'?'ENGLAND':'ASSOCIATION X';
-    letters(g,assoc,391,y+35,17,ink,'right','sans-serif',175);
+    letters(g,assoc,391,y+35,17,ink,'right','sans-serif',175);g.restore();
   }
-  strip(g,s==='own'?'Same association: normally excluded':'A third from X exceeds the limit');
+  strip(g,s==='own'?'Same association: normally excluded':s==='third'&&t>=4.0?'A third from X exceeds the limit':'Two clubs from association X');
 }
 export function renderShot(g,id,progress,{shot,assetChoice,t}){
   const {view,state}=shot.scene, elapsed=t-shot.start;
@@ -191,14 +195,20 @@ export function renderShot(g,id,progress,{shot,assetChoice,t}){
   else if(view==='list')fixtures(g,state,elapsed);
   else if(view==='lastrows'){
     setting(g,'The other two pots','LIVERPOOL  •  FIXTURE DETAIL');
-    for(const [k,i] of [2,3].entries()){
-      const y=189+k*171; letters(g,'POT '+(i+1),39,y,18,gold);
-      ticket(g,home[i],'HOME',40,y+22,376,49);ticket(g,away[i],'AWAY',40,y+82,376,49);
+    for(const [side,clubs] of [['HOME',home],['AWAY',away]]){
+      const y=side==='HOME'?189:370;
+      letters(g,side,40,y,21,side==='HOME'?teal:gold);
+      for(const i of [2,3]){
+        const yy=y+20+(i-2)*66;
+        sheet(g,40,yy,379,56,side==='HOME'?'#d4e6cc':'#ffe2a0');
+        letters(g,'POT '+(i+1),56,yy+28,18,ink);
+        letters(g,clubs[i],136,yy+28,28,ink,'left','serif',262);
+      }
     }
   }
   else if(view==='venue')venues(g,state,elapsed);
   else if(view==='reverse')reverse(g,state,elapsed);
-  else if(view==='assoc')association(g,state);
+  else if(view==='assoc')association(g,state,elapsed);
   else if(view==='choice'){
     setting(g,'Two different clubs','LIVERPOOL  •  DRAW DETAIL');
     assetChoice.draw(g,31,178,400,326,'contain');

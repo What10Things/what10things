@@ -367,7 +367,7 @@
         7,
         4
       ],
-      "line": "You won't find them there as well. Each club was seeded once.",
+      "line": "Each club has just one place in the draw.",
       "kind": "illustration",
       "beat": "development",
       "action": "Move back to the other pots; the red L is in pot one only.",
@@ -471,7 +471,7 @@
         9,
         3
       ],
-      "line": "From each pot you play one club at home and the other away.",
+      "line": "Each pot gives you one home game and one away game.",
       "kind": "illustration",
       "beat": "development",
       "action": "Hold the corrected row; one name under each heading.",
@@ -651,17 +651,55 @@
         13,
         2
       ],
-      "line": "And it can face at most two clubs from any one other association.",
+      "line": "Two opponents at most from one other association.",
       "kind": "illustration",
       "beat": "development",
-      "action": "Three distinct hypothetical club slips share the same association mark; the third is singled out so club identity and association are counted separately.",
+      "action": "Put two different hypothetical clubs beside two identical association X marks. Hold both visible before testing a third.",
       "sources": [
         "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online"
       ],
       "scene": {
         "view": "assoc",
-        "state": "other"
+        "state": "two"
       }
+    },
+    {
+      "id": "draw-13-3",
+      "at": [
+        13,
+        3
+      ],
+      "line": "So counting two badges per row is only the first check.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Show two different clubs in each pot row as the presenter identifies the first check.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/"
+      ],
+      "scene": {
+        "view": "list",
+        "state": "full"
+      }
+    },
+    {
+      "id": "draw-13-4",
+      "at": [
+        13,
+        4
+      ],
+      "line": "Count the little association marks separately from the club badges. A third mark from the same other association is the one to query.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Return to the two Association X slips; add a third club with the same association mark and flag that third match in salmon.",
+      "sources": [
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "assoc",
+        "state": "third"
+      },
+      "callback": "Use the same first two club marks to identify the additional third."
     },
     {
       "id": "draw-14-0",
@@ -690,7 +728,7 @@
         15,
         0
       ],
-      "line": "Start with Porto at home. If you see Porto again in the away space, stop.",
+      "line": "Keep Porto at home. Check the away slot for a repeat.",
       "kind": "illustration",
       "beat": "development",
       "action": "Test the deliberate mistake by putting Porto in both pockets. The heading asks about a return fixture.",
@@ -732,10 +770,10 @@
         15,
         2
       ],
-      "line": "Read the other two rows. Villarreal at home, Fenerbahçe away. Lens at home, LASK away.",
+      "line": "At home, Villarreal and Lens. Away, Fenerbahçe and LASK.",
       "kind": "illustration",
       "beat": "development",
-      "action": "Frame rows three and four closely enough to read each of the four club names and the matching venue on its own ticket.",
+      "action": "Enlarge the last four names and group by venue for the entire clause. HOME Villarreal, Lens above AWAY Fenerbahçe, LASK. Keep pot tags so the wide view can be reconstructed.",
       "sources": [
         "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
         "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",

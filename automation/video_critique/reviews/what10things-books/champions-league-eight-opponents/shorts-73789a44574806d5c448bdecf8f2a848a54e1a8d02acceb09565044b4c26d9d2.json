@@ -1,0 +1,223 @@
+{
+  "series": "what10things-books",
+  "episode": "champions-league-eight-opponents",
+  "edition": "shorts",
+  "sha256": "73789a44574806d5c448bdecf8f2a848a54e1a8d02acceb09565044b4c26d9d2",
+  "review_method": "Independently inspected rendered contact sheet and decoded muted frames across the exact Short, including all retained question/answer pairs, every splice, held-art alerts, opening and ending at phone width. Aligned picture and burned captions against exact AAC offline speech recognition and measured levels. Video 132.083333 s, audio 132.143 s.",
+  "limitations": [
+    "No audible playback; the subjective loudness, pronunciation, foley audibility, voice quality and perceived synchrony were unobserved. The recogniser approximated the opening away phrase and several club names, including Club Brugge.",
+    "Sampled visual frames plus offline transcript. Source geometry is an editorial reconstruction. No comparable per-Short retention or live audience evidence for this cut."
+  ],
+  "decision": "revise",
+  "brief_decision": "Keep the fixed Porto ticket and move the Club Brugge ticket into AWAY. Apply the current football-caption grouping trial before release. The observed split is evidence of a missed instruction; a new instruction would duplicate the assigned test.",
+  "findings": [
+    {
+      "id": "same-card-moving-away-ticket",
+      "at_s": 5.0,
+      "role": "director",
+      "observed": "At 0.25 s Porto sits in HOME. A tilted Club Brugge ticket sits below the empty AWAY pocket. At 4.50 it is still loose; at 5.00 it moves upward, then sits straight by 5.50 while Porto stays fixed. At 7.92 the POT 2 close-up identifies both names and venues.",
+      "viewer_effect": "The viewer can test the predicted return fixture against two different named tickets before ten seconds.",
+      "action": "Keep the fixed home reference and move the other ticket on the verb. Check 0–2 s, the before/after at five and the completed named row by ten.",
+      "disposition": "keep"
+    },
+    {
+      "id": "short-away-venue-split",
+      "at_s": 100.67,
+      "role": "captions",
+      "observed": "At 99.50 s the caption ends “in the away”; at 100.67 the whole card says “space, stop.” The 71.80 s rule ends “at home and the other”; 72.80 shows only “away.” The 111.00 s close-up caption finishes with “Fenerbahçe”, while 112.50 starts “away.”",
+      "viewer_effect": "Two caption changes separate the decisive venue words from their rule, and another separates the club from its venue. The viewer must look back mentally while checking the two cards.",
+      "action": "Rewrite the affected phrases; on the next encoded Short, read the two sides of all three caption changes at phone size. Keep complete venue phrases together.",
+      "disposition": "block"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "at_s": 5,
+      "result": "met",
+      "evidence": "At 0.25 s Porto sits in HOME. A tilted Club Brugge ticket sits below the empty AWAY pocket. At 4.50 it is still loose; at 5.00 it moves upward, then sits straight by 5.50 while Porto stays fixed. At 7.92 the POT 2 close-up identifies both names and venues."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "at_s": 108,
+      "result": "met",
+      "evidence": "At 108.00 enlarged HOME Villarreal, AWAY Fenerbahçe, HOME Lens and AWAY LASK fill two pot groups. At 116.00 the complete four rows show eight distinct opponents, including these last four, clear of the captions."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "at_s": 63,
+      "result": "met",
+      "evidence": "At 63.00 on “The away space is empty” both Porto and Club Brugge are visibly in HOME while AWAY is vacant. At 67.21 Club Brugge crosses the gap on “Slide Club Brugge back across”. At 69.92 each ticket has its own venue."
+    },
+    {
+      "id": "complete-closing-choice",
+      "at_s": 131.45,
+      "result": "met",
+      "evidence": "The 129.95 and 131.45 s decoded frames display the same complete “Which away trip would you pick?” beneath the four away names and two credit lines. The card runs about 1.67 s, approximately 129.86–131.52."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "at_s": 1.0,
+      "result": "met",
+      "evidence": "ASR places the opening home/away phrase at 0.00–1.24 (“home in a way” approximation); the burned caption “Home and away. Same team twice?” is visible at 0.25 s over fixed HOME and AWAY slots, with different tickets. “Two different teams” is independently recognised 3.04–4.08 s."
+    },
+    {
+      "id": "single-heading-through-fold",
+      "at_s": 53.687,
+      "result": "not-applicable",
+      "evidence": "No retained pair contains the fold to the calendar. At 23.50/24.00, 53.42/54.00 and 87.54/88.00 the three Short joins switch between single labelled boards; each destination has one visible heading."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "at_s": 100.67,
+      "result": "missed",
+      "evidence": "At 99.50 s the caption ends “in the away”; at 100.67 the whole card says “space, stop.” The 71.80 s rule ends “at home and the other”; 72.80 shows only “away.” The 111.00 s close-up caption finishes with “Fenerbahçe”, while 112.50 starts “away.”"
+    }
+  ],
+  "warning_disposition": [
+    "7.333–14.000 s: read the two club names and venues in the commissioned POT 2 close-up.",
+    "17.667–23.833 s: count markers in the four trays and compare the eight highlighted opponents.",
+    "32.333–44.167 s: four groups of nine provide the seeding example while the difference from mini-leagues is spoken.",
+    "44.167–53.667 s: count two selected opposing marks per pot.",
+    "59.000–67.000 s: both cards deliberately stay in HOME to expose the empty AWAY slot.",
+    "73.333–80.500 s: four home/away rows and footer allow a four-plus-four count.",
+    "80.500–87.833 s: same four numbered rows now captioned as pots, with matchday order explicitly disclaimed on the board.",
+    "87.833–95.667 s: empty labelled pockets and two loose badges set the return-fixture test.",
+    "106.333–114.167 s: pot 3 and 4 close-up gives time to read all four club/venue pairs. Caption page break needs repair.",
+    "114.167–122.833 s: eight distinct names arranged by pot; time to scan the complete count and credits."
+  ],
+  "cue_observations": [
+    {
+      "at_s": 0.25,
+      "clause": "Home and away",
+      "picture": "Labelled upper HOME pocket with Porto and empty AWAY slot beside the loose, tilted away ticket."
+    },
+    {
+      "at_s": 3.5,
+      "clause": "Two different teams",
+      "picture": "Porto and Club Brugge are legible as different tickets."
+    },
+    {
+      "at_s": 5.0,
+      "clause": "Slide Club Brugge into the away slot",
+      "picture": "Ticket travelling upwards toward fixed AWAY pocket; seated by 5.50."
+    },
+    {
+      "at_s": 10,
+      "clause": "Liverpool drew Porto at home and Club Brugge away",
+      "picture": "POT 2, HOME PORTO and AWAY CLUB BRUGGE all readable."
+    },
+    {
+      "at_s": 20,
+      "clause": "Thirty-six clubs, Liverpool drew just eight",
+      "picture": "Four separate three-by-three trays; two highlighted per tray and the footer equates two from each pot to eight."
+    },
+    {
+      "at_s": 34,
+      "clause": "four trays, nine in each",
+      "picture": "All four trays contain separately countable 3 × 3 circles; footer shows 4 × 9 = 36 clubs."
+    },
+    {
+      "at_s": 42,
+      "clause": "They aren’t groups where the nine play amongst themselves",
+      "picture": "Four separate seeding trays remain on screen. The identity and role of pots comes from narration; no within-pot match is drawn."
+    },
+    {
+      "at_s": 50,
+      "clause": "four pots with two opponents in each",
+      "picture": "Two selected opposing markers in each tray; footer gives eight."
+    },
+    {
+      "at_s": 63,
+      "clause": "The away space is empty",
+      "picture": "Both cards are on the HOME side of the one-row board."
+    },
+    {
+      "at_s": 67.208,
+      "clause": "Slide Club Brugge back across",
+      "picture": "Gold ticket in transit from HOME toward AWAY while Porto stays put."
+    },
+    {
+      "at_s": 74.25,
+      "clause": "Four home games and four away games",
+      "picture": "Four numeric rows, each with one green home and one gold away; footer gives both counts."
+    },
+    {
+      "at_s": 82,
+      "clause": "not the order of the matches",
+      "picture": "Same four numbered pot rows; footer reads “Sorted by pot, not by matchday”."
+    },
+    {
+      "at_s": 90,
+      "clause": "blank card",
+      "picture": "Two loose tickets under two empty slots."
+    },
+    {
+      "at_s": 99.5,
+      "clause": "see Porto again in the away space",
+      "picture": "HOME and AWAY both read Porto next to the “Return fixture?” question."
+    },
+    {
+      "at_s": 104.333,
+      "clause": "Put Club Brugge there instead",
+      "picture": "Porto HOME remains. Club Brugge has replaced the repeated Porto name in AWAY."
+    },
+    {
+      "at_s": 108,
+      "clause": "Read the other two rows",
+      "picture": "Pots 3 and 4 enlarged; all four matching named venues legible."
+    },
+    {
+      "at_s": 116,
+      "clause": "step back and read the finished card",
+      "picture": "Four ordered pots, columns HOME and AWAY, eight distinct names. Stadium behind the board. Both credits visible."
+    },
+    {
+      "at_s": 126.75,
+      "clause": "those eight names are Liverpool’s route through it",
+      "picture": "Finished four-row, two-column opponent card. The common league table is described; the card specifically illustrates Liverpool’s eight names."
+    },
+    {
+      "at_s": 131.45,
+      "clause": "Which away trip would you pick?",
+      "picture": "All four away names remain with both credits and the entire question."
+    }
+  ],
+  "splice_observations": [
+    "23.780: at 23.50 four pots and eight markers conclude pair 1; at 24.00 the POT 2 detail opens the new question about Porto and Brugge.",
+    "53.687: at 53.42 the four seeding trays resolve the count; at 54.00 the single row opens the venue question.",
+    "87.817: at 87.54 the four-pot card closes the venue explanation; at 88.00 the blank pockets and loose cards open the final challenge."
+  ],
+  "sound_review": {
+    "sha256": "73789a44574806d5c448bdecf8f2a848a54e1a8d02acceb09565044b4c26d9d2",
+    "true_peak_dbtp": -1.2,
+    "integrated_lufs": -16.6,
+    "highest_windows": [
+      {
+        "start": 76.3,
+        "end": 76.4,
+        "dbtp": -1.2,
+        "cues": [
+          [
+            73.225,
+            80.235,
+            "Do that in all four rows and the whole card balances. Four home games and four away games."
+          ]
+        ]
+      }
+    ],
+    "windows_over_threshold": []
+  },
+  "visible_bank_ids": [
+    "painted-night-match-in-a-football-stadium",
+    "commissioned-2a4d695f96d8ef145555548ee4063809cceeb71ad3796944f4c92bd36d7d01bb"
+  ],
+  "end_credits": [
+    "What10Things studio · AI-generated editorial illustrations · Project artwork",
+    "What10Things studio · Commissioned editorial illustrations · Project artwork"
+  ],
+  "publisher_caption": "Use Liverpool’s Champions League draw to build an eight-game fixture card. The two names from each pot explain why there is no return game against Porto.\n\n#ChampionsLeague #Liverpool #FootballDraw #What10Things #Shorts\n",
+  "preview_run": 48438009624,
+  "preview_attempt": 1,
+  "preview_commit": "872e79a71911b9d5d738443faa5e707480b32eb5"
+}
