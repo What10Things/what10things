@@ -3523,16 +3523,16 @@
     "items/48b435df89936c12e7d64193/buffer.json": {
       "attempted_at": "2026-12-05T00:38:27.074274+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-09T00:56:50.363054+00:00",
+      "checked_at": "2026-12-10T00:45:08.236391+00:00",
       "description": "Why do wrestling fans recognise the same performer under three different names? Explore Bronson Reed's wrestling identities in this short animated explainer.\n\n#BronsonReed #ProWrestling #WrestlingHistory #What10Things #Shorts",
       "due_at": "2026-12-09T13:00:00.000Z",
-      "external_link": null,
+      "external_link": "https://www.youtube.com/shorts/QMChejNm_kw",
       "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-88/bronson-reed-88a6d1e8bb1a743f.mp4",
       "post_id": "6b135d06a9e9f3efc0e8c935",
-      "remote_status": "scheduled",
-      "sent_at": null,
+      "remote_status": "sent",
+      "sent_at": "2026-12-09T13:04:57.197Z",
       "source_key": "backfill:6b0bf30cd3271b9fa20923c5",
-      "status": "queued",
+      "status": "sent",
       "title": "Why wrestling fans know Bronson Reed by three names",
       "version": 1
     },
@@ -4640,9 +4640,9 @@
       ]
     }
   },
-  "generation": 402,
+  "generation": 403,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-10T00:45:05.900148+00:00",
+  "updated_at": "2026-12-10T00:45:08.442886+00:00",
   "writer_id": "bfcbc9bbe1cb49db869167f09e18a40e"
 }
