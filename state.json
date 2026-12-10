@@ -3386,7 +3386,7 @@
     "items/0d633a68e7e769da44220bad/buffer.json": {
       "attempted_at": "2026-12-10T00:45:30.421057+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-10T00:45:33.423399+00:00",
+      "checked_at": "2026-12-10T00:45:40.867633+00:00",
       "description": "Use Liverpool’s Champions League draw to build an eight-game fixture card. The two names from each pot explain why there is no return game against Porto.\n\n#ChampionsLeague #Liverpool #FootballDraw #What10Things #Shorts",
       "due_at": "2026-12-11T19:00:00.000Z",
       "external_link": null,
@@ -4953,9 +4953,9 @@
       ]
     }
   },
-  "generation": 413,
+  "generation": 414,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-10T00:45:38.666468+00:00",
+  "updated_at": "2026-12-10T00:45:41.063336+00:00",
   "writer_id": "bfcbc9bbe1cb49db869167f09e18a40e"
 }
