@@ -3399,6 +3399,38 @@
       "title": "Why Liverpool drew Porto at home and Club Brugge away",
       "version": 1
     },
+    "items/0d633a68e7e769da44220bad/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-2c/champions-league-eight-opponents-2c89e4d58f46b31e.png",
+      "bytes": 728152,
+      "headline_lines": [
+        "WHY EIGHT",
+        "OPPONENTS?"
+      ],
+      "height": 1920,
+      "input_hash": "19e2094ed0e1a18751c1b9ce5ed5124b898cd279c2f707802e6c2ed0dff6d646",
+      "label": "LIVERPOOL’S DRAW",
+      "prepared_at": "2026-12-10T00:45:51.251418+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "2c89e4d58f46b31e83a5ae54c5db72788a30d04fb7970f5e885cecd3d5210df3",
+      "slug": "champions-league-eight-opponents",
+      "source_key": "popup:2026-12-10:champions-league-eight-opponents",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/champions-league-eight-opponents/art.mjs",
+          "ref": "1c2f71847703606462ffa4eb6e98cf01a463d40c",
+          "sha256": "c4feba8b930cd96f105f67ac0d70c0b4c25a0cee5eb26ad84ce7d55479e1622d"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "1c2f71847703606462ffa4eb6e98cf01a463d40c",
+        "run_id": 48442333862,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/0d633a68e7e769da44220bad/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-fe/champions-league-eight-opponents-youtube-short-fe0dbae56379aaaf.mp4"
     },
@@ -4953,9 +4985,9 @@
       ]
     }
   },
-  "generation": 416,
+  "generation": 417,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-10T00:45:45.950428+00:00",
+  "updated_at": "2026-12-10T00:45:51.482910+00:00",
   "writer_id": "bfcbc9bbe1cb49db869167f09e18a40e"
 }
