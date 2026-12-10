@@ -1,0 +1,27 @@
+{
+  "brief": {
+    "id": "liverpool-pot-two",
+    "kind": "cutout",
+    "queries": [
+      "fixture board",
+      "football draw",
+      "admission tickets"
+    ],
+    "query": "football draw two distinct opponent tickets from one pot",
+    "action": "Show Liverpool's two opponents from Pot 2 on separate fixture tickets, PORTO at HOME and CLUB BRUGGE AWAY. The two names must be identifiable simultaneously.",
+    "mustShow": [
+      "POT 2 common label",
+      "PORTO home",
+      "CLUB BRUGGE away",
+      "exactly two fixture slots",
+      "large legible type"
+    ],
+    "directions": [
+      "A matched pair of tear-off fixture coupons with different team symbols, filed under one pot label.",
+      "A miniature departure-board display with separate home and away rows and opponents.",
+      "Two football shirt badges in two separate labelled drawers under one draw-pot tab."
+    ],
+    "dataClass": "public"
+  },
+  "rejectReason": "The admission ticket says ADMIT ONE and has no fixture names; the roll has blank perforations. Neither shows Porto at home and Club Brugge away under Pot 2."
+}
