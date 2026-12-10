@@ -91,6 +91,19 @@
         "sha256": "91a72431484f64eccaffe47495afe52b536549aa59de1dcc9501bc9739ad4e43",
         "finding": "avoid-single-word-carryovers"
       }
+    },
+    {
+      "id": "time-the-correcting-action",
+      "role": "director",
+      "mode": "trial",
+      "instruction": "When the narrator asks for a wrong item to be replaced, hold the wrong item through the prediction and start the visible replacement on the action word. Keep the other item fixed as a reference.",
+      "test": "On each encoded edition record the spoken verb time and compare the frame immediately before it, the first frame of movement and the settled result. Check the viewer can still see what needed correcting.",
+      "source": {
+        "episode": "champions-league-eight-opponents",
+        "edition": "shorts",
+        "sha256": "fe0dbae56379aaafbde603495000f580ba1702ead75366f9633d45257931da4b",
+        "finding": "early-final-replacement"
+      }
     }
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "source": {
+    "repository": "What10Things/what10things",
+    "branch": "asset-options/champions-league-eight-opponents",
+    "requestCommit": "10a2fec6ec468150f8ad3ec7af899a7334a53db9",
+    "requestPath": "automation/popup_books/asset-request.json",
+    "requestSha256": "0911f04e479c30cb7ea0783e991dca6cfbbffb35ee8aa487496d4722ac5311e2",
+    "codeCommit": "49776b55ed37418ce01c5ed75f0bd60ff7ae1a0e",
+    "runId": "48437049663",
+    "runAttempt": "1"
+  },
+  "requestId": "liverpool-pot-two",
+  "status": "needs-artwork",
+  "revision": "56be7df3882e970a5425bc18ef749beec6e0e5900ebd1c54a589dfccb19dc4ca",
+  "decision": {
+    "file": "asset-choices/liverpool-pot-two/request.json",
+    "sha256": "3987b7e16b4c59ae9f9773a0c93e50da5cfb59361d6951d6b5ce318a39bdd262"
+  },
+  "sheet": null,
+  "candidates": []
+}

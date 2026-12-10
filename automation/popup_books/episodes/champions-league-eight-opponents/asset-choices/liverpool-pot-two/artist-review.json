@@ -1,0 +1,17 @@
+{
+  "run": "https://github.com/What10Things/what10things/actions/runs/48437049663",
+  "worker_status": "needs-artwork",
+  "worker_error": "The free drawing worker could not complete view 1 (shape schema).",
+  "worker_candidate_count": 0,
+  "worker_sheet": null,
+  "three_worker_alternatives_reached_director": false,
+  "manual_work_required": true,
+  "manual_candidate_count": 3,
+  "three_manual_alternatives_reviewed": true,
+  "reviewed_sheet": "files/a999d52504e6d35341afa8cef959aae7a6a6d85b5edc097601516e0c7c7cbc21.png",
+  "diagram": "Home/away is from Liverpool\u2019s perspective. All three show the two distinct confirmed Pot 2 fixtures; their order represents the group, not match dates.",
+  "sources": [
+    "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+    "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/"
+  ]
+}

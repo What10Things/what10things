@@ -1,0 +1,224 @@
+{
+  "series": "what10things-books",
+  "episode": "champions-league-eight-opponents",
+  "edition": "tiktok",
+  "sha256": "fcf392e6317a4ece856c2381c6c9b0755f76790efb77661888c2d53a0bcb2339",
+  "review_method": "Screened the repaired 1080×1920, 24 fps TikTok master independently. Decoded silent frames near the spoken clauses, including consecutive states for the opening, perspective change and payoff, and phone-sized frames in each of the 16 held-art intervals. Checked the delivered contact sheet, caption pages, draw sources, two offline transcriptions and encoded EBU R128 measurements. Picture 245.750 s, audio 245.800 s.",
+  "limitations": [
+    "No direct audio playback. The exact mix was independently transcribed and measured; perceived synchrony, foley level, delivery and foreign-name pronunciation remain unobserved. The transcriber approximated Club Brugge while the card and caption identify the club.",
+    "No audience retention for the unreleased cut. The radar episode had not yet reached its ordinary 48-hour comparison."
+  ],
+  "decision": "release",
+  "brief_decision": "Keep a fixed reference while the other ticket moves on its spoken cue. The revised venue caption and third-association reveal now pass. Retain the existing caption and evidence trials for another episode. One long static reverse-view explanation merits a local edit test before changing the series brief.",
+  "findings": [
+    {
+      "id": "porto-held-brugge-slides",
+      "at_s": 5.148,
+      "role": "director",
+      "observed": "Frame one carries HOME Porto and a separate, tilted AWAY Club Brugge ticket over an open pocket. Between 4.448 and 5.148 s the lower ticket seats itself. The independent transcript puts “Slide” at 4.90–5.14. Porto stays fixed. By 7.80 the commissioned card names both clubs and both venues.",
+      "viewer_effect": "The change proves why two venue tickets do not mean a return against one club. The first observable answer arrives well before ten seconds.",
+      "action": "Keep the reference fixed. Check first-frame clue, actual slide, then both named opponents in each posting cut.",
+      "disposition": "keep"
+    },
+    {
+      "id": "long-reverse-view-hold",
+      "at_s": 159.0,
+      "role": "edit",
+      "observed": "The reverse list has completed its fold by 151.271 s. It still shows the same two tickets and host footer at 159.00, within the 151.167–166.833 s hold.",
+      "viewer_effect": "The host remains clear; after reading two tickets the viewer waits through repeated explanation before the next visual comparison.",
+      "action": "On the next two-viewpoint demo, test one concise sentence after the fold. Check whether each retained clause still needs the held picture before keeping the full interval.",
+      "disposition": "improve"
+    },
+    {
+      "id": "repaired-venue-and-third-mark",
+      "at_s": 202.205,
+      "role": "captions",
+      "observed": "At 126.339 the whole one-home/one-away rule fits on one page. At 189.017 the association cap is one complete caption. At 197.805 there are two marks; at 202.205 Club C appears as a separately countable third. At 213.138 the away-slot check is one complete card.",
+      "viewer_effect": "The viewer can read the named venue in one glance, then identify the extra association mark at the point of explanation.",
+      "action": "Keep the revised venue phrasing and separately countable marks.",
+      "disposition": "keep"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "at_s": 5.148,
+      "evidence": "At 0.50 HOME and AWAY and the two club names can be read. At 4.448 the lower coupon is tilted; at 4.798 it has moved up and at 5.148 it is square in its pocket. At 7.80 the enlarged two-ticket board presents the answer."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "at_s": 222.246,
+      "evidence": "The full-frame pot 3 and 4 close-up names Villarreal and Lens at home and Fenerbahçe and LASK away, matching the clause at 222.246. At 243.467 the four rows and eight club names fit above the captions and credits."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "at_s": 119.333,
+      "evidence": "The red L is outside the four trays at 38.044. At 94.231 Atlético de Madrid and Inter are distinguished in Liverpool’s own pot. At 119.333 Club Brugge and Porto are under HOME with an empty AWAY pocket. At 124.55 the row is restored. At 185.0 both cards explicitly say ENGLAND; at 197.805 two Xs are visible and at 202.205 the third is orange. At 213.138 both tickets falsely read Porto; at 217.938 only the AWAY ticket has become Club Brugge."
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "at_s": 244.667,
+      "evidence": "At 243.467 and 244.667 “Which away trip would you pick?” appears as one complete page under all four actual away options and both end credits. Cue 243.267–245.125."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "at_s": 0.5,
+      "evidence": "Home is recovered at 0.00–0.36, followed by the phonetic rendering of away at 0.52–1.22. The silent opening frame already labels both venues and the distinct clubs. Independent ASR recovers “Two different teams” at 3.06–4.08 and “Slide” at 4.90–5.14, overlapping the lower ticket’s motion."
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "met",
+      "at_s": 150.771,
+      "evidence": "At 150.521 the sole list heading is Liverpool’s list. At 150.771, with both coupons edge-on, the sole heading is Club Brugge’s list. At 150.921 Club Brugge is now above Liverpool; the static footer still says Club Brugge host Liverpool. The return at 167.123–167.673 again shows one heading."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "met",
+      "at_s": 213.138,
+      "evidence": "“Each pot gives you one home game and one away game” at 126.339 and “Two opponents at most from one other association” at 189.017 each fit on one card. “Keep Porto at home. Check the away slot for a repeat” at 213.138 and “Put Club Brugge there instead” at 217.938 preserve the named venue and club."
+    }
+  ],
+  "archive_artwork": {
+    "visible": [
+      "painted-night-match-in-a-football-stadium",
+      "commissioned-2a4d695f96d8ef145555548ee4063809cceeb71ad3796944f4c92bd36d7d01bb"
+    ],
+    "credit_observation": "The night stadium is visible outside the ticket board. The commissioned pot-two board is visible at 7.80. At 243.467 the two studio credit lines identify AI-generated editorial illustrations and commissioned editorial illustrations as project artwork. The exact publisher caption retains ChampionsLeague, Liverpool and Porto."
+  },
+  "publisher_caption": "Liverpool’s Draw Eight Opponents — Home and away. Same team twice? #What10Things #ChampionsLeague #Liverpool #Porto",
+  "preview_run": 48440270393,
+  "preview_attempt": 1,
+  "preview_commit": "cfc26c0b735e951244573fd666442909903e142b",
+  "held_art_checks": [
+    {
+      "start_s": 7.333,
+      "end_s": 14.0,
+      "observation": "Commissioned two-venue card labels Porto and Club Brugge in large type."
+    },
+    {
+      "start_s": 17.667,
+      "end_s": 23.833,
+      "observation": "Four pots each show selected HOME and AWAY markers."
+    },
+    {
+      "start_s": 34.0,
+      "end_s": 44.333,
+      "observation": "Liverpool red L is separate from the 35 remaining positions."
+    },
+    {
+      "start_s": 44.333,
+      "end_s": 54.167,
+      "observation": "One shared numbered table runs to 36."
+    },
+    {
+      "start_s": 62.833,
+      "end_s": 72.167,
+      "observation": "Four visible trays of nine establish the seeding."
+    },
+    {
+      "start_s": 72.167,
+      "end_s": 81.833,
+      "observation": "Two green venue picks in each tray show how eight are selected."
+    },
+    {
+      "start_s": 81.833,
+      "end_s": 93.333,
+      "observation": "Thumb covers Liverpool in its own nine-card pot."
+    },
+    {
+      "start_s": 115.333,
+      "end_s": 123.333,
+      "observation": "Deliberately wrong HOME stack names two clubs and leaves AWAY empty."
+    },
+    {
+      "start_s": 129.333,
+      "end_s": 136.5,
+      "observation": "All four home and four away tickets can be inspected."
+    },
+    {
+      "start_s": 136.5,
+      "end_s": 144.167,
+      "observation": "The four rows are specifically labelled sorted by pot, not matchday."
+    },
+    {
+      "start_s": 144.167,
+      "end_s": 150.5,
+      "observation": "Liverpool list places AWAY Liverpool over HOME Club Brugge while footer fixes the host."
+    },
+    {
+      "start_s": 151.167,
+      "end_s": 166.833,
+      "observation": "Reverse list places HOME Club Brugge above Liverpool; legible but exposition can be shorter."
+    },
+    {
+      "start_s": 167.5,
+      "end_s": 176.333,
+      "observation": "Original viewpoint returns; venue remains constant in footer."
+    },
+    {
+      "start_s": 176.333,
+      "end_s": 183.5,
+      "observation": "Four distinct away opponents remain available while the next rule is posed."
+    },
+    {
+      "start_s": 204.833,
+      "end_s": 212.667,
+      "observation": "The two separate tickets wait below deliberately empty HOME and AWAY pockets."
+    },
+    {
+      "start_s": 227.5,
+      "end_s": 236.5,
+      "observation": "All four rows and the two studio credits remain visible above the captions."
+    }
+  ],
+  "sound_measurements": {
+    "sha256": "fcf392e6317a4ece856c2381c6c9b0755f76790efb77661888c2d53a0bcb2339",
+    "true_peak_dbtp": -1.3,
+    "integrated_lufs": -16.5,
+    "highest_windows": [
+      {
+        "start": 1.4,
+        "end": 1.5,
+        "dbtp": -1.3,
+        "cues": [
+          [
+            0.04,
+            2.302,
+            "Home and away. Same team twice?"
+          ]
+        ]
+      },
+      {
+        "start": 124.5,
+        "end": 124.6,
+        "dbtp": -1.3,
+        "cues": [
+          [
+            123.185,
+            125.574,
+            "Slide Club Brugge back across."
+          ]
+        ]
+      },
+      {
+        "start": 243.885,
+        "end": 243.985,
+        "dbtp": -1.3,
+        "cues": [
+          [
+            243.267,
+            245.125,
+            "Which away trip would you pick?"
+          ]
+        ]
+      }
+    ],
+    "windows_over_threshold": [],
+    "screened_intervals": "At 1.46 the hook tickets and complete question are visible. At 124.55 Club Brugge has reached AWAY during the slide-back cue. At 243.94 the closing question and four away choices are visible. No over-threshold interval or direct listening observation."
+  }
+}

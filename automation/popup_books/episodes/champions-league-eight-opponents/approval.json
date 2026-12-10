@@ -1,0 +1,256 @@
+{
+  "run_id": 48440270393,
+  "run_attempt": 1,
+  "head_sha": "cfc26c0b735e951244573fd666442909903e142b",
+  "decision": "release",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 1.0,
+        "observed": "A fixed Porto ticket says HOME, and the separate Club Brugge ticket is tilted below the empty AWAY pocket while the narrator asks about playing the same team twice. The loose ticket straightens and enters the pocket on the sliding cue."
+      },
+      "explanation": {
+        "at_s": 122.88,
+        "observed": "The two named tickets are stacked under HOME above the caption. The outlined AWAY pocket is empty exactly as the speaker describes the faulty row."
+      },
+      "payoff": {
+        "at_s": 244.2,
+        "observed": "All four seeding rows are visible. Porto and Club Brugge occupy different columns in row 2; four home names and four different away names resolve the return-fixture puzzle. The two studio credits sit below the tickets and above the captions."
+      },
+      "captions": "Liverpool’s Draw Eight Opponents — Home and away. Same team twice? #What10Things #ChampionsLeague #Liverpool #Porto\nTimed picture/caption checks and cut-specific strengths and limitations are recorded in the matching critique.",
+      "sound": "Independent decoded AAC measurement -16.5 LUFS integrated and -1.3 dBTP. Highest 100 ms windows and corresponding lines recorded below. Offline ASR confirms the numerical explanation and supports cue alignment. Direct listening unavailable for name pronunciation, voice performance, foley balance and perceived synchrony.",
+      "peak_windows": [
+        {
+          "start": 1.4,
+          "end": 1.5,
+          "dbtp": -1.3,
+          "cues": [
+            [
+              0.04,
+              2.302,
+              "Home and away. Same team twice?"
+            ]
+          ]
+        },
+        {
+          "start": 124.5,
+          "end": 124.6,
+          "dbtp": -1.3,
+          "cues": [
+            [
+              123.185,
+              125.574,
+              "Slide Club Brugge back across."
+            ]
+          ]
+        },
+        {
+          "start": 243.885,
+          "end": 243.985,
+          "dbtp": -1.3,
+          "cues": [
+            [
+              243.267,
+              245.125,
+              "Which away trip would you pick?"
+            ]
+          ]
+        }
+      ],
+      "warning_disposition": "Inspected the flagged diagram holds against the narration and final picture; see the hash-bound cut critique for the individually assessed intervals.",
+      "review_intervals": [
+        [
+          7.333,
+          14.0,
+          "held_art"
+        ],
+        [
+          17.667,
+          23.833,
+          "held_art"
+        ],
+        [
+          34.0,
+          44.333,
+          "held_art"
+        ],
+        [
+          44.333,
+          54.167,
+          "held_art"
+        ],
+        [
+          62.833,
+          72.167,
+          "held_art"
+        ],
+        [
+          72.167,
+          81.833,
+          "held_art"
+        ],
+        [
+          81.833,
+          93.333,
+          "held_art"
+        ],
+        [
+          115.333,
+          123.333,
+          "held_art"
+        ],
+        [
+          129.333,
+          136.5,
+          "held_art"
+        ],
+        [
+          136.5,
+          144.167,
+          "held_art"
+        ],
+        [
+          144.167,
+          150.5,
+          "held_art"
+        ],
+        [
+          151.167,
+          166.833,
+          "held_art"
+        ],
+        [
+          167.5,
+          176.333,
+          "held_art"
+        ],
+        [
+          176.333,
+          183.5,
+          "held_art"
+        ],
+        [
+          204.833,
+          212.667,
+          "held_art"
+        ],
+        [
+          227.5,
+          236.5,
+          "held_art"
+        ]
+      ],
+      "critique": "automation/video_critique/reviews/what10things-books/champions-league-eight-opponents/tiktok-fcf392e6317a4ece856c2381c6c9b0755f76790efb77661888c2d53a0bcb2339.json"
+    },
+    "short": {
+      "hook": {
+        "at_s": 1.0,
+        "observed": "A fixed Porto ticket says HOME, and the separate Club Brugge ticket is tilted below the empty AWAY pocket while the narrator asks about playing the same team twice. The loose ticket straightens and enters the pocket on the sliding cue."
+      },
+      "explanation": {
+        "at_s": 63.19,
+        "observed": "The two named tickets are stacked under HOME above the caption. The outlined AWAY pocket is empty exactly as the speaker describes the faulty row."
+      },
+      "payoff": {
+        "at_s": 122.38,
+        "observed": "All four seeding rows are visible. Porto and Club Brugge occupy different columns in row 2; four home names and four different away names resolve the return-fixture puzzle. The two studio credits sit below the tickets and above the captions."
+      },
+      "captions": "Use Liverpool’s Champions League draw to build an eight-game fixture card. The two names from each pot explain why there is no return game against Porto.\n\n#ChampionsLeague #Liverpool #FootballDraw #What10Things #Shorts\nTimed picture/caption checks and cut-specific strengths and limitations are recorded in the matching critique.",
+      "sound": "Independent decoded AAC measurement -16.6 LUFS integrated and -1.3 dBTP. Highest 100 ms windows and corresponding lines recorded below. Offline ASR confirms the numerical explanation and supports cue alignment. Direct listening unavailable for name pronunciation, voice performance, foley balance and perceived synchrony.",
+      "peak_windows": [
+        {
+          "start": 65.8,
+          "end": 65.9,
+          "dbtp": -1.3,
+          "cues": [
+            [
+              64.491,
+              66.88,
+              "Slide Club Brugge back across."
+            ]
+          ]
+        },
+        {
+          "start": 87.7,
+          "end": 87.8,
+          "dbtp": -1.3,
+          "cues": [
+            [
+              85.429,
+              90.03,
+              "I think I've got it. Give me a blank card and leave those first two badges on the table."
+            ]
+          ]
+        },
+        {
+          "start": 124.485,
+          "end": 124.585,
+          "dbtp": -1.3,
+          "cues": [
+            [
+              123.872,
+              125.73,
+              "Which away trip would you pick?"
+            ]
+          ]
+        }
+      ],
+      "warning_disposition": "Inspected the flagged diagram holds against the narration and final picture; see the hash-bound cut critique for the individually assessed intervals.",
+      "review_intervals": [
+        [
+          7.333,
+          14.0,
+          "held_art"
+        ],
+        [
+          17.667,
+          23.833,
+          "held_art"
+        ],
+        [
+          32.333,
+          41.667,
+          "held_art"
+        ],
+        [
+          41.667,
+          51.5,
+          "held_art"
+        ],
+        [
+          56.667,
+          64.5,
+          "held_art"
+        ],
+        [
+          70.667,
+          77.833,
+          "held_art"
+        ],
+        [
+          77.833,
+          85.5,
+          "held_art"
+        ],
+        [
+          85.5,
+          93.333,
+          "held_art"
+        ],
+        [
+          102.167,
+          108.167,
+          "held_art"
+        ],
+        [
+          108.167,
+          117.167,
+          "held_art"
+        ]
+      ],
+      "critique": "automation/video_critique/reviews/what10things-books/champions-league-eight-opponents/shorts-fe0dbae56379aaafbde603495000f580ba1702ead75366f9633d45257931da4b.json"
+    }
+  },
+  "master_sha256": "fcf392e6317a4ece856c2381c6c9b0755f76790efb77661888c2d53a0bcb2339",
+  "short_sha256": "fe0dbae56379aaafbde603495000f580ba1702ead75366f9633d45257931da4b"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Two perforated fixture tickets",
+  "view": "Straight-on fixture counter",
+  "kind": "cutout",
+  "width": 900,
+  "height": 470,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "football draw two distinct opponent tickets from one pot",
+    "fixture board",
+    "football draw",
+    "admission tickets",
+    "Straight-on fixture counter",
+    "Show Liverpool's two opponents from Pot 2 on separate fixture tickets, PORTO at HOME and CLUB BRUGGE AWAY. The two names must be identifiable simultaneously.",
+    "POT 2 common label",
+    "PORTO home",
+    "CLUB BRUGGE away",
+    "exactly two fixture slots",
+    "large legible type"
+  ],
+  "source": "What10Things studio",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "id": "commissioned-2a4d695f96d8ef145555548ee4063809cceeb71ad3796944f4c92bd36d7d01bb",
+  "sha256": "2a4d695f96d8ef145555548ee4063809cceeb71ad3796944f4c92bd36d7d01bb",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-2a4d695f96d8ef145555548ee4063809cceeb71ad3796944f4c92bd36d7d01bb/art.svg"
+}
