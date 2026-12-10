@@ -3455,16 +3455,16 @@
     "items/4329fd2beb276fdc074f3fcc/buffer.json": {
       "attempted_at": "2026-12-08T00:46:29.764886+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-09T00:56:55.756565+00:00",
+      "checked_at": "2026-12-10T00:45:13.653796+00:00",
       "description": "Weather radar can pick up falling rain that never reaches a bus stop. Follow a drop through dry air and see why a rain gauge below can tell a different story.\n\n#WeatherRadar #Virga #RainGauge #What10Things #Shorts",
       "due_at": "2026-12-09T19:00:00.000Z",
-      "external_link": null,
+      "external_link": "https://www.youtube.com/shorts/SajQHp2X04Q",
       "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-d7/rain-radar-virga-youtube-short-d77ba55d140ea645.mp4",
       "post_id": "6b17536947d203cbe2cb68ff",
-      "remote_status": "scheduled",
-      "sent_at": null,
+      "remote_status": "sent",
+      "sent_at": "2026-12-09T19:04:12.854Z",
       "source_key": "popup:2026-12-08:rain-radar-virga",
-      "status": "queued",
+      "status": "sent",
       "title": "Virga: why can weather radar show rain over a dry street?",
       "version": 1
     },
@@ -4640,9 +4640,9 @@
       ]
     }
   },
-  "generation": 404,
+  "generation": 405,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-10T00:45:11.196301+00:00",
+  "updated_at": "2026-12-10T00:45:13.940245+00:00",
   "writer_id": "bfcbc9bbe1cb49db869167f09e18a40e"
 }
