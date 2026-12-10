@@ -4640,7 +4640,7 @@
     },
     "summary.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-10T00:45:53.713253+00:00",
+      "checked_at": "2026-12-10T10:31:10.612934+00:00",
       "covers_applied_to_youtube": false,
       "covers_prepared": 23,
       "issues": [],
@@ -4691,7 +4691,7 @@
         {
           "attempted_at": "2026-12-09T00:56:39.160913+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-10T00:45:36.082512+00:00",
+          "checked_at": "2026-12-10T10:30:50.905036+00:00",
           "description": "A football throw-in can reach a striker standing beyond the defence. Watch how a team-mate’s glancing header changes the offside decision on the same patch of grass.\n\n#ThrowIn #Offside #FootballRules #What10Things #Shorts",
           "due_at": "2026-12-10T19:00:00.000Z",
           "external_link": null,
@@ -4723,7 +4723,7 @@
         {
           "attempted_at": "2026-12-06T00:15:15.556250+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-10T00:45:38.458294+00:00",
+          "checked_at": "2026-12-10T10:30:56.227097+00:00",
           "description": "Where have you heard Joanna Page without seeing her face? Discover another side of the Gavin and Stacey actor's work in this animated explainer.\n\n#JoannaPage #GavinAndStacey #BritishTV #What10Things #Shorts",
           "due_at": "2026-12-11T13:00:00.000Z",
           "external_link": null,
@@ -4771,7 +4771,7 @@
         {
           "attempted_at": "2026-12-10T00:45:30.421057+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-10T00:45:40.867633+00:00",
+          "checked_at": "2026-12-10T10:31:01.184437+00:00",
           "description": "Use Liverpool’s Champions League draw to build an eight-game fixture card. The two names from each pot explain why there is no return game against Porto.\n\n#ChampionsLeague #Liverpool #FootballDraw #What10Things #Shorts",
           "due_at": "2026-12-11T19:00:00.000Z",
           "external_link": null,
@@ -4857,7 +4857,7 @@
         {
           "attempted_at": "2026-12-05T15:47:21.875530+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-10T00:45:43.118063+00:00",
+          "checked_at": "2026-12-10T10:31:04.432407+00:00",
           "description": "Why did Manchester United play home games at Manchester City's ground? Explore this unusual chapter in Manchester football history.\n\n#ManchesterUnited #ManchesterCity #FootballHistory #What10Things #Shorts",
           "due_at": "2026-12-10T13:00:00.000Z",
           "external_link": null,
@@ -4937,7 +4937,7 @@
         {
           "attempted_at": "2026-12-07T00:23:06.196950+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-10T00:45:45.773301+00:00",
+          "checked_at": "2026-12-10T10:31:07.836717+00:00",
           "description": "What did Leomie Anderson want to do before she stepped onto a catwalk? Explore the British model's earlier ambition in this short animated explainer.\n\n#LeomieAnderson #BritishFashion #Modelling #What10Things #Shorts",
           "due_at": "2026-12-12T13:00:00.000Z",
           "external_link": null,
@@ -5001,9 +5001,9 @@
       ]
     }
   },
-  "generation": 428,
+  "generation": 429,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:31:08.077630+00:00",
+  "updated_at": "2026-12-10T10:31:10.836895+00:00",
   "writer_id": "5fda59c1316c4768afe3ee7ebad8b468"
 }
