@@ -4005,7 +4005,7 @@
     "items/ba9259e671daa04a343ce30b/buffer.json": {
       "attempted_at": "2026-12-09T00:56:39.160913+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-09T21:23:16.770413+00:00",
+      "checked_at": "2026-12-10T00:45:02.994625+00:00",
       "description": "A football throw-in can reach a striker standing beyond the defence. Watch how a team-mate’s glancing header changes the offside decision on the same patch of grass.\n\n#ThrowIn #Offside #FootballRules #What10Things #Shorts",
       "due_at": "2026-12-10T19:00:00.000Z",
       "external_link": null,
@@ -4640,9 +4640,9 @@
       ]
     }
   },
-  "generation": 400,
+  "generation": 401,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-09T21:23:20.184999+00:00",
-  "writer_id": "5ddcc07a5e3c48838960860f4fd3f3f5"
+  "updated_at": "2026-12-10T00:45:03.245208+00:00",
+  "writer_id": "bfcbc9bbe1cb49db869167f09e18a40e"
 }
