@@ -1,0 +1,823 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "draw-0-0",
+      "at": [
+        0,
+        0
+      ],
+      "line": "Home and away. Same team twice?",
+      "kind": "illustration",
+      "beat": "hook",
+      "action": "Open on an already filed HOME Porto ticket. AWAY pocket is empty and the distinct blue-and-gold Club Brugge away ticket rests below it. Hold both club names and the single POT 2 label.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "pair",
+        "state": "start"
+      }
+    },
+    {
+      "id": "draw-1-0",
+      "at": [
+        1,
+        0
+      ],
+      "line": "Two different teams.",
+      "kind": "illustration",
+      "beat": "clue",
+      "action": "Keep the same two nonidentical names simultaneously readable as the narrator rules out a return fixture.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "pair",
+        "state": "start"
+      }
+    },
+    {
+      "id": "draw-1-1",
+      "at": [
+        1,
+        1
+      ],
+      "line": "Slide Club Brugge into the away slot.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "On the word Slide, Club Brugge moves up into the empty away pocket while Porto and POT 2 stay fixed.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "pair",
+        "state": "entry"
+      }
+    },
+    {
+      "id": "draw-1-2",
+      "at": [
+        1,
+        2
+      ],
+      "line": "Liverpool drew Porto at home and Club Brugge away.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Move closer to the selected pot-two artwork: show the two opponent names and venues for the whole clause.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "choice",
+        "state": "detail"
+      },
+      "assetChoice": "liverpool-pot-two"
+    },
+    {
+      "id": "draw-1-4",
+      "at": [
+        1,
+        4
+      ],
+      "line": "That's one little piece of a Champions League fixture list.",
+      "kind": "book",
+      "beat": "development",
+      "action": "Pull back to the paper book. The hand-built ticket marks put the fixture slips back on the page.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ]
+    },
+    {
+      "id": "draw-1-5",
+      "at": [
+        1,
+        5
+      ],
+      "line": "There are thirty-six clubs in the league phase, and this piece of card tells us why Liverpool drew just eight of them.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Expand to all four pots. Four sets of nine badges remain distinguishable while paired home/away picks explain the other six opponents.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "pots",
+        "state": "two"
+      }
+    },
+    {
+      "id": "draw-2-0",
+      "at": [
+        2,
+        0
+      ],
+      "line": "Hang on. If it's a league, shouldn't everybody get a go against everybody else?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Reveal the single numbered league table with 36 places. This is a schematic with no results or ranking asserted.",
+      "sources": [
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "table",
+        "state": ""
+      }
+    },
+    {
+      "id": "draw-2-1",
+      "at": [
+        2,
+        1
+      ],
+      "line": "My first list would have thirty-five names on it.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Take the table apart into four trays containing 36 clubs. Liverpool’s red L is the reference to subtract.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "pots",
+        "state": "count"
+      }
+    },
+    {
+      "id": "draw-3-1",
+      "at": [
+        3,
+        1
+      ],
+      "line": "Take Liverpool's card off the board for a moment.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Lift only the red Liverpool badge out of its nine. The 35 other dots stay in their four trays.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "pots",
+        "state": "aside"
+      }
+    },
+    {
+      "id": "draw-3-4",
+      "at": [
+        3,
+        4
+      ],
+      "line": "The draw gives each club a selection of opponents. The results still go into one league table.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Look back at the result ledger, where all clubs share a table but do not share a fixture list.",
+      "sources": [
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "table",
+        "state": ""
+      },
+      "callback": "Distinguish table membership from fixture selection."
+    },
+    {
+      "id": "draw-4-0",
+      "at": [
+        4,
+        0
+      ],
+      "line": "Where did Porto and Club Brugge come from, then?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Return to Liverpool’s actual two names in pot two. The labelled home/away example is the question, before showing its origin.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "choice",
+        "state": "detail"
+      },
+      "callback": "Trace these two tickets back into the draw.",
+      "assetChoice": "liverpool-pot-two"
+    },
+    {
+      "id": "draw-4-1",
+      "at": [
+        4,
+        1
+      ],
+      "line": "Are those pots little leagues of their own?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Show the four separate trays from above and leave all nine badges per tray visible.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "pots",
+        "state": "count"
+      }
+    },
+    {
+      "id": "draw-5-1",
+      "at": [
+        5,
+        1
+      ],
+      "line": "Lay thirty-six club badges out in four trays, nine in each.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Build each tray up to nine simultaneously. Once counted, leave all four installed.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "pots",
+        "state": "lay"
+      }
+    },
+    {
+      "id": "draw-5-4",
+      "at": [
+        5,
+        4
+      ],
+      "line": "Liverpool needed two different opponents from every pot, including their own.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Illuminated H and A badges in each tray yield four distinct pairs. The red L cannot be one of the picks.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "pots",
+        "state": "two"
+      }
+    },
+    {
+      "id": "draw-6-0",
+      "at": [
+        6,
+        0
+      ],
+      "line": "I've spotted Liverpool in pot one.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Magnify actual pot one. The Liverpool tab stands out from the eight others; Atlético de Madrid and Inter are both present.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "own",
+        "state": "open"
+      }
+    },
+    {
+      "id": "draw-7-0",
+      "at": [
+        7,
+        0
+      ],
+      "line": "Cover Liverpool with a thumb.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "A thumb covers the red Liverpool badge. Keep the eight unoccupied other positions visible.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "own",
+        "state": "cover"
+      }
+    },
+    {
+      "id": "draw-7-2",
+      "at": [
+        7,
+        2
+      ],
+      "line": "Their two names from pot one were Atlético de Madrid at home and Inter away.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Pick out Atlético de Madrid and Inter, keeping Liverpool blocked and explicitly identifying the two venues.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "own",
+        "state": "selected"
+      }
+    },
+    {
+      "id": "draw-7-3",
+      "at": [
+        7,
+        3
+      ],
+      "line": "Now uncover Liverpool and move across to the next pot.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Lift the thumb off Liverpool; hold both selected names while returning the home club to view.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "own",
+        "state": "reopen"
+      }
+    },
+    {
+      "id": "draw-7-4",
+      "at": [
+        7,
+        4
+      ],
+      "line": "You won't find them there as well. Each club was seeded once.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Move back to the other pots; the red L is in pot one only.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "pots",
+        "state": "count"
+      }
+    },
+    {
+      "id": "draw-7-5",
+      "at": [
+        7,
+        5
+      ],
+      "line": "That's why you can follow the four rows across the board without meeting the same opponent in another row.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Lay all eight different names in four labelled pot rows. No name repeats.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "list",
+        "state": "full"
+      }
+    },
+    {
+      "id": "draw-8-0",
+      "at": [
+        8,
+        0
+      ],
+      "line": "Can I sort out the venues after I've picked the badges?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Check the two pot-two fixtures under their home and away headings again.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "venue",
+        "state": "fixed"
+      },
+      "callback": "Now test moving the venue rather than drawing different clubs."
+    },
+    {
+      "id": "draw-9-0",
+      "at": [
+        9,
+        0
+      ],
+      "line": "Try it with Porto and Club Brugge. Put both under home.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "File both names under HOME and leave the AWAY pocket empty. Show the tempting proposal as a test.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "venue",
+        "state": "wrong"
+      }
+    },
+    {
+      "id": "draw-9-2",
+      "at": [
+        9,
+        2
+      ],
+      "line": "Slide Club Brugge back across.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Slide Club Brugge diagonally across from the lower home position into the away slot; Porto stays in place.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "venue",
+        "state": "fix"
+      }
+    },
+    {
+      "id": "draw-9-3",
+      "at": [
+        9,
+        3
+      ],
+      "line": "From each pot you play one club at home and the other away.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Hold the corrected row; one name under each heading.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "venue",
+        "state": "fixed"
+      }
+    },
+    {
+      "id": "draw-9-4",
+      "at": [
+        9,
+        4
+      ],
+      "line": "Do that in all four rows and the whole card balances. Four home games and four away games.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Widen from the two corrected pockets to four home and four away fixtures.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "list",
+        "state": "full"
+      },
+      "callback": "Apply the same venue check to all pots."
+    },
+    {
+      "id": "draw-9-5",
+      "at": [
+        9,
+        5
+      ],
+      "line": "It doesn't say which game you play first. The rows show where the opponents came from, not the order of the matches.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Keep the four pot numbers and switch the note to distinguish pot order from dates.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "list",
+        "state": "calendar"
+      }
+    },
+    {
+      "id": "draw-10-0",
+      "at": [
+        10,
+        0
+      ],
+      "line": "Club Brugge away. What did that look like on their list?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Isolate the Club Brugge fixture, with Liverpool listed away and Brugge home.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "reverse",
+        "state": "liverpool"
+      }
+    },
+    {
+      "id": "draw-11-0",
+      "at": [
+        11,
+        0
+      ],
+      "line": "Turn the fixture round to face their supporters.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Turn over the same fixture card and change the above-card perspective to Club Brugge’s list. Retain one heading, and the fixed host annotation.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "reverse",
+        "state": "turn"
+      }
+    },
+    {
+      "id": "draw-11-1",
+      "at": [
+        11,
+        1
+      ],
+      "line": "Liverpool away to Club Brugge is Club Brugge at home to Liverpool. There's one fixture here, seen from two ends.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Hold the reverse with Club Brugge home and Liverpool away. Only the presentation order changes.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "reverse",
+        "state": "other"
+      }
+    },
+    {
+      "id": "draw-11-3",
+      "at": [
+        11,
+        3
+      ],
+      "line": "Turn the card back over. The venue stays put while the word at the top changes. That's how you'd spot the same fixture on both clubs' lists.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Flip the card back to Liverpool’s perspective while the host annotation stays fixed.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "reverse",
+        "state": "back"
+      }
+    },
+    {
+      "id": "draw-12-0",
+      "at": [
+        12,
+        0
+      ],
+      "line": "Right, so four of our opponents host us. Could all four come from the same country?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Return to four away names in the full draw. Each row shows a different club.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "list",
+        "state": "full"
+      },
+      "callback": "Compare who hosts Liverpool in the four pots."
+    },
+    {
+      "id": "draw-13-1",
+      "at": [
+        13,
+        1
+      ],
+      "line": "In principle a club doesn't play a side from its own association in the league phase.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Place two ENGLAND markers against Liverpool and an illustrative English club to test the own-association restriction.",
+      "sources": [
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "assoc",
+        "state": "own"
+      }
+    },
+    {
+      "id": "draw-13-2",
+      "at": [
+        13,
+        2
+      ],
+      "line": "And it can face at most two clubs from any one other association.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Three distinct hypothetical club slips share the same association mark; the third is singled out so club identity and association are counted separately.",
+      "sources": [
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "assoc",
+        "state": "other"
+      }
+    },
+    {
+      "id": "draw-14-0",
+      "at": [
+        14,
+        0
+      ],
+      "line": "I think I've got it. Give me a blank card and leave those first two badges on the table.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Remove the filed names and place the two example slips below the empty HOME and AWAY slots.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "blank",
+        "state": ""
+      }
+    },
+    {
+      "id": "draw-15-0",
+      "at": [
+        15,
+        0
+      ],
+      "line": "Start with Porto at home. If you see Porto again in the away space, stop.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Test the deliberate mistake by putting Porto in both pockets. The heading asks about a return fixture.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "pair",
+        "state": "wrong"
+      }
+    },
+    {
+      "id": "draw-15-1",
+      "at": [
+        15,
+        1
+      ],
+      "line": "It must be a different opponent. Put Club Brugge there instead.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "Withdraw the extra Porto ticket; replace it with Club Brugge under AWAY. The HOME Porto ticket stays.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "pair",
+        "state": "swap"
+      }
+    },
+    {
+      "id": "draw-15-2",
+      "at": [
+        15,
+        2
+      ],
+      "line": "Read the other two rows. Villarreal at home, Fenerbahçe away. Lens at home, LASK away.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Frame rows three and four closely enough to read each of the four club names and the matching venue on its own ticket.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "lastrows",
+        "state": ""
+      }
+    },
+    {
+      "id": "draw-15-3",
+      "at": [
+        15,
+        3
+      ],
+      "line": "Now step back and read the finished card. Four rows, one home name and one different away name in each.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "Pull back to all four rows; eight separately countable opponents and both venue headers remain on the board.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "list",
+        "state": "end"
+      }
+    },
+    {
+      "id": "draw-15-4",
+      "at": [
+        15,
+        4
+      ],
+      "line": "Eight opponents, eight games. Everybody appears in the same table, but those eight names are Liverpool's route through it.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Mark all eight readable opponent tickets in order as the narrator counts the single route through the league. Keep credits below the last row.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "list",
+        "state": "end-count"
+      }
+    },
+    {
+      "id": "draw-15-5",
+      "at": [
+        15,
+        5
+      ],
+      "line": "Which away trip would you pick?",
+      "kind": "illustration",
+      "beat": "outro",
+      "action": "Hold the four away options above the final question and captions.",
+      "sources": [
+        "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+        "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+        "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+      ],
+      "scene": {
+        "view": "list",
+        "state": "end-away"
+      }
+    }
+  ],
+  "asset_review": {
+    "must_show": {
+      "hook": "HOME Porto is already filed. A separate Club Brugge AWAY ticket is beside the second empty pocket.",
+      "first_answer": "Hold both unequal names through Two different teams. Slide only Club Brugge into the away pocket on the next phrase.",
+      "payoff": "Pull the wrong duplicate Porto slip out of AWAY. Replace it with Club Brugge; then magnify rows 3 and 4 before showing all eight opponents."
+    },
+    "sequence_check": "sequenceAssets(ledger-check) returned the establish, reverse, evidence and response shots of editors with a ledger. sequenceAssets(map-fold) returned an orient, trace, fold and stow hiking-map sequence. Neither shows a reversible football fixture or the associated names. The reversible card here is original and its host label stays fixed.",
+    "visual_convention": "The painted stadium is a generic evening football illustration, not Anfield or a reconstruction. Club slips are editorial diagrams. Association X demonstrates the limit and does not represent an actual draw."
+  }
+}

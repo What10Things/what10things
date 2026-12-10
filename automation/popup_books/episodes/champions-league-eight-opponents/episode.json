@@ -1,0 +1,269 @@
+{
+  "title": [
+    "Liverpool’s Draw",
+    "Eight Opponents"
+  ],
+  "publication_date": "2026-12-10",
+  "opening_sound": "rustle",
+  "hashtags": [
+    "ChampionsLeague",
+    "Liverpool",
+    "Porto"
+  ],
+  "search_phrase": "Why do Liverpool play eight different Champions League opponents?",
+  "sources": [
+    "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+    "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+    "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+    "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online"
+  ],
+  "research_note": "An original diagram of Liverpool’s actual 2026/27 league-phase draw. Rectangular paper name cards and pot trays diagram the allotment, not a reconstruction of balls being pulled, a real scheduling order or UEFA’s draw equipment. Impossible placements are demonstrated solely to test the rule.",
+  "opening_options": [
+    {
+      "picture": "Two large pockets in the same pot row hold a Porto card and a moving Club Brugge card.",
+      "line": "Home and away. Same team twice?",
+      "payoff": "Swap the mistaken return fixture for a different away opponent; show all four pot rows.",
+      "selected": true,
+      "reason": "The venue words point to labelled pockets immediately. One card changes on the same board. The actual draw proves the answer."
+    },
+    {
+      "picture": "One Liverpool badge stands opposite a wall of thirty-five other counters.",
+      "line": "Which twenty-seven can we cross off?",
+      "payoff": "Eight named opponents remain across four pots.",
+      "reason": "Thirty-five counters are difficult to distinguish on a phone before the selection rule is introduced."
+    },
+    {
+      "picture": "Turn a ticket towards the other supporter and show home becoming away.",
+      "line": "Can both these tickets be for the same game?",
+      "payoff": "One line on each club’s fixture card identifies the same venue and match.",
+      "reason": "It demonstrates reciprocity but postpones the larger eight-opponent puzzle."
+    }
+  ],
+  "dialogue": [
+    [
+      "Home and away. Same team twice?"
+    ],
+    [
+      "Two different teams.",
+      "Slide Club Brugge into the away slot.",
+      "Liverpool drew Porto at home and Club Brugge away.",
+      "Those are two different clubs from the same pot.",
+      "That's one little piece of a Champions League fixture list.",
+      "There are thirty-six clubs in the league phase, and this piece of card tells us why Liverpool drew just eight of them."
+    ],
+    [
+      "Hang on. If it's a league, shouldn't everybody get a go against everybody else?",
+      "My first list would have thirty-five names on it."
+    ],
+    [
+      "Yours would make a fine checklist for a different competition.",
+      "Take Liverpool's card off the board for a moment.",
+      "Set it aside and yes, there are thirty-five other clubs.",
+      "But nobody has asked us to work our way round that whole room.",
+      "The draw gives each club a selection of opponents. The results still go into one league table.",
+      "So sharing a table and sharing a fixture list are two quite different things."
+    ],
+    [
+      "Where did Porto and Club Brugge come from, then?",
+      "Are those pots little leagues of their own?"
+    ],
+    [
+      "Think of them as trays on the draw table.",
+      "Lay thirty-six club badges out in four trays, nine in each.",
+      "They're the seeding pots. They help organise who gets drawn against whom.",
+      "They aren't groups where the nine play amongst themselves.",
+      "Liverpool needed two different opponents from every pot, including their own.",
+      "Four pots, with two opponents in each one. There's our eight."
+    ],
+    [
+      "I've spotted Liverpool in pot one.",
+      "What happens when their own pot comes up?"
+    ],
+    [
+      "Cover Liverpool with a thumb.",
+      "The other eight were still in that tray. Liverpool themselves were out of the running.",
+      "Their two names from pot one were Atlético de Madrid at home and Inter away.",
+      "Now uncover Liverpool and move across to the next pot.",
+      "You won't find them there as well. Each club was seeded once.",
+      "That's why you can follow the four rows across the board without meeting the same opponent in another row."
+    ],
+    [
+      "Can I sort out the venues after I've picked the badges?",
+      "I'd quite like the first two at home."
+    ],
+    [
+      "Try it with Porto and Club Brugge. Put both under home.",
+      "The away space is empty, and that row doesn't fit the draw.",
+      "Slide Club Brugge back across.",
+      "From each pot you play one club at home and the other away.",
+      "Do that in all four rows and the whole card balances. Four home games and four away games.",
+      "It doesn't say which game you play first. The rows show where the opponents came from, not the order of the matches."
+    ],
+    [
+      "Club Brugge away. What did that look like on their list?",
+      "Did Liverpool owe them a game at Anfield as well?"
+    ],
+    [
+      "Turn the fixture round to face their supporters.",
+      "Liverpool away to Club Brugge is Club Brugge at home to Liverpool. There's one fixture here, seen from two ends.",
+      "If you count our ticket and their ticket as separate matches, you've invented a game that isn't on either list.",
+      "Turn the card back over. The venue stays put while the word at the top changes. That's how you'd spot the same fixture on both clubs' lists."
+    ],
+    [
+      "Right, so four of our opponents host us. Could all four come from the same country?"
+    ],
+    [
+      "There are other checks on the draw.",
+      "In principle a club doesn't play a side from its own association in the league phase.",
+      "And it can face at most two clubs from any one other association.",
+      "So even a card with the right number in every row can be wrong.",
+      "Count the little association marks separately from the club badges. A third mark from the same other association is the one to query."
+    ],
+    [
+      "I think I've got it. Give me a blank card and leave those first two badges on the table.",
+      "How would I catch somebody slipping in a return match?"
+    ],
+    [
+      "Start with Porto at home. If you see Porto again in the away space, stop.",
+      "It must be a different opponent. Put Club Brugge there instead.",
+      "Read the other two rows. Villarreal at home, Fenerbahçe away. Lens at home, LASK away.",
+      "Now step back and read the finished card. Four rows, one home name and one different away name in each.",
+      "Eight opponents, eight games. Everybody appears in the same table, but those eight names are Liverpool's route through it.",
+      "Which away trip would you pick?"
+    ]
+  ],
+  "closing_question": "Which away trip would you pick?",
+  "sound_design": {
+    "version": 1,
+    "delivery": "measured",
+    "cues": [
+      {
+        "line": "Slide Club Brugge into the away slot.",
+        "effect": "rustle",
+        "offset_seconds": 0.08,
+        "action": "The second paper opponent slides towards the away slot."
+      },
+      {
+        "line": "Turn the fixture round to face their supporters.",
+        "effect": "rustle",
+        "offset_seconds": 0.09,
+        "action": "The fixture card turns to the other club’s point of view."
+      }
+    ]
+  },
+  "youtube_short": {
+    "title": "Why Liverpool drew Porto at home and Club Brugge away",
+    "description": "Use Liverpool’s Champions League draw to build an eight-game fixture card. The two names from each pot explain why there is no return game against Porto.",
+    "hashtags": [
+      "ChampionsLeague",
+      "Liverpool",
+      "FootballDraw"
+    ],
+    "pair_indices": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "cover": {
+      "headline_lines": [
+        "WHY EIGHT",
+        "OPPONENTS?"
+      ],
+      "label": "LIVERPOOL’S DRAW"
+    }
+  },
+  "source_evidence": [
+    {
+      "source": "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+      "turns": [
+        5,
+        7
+      ],
+      "support": "Four seeded pots of nine clubs, with Liverpool in pot one; use pot membership to assign each drawn opponent to a row."
+    },
+    {
+      "source": "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+      "turns": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        15
+      ],
+      "support": "For Liverpool, cross-reference the reported home and away opponents against each seeding pot. Pot 1 Atlético de Madrid and Inter, pot 2 Porto and Club Brugge, pot 3 Villarreal and Fenerbahçe, pot 4 Lens and LASK, respectively. Each line on one club’s list is the same fixture seen from the other side."
+    },
+    {
+      "source": "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+      "turns": [
+        5,
+        7,
+        9,
+        13
+      ],
+      "support": "Article 16. Four pots; one home fixture and one away against different opponents from each pot. In principle there are same-association restrictions and a limit of two opponents from each other association. The third repeated association mark illustrates the normal restriction, subject to the published draw exceptions."
+    },
+    {
+      "source": "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online",
+      "turns": [
+        1,
+        3,
+        9,
+        11,
+        15
+      ],
+      "support": "Article 17. All thirty-six clubs are ranked together but play eight single-leg league-phase fixtures, four home and four away. One fixture appears from the host and visitor perspectives; counting both is double counting."
+    }
+  ],
+  "editing_trial": "In each final cut time the first two venue words against the two labelled pockets, then time the Club Brugge card moving into the empty away pocket. Check the visible first answer within ten seconds separately from the two-second clue.",
+  "analytics_note": {
+    "tiktok": "The private 7 December 19:45:49 UTC snapshot measured the freeze forecast at 49h43m43s. Radar had not reached 48h at this reading; it was published 8 December 18:03:42 UTC. Different snapshot ages cannot rank openings.",
+    "youtube": "No comparable Shorts Studio retention or stayed-to-watch data available. No mixed-platform inference."
+  },
+  "deduplication": {
+    "main": "49776b55ed37418ce01c5ed75f0bd60ff7ae1a0e",
+    "result": "League-phase draw mechanics and Liverpool fixture allocation are distinct from the throw-in exemption, goal-line decision, league position tiebreak, and stadium pitch construction."
+  },
+  "measured_voice_timing": {
+    "method": "Locally synthesised both production Piper voices with the repository’s measured delivery and exact script. Whole-pair Short projection from shorts_edit.plan_edit on that timing; final media measurements required independently.",
+    "spoken_words": 732,
+    "master_mix_seconds": 257.953,
+    "selected_pairs_seconds": 132.096,
+    "opening_question_seconds": 0.04,
+    "first_answer_seconds": 2.542,
+    "second_card_move_line_seconds": 4.448,
+    "closing_question_seconds": 255.679
+  },
+  "role_assignments": {
+    "script": "Say Home and away before asking Same team twice? Each subsequent action must have a complete spoken referent. Biographical dates do not occur in this script. Keep venue and club names together when paging captions.",
+    "director": "Screen Porto under HOME and the legible Club Brugge card by the two opening venue words. Check that the away card changes position on the same board by about five seconds. Hold the named clubs during their comparison. At a fold use one heading; pause before, at midpoint and after.",
+    "set-design": "Show the representative pot-two badges at phone size before pulling back to the complete eight-opponent card. Count the individual entries and home/away totals.",
+    "edit": "Verify Q&A pairs 0, 2, 4 and 7 on the Short independently. Ensure initial clue, wrong double-home example and final test make sense across each splice.",
+    "captions": "Read the final two proof pages together, looking for a detached fixture term. Read the final question in both cuts at phone size and time the last page.",
+    "sound": "Check both encoded true peaks separately, listen to each flagged interval or document what listening property was unavailable. Check the card movement and fixture flip against their exact spoken cues."
+  },
+  "trend": {
+    "query": "liverpool vs porto",
+    "provider": "Google Trends GB Trending Now",
+    "url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+    "region": "GB",
+    "observed_utc": "2026-12-10 shortly after 00:05 UTC",
+    "window": "24 hours",
+    "displayed_volume": "200,000+",
+    "position_by_volume": "joint highest of 282",
+    "independent_tiktok_gb_organic_rank": null,
+    "full_evidence": "research.json"
+  },
+  "visible_bank_ids": {
+    "tiktok": [
+      "painted-night-match-in-a-football-stadium",
+      "commissioned-2a4d695f96d8ef145555548ee4063809cceeb71ad3796944f4c92bd36d7d01bb"
+    ],
+    "shorts": [
+      "painted-night-match-in-a-football-stadium",
+      "commissioned-2a4d695f96d8ef145555548ee4063809cceeb71ad3796944f4c92bd36d7d01bb"
+    ]
+  }
+}

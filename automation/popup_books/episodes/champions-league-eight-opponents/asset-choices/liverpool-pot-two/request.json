@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "id": "liverpool-pot-two",
+  "brief": {
+    "id": "liverpool-pot-two",
+    "query": "football draw two distinct opponent tickets from one pot",
+    "action": "Show Liverpool's two opponents from Pot 2 on separate fixture tickets, PORTO at HOME and CLUB BRUGGE AWAY. The two names must be identifiable simultaneously.",
+    "kind": "cutout",
+    "queries": [
+      "fixture board",
+      "football draw",
+      "admission tickets"
+    ],
+    "mustShow": [
+      "POT 2 common label",
+      "PORTO home",
+      "CLUB BRUGGE away",
+      "exactly two fixture slots",
+      "large legible type"
+    ],
+    "dataClass": "public",
+    "directions": [
+      "A matched pair of tear-off fixture coupons with different team symbols, filed under one pot label.",
+      "A miniature departure-board display with separate home and away rows and opponents.",
+      "Two football shirt badges in two separate labelled drawers under one draw-pot tab."
+    ]
+  },
+  "directions": [
+    "A matched pair of tear-off fixture coupons with different team symbols, filed under one pot label.",
+    "A miniature departure-board display with separate home and away rows and opponents.",
+    "Two football shirt badges in two separate labelled drawers under one draw-pot tab."
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Two perforated fixture tickets",
+      "view": "Straight-on fixture counter",
+      "ext": "svg",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "2a4d695f96d8ef145555548ee4063809cceeb71ad3796944f4c92bd36d7d01bb",
+      "id": "option-1",
+      "width": 900,
+      "height": 470,
+      "kind": "cutout",
+      "file": "files/2a4d695f96d8ef145555548ee4063809cceeb71ad3796944f4c92bd36d7d01bb.svg"
+    },
+    {
+      "label": "Two rows on a fixture board",
+      "view": "Flap-board at the draw desk",
+      "ext": "svg",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "6743e050b06dbc31c2fca45f65a7056e3f5bd37ccd2bf0830b9a0b814861c117",
+      "id": "option-2",
+      "width": 900,
+      "height": 470,
+      "kind": "cutout",
+      "file": "files/6743e050b06dbc31c2fca45f65a7056e3f5bd37ccd2bf0830b9a0b814861c117.svg"
+    },
+    {
+      "label": "Two kit pegs and name plates",
+      "view": "Changing-room rail",
+      "ext": "svg",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "dec6c92f71dd7ddf87fef3d60e30b00918551a80b1fd61629b6dbc8028af4c17",
+      "id": "option-3",
+      "width": 900,
+      "height": 470,
+      "kind": "cutout",
+      "file": "files/dec6c92f71dd7ddf87fef3d60e30b00918551a80b1fd61629b6dbc8028af4c17.svg"
+    }
+  ],
+  "sheet": "files/a999d52504e6d35341afa8cef959aae7a6a6d85b5edc097601516e0c7c7cbc21.png",
+  "rejection": "The admission ticket says ADMIT ONE and has no fixture names; the roll has blank perforations. Neither shows Porto at home and Club Brugge away under Pot 2.",
+  "selection": {
+    "candidateId": "option-1",
+    "assetId": "commissioned-2a4d695f96d8ef145555548ee4063809cceeb71ad3796944f4c92bd36d7d01bb",
+    "reason": "On a phone the two cream ticket bodies keep PORTO and CLUB BRUGGE fully legible beside HOME and AWAY, with a shared POT 2 tab. The separate coupons echo the moving cards. The board has darker names and the shirts separate each club name from its venue.",
+    "from": "generated",
+    "reviewRevision": "4f05aabfdac85a61f80e8cf2a8bcafd9026d76d2fd0f62eb07da19f4fdc1d145",
+    "sha256": "2a4d695f96d8ef145555548ee4063809cceeb71ad3796944f4c92bd36d7d01bb"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": {
+    "sheet": "files/f9f86a69d071d0638150c21359eca4a91634abf5bf03a4efd3fde95141e5209f.png",
+    "ids": [
+      "props-admission-tickets",
+      "storytools-ticket-roll"
+    ],
+    "reason": "The admission ticket says ADMIT ONE and has no fixture names; the roll has blank perforations. Neither shows Porto at home and Club Brugge away under Pot 2."
+  },
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "8453b6a08ffe7007351717b70f2fb8901e93e7cff378ec8898d254d1b9ed52f8"
+}

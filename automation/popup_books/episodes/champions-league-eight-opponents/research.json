@@ -1,0 +1,115 @@
+{
+  "date_utc": "2026-12-10",
+  "research_question": "Where is the return fixture for Liverpool against Porto in the 2026/27 Champions League league phase?",
+  "sources": {
+    "draw": "https://www.uefa.com/uefachampionsleague/news/02a8-216cd740d41f-fd3b45ac4a0f-1000/",
+    "pot_membership": "https://www.uefa.com/uefachampionsleague/news/02a8-21717d0c6cb5-03a9a5ff1552-1000--champions-league-league-phase-draw-pots-confirmed/",
+    "selection_rules": "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-16-Draw-system-league-phase-Online",
+    "scoring_and_fixture_rules": "https://documents.uefa.com/r/Regulations-of-the-UEFA-Champions-League-2026/27/Article-17-Match-system-league-phase-Online",
+    "match": "https://www.uefa.com/uefachampionsleague/match/2049652/",
+    "fixture_calendar": "https://www.uefa.com/uefachampionsleague/clubs/7889/matches/"
+  },
+  "verification": "Matched the host/visitor role of each club in the Liverpool section of the draw to its separately listed pot membership in the complete published pot lists. The drawing orders the resulting pairs by seeding pot, independently of matchday order.",
+  "facts": [
+    {
+      "pot": 1,
+      "at_anfield": "Atlético de Madrid",
+      "away_opponent": "Inter"
+    },
+    {
+      "pot": 2,
+      "at_anfield": "Porto",
+      "away_opponent": "Club Brugge"
+    },
+    {
+      "pot": 3,
+      "at_anfield": "Villarreal",
+      "away_opponent": "Fenerbahçe"
+    },
+    {
+      "pot": 4,
+      "at_anfield": "Lens",
+      "away_opponent": "LASK"
+    }
+  ],
+  "geometry_and_language": [
+    "Four columns or rows for four pots, nine distinct clubs per pot. Liverpool also belongs to pot 1. Opponents drawn from their own pot include Atlético and Inter.",
+    "Two different cards per pot: one distinct home opponent and another away. Anfield is the venue for the Porto fixture of 9 December. Club Brugge away already happened. Avoid treating the pair as the next two matchdays.",
+    "Eight single-leg fixtures, four home and four away. One common table of 36; three points for a win, one for a draw, none for a loss. Do not suggest that all 35 other clubs were eligible or that Porto cannot face Liverpool in a later knockout stage.",
+    "The 4 by 2 board is an original arrangement of the published draw, not an authentic UEFA screen. Use club names and independent paper graphics."
+  ],
+  "discovery": [
+    {
+      "provider": "Google Trends Trending Now",
+      "url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+      "region": "GB",
+      "window": "rolling 24 h read shortly after 00:05 UTC on 10 December 2026",
+      "rows": 282,
+      "method": "Read all 282 preloaded rows and compare their search volume thresholds.",
+      "search_volumes": {
+        "liverpool vs porto": "200,000+ (joint highest)",
+        "arsenal f.c. vs real madrid": "200,000+ (joint highest)",
+        "andrew tate": "50,000+",
+        "champions league fixtures": "2,000+",
+        "uefa champions league table": "500+",
+        "champions league table 2026": "200+"
+      }
+    },
+    {
+      "provider": "Google Trending Now RSS",
+      "url": "https://trends.google.com/trending/rss?geo=GB",
+      "region": "GB",
+      "window": "recent feed read 10 December shortly after 00:05 UTC",
+      "observations": {
+        "brooklyn": "200+",
+        "x men": "100+",
+        "anya taylor-joy": "100+"
+      }
+    },
+    {
+      "provider": "TikTok non-personalised Discovery search suggestions",
+      "url": "https://business-api.tiktok.com/open_api/v1.3/discovery/search/recommend/",
+      "region": "unspecified",
+      "window": "live request 10 December 2026, no aggregation window supplied",
+      "queries": [
+        {
+          "query": "Champions League",
+          "utc": "00:07:16",
+          "returned": 20,
+          "examples": [
+            "champions league table (4th suggestion)",
+            "champions league draw 2027 (15th suggestion)"
+          ]
+        },
+        {
+          "query": "liverpool vs porto",
+          "utc": "00:08:42",
+          "returned": 20,
+          "examples": [
+            "liverpool vs porto highlights (1st suggestion)",
+            "liverpool vs porto (2nd suggestion)",
+            "Liverpool vs Porto Champions League (3rd suggestion)"
+          ]
+        }
+      ],
+      "limitation": "Seeded suggestions. No independent UK organic query ranking or search count is exposed."
+    },
+    {
+      "provider": "Latest paper-search.yml",
+      "url": "https://github.com/What10Things/what10things/actions/runs/48252627898",
+      "region": "unspecified",
+      "window": "2026-12-09 07:30 UTC",
+      "endpoint": "https://business-api.tiktok.com/open_api/v1.3/discovery/trending/search/",
+      "outcome": "Job 148126506626 returned TikTok API code 40105 and no search terms."
+    },
+    {
+      "provider": "Creator Search Insights / owner exports",
+      "region": "UK sought",
+      "window": "2026-12-10",
+      "url": "https://www.tiktok.com/creator-search-insights",
+      "outcome": "Public web path returned 404. No query export in connected Dropbox /What10Things listing."
+    }
+  ],
+  "editorial_selection": "Highest joint GB search volume covers an actual Anfield fixture. Use the verifiable draw as a visual answer to a fixture-list puzzle. The subtitle question is an editorial angle; the observed query was Liverpool vs Porto.",
+  "prior_story_check": "Compared topics in popup_books/episodes, paper_shorts/daily, Dropbox archive, sent/scheduled queue and preceding public-account reads. Prior football episodes covered a throw-in, goal line, sliding pitch and Premier League table tiebreakers. None presented this draw or fixture-card puzzle."
+}
