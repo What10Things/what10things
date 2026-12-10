@@ -3383,6 +3383,9 @@
       "title": "Does one freezing forecast mean a cold snap? How weather ensembles work",
       "width": 1080
     },
+    "items/0d633a68e7e769da44220bad/host.json": {
+      "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-fe/champions-league-eight-opponents-youtube-short-fe0dbae56379aaaf.mp4"
+    },
     "items/11367eb1454835e88deacfdb/buffer.json": {
       "attempted_at": "2026-12-01T11:15:10.627580+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
@@ -4918,9 +4921,9 @@
       ]
     }
   },
-  "generation": 407,
+  "generation": 408,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-10T00:45:19.579808+00:00",
+  "updated_at": "2026-12-10T00:45:25.033673+00:00",
   "writer_id": "bfcbc9bbe1cb49db869167f09e18a40e"
 }
