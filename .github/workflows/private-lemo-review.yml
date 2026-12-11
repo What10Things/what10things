@@ -102,11 +102,18 @@ jobs:
               if not pem:raise RuntimeError('No FTPS leaf certificate')
               cert=subprocess.run(['openssl','x509','-noout','-subject','-ext','subjectAltName'],input=pem.group(),text=True,capture_output=True,check=True).stdout
               names=re.findall(r'DNS:([A-Za-z0-9.-]+)',cert)
+              names+=re.findall(r'CN\s*=\s*([A-Za-z0-9.-]+)',cert)
               ips=lambda host:{i[4][0] for i in socket.getaddrinfo(host,21,type=socket.SOCK_STREAM)}
               endpoint_ips=ips(endpoint)
-              for name in names:
+              for ip in endpoint_ips:
+                  try:names.append(socket.gethostbyaddr(ip)[0])
+                  except OSError:pass
+              names+=['ftp.mainbuyer.com','ftp.what10things.co.uk','what10things.co.uk']
+              print('FTPS public certificate metadata: '+cert.strip(),flush=True)
+              print('FTPS candidate hostnames: '+', '.join(dict.fromkeys(names)),flush=True)
+              for name in dict.fromkeys(names):
                   name=name.lower()
-                  if not (name in ('mainbuyer.com','what10things.co.uk','ftp.what10things.co.uk') or name.endswith(('.secureserver.net','.godaddy.com'))):continue
+                  if not (name in ('mainbuyer.com','ftp.mainbuyer.com','what10things.co.uk','ftp.what10things.co.uk') or name.endswith(('.secureserver.net','.godaddy.com'))):continue
                   try:
                       if not (ips(name)&endpoint_ips):continue
                       f=connect(name)
