@@ -3673,16 +3673,16 @@
     "items/0d633a68e7e769da44220bad/buffer.json": {
       "attempted_at": "2026-12-10T00:45:30.421057+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-11T05:58:51.792015+00:00",
+      "checked_at": "2026-12-11T23:43:46.922903+00:00",
       "description": "Use Liverpool’s Champions League draw to build an eight-game fixture card. The two names from each pot explain why there is no return game against Porto.\n\n#ChampionsLeague #Liverpool #FootballDraw #What10Things #Shorts",
       "due_at": "2026-12-11T19:00:00.000Z",
-      "external_link": null,
+      "external_link": "https://www.youtube.com/shorts/vA8SOPDwIDk",
       "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-fe/champions-league-eight-opponents-youtube-short-fe0dbae56379aaaf.mp4",
       "post_id": "6b19f62de0c82bff34febd5c",
-      "remote_status": "scheduled",
-      "sent_at": null,
+      "remote_status": "sent",
+      "sent_at": "2026-12-11T19:04:20.982Z",
       "source_key": "popup:2026-12-10:champions-league-eight-opponents",
-      "status": "queued",
+      "status": "sent",
       "title": "Why Liverpool drew Porto at home and Club Brugge away",
       "version": 1
     },
@@ -5323,9 +5323,9 @@
       ]
     }
   },
-  "generation": 447,
+  "generation": 448,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-11T23:43:44.376542+00:00",
+  "updated_at": "2026-12-11T23:43:47.201718+00:00",
   "writer_id": "686fc38a580c4c37885e29eaebd94b61"
 }
