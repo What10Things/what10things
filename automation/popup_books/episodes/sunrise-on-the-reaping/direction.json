@@ -1,0 +1,961 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "reaping-0-0",
+      "at": [
+        0,
+        0
+      ],
+      "line": "Two names per district. More districts this time?",
+      "kind": "illustration",
+      "beat": "hook",
+      "action": "Begin with twelve numbered register rows. Each holds two separate cream paper name slips; the second strip is folded shut next to them. All rows remain visible during the prediction.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "start"
+      }
+    },
+    {
+      "id": "reaping-1-0",
+      "at": [
+        1,
+        0
+      ],
+      "line": "Same twelve.",
+      "kind": "illustration",
+      "beat": "clue",
+      "action": "Hold twelve row labels and the first two places in each. The second strip remains closed until the action verb.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "same"
+      }
+    },
+    {
+      "id": "reaping-1-1",
+      "at": [
+        1,
+        1
+      ],
+      "line": "Open the second strip.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "On Open, unfold the coral strip to the right. The two cream slips and district labels stay put; twelve pairs appear in the same rows.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "unfold"
+      }
+    },
+    {
+      "id": "reaping-1-2",
+      "at": [
+        1,
+        2
+      ],
+      "line": "Each row has four places now.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Enlarge District 12. Hold both strips, their fold and four individually legible slips through the four-places clause.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "row-four"
+      }
+    },
+    {
+      "id": "reaping-1-3",
+      "at": [
+        1,
+        3
+      ],
+      "line": "Twelve lots of four. Forty-eight tributes.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Show the selected count artwork, with all twelve numbered districts, two cream and two coral marks in each. The printed total sits above captions.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "proof"
+      },
+      "assetChoice": "district-reaping-count"
+    },
+    {
+      "id": "reaping-1-4",
+      "at": [
+        1,
+        4
+      ],
+      "line": "That's the change in Sunrise on the Reaping, the new Hunger Games film.",
+      "kind": "book",
+      "beat": "development",
+      "action": "Return to the native paper book for the film identification and original cover marks.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/"
+      ]
+    },
+    {
+      "id": "reaping-1-5",
+      "at": [
+        1,
+        5
+      ],
+      "line": "Panem's usual rule takes two young people from each district. That's twenty-four in all.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Return to the open ledger with only the usual two entries in each of twelve rows.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "normal"
+      },
+      "callback": "Restore the baseline after identifying the film."
+    },
+    {
+      "id": "reaping-1-6",
+      "at": [
+        1,
+        6
+      ],
+      "line": "Here the Capitol has doubled the number of people it takes from the very same places.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Reveal the second pair per district in the same twelve-row register; hold the completed register through the warning about the total.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "unfold"
+      },
+      "callback": "Show why changing just the printed total would hide the district-level rule."
+    },
+    {
+      "id": "reaping-2-0",
+      "at": [
+        2,
+        0
+      ],
+      "line": "I recognise Haymitch. But I thought he was the one giving Katniss advice?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Place Haymitch and Katniss at opposite ends of an in-world timeline.",
+      "sources": [
+        "https://www.scholastic.com/hungergames/index.htm",
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "timeline",
+        "state": "role"
+      }
+    },
+    {
+      "id": "reaping-2-1",
+      "at": [
+        2,
+        1
+      ],
+      "line": "Why's his name on that register?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Show the name Haymitch Abernathy on his district card while the question asks about his name.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "alliance",
+        "state": "single"
+      }
+    },
+    {
+      "id": "reaping-3-0",
+      "at": [
+        3,
+        0
+      ],
+      "line": "You're remembering him from later in his life.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Both the fiftieth and seventy-fourth Games remain labelled by entrant.",
+      "sources": [
+        "https://www.scholastic.com/hungergames/index.htm",
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "timeline",
+        "state": "range"
+      }
+    },
+    {
+      "id": "reaping-3-1",
+      "at": [
+        3,
+        1
+      ],
+      "line": "Put Katniss at the seventy-fourth Hunger Games. Now slide back twenty-four years, to the fiftieth.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "A marker travels backward along the line from the Katniss endpoint to the Haymitch endpoint. Both event labels remain readable throughout.",
+      "sources": [
+        "https://www.scholastic.com/hungergames/index.htm",
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "timeline",
+        "state": "back"
+      }
+    },
+    {
+      "id": "reaping-3-2",
+      "at": [
+        3,
+        2
+      ],
+      "line": "Here Haymitch Abernathy is sixteen. Joseph Zada plays him.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Reveal an age-and-cast card with Haymitch Abernathy, age 16, and Joseph Zada. Keep both event endpoints above it.",
+      "sources": [
+        "https://www.scholastic.com/hungergames/index.htm",
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "timeline",
+        "state": "age"
+      }
+    },
+    {
+      "id": "reaping-3-3",
+      "at": [
+        3,
+        3
+      ],
+      "line": "One end of our line marks Haymitch's Games. The other marks the Games Katniss enters.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Replace the age card with the bracket marked 24 years below the two named endpoints.",
+      "sources": [
+        "https://www.scholastic.com/hungergames/index.htm",
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "timeline",
+        "state": "range"
+      },
+      "callback": "Clarify the interval and the age as separately labelled quantities."
+    },
+    {
+      "id": "reaping-3-5",
+      "at": [
+        3,
+        5
+      ],
+      "line": "If you know him as a mentor, try looking at him from this end of the line. Nobody has handed this boy a script for the future.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Return to sixteen-year-old Haymitch’s age card beneath the earlier end of the line.",
+      "sources": [
+        "https://www.scholastic.com/hungergames/index.htm",
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "timeline",
+        "state": "role"
+      }
+    },
+    {
+      "id": "reaping-4-0",
+      "at": [
+        4,
+        0
+      ],
+      "line": "Why pick the fiftieth? Do they add two more names every year?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Lay out three equidistant anniversary cards, each with an ordinal and Games number.",
+      "sources": [
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "quells",
+        "state": "all"
+      }
+    },
+    {
+      "id": "reaping-5-2",
+      "at": [
+        5,
+        2
+      ],
+      "line": "It's the second of those marks that doubles the field.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Change only the second card to contrasting teal. The 25 and 75 cards keep their earlier positions.",
+      "sources": [
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "quells",
+        "state": "second"
+      }
+    },
+    {
+      "id": "reaping-5-3",
+      "at": [
+        5,
+        3
+      ],
+      "line": "Look at District Twelve on its own. Two spaces become four. Four people are taken from this one district.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Isolate District 12, keep the left pair still and open the extra pair on the matching row.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "row-open"
+      }
+    },
+    {
+      "id": "reaping-5-4",
+      "at": [
+        5,
+        4
+      ],
+      "line": "Now pull back. Every district has had to make room for the same change.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Pull back to all twelve district rows with the twelfth label highlighted, connecting four close-up marks to the 48.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "last"
+      }
+    },
+    {
+      "id": "reaping-5-5",
+      "at": [
+        5,
+        5
+      ],
+      "line": "Imagine being asked who stands the best chance. That's a very different question from asking who put the extra spaces there in the first place.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Put a single rule card above the twelve numbered groups: who gave the order?",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "source",
+        "state": "order"
+      }
+    },
+    {
+      "id": "reaping-6-0",
+      "at": [
+        6,
+        0
+      ],
+      "line": "Hang on. Doesn't winning mean beating the person in the next space?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Revisit four neighbouring positions, this time as people the contest sets against each other.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "row-four"
+      }
+    },
+    {
+      "id": "reaping-6-1",
+      "at": [
+        6,
+        1
+      ],
+      "line": "Why would anyone in that arena help Haymitch?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Introduce the Haymitch name card while the question asks why anyone would help him.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "alliance",
+        "state": "single"
+      }
+    },
+    {
+      "id": "reaping-7-0",
+      "at": [
+        7,
+        0
+      ],
+      "line": "Take two of the names out of that row. Haymitch Abernathy and Maysilee Donner.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Bring the Maysilee card up beside the other name; both are legible for the full named clause.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "alliance",
+        "state": "pair"
+      }
+    },
+    {
+      "id": "reaping-7-1",
+      "at": [
+        7,
+        1
+      ],
+      "line": "In the film's synopsis, the two make common cause. Mckenna Grace plays Maysilee.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Hold both characters and add the Mckenna Grace acting credit linked to Maysilee.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "alliance",
+        "state": "actor"
+      }
+    },
+    {
+      "id": "reaping-7-2",
+      "at": [
+        7,
+        2
+      ],
+      "line": "Join their cards.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "On Join, a line grows from the Haymitch card to the Maysilee card. Stop as soon as it reaches the other card.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "alliance",
+        "state": "join"
+      }
+    },
+    {
+      "id": "reaping-7-3",
+      "at": [
+        7,
+        3
+      ],
+      "line": "The line stands for an alliance. It's our diagram of a relationship, rather than a scene from the film.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Hold the completed link labelled ALLIANCE. Identify the visual as a relationship diagram, not a film scene.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "alliance",
+        "state": "allied"
+      }
+    },
+    {
+      "id": "reaping-7-4",
+      "at": [
+        7,
+        4
+      ],
+      "line": "A list of competitors can show you who is in the arena. It can't tell you which of them might stand together.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Compare the selected four-per-district count to a relationship diagram. The count shows positions and cannot identify an alliance.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "proof"
+      },
+      "callback": "Distinguish what the register measures from the relationship it omits.",
+      "assetChoice": "district-reaping-count"
+    },
+    {
+      "id": "reaping-7-5",
+      "at": [
+        7,
+        5
+      ],
+      "line": "Haymitch joins others who want to challenge the Capitol's control. That gives the two names on the page something in common beyond the district they came from.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Restore the linked cards as the narrator explains what the names have in common.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "alliance",
+        "state": "group"
+      }
+    },
+    {
+      "id": "reaping-8-0",
+      "at": [
+        8,
+        0
+      ],
+      "line": "Is the idea about control something we're reading into it?",
+      "kind": "book",
+      "beat": "development",
+      "action": "Turn to the source chapter as the question moves from the film to the author.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/"
+      ]
+    },
+    {
+      "id": "reaping-8-1",
+      "at": [
+        8,
+        1
+      ],
+      "line": "What did Suzanne Collins herself say got her started?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Introduce Suzanne Collins on the author card.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "source",
+        "state": "collins"
+      }
+    },
+    {
+      "id": "reaping-9-0",
+      "at": [
+        9,
+        0
+      ],
+      "line": "She named the philosopher David Hume. He asked how a few people manage to govern so many.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Name David Hume on the lower linked card and set the question about minority rule below his name.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "source",
+        "state": "hume"
+      }
+    },
+    {
+      "id": "reaping-9-1",
+      "at": [
+        9,
+        1
+      ],
+      "line": "Collins also said she wanted to look at propaganda. Who gets to tell a story affects which version of events people hear.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "The lower card changes to propaganda and the question of who tells the story.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "source",
+        "state": "story"
+      }
+    },
+    {
+      "id": "reaping-9-2",
+      "at": [
+        9,
+        2
+      ],
+      "line": "Here's our reading of that idea. Put one rule card above the twelve district rows. Read the list from the bottom and you see dozens of people facing the same demand.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Place one rule card above twelve districts. Look from the four visible names in each group to the one instruction that changes them.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "source",
+        "state": "bottom"
+      }
+    },
+    {
+      "id": "reaping-9-3",
+      "at": [
+        9,
+        3
+      ],
+      "line": "Read it from the top and you see how few words it took to give the order.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Emphasise the single rule at the top of the same order diagram.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "source",
+        "state": "top"
+      }
+    },
+    {
+      "id": "reaping-9-4",
+      "at": [
+        9,
+        4
+      ],
+      "line": "That's our paper example. Collins supplied the question about power.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Return to Collins and Hume to distinguish the source from the invented paper example.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "source",
+        "state": "hume"
+      }
+    },
+    {
+      "id": "reaping-10-0",
+      "at": [
+        10,
+        0
+      ],
+      "line": "Which other familiar names are on the film credits? And are those names the actors or their characters?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Establish side-by-side performer and character columns on a casting sheet. No portraits or studio graphics.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping"
+      ],
+      "scene": {
+        "view": "cast",
+        "state": "all"
+      }
+    },
+    {
+      "id": "reaping-11-1",
+      "at": [
+        11,
+        1
+      ],
+      "line": "Ralph Fiennes plays President Snow.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Draw a connector across the corresponding row on its spoken actor-role pairing, retaining the other names for context.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping"
+      ],
+      "scene": {
+        "view": "cast",
+        "state": "0"
+      }
+    },
+    {
+      "id": "reaping-11-2",
+      "at": [
+        11,
+        2
+      ],
+      "line": "Elle Fanning plays Effie Trinket.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Draw a connector across the corresponding row on its spoken actor-role pairing, retaining the other names for context.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping"
+      ],
+      "scene": {
+        "view": "cast",
+        "state": "1"
+      }
+    },
+    {
+      "id": "reaping-11-3",
+      "at": [
+        11,
+        3
+      ],
+      "line": "Jesse Plemons plays Plutarch Heavensbee.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Draw a connector across the corresponding row on its spoken actor-role pairing, retaining the other names for context.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping"
+      ],
+      "scene": {
+        "view": "cast",
+        "state": "2"
+      }
+    },
+    {
+      "id": "reaping-11-4",
+      "at": [
+        11,
+        4
+      ],
+      "line": "The left side tells you who's performing. The other side tells you who they are in Panem.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Restore all three pairs at equal contrast while the narrator names the performer and character columns.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping"
+      ],
+      "scene": {
+        "view": "cast",
+        "state": "all"
+      }
+    },
+    {
+      "id": "reaping-11-5",
+      "at": [
+        11,
+        5
+      ],
+      "line": "Keep Snow's card in view. He is the president in this story. The British actor beside him hasn't become another character in the Games.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Hold the first pairing in teal through the President Snow clause.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping"
+      ],
+      "scene": {
+        "view": "cast",
+        "state": "snow"
+      }
+    },
+    {
+      "id": "reaping-11-6",
+      "at": [
+        11,
+        6
+      ],
+      "line": "Recognising a character can give you a head start. It can also make you forget that the people in this earlier story haven't seen their own futures.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Return to the earlier Haymitch age marker to explain the audience’s different perspective.",
+      "sources": [
+        "https://www.scholastic.com/hungergames/index.htm",
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "timeline",
+        "state": "role"
+      }
+    },
+    {
+      "id": "reaping-12-0",
+      "at": [
+        12,
+        0
+      ],
+      "line": "So we've still got twelve districts. We've doubled the names. What did counting them actually tell us?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Restore the complete, countable twelve-district register and its final row for the opening puzzle.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "last"
+      }
+    },
+    {
+      "id": "reaping-13-0",
+      "at": [
+        13,
+        0
+      ],
+      "line": "Start with one row.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "At phone size isolate the twelfth row and restore the two entries on its first strip before the final recount.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "pay-row"
+      }
+    },
+    {
+      "id": "reaping-13-1",
+      "at": [
+        13,
+        1
+      ],
+      "line": "Two places on the first strip, two more on the second.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Uncover the two additional slips beside the two fixed cream ones, with the fold visible.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "pay-open"
+      }
+    },
+    {
+      "id": "reaping-13-2",
+      "at": [
+        13,
+        2
+      ],
+      "line": "Now count all twelve rows again.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Cut from the four-slip detail to the selected complete register, allowing a viewer to check all twelve groups and the total.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "proof"
+      },
+      "assetChoice": "district-reaping-count"
+    },
+    {
+      "id": "reaping-13-4",
+      "at": [
+        13,
+        4
+      ],
+      "line": "The Capitol writes the rules, runs the arena and controls the story it shows to the districts.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Reveal three large control cards for rules, arena and narrative, each with a short explanation.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "controls",
+        "state": "three"
+      }
+    },
+    {
+      "id": "reaping-13-5",
+      "at": [
+        13,
+        5
+      ],
+      "line": "The first strip looked like a list of people. Unfolding the second showed us a decision somebody made about them.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Repeat the opening fold now that the viewer can associate the extra names with an imposed rule.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "register",
+        "state": "unfold"
+      },
+      "callback": "Closing fold changes the meaning of the count, from a head count to a decision about people."
+    },
+    {
+      "id": "reaping-13-6",
+      "at": [
+        13,
+        6
+      ],
+      "line": "That's why the number matters. One word in a rule can change whose names have to go on the page.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Keep the one instruction and the twelve affected groups visible for the claim about one word in a rule.",
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "source",
+        "state": "top"
+      }
+    },
+    {
+      "id": "reaping-13-7",
+      "at": [
+        13,
+        7
+      ],
+      "line": "Whose view of the reaping would you show?",
+      "kind": "illustration",
+      "beat": "outro",
+      "action": "Hold the three controls above the active caption as the final question invites the viewer to choose a viewpoint.",
+      "sources": [
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "scene": {
+        "view": "controls",
+        "state": "end"
+      }
+    }
+  ]
+}

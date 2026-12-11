@@ -1,0 +1,278 @@
+{
+  "publication_date": "2026-12-11",
+  "title": [
+    "48 tributes.",
+    "Why the 50th Hunger Games changed everything."
+  ],
+  "hashtags": [
+    "HungerGames",
+    "SunriseOnTheReaping"
+  ],
+  "search_phrase": "Why are there 48 tributes in Sunrise on the Reaping?",
+  "dialogue": [
+    [
+      "Two names per district. More districts this time?"
+    ],
+    [
+      "Same twelve.",
+      "Open the second strip.",
+      "Each row has four places now.",
+      "Twelve lots of four. Forty-eight tributes.",
+      "That's the change in Sunrise on the Reaping, the new Hunger Games film.",
+      "Panem's usual rule takes two young people from each district. That's twenty-four in all.",
+      "Here the Capitol has doubled the number of people it takes from the very same places.",
+      "Think of the paper as a register. If we only changed the big number at the bottom, you'd miss what just happened to every single row."
+    ],
+    [
+      "I recognise Haymitch. But I thought he was the one giving Katniss advice?",
+      "Why's his name on that register?"
+    ],
+    [
+      "You're remembering him from later in his life.",
+      "Put Katniss at the seventy-fourth Hunger Games. Now slide back twenty-four years, to the fiftieth.",
+      "Here Haymitch Abernathy is sixteen. Joseph Zada plays him.",
+      "One end of our line marks Haymitch's Games. The other marks the Games Katniss enters.",
+      "The gap is twenty-four years. It isn't Haymitch's age.",
+      "If you know him as a mentor, try looking at him from this end of the line. Nobody has handed this boy a script for the future."
+    ],
+    [
+      "Why pick the fiftieth? Do they add two more names every year?"
+    ],
+    [
+      "They don't. A Quarter Quell comes round every twenty-five years, with a special rule.",
+      "Mark twenty-five, fifty and seventy-five on the line. The dates follow a pattern. The rules don't have to.",
+      "It's the second of those marks that doubles the field.",
+      "Look at District Twelve on its own. Two spaces become four. Four people are taken from this one district.",
+      "Now pull back. Every district has had to make room for the same change.",
+      "Imagine being asked who stands the best chance. That's a very different question from asking who put the extra spaces there in the first place."
+    ],
+    [
+      "Hang on. Doesn't winning mean beating the person in the next space?",
+      "Why would anyone in that arena help Haymitch?"
+    ],
+    [
+      "Take two of the names out of that row. Haymitch Abernathy and Maysilee Donner.",
+      "In the film's synopsis, the two make common cause. Mckenna Grace plays Maysilee.",
+      "Join their cards.",
+      "The line stands for an alliance. It's our diagram of a relationship, rather than a scene from the film.",
+      "A list of competitors can show you who is in the arena. It can't tell you which of them might stand together.",
+      "Haymitch joins others who want to challenge the Capitol's control. That gives the two names on the page something in common beyond the district they came from."
+    ],
+    [
+      "Is the idea about control something we're reading into it?",
+      "What did Suzanne Collins herself say got her started?"
+    ],
+    [
+      "She named the philosopher David Hume. He asked how a few people manage to govern so many.",
+      "Collins also said she wanted to look at propaganda. Who gets to tell a story affects which version of events people hear.",
+      "Here's our reading of that idea. Put one rule card above the twelve district rows. Read the list from the bottom and you see dozens of people facing the same demand.",
+      "Read it from the top and you see how few words it took to give the order.",
+      "That's our paper example. Collins supplied the question about power."
+    ],
+    [
+      "Which other familiar names are on the film credits? And are those names the actors or their characters?"
+    ],
+    [
+      "Read the cards across, one row at a time.",
+      "Ralph Fiennes plays President Snow.",
+      "Elle Fanning plays Effie Trinket.",
+      "Jesse Plemons plays Plutarch Heavensbee.",
+      "The left side tells you who's performing. The other side tells you who they are in Panem.",
+      "Keep Snow's card in view. He is the president in this story. The British actor beside him hasn't become another character in the Games.",
+      "Recognising a character can give you a head start. It can also make you forget that the people in this earlier story haven't seen their own futures."
+    ],
+    [
+      "So we've still got twelve districts. We've doubled the names. What did counting them actually tell us?"
+    ],
+    [
+      "Start with one row.",
+      "Two places on the first strip, two more on the second.",
+      "Now count all twelve rows again.",
+      "Forty-eight.",
+      "The Capitol writes the rules, runs the arena and controls the story it shows to the districts.",
+      "The first strip looked like a list of people. Unfolding the second showed us a decision somebody made about them.",
+      "That's why the number matters. One word in a rule can change whose names have to go on the page.",
+      "Whose view of the reaping would you show?"
+    ]
+  ],
+  "opening_sound": "rustle",
+  "closing_question": "Whose view of the reaping would you show?",
+  "sound_design": {
+    "version": 1,
+    "delivery": "measured",
+    "cues": [
+      {
+        "line": "Open the second strip.",
+        "effect": "rustle",
+        "offset_seconds": 0.03,
+        "action": "The hinged second strip starts opening beside the fixed district rows."
+      },
+      {
+        "line": "Join their cards.",
+        "effect": "click",
+        "offset_seconds": 0.05,
+        "action": "The two named cards connect on the word Join."
+      }
+    ]
+  },
+  "youtube_short": {
+    "title": "Why the 50th Hunger Games Had 48 Tributes",
+    "description": "Unfold a district register for the fiftieth Hunger Games. A second strip of names changes what the numbers say about the Capitol in Sunrise on the Reaping.\n\nSources\nLionsgate UK — https://www.hungergamesmovie.com/synopsis/\nScholastic — https://www.scholastic.com/hungergames/index.htm\n\nDistrict count illustration by What10Things. · What10Things original production artwork · Project artwork · https://github.com/What10Things/what10things",
+    "hashtags": [
+      "HungerGames",
+      "SunriseOnTheReaping"
+    ],
+    "pair_indices": [
+      0,
+      1,
+      2,
+      6
+    ],
+    "cover": {
+      "headline_lines": [
+        "WHY 48",
+        "TRIBUTES?"
+      ],
+      "label": "QUARTER QUELL"
+    }
+  },
+  "trend": {
+    "query": "The Hunger Games: Sunrise on the Reaping",
+    "provider": "Owner-supplied commission",
+    "region": "GB audience",
+    "organic_search_rank": null,
+    "source": "https://github.com/What10Things/what10things/blob/08ca3154c3ba0672c26c18d9e1eb273e96981eef/automation/popup_books/production/commissions/sunrise-on-the-reaping-20261211.md",
+    "full_evidence": "research.json"
+  },
+  "sources": [
+    "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+    "https://www.scholastic.com/hungergames/index.htm",
+    "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+    "https://www.hungergamesmovie.com/synopsis/",
+    "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html",
+    "https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping",
+    "https://www.youtube.com/watch?v=Jzk53KgB0dk"
+  ],
+  "source_evidence": [
+    {
+      "source": "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+      "turns": [
+        0,
+        1,
+        5,
+        13
+      ],
+      "support": "Ordinary Games take two from each of twelve districts. Each cell is one fictional person. Identical rows retain the unit of comparison."
+    },
+    {
+      "source": "https://www.scholastic.com/hungergames/index.htm",
+      "turns": [
+        1,
+        3,
+        5,
+        13
+      ],
+      "support": "Second Quell takes twice as many. Haymitch and three others leave District Twelve. Four per district across the same twelve gives forty-eight."
+    },
+    {
+      "source": "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+      "turns": [
+        3,
+        5
+      ],
+      "support": "Publisher reading guide identifies 74th Games and a special twist every twenty-five years. Book timeline marks Games numbers, not character ages."
+    },
+    {
+      "source": "https://www.hungergamesmovie.com/synopsis/",
+      "turns": [
+        3,
+        7,
+        11,
+        13
+      ],
+      "support": "Film synopsis places the new story 24 years before the original, identifies 16-year-old Haymitch, his alliance with Maysilee and the coalition. Portraits, film scenes and likenesses are excluded."
+    },
+    {
+      "source": "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html",
+      "turns": [
+        9
+      ],
+      "support": "Collins identifies Hume on governance and propaganda as inspirations. The diagram and its two readings are editorial interpretation."
+    },
+    {
+      "source": "https://www.rottentomatoes.com/m/the_hunger_games_sunrise_on_the_reaping",
+      "turns": [
+        3,
+        7,
+        11
+      ],
+      "support": "Actor/role cross-check for Joseph Zada, Mckenna Grace, Ralph Fiennes, Elle Fanning and Jesse Plemons; use typeset names only."
+    },
+    {
+      "source": "https://www.youtube.com/watch?v=Jzk53KgB0dk",
+      "turns": [
+        3,
+        7,
+        11
+      ],
+      "support": "Lionsgate’s own channel identifies Zada, Grace and Fiennes with their roles. Its synopsis confirms the alliance, age, time interval and doubled field. No audiovisual assets used."
+    }
+  ],
+  "research_note": "Spoiler-light interpretation of a fictional institution. The register, joining line and rule diagram are our original explanations, not props or scenes from the film. The two points on the timeline are Games, not dates of birth or death.",
+  "opening_options": [
+    {
+      "picture": "A register of twelve rows has two slips per row. A second hinged strip opens alongside it.",
+      "line": "Two names per district. More districts this time?",
+      "payoff": "Row count stays at twelve as two extra slots in each row make forty-eight.",
+      "reason": "The wrong prediction and the answer fit on one countable sheet.",
+      "selected": true
+    },
+    {
+      "picture": "An age card showing 16 sits between the numbers 50 and 74.",
+      "line": "Which number is his age?",
+      "payoff": "Label both Games and reveal 24 years between them.",
+      "reason": "Solves the time puzzle but delays the main question about the rule."
+    },
+    {
+      "picture": "A rule card folds up to reveal an entire register underneath.",
+      "line": "How many names can one word change?",
+      "payoff": "The word four replaces two and the viewer can count the extra places.",
+      "reason": "The card alone gives a first-time viewer less spatial evidence."
+    }
+  ],
+  "editing_trial": "Time the phrase “Two names per district” against the first two slips. Check a second strip starts to open on “Open” while the district rows stay fixed, then time the four counted places on the first answer.",
+  "role_assignments": {
+    "script": "Name the two places in the opening clause. Ask the plausible wrong prediction about extra districts, then correct it in the first answer. Read every question as dialogue. Dates on the timeline name the Games, not a lifespan.",
+    "director": "At native phone scale inspect the exact opening frame, first two seconds, opening verb and separately the settled four-place row. Anchor the twelve districts. Keep every named piece of evidence visible until its clause ends.",
+    "set-design": "Show one four-place row large enough to count before showing twelve rows; count all forty-eight without relying on colour. Give a folding view only one heading at a time.",
+    "edit": "Retain complete pairs including the initial prediction, the anniversary explanation and the final demonstration across the Short splice. Check each boundary by voice and picture.",
+    "captions": "Read the last two proof pages and the final question in both encodes; do not orphan a decisive term or obscure the grid.",
+    "sound": "Use distinct consistent question/reply performances. Check intelligibility of names, hook energy, natural pauses and pacing. Measure each final encode true peak independently and listen to the flagged section where playback exists; record limitations."
+  },
+  "analytics_note": {
+    "source": "audience-comparison.json",
+    "interpretation": "Compare age and opening evidence within TikTok, with the differences in observation time retained. YouTube data must be assessed independently."
+  },
+  "measured_voice_timing": {
+    "method": "CPU Piper synthesis before cue-boundary refinement. All spoken words match the submitted script. Several lines were subsequently split into independent timing cues; use the final review artifact for exact cue and edition times.",
+    "master_mix_seconds_before_boundary_refinement": 283.317,
+    "short_planned_seconds_before_boundary_refinement": 160.099,
+    "spoken_words": 757,
+    "voices": [
+      "northern_english_male",
+      "alba"
+    ]
+  },
+  "visible_bank_ids": {
+    "tiktok": [
+      "commissioned-b0f49a9e6180d98c44dad8f562afbf81e70ef9535e04445443478d3c3bc12e70"
+    ],
+    "youtube_short": [
+      "commissioned-b0f49a9e6180d98c44dad8f562afbf81e70ef9535e04445443478d3c3bc12e70"
+    ]
+  },
+  "bank_credits": {
+    "tiktok": "District count illustration by What10Things. · What10Things original production artwork · Project artwork · https://github.com/What10Things/what10things",
+    "youtube_short": "District count illustration by What10Things. · What10Things original production artwork · Project artwork · https://github.com/What10Things/what10things"
+  }
+}
