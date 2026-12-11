@@ -306,7 +306,45 @@
       "line": "Why pick the fiftieth? Do they add two more names every year?",
       "kind": "illustration",
       "beat": "development",
-      "action": "Lay out three equidistant anniversary cards, each with an ordinal and Games number.",
+      "action": "Hold the 50th Games alone for the prediction, with the question still unanswered.",
+      "sources": [
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "quells",
+        "state": "question"
+      }
+    },
+    {
+      "id": "reaping-5-0",
+      "at": [
+        5,
+        0
+      ],
+      "line": "They don't. A Quarter Quell comes round every twenty-five years, with a special rule.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "As the reply introduces the interval, mark twenty-five years as the distance between Quarter Quells and a special rule as the consequence.",
+      "sources": [
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "scene": {
+        "view": "quells",
+        "state": "interval"
+      }
+    },
+    {
+      "id": "reaping-5-1",
+      "at": [
+        5,
+        1
+      ],
+      "line": "Mark twenty-five, fifty and seventy-five on the line. The dates follow a pattern. The rules don't have to.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Set twenty-five, fifty and seventy-five at equal spacing as the speaker asks to mark the three anniversaries. Show both twenty-five-year distances.",
       "sources": [
         "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf",
         "https://www.hungergamesmovie.com/synopsis/"

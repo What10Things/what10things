@@ -29,10 +29,11 @@ function page(g,title,kicker){
 }
 function note(g,txt){label(g,txt,237,566,22,ink,372);}
 function credit(g){
-  rect(g,42,480,389,105,ink,5);
-  label(g,'District count illustration by What10Things.',237,501,19,cream,366);
-  label(g,'What10Things original production artwork',237,527,18,cream,365);
-  label(g,'Project artwork',237,554,18,gold,366);
+  rect(g,36,478,400,119,ink,5);
+  label(g,'District count illustration by What10Things.',236,497,19,cream,384);
+  label(g,'What10Things original production artwork',236,522,18,cream,384);
+  label(g,'Project artwork',236,547,18,gold,384);
+  label(g,'https://github.com/What10Things/what10things',236,574,17,cream,386);
 }
 function slip(g,x,y,w,h,c){
   shape(g,[[x+2,y+4],[x+w-2,y+1],[x+w+1,y+h-1],[x+4,y+h+3]],'#1c292c');
@@ -102,6 +103,14 @@ function timeline(g,state,t){
 }
 function quells(g,state){
   page(g,'The Quarter Quells','ANNIVERSARY RULES  /  FICTIONAL HISTORY');
+  if(state==='question'||state==='interval'){
+    const interval=state==='interval';
+    card(g,118,253,241,147,interval?teal:cream);
+    label(g,interval?'25 years':'50',238,306,49,interval?cream:ink,209,'center',true);
+    label(g,interval?'BETWEEN QUELLS':'GAMES NUMBER',238,367,19,interval?cream:russet,208);
+    note(g,interval?'Each Quarter Quell has a special rule':'Why this year?');
+    return;
+  }
   for(let i=0;i<3;i++){
     const x=46+131*i;
     card(g,x,269,115,134,(state==='second'&&i===1)?teal:cream);
