@@ -4413,6 +4413,38 @@
       "title": "Why the 50th Hunger Games Had 48 Tributes",
       "version": 1
     },
+    "items/7f648476fd74155fafe5e824/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-54/sunrise-on-the-reaping-54bfe7e7737db12d.png",
+      "bytes": 733255,
+      "headline_lines": [
+        "WHY 48",
+        "TRIBUTES?"
+      ],
+      "height": 1920,
+      "input_hash": "dbf6483dfad1cca7891ee94eccaef50caa2c8fcb1edfeae6affc229fedf502fc",
+      "label": "QUARTER QUELL",
+      "prepared_at": "2026-12-11T23:44:04.472239+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "54bfe7e7737db12db470f00309680acba113527a73abcd7e9b8c4675639311c2",
+      "slug": "sunrise-on-the-reaping",
+      "source_key": "popup:2026-12-11:sunrise-on-the-reaping",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/sunrise-on-the-reaping/art.mjs",
+          "ref": "4b33e17ebac85575095a52e477520f4897c13bf6",
+          "sha256": "343fcd3adf183f9bceaef6421b6ffcdd6ad415d80dc1d6c6901db75b3115329f"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "4b33e17ebac85575095a52e477520f4897c13bf6",
+        "run_id": 48693161755,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/7f648476fd74155fafe5e824/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-16/sunrise-on-the-reaping-youtube-short-16a31900624b045d.mp4"
     },
@@ -5323,9 +5355,9 @@
       ]
     }
   },
-  "generation": 451,
+  "generation": 452,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-11T23:43:56.715013+00:00",
+  "updated_at": "2026-12-11T23:44:04.770952+00:00",
   "writer_id": "686fc38a580c4c37885e29eaebd94b61"
 }
