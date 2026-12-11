@@ -4350,16 +4350,16 @@
     "items/ba9259e671daa04a343ce30b/buffer.json": {
       "attempted_at": "2026-12-09T00:56:39.160913+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-10T10:30:50.905036+00:00",
+      "checked_at": "2026-12-11T01:50:00.904086+00:00",
       "description": "A football throw-in can reach a striker standing beyond the defence. Watch how a team-mate’s glancing header changes the offside decision on the same patch of grass.\n\n#ThrowIn #Offside #FootballRules #What10Things #Shorts",
       "due_at": "2026-12-10T19:00:00.000Z",
-      "external_link": null,
+      "external_link": "https://www.youtube.com/shorts/NiH7VqSEFv4",
       "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-7c/offside-from-a-throw-in-youtube-short-7c74fa2ef07aec1d.mp4",
       "post_id": "6b18a74aafaac1d090c031f3",
-      "remote_status": "scheduled",
-      "sent_at": null,
+      "remote_status": "sent",
+      "sent_at": "2026-12-10T19:04:01.388Z",
       "source_key": "popup:2026-12-09:offside-from-a-throw-in",
-      "status": "queued",
+      "status": "sent",
       "title": "Offside from a throw-in? The touch that changes the decision",
       "version": 1
     },
@@ -5001,9 +5001,9 @@
       ]
     }
   },
-  "generation": 429,
+  "generation": 430,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-10T10:31:10.836895+00:00",
-  "writer_id": "5fda59c1316c4768afe3ee7ebad8b468"
+  "updated_at": "2026-12-11T01:50:01.160651+00:00",
+  "writer_id": "aa29bb629aa648b48eeba769e3209aab"
 }
