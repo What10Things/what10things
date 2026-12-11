@@ -1,0 +1,135 @@
+name: Deploy password-protected Lemo review only
+on:
+  push:
+    branches: [private-review/lemo-20261211]
+    paths: ['.github/workflows/private-lemo-review.yml']
+permissions:
+  contents: read
+concurrency:
+  group: what10things-private-lemo-review
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 25
+    steps:
+      - name: Wait for private staging and deploy only the protected review directory
+        shell: bash
+        env:
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          case "$(hostname)" in *mainbuyer-server2*|*mainbuyer2*) ;; *) echo 'Wrong runner host'; exit 42;; esac
+          BASE="$HOME/.local/share/urbansky/private-web-review/lemo-20261211"
+          for i in $(seq 1 120); do
+            [ -f "$BASE/ready" ] && break
+            sleep 5
+          done
+          test -f "$BASE/ready"
+          test -n "$FTP_USERNAME" && test -n "$FTP_PASSWORD"
+          python3 - "$BASE" <<'PY'
+          import base64, concurrent.futures, ftplib, io, json, os, pathlib, ssl, sys, urllib.error, urllib.request, time
+          base=pathlib.Path(sys.argv[1]); root=base/'site'; password=(base/'password').read_text().strip()
+          assert len(password)>=24
+          folder='private-lemo-review-20261211'
+          url='https://what10things.co.uk/'+folder+'/'
+          auth='Basic '+base64.b64encode(('will:'+password).encode()).decode()
+          denied=b'Require all denied\n'
+          protected=('\n'.join([
+              'PassengerEnabled off',
+              'Options -Indexes',
+              'DirectoryIndex index.html',
+              'AuthType Basic',
+              'AuthName "Private What10Things review"',
+              'AuthBasicProvider file',
+              'AuthUserFile /home/uak0tydpqj02/public_html/'+folder+'/.htpasswd',
+              'Require valid-user',
+              '<FilesMatch "^\\.">',
+              '  Require all denied',
+              '</FilesMatch>',
+              '<IfModule mod_headers.c>',
+              '  Header always set X-Robots-Tag "noindex, nofollow, noarchive"',
+              '  Header always set Cache-Control "private, no-store"',
+              '  Header always set Referrer-Policy "no-referrer"',
+              '</IfModule>',
+              'AddType video/mp4 .mp4',
+              '']) ).encode()
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kw):return None
+          opener=urllib.request.build_opener(NoRedirect())
+          def get(path, authenticated=False, partial=False):
+              headers={'Cache-Control':'no-cache'}
+              if authenticated:headers['Authorization']=auth
+              if partial:headers['Range']='bytes=0-31'
+              req=urllib.request.Request(url+path,headers=headers)
+              try:
+                  with opener.open(req,timeout=20) as resp:
+                      return resp.status,resp.headers,resp.read(4096)
+              except urllib.error.HTTPError as e:return e.code,e.headers,b''
+          def upload(path,data):
+              ftp.storbinary('STOR '+path,io.BytesIO(data))
+          def probe():
+              for attempt in range(8):
+                  try:
+                      una,headers,_=get('probe.txt')
+                      yes,_,body=get('probe.txt',True)
+                      if una==401 and 'Basic' in headers.get('WWW-Authenticate','') and yes==200 and body==b'private-probe-ok\n':return True
+                  except Exception:pass
+                  time.sleep(2)
+              return False
+          ftp=ftplib.FTP_TLS(context=ssl.create_default_context(),timeout=40)
+          ftp.connect('mainbuyer.com',21)
+          ftp.login(os.environ['FTP_USERNAME'],os.environ['FTP_PASSWORD'])
+          ftp.prot_p()
+          # The established deployment credentials are scoped to the What10Things document root.
+          # Never write to any other directory or overwrite an existing review folder.
+          try:ftp.mkd(folder)
+          except ftplib.error_perm:raise SystemExit('Review folder already exists or creation failed; refuse overwrite')
+          ftp.cwd(folder)
+          try:
+              # Deny everything before uploading credentials or any catalogue content.
+              upload('.htaccess',denied)
+              upload('.htpasswd',(root/'.htpasswd').read_bytes())
+              upload('probe.txt',b'private-probe-ok\n')
+              upload('.htaccess',protected)
+              if not probe():raise RuntimeError('Apache private access probe failed; no media uploaded')
+              # Confirm the credential file itself is not served to an authenticated visitor.
+              code,_,_=get('.htpasswd',True)
+              if code not in (401,403,404):raise RuntimeError('Credential-file protection failed')
+              print('Verified anonymous access denied and authenticated private access granted',flush=True)
+              for kind in ('reference','source'):ftp.mkd(kind)
+              files=sorted(p for p in root.rglob('*') if p.is_file() and p.name!='.htpasswd')
+              assert sum(p.suffix=='.mp4' for p in files)==198
+              for p in files:
+                  rel=p.relative_to(root).as_posix()
+                  assert '..' not in rel and not rel.startswith('.')
+                  with p.open('rb') as handle:ftp.storbinary('STOR '+rel,handle)
+                  if ftp.size(rel)!=p.stat().st_size:raise RuntimeError('Upload size mismatch')
+              # Test every asset anonymously, then authenticated catalogue and range playback.
+              def private(p):
+                  rel=p.relative_to(root).as_posix()
+                  code,_,_=get(rel,False,True)
+                  return code==401
+              with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+                  if not all(pool.map(private,files)):raise RuntimeError('One or more files did not return HTTP 401')
+              for kind in ('reference','source'):
+                  status,_,body=get(kind+'/catalogue.html',True)
+                  assert status==200 and b'Lemo-Opuscar' in body
+                  rows=json.loads((root/kind/'catalogue.json').read_text())
+                  status,headers,body=get(kind+'/'+rows[0]['file'],True,True)
+                  assert status==206 and 'video/mp4' in headers.get('Content-Type','') and b'ftyp' in body
+              status,_,body=get('index.html',True)
+              assert status==200 and b'Lemo-Opuscar' in body
+              ftp.delete('probe.txt')
+              print('VERIFIED: 198 videos, two catalogues, owner login, HTTP 401 for every file, and HTTP 206 video playback.',flush=True)
+              (base/'deployed').write_text('verified\n')
+          except BaseException:
+              # Fail closed, even after a partial upload; do not alter any public site files.
+              try:upload('.htaccess',denied)
+              except Exception:print('CRITICAL: could not restore deny-all; review access immediately',flush=True)
+              raise
+          finally:
+              try:ftp.quit()
+              except Exception:ftp.close()
+          PY
