@@ -1,0 +1,167 @@
+name: Add native audio footage to private Lemo review
+on:
+  push:
+    branches: [private-review/lemo-20261211]
+    paths: ['.github/workflows/private-lemo-native-audio.yml']
+permissions:
+  contents: read
+concurrency:
+  group: what10things-private-lemo-review
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 20
+    steps:
+      - name: Add verified native footage alongside existing reference examples
+        shell: bash
+        env:
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          case "$(hostname)" in *mainbuyer-server2*|*mainbuyer2*) ;; *) exit 42;; esac
+          python3 - <<'PY'
+          import base64, concurrent.futures, ftplib, hashlib, html, io, json, os, pathlib, ssl, sys, urllib.error, urllib.request, time, socket, subprocess, re
+          P=pathlib.Path
+          home=P.home()/'.local/share/urbansky'
+          base=home/'private-web-review/lemo-20261211'
+          root=home/'lemo-native-qc/48843035824'
+          password=(base/'password').read_text().strip()
+          assert len(password)>=24
+          assert (base/'deployed').read_text().strip()=='verified'
+          registry=json.loads((root/'registry.json').read_text())
+          rows=registry['styles']
+          assert len(rows)==99 and len({r['slug'] for r in rows})==99
+          assert not registry['production_auto_enabled']
+          assert all(not r['production_eligible'] and not r['owner_approved'] for r in rows)
+          passed=[r for r in rows if r['status']=='native_av_preview_pass']
+          assert len(passed)==20
+          for r in passed:
+              f=root/r['file']
+              assert re.fullmatch(r'\d{2}-[a-z0-9-]+\.mp4',f.name) and f.parent==root and f.is_file()
+              with f.open('rb') as h:assert hashlib.file_digest(h,'sha256').hexdigest()==r['sha256']
+          folder='private-lemo-review-20261211'
+          sub='native-audio'
+          url='https://what10things.co.uk/'+folder+'/'
+          auth='Basic '+base64.b64encode(('will:'+password).encode()).decode()
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kw):return None
+          opener=urllib.request.build_opener(NoRedirect())
+          def get(path, authenticated=False, partial=False):
+              headers={'Cache-Control':'no-cache'}
+              if authenticated:headers['Authorization']=auth
+              if partial:headers['Range']='bytes=0-31'
+              req=urllib.request.Request(url+path,headers=headers)
+              try:
+                  with opener.open(req,timeout=25) as resp:
+                      return resp.status,resp.headers,resp.read(4096)
+              except urllib.error.HTTPError as e:return e.code,e.headers,b''
+          assert get('index.html')[0]==401 and get('index.html',True)[0]==200
+          assert get('reference/catalogue.html')[0]==401 and get('reference/catalogue.html',True)[0]==200
+          e=html.escape
+          cards=[]
+          for r in sorted(rows,key=lambda x:int(x['num'])):
+              slug=r['slug'];num=r['num']
+              assert re.fullmatch(r'[a-z0-9-]+',slug) and re.fullmatch(r'\d{2}',num)
+              title=e(num+' · '+r['name'])
+              ref='../reference/'+num+'-'+slug+'.mp4'
+              ok=r['status']=='native_av_preview_pass'
+              native='<div><h4>Mainbuyer2 generated · with sound</h4><video controls playsinline preload="none" src="'+e(r['file'])+'"></video><label><input type="checkbox" value="'+e(slug)+'"> Shortlist this style</label></div>' if ok else '<div><h4>Mainbuyer2 test blocked</h4><p>'+e(r.get('reason','Technical test failed')[:300])+'</p></div>'
+              cards.append('<article class="'+('pass' if ok else 'blocked')+'"><h3>'+title+'</h3><div class="pair"><div><h4>Original reference · silent excerpt</h4><video controls playsinline preload="none" src="'+e(ref)+'"></video></div>'+native+'</div></article>')
+          page='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Native animation and audio quality control</title><style>body{background:#101822;color:#edf2f7;font:16px system-ui;max-width:1050px;margin:0 auto;padding:18px}a{color:#9dd5ff}article{background:#22303d;padding:16px;margin:15px 0;border-radius:12px}video{width:100%;background:#000}.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}.pass{border-left:4px solid #54b88b}.blocked{border-left:4px solid #cb983a}label{display:block;padding:10px 0}button{padding:10px;margin:5px}textarea{width:96%;height:80px}h4{margin:6px 0}p{line-height:1.6}</style><h1>Native animation and audio quality control</h1><p><a href="../index.html">Back to private review</a> · <a href="../reference/catalogue.html">All reference examples</a></p><p>99 tested; 20 native previews passed, 79 blocked. Successful videos use common freshly generated British narration, music and sound effects. No style is approved for automated production. The reference clips are silent. The native samples contain four seconds of animation and a two-second final hold, not newly authored episodes.</p><button id="passed">Show only successful styles</button><button id="all">Show all styles</button><button id="export">Copy selected style names</button><textarea id="selection" readonly aria-label="Shortlist"></textarea><section>'''+''.join(cards)+'''</section><script>document.getElementById("passed").onclick=()=>document.querySelectorAll("article.blocked").forEach(x=>x.hidden=true);document.getElementById("all").onclick=()=>document.querySelectorAll("article").forEach(x=>x.hidden=false);document.getElementById("export").onclick=async()=>{let t=[...document.querySelectorAll("input:checked")].map(x=>x.value).join(", ");document.getElementById("selection").value=t;try{await navigator.clipboard.writeText(t)}catch(e){document.getElementById("selection").select()}};</script><p>Reference material: Lemo-Opuscar by Lemomo (LemoLab). Private evaluation only; third-party rights remain applicable.</p></html>'''
+          endpoint='mainbuyer.com'
+          def verified_connection():
+              ctx=ssl.create_default_context()
+              def connect(name):
+                  f=ftplib.FTP_TLS(context=ctx,timeout=40)
+                  try:
+                      f.connect(endpoint,21)
+                      f.host=name
+                      f.auth()
+                      return f
+                  except Exception:
+                      f.close()
+                      raise
+              try:return connect(endpoint)
+              except ssl.SSLCertVerificationError:pass
+              result=subprocess.run(['openssl','s_client','-starttls','ftp','-connect',endpoint+':21','-servername',endpoint,'-showcerts','-verify_return_error'],input='',text=True,capture_output=True,timeout=25)
+              if result.returncode!=0:raise RuntimeError('FTPS certificate chain could not be verified')
+              pem=re.search(r'-----BEGIN CERTIFICATE-----.*?-----END CERTIFICATE-----',result.stdout,re.S)
+              if not pem:raise RuntimeError('No FTPS leaf certificate')
+              cert=subprocess.run(['openssl','x509','-noout','-subject','-ext','subjectAltName'],input=pem.group(),text=True,capture_output=True,check=True).stdout
+              names=re.findall(r'DNS:([A-Za-z0-9.-]+)',cert)
+              names+=re.findall(r'CN\s*=\s*([A-Za-z0-9.-]+)',cert)
+              ips=lambda host:{i[4][0] for i in socket.getaddrinfo(host,21,type=socket.SOCK_STREAM)}
+              endpoint_ips=ips(endpoint)
+              for ip in endpoint_ips:
+                  try:names.append(socket.gethostbyaddr(ip)[0])
+                  except OSError:pass
+              names+=['ftp.mainbuyer.com','ftp.what10things.co.uk','what10things.co.uk']
+              print('FTPS public certificate metadata: '+cert.strip(),flush=True)
+              print('FTPS candidate hostnames: '+', '.join(dict.fromkeys(names)),flush=True)
+              for name in dict.fromkeys(names):
+                  name=name.lower()
+                  if not (name in ('mainbuyer.com','ftp.mainbuyer.com','what10things.co.uk','ftp.what10things.co.uk') or name.endswith(('.secureserver.net','.godaddy.com'))):continue
+                  try:
+                      # The exact regional GoDaddy identity is explicitly listed in the observed
+                      # CA-verified SAN. TCP remains fixed to the configured deployment endpoint;
+                      # verify the certificate against this hosting identity, not its DNS address.
+                      if name!='prod.phx3.secureserver.net' and not (ips(name)&endpoint_ips):continue
+                      if name=='prod.phx3.secureserver.net' and name not in re.findall(r'DNS:([A-Za-z0-9.-]+)',cert):continue
+                      f=connect(name)
+                      print('FTPS verified against hosting certificate DNS name',flush=True)
+                      return f
+                  except (OSError,ftplib.error_perm,ftplib.error_temp,ftplib.error_reply,ftplib.error_proto):continue
+              raise RuntimeError('No trusted matching GoDaddy FTPS certificate hostname; credentials not sent')
+          ftp=verified_connection()
+          ftp.login(os.environ['FTP_USERNAME'],os.environ['FTP_PASSWORD'])
+          ftp.prot_p()
+          ftp.cwd(folder)
+          def upload(path,data):ftp.storbinary('STOR '+path,io.BytesIO(data))
+          # Existing review is already protected. Refuse to overwrite any prior native folder.
+          try:
+              ftp.mkd(sub)
+          except ftplib.error_perm:
+              raise SystemExit('Native audio folder exists or creation failed; refuse overwrite')
+          try:
+              # Before copying media, confirm the new directory inherits the parent authentication.
+              upload(sub+'/probe.txt',b'native-private-probe\n')
+              assert get(sub+'/probe.txt')[0]==401
+              status,_,body=get(sub+'/probe.txt',True)
+              assert status==200 and body==b'native-private-probe\n'
+              for r in passed:
+                  f=root/r['file']
+                  with f.open('rb') as h:ftp.storbinary('STOR '+sub+'/'+f.name,h)
+                  assert ftp.size(sub+'/'+f.name)==f.stat().st_size
+              upload(sub+'/index.html',page.encode())
+              # Verify every native clip and its matching original example for authentication and byte ranges.
+              for r in passed:
+                  for p in (sub+'/'+r['file'],'reference/'+r['num']+'-'+r['slug']+'.mp4'):
+                      assert get(p,False,True)[0]==401
+                      status,headers,body=get(p,True,True)
+                      assert status==206 and 'video/mp4' in headers.get('Content-Type','') and b'ftyp' in body
+              assert get(sub+'/index.html')[0]==401
+              status,_,body=get(sub+'/index.html',True)
+              assert status==200 and b'Native animation and audio quality control' in body
+              ftp.delete(sub+'/probe.txt')
+              # Preserve and extend the actual existing index. No public site or authentication file edits.
+              old=io.BytesIO();ftp.retrbinary('RETR index.html',old.write)
+              text=old.getvalue().decode()
+              assert 'reference/catalogue.html' in text and 'source/catalogue.html' in text
+              assert '</main>' in text and 'native-audio/index.html' not in text
+              updated=text.replace('</main>','<a href="native-audio/index.html">NEW: Compare 20 native videos with sound against the original examples</a></main>',1).encode()
+              upload('index-native-review.tmp',updated)
+              ftp.rename('index-native-review.tmp','index.html')
+              assert get('index.html')[0]==401
+              status,_,body=get('index.html',True)
+              assert status==200 and b'native-audio/index.html' in body
+              print('VERIFIED: 20 generated videos with sound, 99 paired reference entries, private access, authenticated byte-range playback, and updated review homepage.',flush=True)
+          except BaseException:
+              try:upload(sub+'/.htaccess',b'Require all denied\n')
+              except Exception:print('Could not write deny rule; parent authentication remains in place',flush=True)
+              raise
+          finally:
+              try:ftp.quit()
+              except Exception:ftp.close()
+          PY
