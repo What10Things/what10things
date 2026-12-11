@@ -29,7 +29,7 @@ jobs:
           test -f "$BASE/ready"
           test -n "$FTP_USERNAME" && test -n "$FTP_PASSWORD"
           python3 - "$BASE" <<'PY'
-          import base64, concurrent.futures, ftplib, io, json, os, pathlib, ssl, sys, urllib.error, urllib.request, time
+          import base64, concurrent.futures, ftplib, io, json, os, pathlib, ssl, sys, urllib.error, urllib.request, time, socket, subprocess, re
           base=pathlib.Path(sys.argv[1]); root=base/'site'; password=(base/'password').read_text().strip()
           assert len(password)>=24
           folder='private-lemo-review-20261211'
@@ -78,8 +78,43 @@ jobs:
                   except Exception:pass
                   time.sleep(2)
               return False
-          ftp=ftplib.FTP_TLS(context=ssl.create_default_context(),timeout=40)
-          ftp.connect('mainbuyer.com',21)
+          # GoDaddy FTPS can present the hosting server certificate rather than the website domain.
+          # Inspect the public certificate without transmitting credentials. Accept only a verified
+          # GoDaddy hosting DNS name resolving to the same endpoint, and keep TLS validation enabled.
+          endpoint='mainbuyer.com'
+          def verified_connection():
+              ctx=ssl.create_default_context()
+              def connect(name):
+                  f=ftplib.FTP_TLS(context=ctx,timeout=40)
+                  try:
+                      f.connect(endpoint,21)
+                      f.host=name
+                      f.auth()
+                      return f
+                  except Exception:
+                      f.close()
+                      raise
+              try:return connect(endpoint)
+              except ssl.SSLCertVerificationError:pass
+              result=subprocess.run(['openssl','s_client','-starttls','ftp','-connect',endpoint+':21','-servername',endpoint,'-showcerts','-verify_return_error'],input='',text=True,capture_output=True,timeout=25)
+              if result.returncode!=0:raise RuntimeError('FTPS certificate chain could not be verified')
+              pem=re.search(r'-----BEGIN CERTIFICATE-----.*?-----END CERTIFICATE-----',result.stdout,re.S)
+              if not pem:raise RuntimeError('No FTPS leaf certificate')
+              cert=subprocess.run(['openssl','x509','-noout','-subject','-ext','subjectAltName'],input=pem.group(),text=True,capture_output=True,check=True).stdout
+              names=re.findall(r'DNS:([A-Za-z0-9.-]+)',cert)
+              ips=lambda host:{i[4][0] for i in socket.getaddrinfo(host,21,type=socket.SOCK_STREAM)}
+              endpoint_ips=ips(endpoint)
+              for name in names:
+                  name=name.lower()
+                  if not (name in ('mainbuyer.com','what10things.co.uk','ftp.what10things.co.uk') or name.endswith(('.secureserver.net','.godaddy.com'))):continue
+                  try:
+                      if not (ips(name)&endpoint_ips):continue
+                      f=connect(name)
+                      print('FTPS verified against hosting certificate DNS name',flush=True)
+                      return f
+                  except (OSError,ftplib.error_perm,ftplib.error_temp,ftplib.error_reply,ftplib.error_proto):continue
+              raise RuntimeError('No trusted matching GoDaddy FTPS certificate hostname; credentials not sent')
+          ftp=verified_connection()
           ftp.login(os.environ['FTP_USERNAME'],os.environ['FTP_PASSWORD'])
           ftp.prot_p()
           # The established deployment credentials are scoped to the What10Things document root.
