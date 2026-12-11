@@ -4400,11 +4400,16 @@
     "items/7f648476fd74155fafe5e824/buffer.json": {
       "attempted_at": "2026-12-11T01:50:31.169239+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+      "checked_at": "2026-12-11T01:50:34.392801+00:00",
       "description": "Unfold a district register for the fiftieth Hunger Games. A second strip of names changes what the numbers say about the Capitol in Sunrise on the Reaping.\n\nSources\nLionsgate UK — https://www.hungergamesmovie.com/synopsis/\nScholastic — https://www.scholastic.com/hungergames/index.htm\n\nDistrict count illustration by What10Things. · What10Things original production artwork · Project artwork · https://github.com/What10Things/what10things\n\n#HungerGames #SunriseOnTheReaping #What10Things #Shorts",
-      "due_at": "2026-12-12T19:00:00+00:00",
+      "due_at": "2026-12-12T19:00:00.000Z",
+      "external_link": null,
       "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-16/sunrise-on-the-reaping-youtube-short-16a31900624b045d.mp4",
+      "post_id": "6b1b56eaac1d802c2be6e16c",
+      "remote_status": "scheduled",
+      "sent_at": null,
       "source_key": "popup:2026-12-11:sunrise-on-the-reaping",
-      "status": "confirm_remote",
+      "status": "queued",
       "title": "Why the 50th Hunger Games Had 48 Tributes",
       "version": 1
     },
@@ -5318,9 +5323,9 @@
       ]
     }
   },
-  "generation": 438,
+  "generation": 439,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-11T01:50:31.424313+00:00",
+  "updated_at": "2026-12-11T01:50:34.612446+00:00",
   "writer_id": "aa29bb629aa648b48eeba769e3209aab"
 }
