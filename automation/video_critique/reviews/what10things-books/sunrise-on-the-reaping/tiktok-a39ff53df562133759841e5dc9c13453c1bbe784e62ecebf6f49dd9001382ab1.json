@@ -1,0 +1,342 @@
+{
+  "series": "what10things-books",
+  "episode": "sunrise-on-the-reaping",
+  "edition": "tiktok",
+  "sha256": "a39ff53df562133759841e5dc9c13453c1bbe784e62ecebf6f49dd9001382ab1",
+  "decision": "release",
+  "review_method": "Read the hash-bound preview and technical report. Independently decoded ordered muted frames from this posting file at 246 pixels wide around every spoken cue, critical transitions, closing count and warning intervals. Read the encoded caption pages and filtered publisher caption. Checked actual cue timing against unprompted offline recognition of this exact encoded mix. Measured this edition separately with FFmpeg EBU R128 and decoded its peak interval again. Revisited the repaired Quell and credits in this exact encode and compared the two generations across their full timelines.",
+  "limitations": [
+    "Screening used discrete frames and decoded mix measurements. Full-speed combined playback and actual listening were unavailable. Hook energy, phrasing, subjective intelligibility and name pronunciation, contrast between speakers, emotional range, auditory continuity, pacing and foley masking were unobserved. Offline word recognition cannot establish them.",
+    "No viewer behaviour attributable to this edit has been measured."
+  ],
+  "preview": {
+    "head_sha": "9efc4dd7492912c76dd76d98e9ff92bcccf4eabc",
+    "run_id": 48681744677,
+    "run_attempt": 1,
+    "inputs_sha256": "c8f300e2e7dfc047b1dbcb7b496dddf108c1d86f22d50ddbde0ce737cf8a151e"
+  },
+  "findings": [
+    {
+      "id": "same-row-reveal",
+      "role": "director",
+      "disposition": "keep",
+      "at_s": 5.292,
+      "observed": "The twelve numbered district rows start with two cream slips each. At 5.125 s the right side is empty. The unfolding boundary advances by 5.292 s. Two additional coral slips in each row and the 48 total are visible at 6.000 s. The spoken opening “Two names per district” starts at 0 s. “Open” begins at 5.14 s.",
+      "viewer_effect": "The same rows let a viewer test the prediction of more districts. Counting the extra columns gives an answer within ten seconds.",
+      "action": "Preserve the same visual reference as the spoken verb changes what can be counted. Inspect the pre-action, moving and completed frames in each cut."
+    },
+    {
+      "id": "representative-row-before-check",
+      "role": "set-design",
+      "disposition": "keep",
+      "at_s": 254.125,
+      "observed": "The District 12 detail displays two cream and two coral slips before the two-bank roll shows twelve groups of four with the total at 257.292 s. All count marks are above the captions.",
+      "viewer_effect": "Viewers can identify what a single doubled row means before checking the larger total.",
+      "action": "Retain the close comparison followed by the complete register."
+    },
+    {
+      "id": "district-proof-phrase",
+      "role": "captions",
+      "disposition": "keep",
+      "at_s": 257.292,
+      "observed": "The closing proof moves from “Now count all twelve rows again.” to the complete answer “Forty-eight.” on the count plate. The final question occupies one caption card.",
+      "viewer_effect": "The viewer can read both the instruction and answer while seeing what is being counted.",
+      "action": "Keep the total and single closing question intact on the caption cards."
+    },
+    {
+      "id": "stranded-question-tail",
+      "role": "captions",
+      "disposition": "improve",
+      "at_s": 80.583,
+      "observed": "The Quell question ends with a single caption page reading “year?” after the preceding clause. At 57.833 s the cast clause similarly leaves “him.” alone. The closing proof itself reads in complete phrases.",
+      "viewer_effect": "The isolated words break the flow of questions and character names during otherwise legible passages.",
+      "action": "Break the preceding page earlier or use a shorter line. Review the whole two-page exchange at phone size."
+    },
+    {
+      "id": "quell-evidence-in-sequence",
+      "role": "director",
+      "at_s": 87.5,
+      "disposition": "keep",
+      "observed": "The single fiftieth Games card gives way to “25 years / BETWEEN QUELLS”. The 25, 50 and 75 cards then appear together with two labelled gaps. Only the centre card receives the teal highlight on the second-Quell clause.",
+      "viewer_effect": "The interval and the ordinal answer can each be seen when the script names them.",
+      "action": "For a historical or fictional timeline, attach the interval, examples and highlighted event to the phrases that introduce each."
+    },
+    {
+      "id": "art-source-on-proof-and-close",
+      "role": "packaging",
+      "at_s": 10.125,
+      "disposition": "keep",
+      "observed": "The illustrated count plate carries the project name, production-artwork attribution, “Project artwork” and the GitHub source URL. The URL is also on the closing design, separated from the final question.",
+      "viewer_effect": "A viewer can identify the source of the diagram on the same shot as its count.",
+      "action": "Compare each visible credit with the generated edition credit after publisher filtering."
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "at_s": 5.292,
+      "evidence": "The same register stays visible. The empty strip opens beside two cream slips, then coral slips make four. At 6 s each of the twelve existing rows is doubled."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "at_s": 254.125,
+      "evidence": "District 12 alone shows four separately countable slips before the illustrated register gives 12 × 4 = 48."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "at_s": 7.375,
+      "evidence": "“Each row has four places now” accompanies the District 12 close view with two cream and two coral slips. At 54.75 s the age card distinguishes Haymitch at the fiftieth Games from the Games Katniss enters."
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "at_s": 281.05,
+      "evidence": "“Whose view of the reaping would you show?” stays on the same two-line card for the complete 1.966-second timed cue with credited artwork above. Images near both ends preserve the question."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "at_s": 0.5,
+      "evidence": "“Two names per district” was recognised from 0 to 1.20 s. Both cream marks are visible on every numbered row in frame one and at 0.5 s. An outcome for this unpublished cut is unavailable."
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "met",
+      "at_s": 5.292,
+      "evidence": "Before the change at 5.125, during the unfold at 5.292 and after it at 6.000 s, “The district register” remains the single heading. The first strip stays visible while the second opens on its right."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "met",
+      "at_s": 257.292,
+      "evidence": "The count-proof pages read “Now count all twelve rows again.” and “Forty-eight.” The answer fills its own complete sentence. A separate peripheral question leaves “year?” on a page."
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "met",
+      "at_s": 5.292,
+      "evidence": "The initial prediction proposes more districts. The register still has twelve rows through the verb “Open”, then the second strip starts moving and is fully visible by 6 s. The graphic adds names in the same rows."
+    }
+  ],
+  "brief_decision": "Keep one stable register through the spoken reveal. The existing caption trial already asks editors to keep decisive phrases together. Extend its next spot-check to peripheral questions ending in single words, citing stranded-question-tail. The repaired Quarter Quell cue now substantiates the standing named-evidence requirement.",
+  "visible_artwork": [
+    "commissioned-b0f49a9e6180d98c44dad8f562afbf81e70ef9535e04445443478d3c3bc12e70"
+  ],
+  "caption_txt": "48 tributes. Why the 50th Hunger Games changed everything. — Two names per district. More districts this time? #What10Things #HungerGames #SunriseOnTheReaping",
+  "streams": {
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "width": 1080,
+    "height": 1920,
+    "frame_rate": "24/1",
+    "duration_s": 283.7,
+    "video_duration_s": 283.625,
+    "audio_duration_s": 283.7
+  },
+  "warnings_reviewed": [
+    {
+      "code": "held_art",
+      "from_s": 18.0,
+      "to_s": 24.0,
+      "assessment": "Ordinary roll exposes 24 places for a recount."
+    },
+    {
+      "code": "held_art",
+      "from_s": 24.833,
+      "to_s": 37.167,
+      "assessment": "Doubled rows expose 48 for comparison."
+    },
+    {
+      "code": "held_art",
+      "from_s": 43.5,
+      "to_s": 53.5,
+      "assessment": "50 and 74 endpoints identify the event on each side."
+    },
+    {
+      "code": "held_art",
+      "from_s": 58.333,
+      "to_s": 69.667,
+      "assessment": "Chronology endpoint labels support the spoken attribution."
+    },
+    {
+      "code": "held_art",
+      "from_s": 69.667,
+      "to_s": 77.5,
+      "assessment": "The age of sixteen and the gap of twenty-four years have separate labels."
+    },
+    {
+      "code": "held_art",
+      "from_s": 81.167,
+      "to_s": 87.5,
+      "assessment": "The filmed 25-year interval is readable on its own card."
+    },
+    {
+      "code": "held_art",
+      "from_s": 87.5,
+      "to_s": 96.167,
+      "assessment": "All three anniversary cards can be compared, with both 25-year distances labelled. The 50 card takes emphasis at the second-Quell answer."
+    },
+    {
+      "code": "held_art",
+      "from_s": 100.0,
+      "to_s": 107.667,
+      "assessment": "Four individually visible slips in a representative district."
+    },
+    {
+      "code": "held_art",
+      "from_s": 112.667,
+      "to_s": 121.5,
+      "assessment": "One rule is placed above twelve groups."
+    },
+    {
+      "code": "held_art",
+      "from_s": 133.333,
+      "to_s": 139.5,
+      "assessment": "The actor and character names are paired."
+    },
+    {
+      "code": "held_art",
+      "from_s": 139.5,
+      "to_s": 148.5,
+      "assessment": "A line extends between the two cards as an alliance is named."
+    },
+    {
+      "code": "held_art",
+      "from_s": 148.5,
+      "to_s": 154.667,
+      "assessment": "The roll supplies the competing positions."
+    },
+    {
+      "code": "held_art",
+      "from_s": 154.667,
+      "to_s": 163.333,
+      "assessment": "The two connected cards remain available for comparison."
+    },
+    {
+      "code": "held_art",
+      "from_s": 169.333,
+      "to_s": 175.333,
+      "assessment": "The source card remains visible during the attribution."
+    },
+    {
+      "code": "held_art",
+      "from_s": 175.333,
+      "to_s": 183.167,
+      "assessment": "The speaker reads the propaganda example against the source."
+    },
+    {
+      "code": "held_art",
+      "from_s": 183.167,
+      "to_s": 193.833,
+      "assessment": "The rule card is distinct from the twelve rows beneath it."
+    },
+    {
+      "code": "held_art",
+      "from_s": 203.0,
+      "to_s": 212.0,
+      "assessment": "Performer and character labels distinguish the two."
+    },
+    {
+      "code": "held_art",
+      "from_s": 226.167,
+      "to_s": 235.667,
+      "assessment": "The Snow role and performer remain matched."
+    },
+    {
+      "code": "held_art",
+      "from_s": 235.667,
+      "to_s": 244.833,
+      "assessment": "The age-sixteen marker provides the return to perspective."
+    },
+    {
+      "code": "held_art",
+      "from_s": 244.833,
+      "to_s": 251.0,
+      "assessment": "The register is set out for the final recount."
+    },
+    {
+      "code": "held_art",
+      "from_s": 261.333,
+      "to_s": 267.5,
+      "assessment": "The three control cards separate the roles of rule, arena and story."
+    },
+    {
+      "code": "held_art",
+      "from_s": 268.333,
+      "to_s": 274.5,
+      "assessment": "The complete roll and its second strip let the viewer recount."
+    },
+    {
+      "code": "held_art",
+      "from_s": 274.5,
+      "to_s": 281.167,
+      "assessment": "The rule card places one decision above the grouped names."
+    }
+  ],
+  "sound": {
+    "provider": "Piper",
+    "heard": false,
+    "integrated_lufs": -16.4,
+    "true_peak_dbtp": -1.3,
+    "peak_intervals_s": [
+      [
+        46.7,
+        46.8
+      ],
+      [
+        198.6,
+        198.7
+      ],
+      [
+        267.9,
+        268.0
+      ]
+    ],
+    "isolated_recheck_s": [
+      46.2,
+      47.3
+    ],
+    "assessment": "The independent interval decode reproduced this edition’s full-pass peak. Recognition recovered the opening question and the closing question. The exact opening number is less stable in recognition than at the explicit visual payoff."
+  },
+  "audience_context": {
+    "platform": "TikTok",
+    "comparison_observed_at": "2026-12-11T00:03:02Z",
+    "reference_post": {
+      "id": "7715881883942374689",
+      "read_utc": "2026-12-07T19:45:49Z",
+      "age_seconds": 179023,
+      "views": 192,
+      "mean_watch_seconds": 5.94,
+      "retention_percent_at_1_2_3_6_10_20_seconds": [
+        71,
+        49,
+        39,
+        23,
+        14,
+        5
+      ]
+    },
+    "radar_post": {
+      "id": "7716995501853363489",
+      "posted_utc": "2026-12-08T18:03:42.000Z",
+      "age_seconds": 194360,
+      "duration": 266.303,
+      "views": 190,
+      "mean_watch_seconds": 6.55,
+      "reach": 185,
+      "retention_pct": {
+        "1": 74,
+        "2": 58,
+        "3": 47,
+        "6": 29,
+        "10": 21,
+        "20": 5
+      }
+    },
+    "cut_timings_and_limit": "Radar gap named 0.44–0.58 s; the same drop shrinks 2.00–4.50 s. Freeze line crosses zero on frame one, flap at 4.30 s, split visible by 5.74 s. Historical reviewed cut timings. Radar and forecast have 5% retention at 20 s. Different ages and small audiences preclude a causal inference. Reuse a fixed row during the change, time first spoken clue and subsequent proof separately.",
+    "applied_edit": "Two slips named from 0 seconds. First change in the same register by 5.292 seconds. Full two-plus-two count at 6 seconds."
+  }
+}

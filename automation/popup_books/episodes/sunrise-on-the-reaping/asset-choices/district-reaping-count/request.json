@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "id": "district-reaping-count",
+  "brief": {
+    "id": "district-reaping-count",
+    "query": "district reaping roll call",
+    "action": "Show the rule changing from two paper name slips per district to four in all twelve districts for the fiftieth fictional Hunger Games.",
+    "kind": "cutout",
+    "queries": [
+      "tribute ledger",
+      "twelve districts slips",
+      "twenty four to forty eight"
+    ],
+    "mustShow": [
+      "Exactly twelve district groups, numbered 1 through 12",
+      "Each group has two cream slips plus two contrasting red slips, separately countable",
+      "The distinct first 24 slips and second 24 slips give 48 total. No faces, no movie art."
+    ],
+    "dataClass": "public",
+    "directions": [
+      "A ledger seen from above in two panels of six numbered rows; four cut paper name slips in every row.",
+      "Twelve open filing trays each containing four slips; label each district on its tray.",
+      "A counting wheel with twelve spokes and four beads per spoke; use two rim colours for two original and two additional beads."
+    ]
+  },
+  "directions": [
+    "A ledger seen from above in two panels of six numbered rows; four cut paper name slips in every row.",
+    "Twelve open filing trays each containing four slips; label each district on its tray.",
+    "A counting wheel with twelve spokes and four beads per spoke; use two rim colours for two original and two additional beads."
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "The two-column register",
+      "view": "Twelve district rows in an open ledger",
+      "ext": "png",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "credit": "District count illustration by What10Things.",
+      "sha256": "b0f49a9e6180d98c44dad8f562afbf81e70ef9535e04445443478d3c3bc12e70",
+      "id": "option-1",
+      "width": 1200,
+      "height": 900,
+      "kind": "cutout",
+      "file": "files/b0f49a9e6180d98c44dad8f562afbf81e70ef9535e04445443478d3c3bc12e70.png"
+    },
+    {
+      "label": "Twelve filing trays",
+      "view": "Twelve individually labelled boxes seen from above",
+      "ext": "png",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "credit": "District count illustration by What10Things.",
+      "sha256": "fa0a29681b1d61205acd7664c170145b2c9519a4a50242fb1416dabc68ef6d4b",
+      "id": "option-2",
+      "width": 1200,
+      "height": 900,
+      "kind": "cutout",
+      "file": "files/fa0a29681b1d61205acd7664c170145b2c9519a4a50242fb1416dabc68ef6d4b.png"
+    },
+    {
+      "label": "The counting wheel",
+      "view": "Radial count from the hub to each district",
+      "ext": "png",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "credit": "District count illustration by What10Things.",
+      "sha256": "df0410b880cc43b2698bc7cfb125e9adf3f58c0cb008f401bb61ccbbcb0e6df3",
+      "id": "option-3",
+      "width": 1200,
+      "height": 900,
+      "kind": "cutout",
+      "file": "files/df0410b880cc43b2698bc7cfb125e9adf3f58c0cb008f401bb61ccbbcb0e6df3.png"
+    }
+  ],
+  "sheet": "files/0d6c25711479e71e07bfcbc9a2bc5d6483426025597713d94018ee8c66898002.png",
+  "rejection": "No bank match for the requested subject and asset type.",
+  "selection": {
+    "candidateId": "option-1",
+    "assetId": "commissioned-b0f49a9e6180d98c44dad8f562afbf81e70ef9535e04445443478d3c3bc12e70",
+    "reason": "The two-column register keeps four separated slips together beside each district number. At phone size both colours and all twelve numbered groups are clear. Tray lips obscure parts of individual slips; the wheel substitutes small beads and its radial labels take longer to follow.",
+    "from": "generated",
+    "reviewRevision": "f706dc9d3a167459d2c99733fc0d8f796ca0fc65b3d2cf2a686720015f04e0fa",
+    "sha256": "b0f49a9e6180d98c44dad8f562afbf81e70ef9535e04445443478d3c3bc12e70"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": null,
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "87fbea546edced51f5d640988392601a59385dbf139270f773c2271f258237ef"
+}

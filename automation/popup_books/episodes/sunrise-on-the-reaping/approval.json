@@ -1,0 +1,263 @@
+{
+  "decision": "release",
+  "run_id": 48681744677,
+  "run_attempt": 1,
+  "head_sha": "9efc4dd7492912c76dd76d98e9ff92bcccf4eabc",
+  "master_sha256": "a39ff53df562133759841e5dc9c13453c1bbe784e62ecebf6f49dd9001382ab1",
+  "short_sha256": "16a31900624b045d473609a7a911be5b122a146a9ebc48a0f8f2c966ee76c874",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 5.292,
+        "observed": "Frame one shows two cream slips in each numbered row. The same twelve rows are visible at 5.125 s. The boundary then advances on “Open the second strip”. At 6.000 s there are two additional slips per row and a 48 total."
+      },
+      "explanation": {
+        "at_s": 87.5,
+        "observed": "The question starts with 50 alone, followed by a 25-year interval card and then three examples. At 87.5 s “Mark twenty-five, fifty and seventy-five” is paired with all three named cards and their separate gaps. The middle card is singled out on the second-Quell answer."
+      },
+      "payoff": {
+        "at_s": 257.292,
+        "observed": "A close-up first shows two cream and two coral slips at District 12. The illustrated two-bank register shows twelve groups of four and an explicit total of 48, with a four-line credit and URL above the captions. The closing question stays on a single two-line card."
+      },
+      "captions": "48 tributes. Why the 50th Hunger Games changed everything. — Two names per district. More districts this time? #What10Things #HungerGames #SunriseOnTheReaping\nChecked the final publisher text and encoded artwork credit independently. Caption pages and residual orphan words are recorded in the cut critique.",
+      "sound": "Exact-byte decoded mix -16.4 LUFS and -1.3 dBTP. Independently checked an interval containing its highest peak. Offline recognition confirmed the opening and payoff context. Actual listening was unavailable for voice energy, intonation, cadence, name pronunciation, distinctness, continuity, emotional range or foley masking.",
+      "peak_windows": [
+        [
+          46.7,
+          46.8,
+          -1.3
+        ],
+        [
+          198.6,
+          198.7,
+          -1.3
+        ],
+        [
+          267.9,
+          268.0,
+          -1.3
+        ]
+      ],
+      "warning_disposition": "Checked each nearly still diagram at the start, middle and end of the flagged span against the dialogue. The staged Quell now introduces the relevant evidence on each clause. See the hash-bound critique for per-interval dispositions.",
+      "review_intervals": [
+        [
+          18.0,
+          24.0,
+          "held_art"
+        ],
+        [
+          24.833,
+          37.167,
+          "held_art"
+        ],
+        [
+          43.5,
+          53.5,
+          "held_art"
+        ],
+        [
+          58.333,
+          69.667,
+          "held_art"
+        ],
+        [
+          69.667,
+          77.5,
+          "held_art"
+        ],
+        [
+          81.167,
+          87.5,
+          "held_art"
+        ],
+        [
+          87.5,
+          96.167,
+          "held_art"
+        ],
+        [
+          100.0,
+          107.667,
+          "held_art"
+        ],
+        [
+          112.667,
+          121.5,
+          "held_art"
+        ],
+        [
+          133.333,
+          139.5,
+          "held_art"
+        ],
+        [
+          139.5,
+          148.5,
+          "held_art"
+        ],
+        [
+          148.5,
+          154.667,
+          "held_art"
+        ],
+        [
+          154.667,
+          163.333,
+          "held_art"
+        ],
+        [
+          169.333,
+          175.333,
+          "held_art"
+        ],
+        [
+          175.333,
+          183.167,
+          "held_art"
+        ],
+        [
+          183.167,
+          193.833,
+          "held_art"
+        ],
+        [
+          203.0,
+          212.0,
+          "held_art"
+        ],
+        [
+          226.167,
+          235.667,
+          "held_art"
+        ],
+        [
+          235.667,
+          244.833,
+          "held_art"
+        ],
+        [
+          244.833,
+          251.0,
+          "held_art"
+        ],
+        [
+          261.333,
+          267.5,
+          "held_art"
+        ],
+        [
+          268.333,
+          274.5,
+          "held_art"
+        ],
+        [
+          274.5,
+          281.167,
+          "held_art"
+        ]
+      ],
+      "visible_bank_ids": [
+        "commissioned-b0f49a9e6180d98c44dad8f562afbf81e70ef9535e04445443478d3c3bc12e70"
+      ]
+    },
+    "short": {
+      "hook": {
+        "at_s": 5.292,
+        "observed": "Frame one shows two cream slips in each numbered row. The same twelve rows are visible at 5.125 s. The boundary then advances on “Open the second strip”. At 6.000 s there are two additional slips per row and a 48 total."
+      },
+      "explanation": {
+        "at_s": 87.5,
+        "observed": "The question starts with 50 alone, followed by a 25-year interval card and then three examples. At 87.5 s “Mark twenty-five, fifty and seventy-five” is paired with all three named cards and their separate gaps. The middle card is singled out on the second-Quell answer."
+      },
+      "payoff": {
+        "at_s": 133.945,
+        "observed": "A close-up first shows two cream and two coral slips at District 12. The illustrated two-bank register shows twelve groups of four and an explicit total of 48, with a four-line credit and URL above the captions. The closing question stays on a single two-line card."
+      },
+      "captions": "Unfold a district register for the fiftieth Hunger Games. A second strip of names changes what the numbers say about the Capitol in Sunrise on the Reaping.\n\nSources\nLionsgate UK — https://www.hungergamesmovie.com/synopsis/\nScholastic — https://www.scholastic.com/hungergames/index.htm\n\nDistrict count illustration by What10Things. · What10Things original production artwork · Project artwork · https://github.com/What10Things/what10things\n\n#HungerGames #SunriseOnTheReaping #What10Things #Shorts\nChecked the final publisher text and encoded artwork credit independently. Caption pages and residual orphan words are recorded in the cut critique.",
+      "sound": "Exact-byte decoded mix -16.5 LUFS and -1.2 dBTP. Independently checked an interval containing its highest peak. Offline recognition confirmed the opening and payoff context. Actual listening was unavailable for voice energy, intonation, cadence, name pronunciation, distinctness, continuity, emotional range or foley masking.",
+      "peak_windows": [
+        [
+          42.6,
+          42.7,
+          -1.2
+        ],
+        [
+          144.6,
+          144.7,
+          -1.2
+        ]
+      ],
+      "warning_disposition": "Checked each nearly still diagram at the start, middle and end of the flagged span against the dialogue. The staged Quell now introduces the relevant evidence on each clause. See the hash-bound critique for per-interval dispositions.",
+      "review_intervals": [
+        [
+          18.0,
+          24.0,
+          "held_art"
+        ],
+        [
+          24.833,
+          37.167,
+          "held_art"
+        ],
+        [
+          43.5,
+          53.5,
+          "held_art"
+        ],
+        [
+          58.333,
+          69.667,
+          "held_art"
+        ],
+        [
+          69.667,
+          77.5,
+          "held_art"
+        ],
+        [
+          81.167,
+          87.5,
+          "held_art"
+        ],
+        [
+          87.5,
+          96.167,
+          "held_art"
+        ],
+        [
+          100.0,
+          107.667,
+          "held_art"
+        ],
+        [
+          112.667,
+          121.5,
+          "held_art"
+        ],
+        [
+          121.5,
+          127.667,
+          "held_art"
+        ],
+        [
+          138.0,
+          144.167,
+          "held_art"
+        ],
+        [
+          145.0,
+          151.167,
+          "held_art"
+        ],
+        [
+          151.167,
+          157.833,
+          "held_art"
+        ]
+      ],
+      "visible_bank_ids": [
+        "commissioned-b0f49a9e6180d98c44dad8f562afbf81e70ef9535e04445443478d3c3bc12e70"
+      ]
+    }
+  }
+}

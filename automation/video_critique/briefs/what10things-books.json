@@ -104,6 +104,19 @@
         "sha256": "fe0dbae56379aaafbde603495000f580ba1702ead75366f9633d45257931da4b",
         "finding": "early-final-replacement"
       }
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "role": "packaging",
+      "mode": "trial",
+      "instruction": "Carry each visible bank asset’s complete generated credit into the posting caption or a legible end card, including its source URL.",
+      "test": "Compare the credits command output with each final caption.txt. Read any credit supplied on a card, including its URL, on a decoded phone-size frame and record the time.",
+      "source": {
+        "episode": "sunrise-on-the-reaping",
+        "edition": "tiktok",
+        "sha256": "31cd65244794f7299ec1089950af9f82f6e12bd7734bfe9467044a3aa004740f",
+        "finding": "source-url-missing"
+      }
     }
   ]
 }

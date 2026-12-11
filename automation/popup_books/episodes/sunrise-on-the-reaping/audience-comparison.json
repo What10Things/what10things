@@ -1,0 +1,162 @@
+{
+  "account": "@what10things",
+  "provider": "TikTok Accounts API",
+  "read_utc": "2026-12-11T00:03:02Z",
+  "time_basis": "UTC time in the provider request ID",
+  "recent": [
+    {
+      "id": "7717737568279776545",
+      "posted_utc": "2026-12-10T18:03:16.000Z",
+      "age_seconds": 21586,
+      "duration": 245.803,
+      "views": 196,
+      "mean_watch_seconds": 4.26,
+      "reach": null,
+      "retention_pct": {
+        "1": 51,
+        "2": 29,
+        "3": 24,
+        "6": 15,
+        "10": 6,
+        "20": 4
+      }
+    },
+    {
+      "id": "7717366640287010081",
+      "posted_utc": "2026-12-09T18:03:50.000Z",
+      "age_seconds": 107952,
+      "duration": 284.018,
+      "views": 181,
+      "mean_watch_seconds": 7.62,
+      "reach": 179,
+      "retention_pct": {
+        "1": 66,
+        "2": 49,
+        "3": 42,
+        "6": 30,
+        "10": 19,
+        "20": 7
+      }
+    },
+    {
+      "id": "7716995501853363489",
+      "posted_utc": "2026-12-08T18:03:42.000Z",
+      "age_seconds": 194360,
+      "duration": 266.303,
+      "views": 190,
+      "mean_watch_seconds": 6.55,
+      "reach": 185,
+      "retention_pct": {
+        "1": 74,
+        "2": 58,
+        "3": 47,
+        "6": 29,
+        "10": 21,
+        "20": 5
+      }
+    },
+    {
+      "id": "7716624440745938209",
+      "posted_utc": "2026-12-07T18:03:44.000Z",
+      "age_seconds": 280758,
+      "duration": 262.115,
+      "views": 191,
+      "mean_watch_seconds": 10.81,
+      "reach": 178,
+      "retention_pct": {
+        "1": 69,
+        "2": 53,
+        "3": 47,
+        "6": 31,
+        "10": 23,
+        "20": 11
+      }
+    },
+    {
+      "id": "7716252925294644513",
+      "posted_utc": "2026-12-06T18:01:59.000Z",
+      "age_seconds": 367263,
+      "duration": 274.612,
+      "views": 187,
+      "mean_watch_seconds": 8.25,
+      "reach": 187,
+      "retention_pct": {
+        "1": 84,
+        "2": 67,
+        "3": 55,
+        "6": 27,
+        "10": 12,
+        "20": 5
+      }
+    },
+    {
+      "id": "7715881883942374689",
+      "posted_utc": "2026-12-05T18:02:06.000Z",
+      "age_seconds": 453656,
+      "duration": 265.717,
+      "views": 192,
+      "mean_watch_seconds": 5.94,
+      "reach": 192,
+      "retention_pct": {
+        "1": 71,
+        "2": 49,
+        "3": 39,
+        "6": 23,
+        "10": 14,
+        "20": 5
+      }
+    },
+    {
+      "id": "7715511079958449447",
+      "posted_utc": "2026-12-04T18:03:14.000Z",
+      "age_seconds": 539988,
+      "duration": 270.019,
+      "views": 199,
+      "mean_watch_seconds": 6.67,
+      "reach": 195,
+      "retention_pct": {
+        "1": 63,
+        "2": 47,
+        "3": 37,
+        "6": 19,
+        "10": 12,
+        "20": 7
+      }
+    },
+    {
+      "id": "7715140147536350497",
+      "posted_utc": "2026-12-03T18:03:53.000Z",
+      "age_seconds": 626349,
+      "duration": 271.917,
+      "views": 200,
+      "mean_watch_seconds": 7.23,
+      "reach": 191,
+      "retention_pct": {
+        "1": 83,
+        "2": 59,
+        "3": 42,
+        "6": 17,
+        "10": 10,
+        "20": 6
+      }
+    }
+  ],
+  "reach_note": "Null denotes zero reported reach alongside positive views.",
+  "baseline": {
+    "id": "7715881883942374689",
+    "read_utc": "2026-12-07T19:45:49Z",
+    "age_seconds": 179023,
+    "views": 192,
+    "mean_watch_seconds": 5.94,
+    "retention_percent_at_1_2_3_6_10_20_seconds": [
+      71,
+      49,
+      39,
+      23,
+      14,
+      5
+    ]
+  },
+  "comparison": "Radar gap named 0.44\u20130.58 s; the same drop shrinks 2.00\u20134.50 s. Freeze line crosses zero on frame one, flap at 4.30 s, split visible by 5.74 s. Historical reviewed cut timings. Radar and forecast have 5% retention at 20 s. Different ages and small audiences preclude a causal inference. Reuse a fixed row during the change, time first spoken clue and subsequent proof separately.",
+  "youtube": "Connected Buffer post insights expose views, reactions, comments and engagement rate; stayed-to-watch, average watch time and reveal-level retention were unavailable."
+}

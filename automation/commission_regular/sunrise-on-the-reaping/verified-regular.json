@@ -1,0 +1,769 @@
+{
+  "sha256": "24940b505e01f54bbf718678259994a6e4027c128adffdc8478f118a0781b911",
+  "bytes": 20522336,
+  "categoryId": "27",
+  "video_seconds": 547.35,
+  "audio_seconds": 547.374,
+  "file_seconds": 547.374,
+  "geometry": [
+    1920,
+    1080
+  ],
+  "fps": "20/1",
+  "thumbnail_sha256": "938dc54da6680e1ae21a876bac46806a7dd6bf47bbfbe60f775149f6b07d20b8",
+  "score": {
+    "parent_master_sha256": "31cd65244794f7299ec1089950af9f82f6e12bd7734bfe9467044a3aa004740f",
+    "regular_voice_gain": {
+      "0": 2.0,
+      "1": 1.191969476744186
+    },
+    "headroom_gain": 0.5813108682632446,
+    "voices": [
+      "northern_english_male",
+      "alba"
+    ],
+    "provider": "Piper",
+    "delivery": "measured",
+    "shared_cues": 56,
+    "regular_only_cues": 28
+  },
+  "source_files": {
+    "align.py": "30c748481d9b289172f17dbd67fd5a9440ea02ff9fc25b14e9c68fe92728172a",
+    "caption.txt": "4effd28b306a8389e5392968a792cf665bf22484788d8abf4b54d82e3cb621e8",
+    "extra-dialogue.json": "58771004d67c7de5d365a5926737514c3a30de0c580cdce556f5baf3885cd668",
+    "narrate.py": "361cf5dc71a3c01d1881022ce90a5d1f8c67622b3937bdfb8d21c04096bdc8c7",
+    "packaging.json": "8fba5f8fa7724035c83ce7bedabdc0d58fe4591cf81c34b8639211a5ddf21e7f",
+    "render.py": "f136e18a8b1a393018e625f4b8bcd7e06454daa95346a660613a4ace8658cd47",
+    "spread.py": "ce52f64a0bbff709dedfefa5b6cefecc1e239b0528b71e373ce3012126618d21",
+    "verify.py": "2cc66f2b0bb0e140634a82b3b57fa226814b8fd9c8c980ba4bcc5707354fdd16"
+  },
+  "bank_credits": "District count illustration by What10Things. · What10Things original production artwork · Project artwork · https://github.com/What10Things/what10things",
+  "chapters": [
+    {
+      "pair": 1,
+      "start_s": 0.04,
+      "last_word_end_s": 64.90353741496598
+    },
+    {
+      "pair": 2,
+      "start_s": 65.14353741496599,
+      "last_word_end_s": 105.29809523809524
+    },
+    {
+      "pair": 3,
+      "start_s": 105.53809523809524,
+      "last_word_end_s": 149.26984126984127
+    },
+    {
+      "pair": 4,
+      "start_s": 149.50984126984127,
+      "last_word_end_s": 191.1053514739229
+    },
+    {
+      "pair": 5,
+      "start_s": 191.3453514739229,
+      "last_word_end_s": 276.91002267573697
+    },
+    {
+      "pair": 6,
+      "start_s": 277.150022675737,
+      "last_word_end_s": 316.58430839002267
+    },
+    {
+      "pair": 7,
+      "start_s": 316.8243083900227,
+      "last_word_end_s": 402.17102040816326
+    },
+    {
+      "pair": 8,
+      "start_s": 402.41102040816327,
+      "last_word_end_s": 444.00802721088434
+    },
+    {
+      "pair": 9,
+      "start_s": 444.24802721088435,
+      "last_word_end_s": 508.3599092970522
+    },
+    {
+      "pair": 10,
+      "start_s": 508.59990929705214,
+      "last_word_end_s": 546.7843990929705
+    }
+  ],
+  "cue_map_sha256": "0281d748ad95bafa2e34c8b37126dbeb5f117461258d5251c34223a429a50333",
+  "caption_alignment_sha256": "113d9a47d71071cc4f408cab1fa5322ac79b7dd81939912c406faf8632cf4508",
+  "cues": [
+    {
+      "start": 0.04,
+      "duration": 3.439909297052154,
+      "chapter": 1,
+      "role": 0,
+      "line": "Two names per district. More districts this time?",
+      "origin": "master"
+    },
+    {
+      "start": 3.7199092970521543,
+      "duration": 1.321360544217687,
+      "chapter": 1,
+      "role": 1,
+      "line": "Same twelve.",
+      "origin": "master"
+    },
+    {
+      "start": 5.206258503401361,
+      "duration": 1.9182766439909298,
+      "chapter": 1,
+      "role": 1,
+      "line": "Open the second strip.",
+      "origin": "master"
+    },
+    {
+      "start": 7.28952380952381,
+      "duration": 2.589115646258503,
+      "chapter": 1,
+      "role": 1,
+      "line": "Each row has four places now.",
+      "origin": "master"
+    },
+    {
+      "start": 10.043628117913832,
+      "duration": 3.3965532879818596,
+      "chapter": 1,
+      "role": 1,
+      "line": "Twelve lots of four. Forty-eight tributes.",
+      "origin": "master"
+    },
+    {
+      "start": 13.605170068027212,
+      "duration": 4.120045351473923,
+      "chapter": 1,
+      "role": 1,
+      "line": "That's the change in Sunrise on the Reaping, the new Hunger Games film.",
+      "origin": "master"
+    },
+    {
+      "start": 17.890204081632653,
+      "duration": 5.879773242630385,
+      "chapter": 1,
+      "role": 1,
+      "line": "Panem's usual rule takes two young people from each district. That's twenty-four in all.",
+      "origin": "master"
+    },
+    {
+      "start": 23.93496598639456,
+      "duration": 4.867981859410431,
+      "chapter": 1,
+      "role": 1,
+      "line": "Here the Capitol has doubled the number of people it takes from the very same places.",
+      "origin": "master"
+    },
+    {
+      "start": 28.967936507936507,
+      "duration": 7.910385487528345,
+      "chapter": 1,
+      "role": 1,
+      "line": "Think of the paper as a register. If we only changed the big number at the bottom, you'd miss what just happened to every single row.",
+      "origin": "master"
+    },
+    {
+      "start": 37.04331065759637,
+      "duration": 7.039274376417233,
+      "chapter": 1,
+      "role": 1,
+      "line": "Pick a single line in the register. That's one district. Cover every other line with your hand.",
+      "origin": "regular"
+    },
+    {
+      "start": 44.247573696145125,
+      "duration": 8.904852607709751,
+      "chapter": 1,
+      "role": 1,
+      "line": "Two places are filled under the usual rule. Now add another two. Each district still appears exactly once.",
+      "origin": "regular"
+    },
+    {
+      "start": 53.317414965986394,
+      "duration": 11.586122448979593,
+      "chapter": 1,
+      "role": 1,
+      "line": "You can check the whole register by counting down the page instead. Each column has twelve places. The first two columns make twenty-four. The new two make another twenty-four.",
+      "origin": "regular"
+    },
+    {
+      "start": 65.14353741496599,
+      "duration": 4.283310657596372,
+      "chapter": 2,
+      "role": 0,
+      "line": "I recognise Haymitch. But I thought he was the one giving Katniss advice?",
+      "origin": "master"
+    },
+    {
+      "start": 69.6368253968254,
+      "duration": 1.6066213151927438,
+      "chapter": 2,
+      "role": 0,
+      "line": "Why's his name on that register?",
+      "origin": "master"
+    },
+    {
+      "start": 71.48344671201814,
+      "duration": 2.440997732426304,
+      "chapter": 2,
+      "role": 1,
+      "line": "You're remembering him from later in his life.",
+      "origin": "master"
+    },
+    {
+      "start": 74.08943310657597,
+      "duration": 7.306893424036281,
+      "chapter": 2,
+      "role": 1,
+      "line": "Put Katniss at the seventy-fourth Hunger Games. Now slide back twenty-four years, to the fiftieth.",
+      "origin": "master"
+    },
+    {
+      "start": 81.56131519274376,
+      "duration": 4.654739229024943,
+      "chapter": 2,
+      "role": 1,
+      "line": "Here Haymitch Abernathy is sixteen. Joseph Zada plays him.",
+      "origin": "master"
+    },
+    {
+      "start": 86.38104308390022,
+      "duration": 6.260408163265306,
+      "chapter": 2,
+      "role": 1,
+      "line": "One end of our line marks Haymitch's Games. The other marks the Games Katniss enters.",
+      "origin": "master"
+    },
+    {
+      "start": 92.80643990929705,
+      "duration": 4.626530612244898,
+      "chapter": 2,
+      "role": 1,
+      "line": "The gap is twenty-four years. It isn't Haymitch's age.",
+      "origin": "master"
+    },
+    {
+      "start": 97.59795918367347,
+      "duration": 7.700136054421769,
+      "chapter": 2,
+      "role": 1,
+      "line": "If you know him as a mentor, try looking at him from this end of the line. Nobody has handed this boy a script for the future.",
+      "origin": "master"
+    },
+    {
+      "start": 105.53809523809524,
+      "duration": 3.367392290249433,
+      "chapter": 3,
+      "role": 0,
+      "line": "Why pick the fiftieth? Do they add two more names every year?",
+      "origin": "master"
+    },
+    {
+      "start": 109.14548752834467,
+      "duration": 6.125260770975057,
+      "chapter": 3,
+      "role": 1,
+      "line": "They don't. A Quarter Quell comes round every twenty-five years, with a special rule.",
+      "origin": "master"
+    },
+    {
+      "start": 115.43573696145124,
+      "duration": 8.50530612244898,
+      "chapter": 3,
+      "role": 1,
+      "line": "Mark twenty-five, fifty and seventy-five on the line. The dates follow a pattern. The rules don't have to.",
+      "origin": "master"
+    },
+    {
+      "start": 124.10603174603175,
+      "duration": 2.8541950113378687,
+      "chapter": 3,
+      "role": 1,
+      "line": "It's the second of those marks that doubles the field.",
+      "origin": "master"
+    },
+    {
+      "start": 127.12521541950113,
+      "duration": 8.301133786848073,
+      "chapter": 3,
+      "role": 1,
+      "line": "Look at District Twelve on its own. Two spaces become four. Four people are taken from this one district.",
+      "origin": "master"
+    },
+    {
+      "start": 135.59133786848074,
+      "duration": 4.8507482993197275,
+      "chapter": 3,
+      "role": 1,
+      "line": "Now pull back. Every district has had to make room for the same change.",
+      "origin": "master"
+    },
+    {
+      "start": 140.60707482993197,
+      "duration": 8.662766439909298,
+      "chapter": 3,
+      "role": 1,
+      "line": "Imagine being asked who stands the best chance. That's a very different question from asking who put the extra spaces there in the first place.",
+      "origin": "master"
+    },
+    {
+      "start": 149.50984126984127,
+      "duration": 3.4528344671201814,
+      "chapter": 4,
+      "role": 0,
+      "line": "Hang on. Doesn't winning mean beating the person in the next space?",
+      "origin": "master"
+    },
+    {
+      "start": 153.17265306122448,
+      "duration": 2.194467120181406,
+      "chapter": 4,
+      "role": 0,
+      "line": "Why would anyone in that arena help Haymitch?",
+      "origin": "master"
+    },
+    {
+      "start": 155.6071201814059,
+      "duration": 5.579319727891156,
+      "chapter": 4,
+      "role": 1,
+      "line": "Take two of the names out of that row. Haymitch Abernathy and Maysilee Donner.",
+      "origin": "master"
+    },
+    {
+      "start": 161.35142857142858,
+      "duration": 6.002358276643991,
+      "chapter": 4,
+      "role": 1,
+      "line": "In the film's synopsis, the two make common cause. Mckenna Grace plays Maysilee.",
+      "origin": "master"
+    },
+    {
+      "start": 167.51877551020408,
+      "duration": 1.654829931972789,
+      "chapter": 4,
+      "role": 1,
+      "line": "Join their cards.",
+      "origin": "master"
+    },
+    {
+      "start": 169.33859410430838,
+      "duration": 6.959410430839002,
+      "chapter": 4,
+      "role": 1,
+      "line": "The line stands for an alliance. It's our diagram of a relationship, rather than a scene from the film.",
+      "origin": "master"
+    },
+    {
+      "start": 176.4629931972789,
+      "duration": 5.982086167800453,
+      "chapter": 4,
+      "role": 1,
+      "line": "A list of competitors can show you who is in the arena. It can't tell you which of them might stand together.",
+      "origin": "master"
+    },
+    {
+      "start": 182.61006802721087,
+      "duration": 8.495283446712017,
+      "chapter": 4,
+      "role": 1,
+      "line": "Haymitch joins others who want to challenge the Capitol's control. That gives the two names on the page something in common beyond the district they came from.",
+      "origin": "master"
+    },
+    {
+      "start": 191.3453514739229,
+      "duration": 4.011020408163265,
+      "chapter": 5,
+      "role": 0,
+      "line": "But if the Capitol can choose what everybody sees, where does the choice actually happen?",
+      "origin": "regular"
+    },
+    {
+      "start": 195.5663492063492,
+      "duration": 6.302267573696145,
+      "chapter": 5,
+      "role": 0,
+      "line": "Suppose I can see exactly the same person on both screens. How could one picture give me the wrong idea?",
+      "origin": "regular"
+    },
+    {
+      "start": 202.10861678004534,
+      "duration": 11.521814058956917,
+      "chapter": 5,
+      "role": 1,
+      "line": "Watch our little paper studio. We drew three figures with a length of blue paper running between them. The centre figure has a hand on the strip. So do the figures at either end.",
+      "origin": "regular"
+    },
+    {
+      "start": 213.79541950113378,
+      "duration": 13.575691609977325,
+      "chapter": 5,
+      "role": 1,
+      "line": "The right screen shows a close-up. Keep your eye on the sleeve in the middle. Its colour stays the same. Its hand stays in the same place. All that changes is where the edge of the picture falls.",
+      "origin": "regular"
+    },
+    {
+      "start": 227.53609977324263,
+      "duration": 8.54140589569161,
+      "chapter": 5,
+      "role": 1,
+      "line": "Now the people at the ends are out of sight. If all I'd shown you was this screen, you might reasonably think one person was doing the work.",
+      "origin": "regular"
+    },
+    {
+      "start": 236.24249433106576,
+      "duration": 7.155283446712018,
+      "chapter": 5,
+      "role": 1,
+      "line": "The wide picture gives you a way to check that impression. Pull the frame back and the two other hands appear again.",
+      "origin": "regular"
+    },
+    {
+      "start": 243.5627664399093,
+      "duration": 11.470657596371883,
+      "chapter": 5,
+      "role": 1,
+      "line": "Try changing just the headline. Read the word alone above the narrow view. Then read together above the wide one. Which bit of the drawing would you look at first under each heading?",
+      "origin": "regular"
+    },
+    {
+      "start": 255.24340136054423,
+      "duration": 9.476689342403628,
+      "chapter": 5,
+      "role": 1,
+      "line": "This is our own example. You won't find a scene with this strip of blue paper in our account of the film. We're using it to show how framing works.",
+      "origin": "regular"
+    },
+    {
+      "start": 264.8850793650794,
+      "duration": 12.024943310657596,
+      "chapter": 5,
+      "role": 1,
+      "line": "You can tell the truth about a detail and still steer someone towards a very shaky conclusion about the whole event. That's a useful distinction when the people setting the rules also choose the pictures on the screen.",
+      "origin": "regular"
+    },
+    {
+      "start": 277.150022675737,
+      "duration": 2.695918367346939,
+      "chapter": 6,
+      "role": 0,
+      "line": "Is the idea about control something we're reading into it?",
+      "origin": "master"
+    },
+    {
+      "start": 280.0559183673469,
+      "duration": 2.839954648526077,
+      "chapter": 6,
+      "role": 0,
+      "line": "What did Suzanne Collins herself say got her started?",
+      "origin": "master"
+    },
+    {
+      "start": 283.135873015873,
+      "duration": 5.836598639455782,
+      "chapter": 6,
+      "role": 1,
+      "line": "She named the philosopher David Hume. He asked how a few people manage to govern so many.",
+      "origin": "master"
+    },
+    {
+      "start": 289.1374603174603,
+      "duration": 7.636235827664399,
+      "chapter": 6,
+      "role": 1,
+      "line": "Collins also said she wanted to look at propaganda. Who gets to tell a story affects which version of events people hear.",
+      "origin": "master"
+    },
+    {
+      "start": 296.9386848072562,
+      "duration": 10.6,
+      "chapter": 6,
+      "role": 1,
+      "line": "Here's our reading of that idea. Put one rule card above the twelve district rows. Read the list from the bottom and you see dozens of people facing the same demand.",
+      "origin": "master"
+    },
+    {
+      "start": 307.70367346938775,
+      "duration": 3.8310204081632655,
+      "chapter": 6,
+      "role": 1,
+      "line": "Read it from the top and you see how few words it took to give the order.",
+      "origin": "master"
+    },
+    {
+      "start": 311.69968253968256,
+      "duration": 4.884625850340136,
+      "chapter": 6,
+      "role": 1,
+      "line": "That's our paper example. Collins supplied the question about power.",
+      "origin": "master"
+    },
+    {
+      "start": 316.8243083900227,
+      "duration": 4.385714285714286,
+      "chapter": 7,
+      "role": 0,
+      "line": "Which came first, then? Young Haymitch's story or the one where he's a mentor?",
+      "origin": "regular"
+    },
+    {
+      "start": 321.42,
+      "duration": 3.754421768707483,
+      "chapter": 7,
+      "role": 0,
+      "line": "I keep getting a different answer depending on which order I put the titles in.",
+      "origin": "regular"
+    },
+    {
+      "start": 325.4144217687075,
+      "duration": 6.710657596371882,
+      "chapter": 7,
+      "role": 1,
+      "line": "There are two good answers to that. Give the bookseller one shelf and a resident of Panem the opposite page.",
+      "origin": "regular"
+    },
+    {
+      "start": 332.2900680272109,
+      "duration": 10.9156462585034,
+      "chapter": 7,
+      "role": 1,
+      "line": "First, the shelf. The Hunger Games came out in two thousand and eight. Catching Fire and Mockingjay followed. Those three make up the original trilogy.",
+      "origin": "regular"
+    },
+    {
+      "start": 343.3707029478458,
+      "duration": 11.35392290249433,
+      "chapter": 7,
+      "role": 1,
+      "line": "The Ballad of Songbirds and Snakes arrived in twenty twenty. Sunrise on the Reaping followed on the eighteenth of March, twenty twenty-five. That makes Sunrise the fifth book.",
+      "origin": "regular"
+    },
+    {
+      "start": 354.88961451247167,
+      "duration": 12.634421768707483,
+      "chapter": 7,
+      "role": 1,
+      "line": "The film count works differently. Sunrise is the sixth film. Francis Lawrence directed it. Lionsgate advertised a cinema release on the twentieth of November, twenty twenty-six.",
+      "origin": "regular"
+    },
+    {
+      "start": 367.68902494331064,
+      "duration": 11.606666666666667,
+      "chapter": 7,
+      "role": 1,
+      "line": "Look closely at those last two cards. The March date belongs to the book. The November date belongs to the film. Neither date tells us the year Haymitch goes into the arena.",
+      "origin": "regular"
+    },
+    {
+      "start": 379.46068027210885,
+      "duration": 12.34875283446712,
+      "chapter": 7,
+      "role": 1,
+      "line": "For that you need the other page. Here the labels are the numbers of the fictional Games. Fifty is to the left of seventy-four. Our arrow runs forward from the teenage Haymitch to Katniss's Games.",
+      "origin": "regular"
+    },
+    {
+      "start": 391.9744217687075,
+      "duration": 10.196598639455782,
+      "chapter": 7,
+      "role": 1,
+      "line": "Slide the markers back to the shelf and the order reverses. A reader could have met the older mentor in the first book years before discovering what his own reaping was like.",
+      "origin": "regular"
+    },
+    {
+      "start": 402.41102040816327,
+      "duration": 5.336598639455782,
+      "chapter": 8,
+      "role": 0,
+      "line": "Which other familiar names are on the film credits? And are those names the actors or their characters?",
+      "origin": "master"
+    },
+    {
+      "start": 407.98761904761903,
+      "duration": 3.284036281179138,
+      "chapter": 8,
+      "role": 1,
+      "line": "Read the cards across, one row at a time.",
+      "origin": "master"
+    },
+    {
+      "start": 411.4366439909297,
+      "duration": 2.736145124716553,
+      "chapter": 8,
+      "role": 1,
+      "line": "Ralph Fiennes plays President Snow.",
+      "origin": "master"
+    },
+    {
+      "start": 414.3377777777778,
+      "duration": 2.5570068027210886,
+      "chapter": 8,
+      "role": 1,
+      "line": "Elle Fanning plays Effie Trinket.",
+      "origin": "master"
+    },
+    {
+      "start": 417.0597732426304,
+      "duration": 3.006984126984127,
+      "chapter": 8,
+      "role": 1,
+      "line": "Jesse Plemons plays Plutarch Heavensbee.",
+      "origin": "master"
+    },
+    {
+      "start": 420.231746031746,
+      "duration": 5.080816326530612,
+      "chapter": 8,
+      "role": 1,
+      "line": "The left side tells you who's performing. The other side tells you who they are in Panem.",
+      "origin": "master"
+    },
+    {
+      "start": 425.47755102040816,
+      "duration": 9.415691609977324,
+      "chapter": 8,
+      "role": 1,
+      "line": "Keep Snow's card in view. He is the president in this story. The British actor beside him hasn't become another character in the Games.",
+      "origin": "master"
+    },
+    {
+      "start": 435.058231292517,
+      "duration": 8.949795918367347,
+      "chapter": 8,
+      "role": 1,
+      "line": "Recognising a character can give you a head start. It can also make you forget that the people in this earlier story haven't seen their own futures.",
+      "origin": "master"
+    },
+    {
+      "start": 444.24802721088435,
+      "duration": 3.614421768707483,
+      "chapter": 9,
+      "role": 0,
+      "line": "If I already know the older Haymitch, haven't I lost the suspense?",
+      "origin": "regular"
+    },
+    {
+      "start": 448.07242630385485,
+      "duration": 3.951111111111111,
+      "chapter": 9,
+      "role": 0,
+      "line": "Can a story still surprise me if I recognise somebody from a later chapter?",
+      "origin": "regular"
+    },
+    {
+      "start": 452.263537414966,
+      "duration": 10.797278911564625,
+      "chapter": 9,
+      "role": 1,
+      "line": "Imagine our paper door. In one chapter you find the door shut. There's a brass plate across the join, and a keyhole. You're looking at the moment marked later.",
+      "origin": "regular"
+    },
+    {
+      "start": 463.2258049886621,
+      "duration": 10.762448979591836,
+      "chapter": 9,
+      "role": 1,
+      "line": "Turn to a chapter marked earlier. The same door is open. Look through the gap. You can see the blue wall behind it. You couldn't see that part a moment ago.",
+      "origin": "regular"
+    },
+    {
+      "start": 474.1532426303855,
+      "duration": 11.073197278911564,
+      "chapter": 9,
+      "role": 1,
+      "line": "What do you know for certain? You know the door will close. That doesn't tell you who closes it, who ends up on either side, or whether closing it is an act of kindness or fear.",
+      "origin": "regular"
+    },
+    {
+      "start": 485.39142857142855,
+      "duration": 11.445986394557822,
+      "chapter": 9,
+      "role": 1,
+      "line": "Our drawing offers two moments and leaves room between them. The gap is where a story can still surprise you. The door is an analogy, not a clue to the ending of this film.",
+      "origin": "regular"
+    },
+    {
+      "start": 497.0024036281179,
+      "duration": 11.357505668934241,
+      "chapter": 9,
+      "role": 1,
+      "line": "Now think about a mentor you remember from the original films. The first time round you hear his advice and wonder whether to trust it. The next time you might wonder what it cost him to learn it.",
+      "origin": "regular"
+    },
+    {
+      "start": 508.59990929705214,
+      "duration": 5.8740589569161,
+      "chapter": 10,
+      "role": 0,
+      "line": "So we've still got twelve districts. We've doubled the names. What did counting them actually tell us?",
+      "origin": "master"
+    },
+    {
+      "start": 514.7139682539682,
+      "duration": 1.833469387755102,
+      "chapter": 10,
+      "role": 1,
+      "line": "Start with one row.",
+      "origin": "master"
+    },
+    {
+      "start": 516.7124263038548,
+      "duration": 4.121360544217687,
+      "chapter": 10,
+      "role": 1,
+      "line": "Two places on the first strip, two more on the second.",
+      "origin": "master"
+    },
+    {
+      "start": 520.998775510204,
+      "duration": 2.6035374149659862,
+      "chapter": 10,
+      "role": 1,
+      "line": "Now count all twelve rows again.",
+      "origin": "master"
+    },
+    {
+      "start": 523.7673015873016,
+      "duration": 1.2092063492063492,
+      "chapter": 10,
+      "role": 1,
+      "line": "Forty-eight.",
+      "origin": "master"
+    },
+    {
+      "start": 525.1414965986395,
+      "duration": 5.94562358276644,
+      "chapter": 10,
+      "role": 1,
+      "line": "The Capitol writes the rules, runs the arena and controls the story it shows to the districts.",
+      "origin": "master"
+    },
+    {
+      "start": 531.2521088435374,
+      "duration": 6.843038548752834,
+      "chapter": 10,
+      "role": 1,
+      "line": "The first strip looked like a list of people. Unfolding the second showed us a decision somebody made about them.",
+      "origin": "master"
+    },
+    {
+      "start": 538.2601360544218,
+      "duration": 6.393514739229025,
+      "chapter": 10,
+      "role": 1,
+      "line": "That's why the number matters. One word in a rule can change whose names have to go on the page.",
+      "origin": "master"
+    },
+    {
+      "start": 544.8186394557823,
+      "duration": 1.9657596371882087,
+      "chapter": 10,
+      "role": 1,
+      "line": "Whose view of the reaping would you show?",
+      "origin": "master"
+    }
+  ]
+}

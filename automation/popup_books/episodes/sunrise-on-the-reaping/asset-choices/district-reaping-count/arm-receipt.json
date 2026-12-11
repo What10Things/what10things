@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "source": {
+    "repository": "What10Things/what10things",
+    "branch": "asset-options/sunrise-on-the-reaping",
+    "requestCommit": "9617e994ce53446b1e0809f146221014b90b3818",
+    "requestPath": "automation/popup_books/asset-request.json",
+    "requestSha256": "a61d309d48d70d8cbb893f3323c50232b6d7d493d48eeebbaf4820642cb9281c",
+    "codeCommit": "1c2f71847703606462ffa4eb6e98cf01a463d40c",
+    "runId": "48678233229",
+    "runAttempt": "1"
+  },
+  "requestId": "district-reaping-count",
+  "status": "needs-artwork",
+  "revision": "d0cfe95fa506ea3c1fc756481ba7bf05ecb6310b05657993cb50a3506dff08f5",
+  "decision": {
+    "file": "asset-choices/district-reaping-count/request.json",
+    "sha256": "08c87d9da87bfc2ae4ddf9eb3a04d590144216220fab3847ebbdd202ece209be"
+  },
+  "sheet": null,
+  "candidates": []
+}

@@ -1,0 +1,28 @@
+{
+  "title": "The two-column register",
+  "view": "Twelve district rows in an open ledger",
+  "kind": "cutout",
+  "width": 1200,
+  "height": 900,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "district reaping roll call",
+    "tribute ledger",
+    "twelve districts slips",
+    "twenty four to forty eight",
+    "Twelve district rows in an open ledger",
+    "Show the rule changing from two paper name slips per district to four in all twelve districts for the fiftieth fictional Hunger Games.",
+    "Exactly twelve district groups, numbered 1 through 12",
+    "Each group has two cream slips plus two contrasting red slips, separately countable",
+    "The distinct first 24 slips and second 24 slips give 48 total. No faces, no movie art."
+  ],
+  "source": "What10Things original production artwork",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "credit": "District count illustration by What10Things.",
+  "id": "commissioned-b0f49a9e6180d98c44dad8f562afbf81e70ef9535e04445443478d3c3bc12e70",
+  "sha256": "b0f49a9e6180d98c44dad8f562afbf81e70ef9535e04445443478d3c3bc12e70",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-b0f49a9e6180d98c44dad8f562afbf81e70ef9535e04445443478d3c3bc12e70/art.png"
+}

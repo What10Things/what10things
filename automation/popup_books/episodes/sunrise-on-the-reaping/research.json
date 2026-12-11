@@ -1,0 +1,161 @@
+{
+  "commission_date": "2026-12-11",
+  "research_question": "Why does the 50th Hunger Games have 48 tributes?",
+  "editorial_selection": "One-time owner commission. The title is a TikTok seeded suggestion. Independent UK organic query rank and cross-platform overlap are unverified.",
+  "evidence": [
+    {
+      "pairs": [
+        1,
+        3,
+        10
+      ],
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/the-hunger-games-by-suzanne-collins.html",
+        "https://www.scholastic.com/hungergames/index.htm",
+        "https://www.scholastic.com/content/dam/teachers/migrated-assets-not-associated-with-content/migrated-pdfs-and-other-files/hunger_games_reading_group_guide_0.pdf"
+      ],
+      "check": "Twelve districts ordinarily send two tributes each. The fiftieth Games doubles the field. Haymitch travels with three other District 12 tributes. Mark two then four distinct places in each of twelve fixed rows: 24 then 48. These are places taken, not names in the draw or independent odds. The publisher guide identifies a different rule every 25 years. Mark 25, 50, 75 at equal intervals."
+    },
+    {
+      "pairs": [
+        2,
+        4,
+        8
+      ],
+      "sources": [
+        "https://www.youtube.com/watch?v=Jzk53KgB0dk",
+        "https://www.hungergamesmovie.com/synopsis/",
+        "https://www.radiotimes.com/movies/sunrise-on-the-reaping-cast-hunger-games-prequel/"
+      ],
+      "check": "Lionsgate trailer description: Joseph Zada portrays 16-year-old Haymitch. Second Quarter Quell, 24 years before Katniss, not 24 years of age. Haymitch makes an alliance with Maysilee Donner (Mckenna Grace). President Snow is played by Ralph Fiennes. Radio Times confirms Effie Trinket/Elle Fanning and Plutarch Heavensbee/Jesse Plemons. Join typeset character and actor names; no stills, actor likenesses or soundtrack used as source assets."
+    },
+    {
+      "pairs": [
+        5,
+        6,
+        9,
+        10
+      ],
+      "sources": [
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-new-novel-in-the-worldwide-bestselling-hun.html"
+      ],
+      "check": "Suzanne Collins named David Hume, submission to authority, propaganda and control over narrative in her 6 June 2024 statement. Wide/cropped group and door are editorial analogies. The comparisons show the same figures before/after framing, never presented as events from a film screening."
+    },
+    {
+      "pairs": [
+        7,
+        8
+      ],
+      "sources": [
+        "https://www.scholastic.com/newsroom/online-press-kits/hunger-games-series.html",
+        "https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-publish-trade-paperback-and-movie-tie-in-editions-.html",
+        "https://www.hungergamesmovie.com/synopsis/"
+      ],
+      "check": "First three books 2008/2009/2010, Ballad in 2020, Sunrise on 18 March 2025. Fifth book, sixth film; Francis Lawrence directed. UK campaign advertised 20 November 2026. Keep publication order, advertised movie release and fictional chronology on separately labelled displays."
+    }
+  ],
+  "discovery": [
+    {
+      "url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+      "region": "GB",
+      "window": "24h ending around 00:05 UTC, 11 December 2026",
+      "query": "Hunger Games, Sunrise on the Reaping, Haymitch (headings and related terms, case insensitive)",
+      "rows": 276,
+      "selected_topic_matches": 0,
+      "highest_volume_thresholds": {
+        "eamonn holmes": 1000000,
+        "driving": 200000,
+        "milan vs sunderland": 100000,
+        "omonoia vs celtic": 100000
+      },
+      "method": "Parsed all 276 embedded table rows, sorted by search-volume threshold. Thresholds are lower bounds."
+    },
+    {
+      "url": "https://trends.google.com/trending/rss?geo=GB",
+      "region": "GB",
+      "window": "latest feed read around 00:05 UTC, 11 December 2026",
+      "terms": [
+        {
+          "query": "76ers vs pistons",
+          "approximate_traffic": "200+"
+        },
+        {
+          "query": "buckinghamshire new university",
+          "approximate_traffic": "100+"
+        },
+        {
+          "query": "hornets vs knicks",
+          "approximate_traffic": "200+"
+        },
+        {
+          "query": "vauxhall",
+          "approximate_traffic": "100+"
+        },
+        {
+          "query": "justis huni",
+          "approximate_traffic": "200+"
+        },
+        {
+          "query": "camilla tominey",
+          "approximate_traffic": "500+"
+        },
+        {
+          "query": "bre tiesi",
+          "approximate_traffic": "100+"
+        },
+        {
+          "query": "pakistan vs west indies",
+          "approximate_traffic": "1000+"
+        },
+        {
+          "query": "richard holden",
+          "approximate_traffic": "200+"
+        },
+        {
+          "query": "tesco whoosh supplier data breach",
+          "approximate_traffic": "1000+"
+        }
+      ],
+      "selected_topic_matches": 0
+    },
+    {
+      "url": "https://business-api.tiktok.com/open_api/v1.3/discovery/trending/search/",
+      "region": "unspecified",
+      "window": "live non-personalised read 2026-12-11 00:05:18 UTC; aggregation window unspecified",
+      "query": null,
+      "returned": 20,
+      "first_terms": [
+        "Elf on Shelf Ideas",
+        "GTA 6 No Tracker Cars Guide",
+        "GTA 6 Satan Easter Egg Guide"
+      ],
+      "selected_topic_matches": 0,
+      "query_volume": null
+    },
+    {
+      "url": "https://business-api.tiktok.com/open_api/v1.3/discovery/search/recommend/",
+      "region": "unspecified",
+      "window": "live non-personalised read 2026-12-11 00:06:07 UTC",
+      "query": "Sunrise on the Reaping",
+      "returned": 20,
+      "suggestion_positions": {
+        "sunrise on the reaping full film": 1,
+        "sunrise on the reaping": 2,
+        "sunrise on the reaping haymitch": 5
+      },
+      "limitation": "Seeded suggestions only; no UK organic query ranks or volumes."
+    },
+    {
+      "url": "https://github.com/What10Things/what10things/actions/runs/48532136094/job/149101963921",
+      "region": "unspecified",
+      "window": "2026-12-10 11:07:28 UTC",
+      "result": "Latest paper-search.yml job log: non-personalised Discovery request returned no terms, API code 40105. The separately authorised connected API did return terms on 11 December."
+    },
+    {
+      "source": "Dropbox /What10Things recursive listing",
+      "window": "2026-12-11 00:05–00:06 UTC",
+      "result": "44 entries. No current search-query export, spreadsheet or dated JSON in this folder."
+    }
+  ],
+  "prior_story_check": "Live-main episode and paper_shorts source search, 58 sent/scheduled/sending/error records across the two Buffer channels (pagination exhausted), and 35 public-account post records (pagination exhausted) showed no earlier Hunger Games, Haymitch or Sunrise on the Reaping story. Both 11 December YouTube slots already contain different titles."
+}

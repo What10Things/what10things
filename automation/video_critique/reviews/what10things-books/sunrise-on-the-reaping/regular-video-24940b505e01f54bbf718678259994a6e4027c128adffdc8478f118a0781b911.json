@@ -1,0 +1,233 @@
+{
+  "series": "what10things-books",
+  "episode": "sunrise-on-the-reaping",
+  "edition": "regular-video",
+  "publisher_type": "regularVideo",
+  "sha256": "24940b505e01f54bbf718678259994a6e4027c128adffdc8478f118a0781b911",
+  "viewer_promise": "Count the extra names taken from the same twelve districts, then use a framing experiment to see how the Capitol can influence what an audience believes.",
+  "review_method": "Independently decoded exact H.264 picture with FFmpeg. Inspected the start and end of each of the ten chapters, fourteen further frame times at 420 px wide, and cue-focused contact sheets at 640 px wide. Compared muted frames to the full unprompted offline transcription of this AAC and the speech-derived score. Checked the portrait and regular source maps for all ten commissioned question-and-answer pairs, regular release manifest, prepared video description and original sources in research.json. Separately measured technical streams and scanned the full mix for silence exceeding one second at −48 dB. Frame times below are edition-local.",
+  "limitations": [
+    "Human listening and synchronised auditory playback were unavailable. Hook energy, character distinction by ear, stress, emotional change, phrasing, name pronunciation, foley masking, timbre continuity, pacing by ear and phone-speaker balance remain unobserved. Offline transcription and independent level measurements provide narrower evidence.",
+    "Visual review samples every chapter boundary and specific actions. Still frames and short sequences cannot establish continuity between every sampled time. Timed ASR has substitutions, particularly names and spoken numbers.",
+    "No platform performance for this unpublished regular cut was available. Short-format TikTok retention at other ages does not establish a regular YouTube viewer response. The English captions and original art credit were checked in prepared assets; live publication and the platform thumbnail were outside this screening."
+  ],
+  "decision": "release",
+  "brief_decision": "Keep the same district reference through the opening calculation. For the next two-panel illustration, place a reading aid immediately below the panel it describes. Check both panels at phone width on the action word and one second either side. This refinement is local to the widescreen format.",
+  "file_seconds": 547.374,
+  "streams": {
+    "video_seconds": 547.35,
+    "audio_seconds": 547.374,
+    "width": 1920,
+    "height": 1080,
+    "fps": 20
+  },
+  "chapters": [
+    {
+      "pair": 1,
+      "start_s": 0.04,
+      "last_word_end_s": 64.90353741496598
+    },
+    {
+      "pair": 2,
+      "start_s": 65.14353741496599,
+      "last_word_end_s": 105.29809523809524
+    },
+    {
+      "pair": 3,
+      "start_s": 105.53809523809524,
+      "last_word_end_s": 149.26984126984127
+    },
+    {
+      "pair": 4,
+      "start_s": 149.50984126984127,
+      "last_word_end_s": 191.1053514739229
+    },
+    {
+      "pair": 5,
+      "start_s": 191.3453514739229,
+      "last_word_end_s": 276.91002267573697
+    },
+    {
+      "pair": 6,
+      "start_s": 277.150022675737,
+      "last_word_end_s": 316.58430839002267
+    },
+    {
+      "pair": 7,
+      "start_s": 316.8243083900227,
+      "last_word_end_s": 402.17102040816326
+    },
+    {
+      "pair": 8,
+      "start_s": 402.41102040816327,
+      "last_word_end_s": 444.00802721088434
+    },
+    {
+      "pair": 9,
+      "start_s": 444.24802721088435,
+      "last_word_end_s": 508.3599092970522
+    },
+    {
+      "pair": 10,
+      "start_s": 508.59990929705214,
+      "last_word_end_s": 546.7843990929705
+    }
+  ],
+  "chapter_evidence": [
+    "0.190 / 64.804 s. The opening spread has two teal slips on each numbered line. The final chapter-one spread has four separately countable columns, each marked twelve at the foot.",
+    "65.294 / 105.198 s. The two pages identify Haymitch at Games 50 and Katniss at Games 74. The marker moves left. Age 16 and Joseph Zada appear on the Haymitch side at 82.561 s.",
+    "105.688 / 149.170 s. Three separate anniversary markers show 25, 50, 75. The 50 card is red. The District 12 inset changes from two filled places to four before the pull back at 136.591 s.",
+    "149.660 / 191.005 s. Haymitch and Maysilee start on separate cards; a gold link grows from the left after the join cue at 167.519 s. Mckenna Grace appears below Maysilee. The later line to Other allies explains the coalition as a diagram.",
+    "191.495 / 276.810 s. Both monitors start wide with the same red, teal and purple figures and a blue strip. The right view begins moving to a close-up at 215.85 s, while the left holds all three figures. The eventual Together and Alone? headings give the same original art two readings.",
+    "277.300 / 316.484 s. Collins and Hume are named opposite ONE RULE. At 297.939 s the twelve distinctly numbered rows beneath that rule match the explanation. The small row numerals need closer inspection than the larger rule heading.",
+    "316.974 / 402.071 s. A publication-order shelf sits across from the fictional Games 50 and 74. At 368.689 s the dates are separately identified as fifth book, 18 March 2025, and sixth film, 20 November 2026, with Francis Lawrence credited below. The shelf and story arrows have different axes.",
+    "402.561 / 443.908 s. Three horizontal pairs name actor and character. At 412.437, 415.338 and 418.060 s the active rows connect Fiennes and Snow, Fanning and Trinket, then Plemons and Heavensbee. All three stay above captions.",
+    "444.398 / 508.260 s. The later door has a brass plate and keyhole before the earlier door appears. At 475.153 s the earlier door is open on a blue background while the other remains shut. Original narrative analogy appears on the spread.",
+    "508.750 / 546.684 s. District 12 enlarges two teal and two red places. The bank register restores all twelve labelled groups at 521.999 s, then the three control labels and viewer question complete the payoff."
+  ],
+  "findings": [
+    {
+      "id": "four-on-the-same-row",
+      "role": "director",
+      "disposition": "keep",
+      "at_s": 5.75,
+      "observed": "The right-hand example and the twelve left-hand rows stay in place. At 5.25 s there are still 24. At 5.30 s a second pair appears in row 1 and the count is 26. At 5.75 s all twelve rows carry four, with 48 and 12 × 4 below District 12.",
+      "viewer_effect": "A viewer can disprove the opening suggestion of extra districts by counting the same labelled row before and after the change.",
+      "action": "Keep the example fixed while the new evidence appears. Test the frame before the action, the first changed frame and the settled frame."
+    },
+    {
+      "id": "caption-under-other-monitor",
+      "role": "set-design",
+      "disposition": "improve",
+      "at_s": 237.24,
+      "observed": "Three hands in the wide frame appears beneath the right monitor while that monitor still shows one hand. The correct wide picture with three hands is visible directly to its left.",
+      "viewer_effect": "The audience can follow the spoken comparison, but its eye is initially drawn to the monitor above the annotation.",
+      "action": "On the next dual-panel proof, put each annotation below its own picture or wait until the named change is visible. Inspect both frames either side of the pull-back."
+    },
+    {
+      "id": "numbers-in-the-voice",
+      "role": "sound",
+      "disposition": "improve",
+      "at_s": 386.25,
+      "observed": "The full offline recognition rendered the spoken comparison as “50 is to the left of 7 to 4”; a separate short decode produced the same ambiguity. The picture clearly shows Games 50 and 74. The independently measured peak here is −1.7 dBTP.",
+      "viewer_effect": "The written numerals and named endpoints carry the explanation, though the spoken seventy-four is less secure for an audio-only viewer.",
+      "action": "On the next cut with several similar numbers, audition isolated number phrases using actual playback where available and check them again in the exact full mix. Retain written numbers in frame."
+    },
+    {
+      "id": "date-belongs-to-which-medium",
+      "role": "research",
+      "disposition": "keep",
+      "at_s": 368.69,
+      "observed": "The book date stays directly below its shelf. The film date and Francis Lawrence credit occupy the opposite page; the same spread identifies the 50 and 74 labels as in-world Games.",
+      "viewer_effect": "A viewer can point to what each of the two release dates records and avoid treating it as a date in Haymitch’s life.",
+      "action": "Label what is being dated and keep those labels visible through the spoken distinction."
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "evidence": "0.190 s gives the wrong prediction a test. Before the fold 24 and two filled slots are visible. At 5.30 s the next strip starts filling beside the same twelve rows; the answer is visually complete at 5.75 s.",
+      "at_s": 5.75
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "evidence": "At 517.712 s District 12 has two teal and two red large slips. At 521.999 s the inset still carries four and the adjoining bank spread provides twelve numbered groups of four in two columns of six, alongside 48.",
+      "at_s": 521.999
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "evidence": "At 415.338 s the caption reads Elle Fanning plays Effie Trinket. A gold connector crosses the gutter between the two highlighted name cards. At 297.939 s the single rule card and all twelve district rows share the frame for the explanatory clause.",
+      "at_s": 415.338
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "evidence": "A single legible caption says “Whose view of the reaping would you show?” It is present at 544.85 s through the final video frame at 547.30 s, roughly 2.55 s in total. The title and all three controls sit above it.",
+      "at_s": 544.85
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "evidence": "Full-cut ASR finds “Two names per district” at 0.00–1.20 s. Frame zero has two large teal slips, two empty outlines and the same two filled columns down twelve numbered rows. No same-age regular audience result exists for this edition.",
+      "at_s": 0.19
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "met",
+      "evidence": "At 5.20, 5.506 and 5.75 s the single title stays The second strip; the number changes from 24 through an intermediate count to 48. USUAL RULE and SECOND STRIP identify separate banks and do not overlap the title or dialogue.",
+      "at_s": 5.506
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "met",
+      "evidence": "At 517.712 s “Two places on the first strip, two more on the second.” fits in one caption. At 521.999 s “Now count all twelve rows again.” is a complete instruction; “Forty-eight.” at 524.396 s is the next spoken answer, not a carried-over word.",
+      "at_s": 521.999
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "evidence": "No item is exchanged for a corrected one in this commission. In the analogous addition, Open the second strip begins near 5.12 s on independent ASR, the count first changes at 5.30 s and the existing bank remains fixed."
+    }
+  ],
+  "voice_performance": {
+    "provider": "Piper",
+    "voices": [
+      "northern_english_male",
+      "alba"
+    ],
+    "shared_cues": 56,
+    "long_only_cues": 28,
+    "actual_listening": false,
+    "meter": {
+      "sha256": "24940b505e01f54bbf718678259994a6e4027c128adffdc8478f118a0781b911",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "duration": "547.350000"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 1,
+          "duration": "547.374000"
+        }
+      ],
+      "integrated_lufs": -16.4,
+      "highest_dbtp": -1.7,
+      "peak_windows_s_dbtp": [
+        [
+          386.2,
+          386.3,
+          -1.7
+        ]
+      ],
+      "peak_excerpt": {
+        "start": 385.7,
+        "end": 386.8,
+        "measured_dbtp": -1.7
+      },
+      "perceptual_listening": "unavailable"
+    },
+    "offline_asr": {
+      "model": "faster-whisper-base.en",
+      "model_sha256": "2a166925539a16005f14ff328359f9b9adb9dc4fb631bb3b227526862e93e2ef",
+      "word_count": 1511,
+      "candidate_difference_groups": 79,
+      "evidence": "All ten question/reply groups present in order. The final question is recognised in full at 544.94–546.34 s. Full ASR recovered forty-eight at 12.24–12.66 s; an isolated opening pass produced four teak. Pronunciations of Haymitch and other proper names were uncertain. Synthesis sources specify one consistent Piper pair; these results cannot establish voice performance by ear."
+    },
+    "silence_check": "Whole encoded AAC, FFmpeg silencedetect at −48 dB for at least 1 second: no qualifying gap."
+  },
+  "visible_bank_ids": [
+    "commissioned-b0f49a9e6180d98c44dad8f562afbf81e70ef9535e04445443478d3c3bc12e70"
+  ],
+  "credit_in_description": "District count illustration by What10Things. · What10Things original production artwork · Project artwork · https://github.com/What10Things/what10things",
+  "caption_sha256": "4effd28b306a8389e5392968a792cf665bf22484788d8abf4b54d82e3cb621e8",
+  "prepared_thumbnail_sha256": "938dc54da6680e1ae21a876bac46806a7dd6bf47bbfbe60f775149f6b07d20b8"
+}
