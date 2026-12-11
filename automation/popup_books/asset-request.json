@@ -1,0 +1,24 @@
+{
+  "brief": {
+    "id": "district-reaping-count",
+    "query": "district reaping roll call",
+    "queries": [
+      "tribute ledger",
+      "twelve districts slips",
+      "twenty four to forty eight"
+    ],
+    "action": "Show the rule changing from two paper name slips per district to four in all twelve districts for the fiftieth fictional Hunger Games.",
+    "mustShow": [
+      "Exactly twelve district groups, numbered 1 through 12",
+      "Each group has two cream slips plus two contrasting red slips, separately countable",
+      "The distinct first 24 slips and second 24 slips give 48 total. No faces, no movie art."
+    ],
+    "directions": [
+      "A ledger seen from above in two panels of six numbered rows; four cut paper name slips in every row.",
+      "Twelve open filing trays each containing four slips; label each district on its tray.",
+      "A counting wheel with twelve spokes and four beads per spoke; use two rim colours for two original and two additional beads."
+    ],
+    "kind": "cutout",
+    "dataClass": "public"
+  }
+}
