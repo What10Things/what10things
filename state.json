@@ -3989,16 +3989,16 @@
     "items/58b0ad49b94f092e93e844b4/buffer.json": {
       "attempted_at": "2026-12-05T15:47:21.875530+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-10T10:31:04.432407+00:00",
+      "checked_at": "2026-12-11T01:50:10.065034+00:00",
       "description": "Why did Manchester United play home games at Manchester City's ground? Explore this unusual chapter in Manchester football history.\n\n#ManchesterUnited #ManchesterCity #FootballHistory #What10Things #Shorts",
       "due_at": "2026-12-10T13:00:00.000Z",
-      "external_link": null,
+      "external_link": "https://www.youtube.com/shorts/db6q1DkUcbo",
       "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-85/old-trafford-85e254c60f88fe54.mp4",
       "post_id": "6b14320cb72dcf877c46096e",
-      "remote_status": "scheduled",
-      "sent_at": null,
+      "remote_status": "sent",
+      "sent_at": "2026-12-10T13:05:01.309Z",
       "source_key": "backfill:6b0bf20dc0909a510604c8dc",
-      "status": "queued",
+      "status": "sent",
       "title": "Why Manchester United played home games at Manchester City's ground",
       "version": 1
     },
@@ -5001,9 +5001,9 @@
       ]
     }
   },
-  "generation": 432,
+  "generation": 433,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-11T01:50:07.412554+00:00",
+  "updated_at": "2026-12-11T01:50:10.354178+00:00",
   "writer_id": "aa29bb629aa648b48eeba769e3209aab"
 }
