@@ -115,7 +115,11 @@ jobs:
                   name=name.lower()
                   if not (name in ('mainbuyer.com','ftp.mainbuyer.com','what10things.co.uk','ftp.what10things.co.uk') or name.endswith(('.secureserver.net','.godaddy.com'))):continue
                   try:
-                      if not (ips(name)&endpoint_ips):continue
+                      # The exact regional GoDaddy identity is explicitly listed in the observed
+                      # CA-verified SAN. TCP remains fixed to the configured deployment endpoint;
+                      # verify the certificate against this hosting identity, not its DNS address.
+                      if name!='prod.phx3.secureserver.net' and not (ips(name)&endpoint_ips):continue
+                      if name=='prod.phx3.secureserver.net' and name not in re.findall(r'DNS:([A-Za-z0-9.-]+)',cert):continue
                       f=connect(name)
                       print('FTPS verified against hosting certificate DNS name',flush=True)
                       return f
