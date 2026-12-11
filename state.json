@@ -4397,6 +4397,9 @@
       "title": "Why Did Maurice Micklewhite Become Michael Caine?",
       "width": 720
     },
+    "items/7f648476fd74155fafe5e824/host.json": {
+      "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-16/sunrise-on-the-reaping-youtube-short-16a31900624b045d.mp4"
+    },
     "items/91c3a59e023f571ae80ac888/buffer.json": {
       "attempted_at": "2026-12-06T00:40:51.592070+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
@@ -5288,9 +5291,9 @@
       ]
     }
   },
-  "generation": 435,
+  "generation": 436,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-11T01:50:16.574778+00:00",
+  "updated_at": "2026-12-11T01:50:25.294667+00:00",
   "writer_id": "aa29bb629aa648b48eeba769e3209aab"
 }
