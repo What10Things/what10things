@@ -1,0 +1,25 @@
+{
+  "brief": {
+    "id": "checkout-board",
+    "kind": "scene",
+    "query": "darts treble twenty double bull 170 checkout board",
+    "queries": [
+      "dartboard double out 169",
+      "pub darts board top sector bullseye"
+    ],
+    "action": "Show the official treble 20 in the narrow middle ring scoring 60, and the inner bull worth 50 for a three-dart 170 checkout. A viewer must be able to distinguish the outer bull (25) and the outside double 20 (40).",
+    "mustShow": [
+      "treble 20 worth 60",
+      "double 20 worth 40",
+      "inner bull worth 50",
+      "outer bull worth 25",
+      "60 + 60 + 50 = 170"
+    ],
+    "directions": [
+      "Straight-on board sector and bull with a separate three-dart chalk ledger.",
+      "Enlarged inset sections from the same regulation board paired with three scored turns.",
+      "Board-centred folded scoring card, with two 60 entries and the final 50 alongside a separately visible outer bull."
+    ],
+    "dataClass": "public"
+  }
+}
