@@ -5099,7 +5099,7 @@
     "items/c663413876bcc114c03bd58d/buffer.json": {
       "attempted_at": "2026-12-13T00:32:04.691258+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-13T00:32:07.664312+00:00",
+      "checked_at": "2026-12-13T00:32:10.747860+00:00",
       "description": "Trace three meteor trails back across a paper sky, then tip the page to see how separate paths can point to the same spot in Gemini. A fourth streak puts the explanation to the test.\n\nGeminid sighting plate by What10Things. · What10Things original production artwork · Project artwork · https://github.com/What10Things/what10things\n\n#Geminids #Astronomy #What10Things #Shorts",
       "due_at": "2026-12-13T19:00:00.000Z",
       "external_link": null,
@@ -5740,9 +5740,9 @@
       ]
     }
   },
-  "generation": 463,
+  "generation": 464,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-13T00:32:07.967289+00:00",
+  "updated_at": "2026-12-13T00:32:11.096322+00:00",
   "writer_id": "d03c1ff1586e4a72a22545d579a2bc39"
 }
