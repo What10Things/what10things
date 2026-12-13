@@ -117,6 +117,19 @@
         "sha256": "31cd65244794f7299ec1089950af9f82f6e12bd7734bfe9467044a3aa004740f",
         "finding": "source-url-missing"
       }
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "role": "animation",
+      "mode": "trial",
+      "instruction": "When a close-up shows the same diagram, keep each mark in the same order and direction around the fixed reference point.",
+      "test": "Decode a phone-sized frame on each side of the cut. Identify the same marks in order and compare their directions from the reference point.",
+      "source": {
+        "episode": "geminids-radiant",
+        "edition": "shorts",
+        "sha256": "6a16a7efc34444e3347b1e1aa52b3fa40d4330655d6ba6480d6ffef93d642dbe",
+        "finding": "bearings-change-on-plate"
+      }
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+ "guidance_commit":"439b98af08b04400f8fd8a8dd19cd773c0c96532",
+ "guidance":["DIRECTOR.md","TECHNIQUE.md","AGENTS.md","styles/flat-space-explainer/STYLE.md"],
+ "demo_source_viewed":false,
+ "treatments":[
+  {"name":"The paper sky window","style":"Scale Zoom Explainer","picture":"A hinged sky window in a stargazer’s book. Three short streaks sit far apart on dark paper. A backwards ruler extends each sight line until they meet. A move through the hinged window reveals separate parallel paths in the side view. Return through the same aperture and test a new streak.","decision":"selected","reason":"The same marks support a prediction, an early answer, a physical side-view test and a falsifiable final challenge."},
+  {"name":"The observing notebook","style":"Whiteboard / Marker on Paper","picture":"A hand chalks streaks on successive observation cards, stacks the cards, then draws their apparent origin. Useful for the classification but the change in viewpoint would require a separate model."},
+  {"name":"The viewing jig","style":"Blueprint","picture":"An observer aligns two sighting planes on a fold-up bench. Moving the second plane changes the spacing of their marks. The geometry works but the bench takes longer to recognise."}
+ ],
+ "score_weights":{"scroll_stop":25,"curiosity":20,"visual_clarity":20,"relevance":15,"payoff":15,"originality":5},
+ "scores_in_weight_order":true,
+ "hooks":[
+  {"chosen":true,"picture":"Three separate short streaks already visible. The first is finishing its outward stroke.","line":"Three streaks. One starting point?","sound":"Soft paper contact as the sky window seats; brush slide on the drawing cue.","clue_2s":"Three luminous strokes, each in its own part of the picture.","change_5s":"On Trace them backwards, dashed guides extend behind the fixed strokes.","answer_10s":"Guides meet at one apparent direction in Gemini; the actual tracks stay separate.","payoff":"One new track misses the convergence when traced back; a similar-looking third meteor can be excluded.","score":[24,18,20,14,15,5],"total":96},
+  {"picture":"Two strips of the same width in a fold-up railway cutout.","line":"Would you cross where these rails meet?","sound":"Card hinge","clue_2s":"Rails narrow towards far edge.","change_5s":"Fold the view flat and compare the equal gaps.","answer_10s":"Perspective can create a meeting point.","payoff":"Apply the same geometry to the sky.","score":[19,18,19,11,14,3],"total":84},
+  {"picture":"One tiny streak beside a long one on a star chart.","line":"Which one came straight at us?","sound":"Paper tab taps","clue_2s":"Compare the apparent lengths.","change_5s":"Tilt equally long model strips.","answer_10s":"End-on motion looks shorter in this equal-length model.","payoff":"Show why apparent length alone cannot identify the shower.","score":[20,17,16,13,14,4],"total":84},
+  {"picture":"A circle on an empty patch of sky and a streak well outside it.","line":"Would you watch inside that circle?","sound":"Ring clicks","clue_2s":"The flash appears outside the ring.","change_5s":"Trace back from flash towards it.","answer_10s":"The mark tells a direction of approach.","payoff":"Keep a wide patch of sky in view.","score":[19,17,19,13,13,3],"total":84},
+  {"picture":"Three miniature lanes above a pop-up Earth.","line":"These little grains travel side by side. Why does the sky draw a fan?","sound":"Hinge rustle","clue_2s":"Parallel paths.","change_5s":"Move viewpoint down into observer’s window.","answer_10s":"Perspective gives the fan a centre.","payoff":"Predict the back-traced crossing.","score":[20,16,18,14,14,4],"total":86}
+ ]
+}

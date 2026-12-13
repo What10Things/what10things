@@ -1,0 +1,127 @@
+{
+  "series": "what10things-books",
+  "episode": "geminids-radiant",
+  "edition": "shorts",
+  "sha256": "260bf23e9fd311c7a28918498a666794a79608004dbd769d6920987f5468a33c",
+  "decision": "release",
+  "preview_run": 49044935353,
+  "preview_attempt": 1,
+  "preview_commit": "dc41b7d4e3882cddf1568fffcc53307460918477",
+  "review_method": "Rehashed this exact posting MP4. Examined sampled decoded frames at phone width with captions, the supplied contact sheet and the separately decoded audio and offline transcripts. Replayed the opening, fold and ending as ordered image sequences and matched the named spoken features using the independent audio timing.",
+  "limitations": [
+    "Screened the named clauses, changes of state, warning intervals and closing frames as sampled sequences. Continuous real-time audiovisual playback was unavailable.",
+    "No speaker or headphone audition. Actual hook energy, perceived intelligibility of names, speaker distinctness, phrasing, delivery, emotional variation, perceived pacing, audible continuity and foley balance were unobserved. Offline recognition and loudness measurements cover only timing, signal and recovered words.",
+    "The earlier and revised render of this episode provide a visual comparison. Audience response to this one-time style has not been measured; no wider style approval or audience-effect claim follows. See audience-comparison.json for the separate historical measurements and their ages."
+  ],
+  "brief_decision": "Retain the early visible clue. Add only the narrow animation trial tied to the held first version’s bearings-change-on-plate finding: compare orientation and order across a change of scale. The caption improvement remains within the existing phrase-grouping instruction.",
+  "findings": [
+    {
+      "id": "guide-on-trace",
+      "role": "director",
+      "at_s": 4.2,
+      "observed": "At 3.00 s the bright strokes stand alone. At 3.55 s the gold dotted extensions are growing on ‘Trace them backwards’ (offline ‘Trace’ 3.21–3.63 s). At 4.20 s they meet on a ring; at 5.20 s the same ring is labelled Gemini. Offline speech places ‘Gemini’ at 5.79–6.45 s and ‘direction’ at 7.26–8.04 s. At 7.50 and 8.55 s all three bearings match across the cut to the circular plate.",
+      "viewer_effect": "Viewers can discover the plotted direction before its name is spoken, and can follow their own three marks onto the plate.",
+      "action": "Keep the observed tracks fixed and time the guide on the verb. Review the clue independently by 2 s and the visible proof by 5 s.",
+      "disposition": "keep"
+    },
+    {
+      "id": "bearing-continuity",
+      "role": "animation",
+      "at_s": 8.55,
+      "observed": "At 7.50 s the left track is shallow, the upper-right rises and the lower-right descends steeply. The same individual bearings are preserved on the mounted plate at 8.55 s.",
+      "viewer_effect": "A viewer can identify the original observation in the enlarged evidence.",
+      "action": "Apply the narrow change-of-scale trial from the held cut: freeze both sides and compare each item's orientation and order.",
+      "disposition": "keep"
+    },
+    {
+      "id": "split-direction-phrase",
+      "role": "captions",
+      "at_s": 141.08,
+      "observed": "At 141.08 s the caption ends ‘The fourth goes’; at 142.68 s the next card starts ‘somewhere else’. The accompanying crossed stroke identifies the result, but the direction phrase continues onto a second card.",
+      "viewer_effect": "Muted readers must retain the verb to resolve the direction on the next card; the upper picture makes the exclusion unambiguous.",
+      "action": "For a future comparison, fit the complete result phrase on one card. Read both cards consecutively at phone size.",
+      "disposition": "improve"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "at_s": 4.2,
+      "evidence": "At 3.00 s the bright strokes stand alone. At 3.55 s the gold dotted extensions are growing on ‘Trace them backwards’ (offline ‘Trace’ 3.21–3.63 s). At 4.20 s they meet on a ring; at 5.20 s the same ring is labelled Gemini. Offline speech places ‘Gemini’ at 5.79–6.45 s and ‘direction’ at 7.26–8.04 s. At 7.50 and 8.55 s all three bearings match across the cut to the circular plate."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "at_s": 129.58,
+      "evidence": "The 19.18 s enlargement permits close inspection of the crossing. In the complete comparison at 129.58 s all four bright marks remain separately countable and the coral guide passes above the centre."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "at_s": 12.75,
+      "evidence": "At 10.32 s the circular plate contains all three solid marks on ‘The three bright bits’. At 12.75 s the gold dashes lead inward on ‘dotted bits are our pencil marks’. At 126.48 s the fourth upper-left stroke acquires a coral dotted extension. At 129.58 s ‘See the clear gap’ coincides with that extension passing above the ring where the three gold guides meet. At 136.08 s the fourth stroke alone is crossed. The original three remain visible, giving four comparable tracks and one miss."
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "at_s": 145.8,
+      "evidence": "The closing question ‘Which streak would you cross out?’ is one complete caption on a 2.019 s cue beginning at 145.660 s, read at 145.80 and 147.58 s. The diagram and cross remain above it. Project credit is carried in the posting description. Hashtags are #Geminids #Astronomy #What10Things #Shorts."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "at_s": 0.5,
+      "evidence": "At 0.16 s a short left stroke is growing against two already-bright strokes on the paper sky. At 0.50 s all three can be pointed to without the caption. Offline speech places ‘streaks’ at 0.36–0.96 s."
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "met",
+      "at_s": 28.68,
+      "evidence": "At 28.26 s ‘The hinged window’ holds the sky face; at 28.68 s the face has narrowed to its hinge and at 28.98 s it opens on three distinct lanes. One title stays legible above the moving plane. The captions sit below it."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "missed",
+      "at_s": 141.08,
+      "evidence": "At 141.08 s the caption ends ‘The fourth goes’; at 142.68 s the next card starts ‘somewhere else’. The accompanying crossed stroke identifies the result, but the direction phrase continues onto a second card."
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "at_s": 3.55,
+      "evidence": "No wrong object is replaced here. The four marks are retained to test membership. The related trace action can be compared to the spoken verb at 3.21–3.63 s and observed motion at 3.55 s."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "at_s": 10.32,
+      "evidence": "At 10.32 s the selected Geminid sighting plate is visible. Re-ran credits.mjs for commissioned-ad392f0f33917f10a0bca33abb85aa0f4a16185366788a17413c9d51e4f8222e; the verified caption.txt contains the complete creator, studio, project and GitHub URL exactly. The end card carries the question."
+    }
+  ],
+  "sound_review": "This exact AAC mix measured −16.3 LUFS and −1.3 dBTP; the 56.1–56.2 s peak window and 400 ms about each splice were independently checked. No threshold warning. Fresh per-file offline Whisper recovered the hook and closing question; 11 Short candidate transcript differences include Geminids. Piper northern_english_male and alba supply the two turns. Direct listening was unavailable. No speaker or headphone audition. Actual hook energy, perceived intelligibility of names, speaker distinctness, phrasing, delivery, emotional variation, perceived pacing, audible continuity and foley balance were unobserved. Offline recognition and loudness measurements cover only timing, signal and recovered words.",
+  "publisher_caption": "Trace three meteor trails back across a paper sky, then tip the page to see how separate paths can point to the same spot in Gemini. A fourth streak puts the explanation to the test.\n\nGeminid sighting plate by What10Things. · What10Things original production artwork · Project artwork · https://github.com/What10Things/what10things\n\n#Geminids #Astronomy #What10Things #Shorts",
+  "visible_bank_ids": [
+    "commissioned-ad392f0f33917f10a0bca33abb85aa0f4a16185366788a17413c9d51e4f8222e"
+  ],
+  "style_review": "One-time Scale Zoom Explainer executed in the established native book renderer. A layered star field and hill silhouettes frame the paper sky. A readout shows 1.11× on the push through the ring at 19.18 s. At 28.26 s ‘The hinged window’ holds the sky face; at 28.68 s the face has narrowed to its hinge and at 28.98 s it opens on three distinct lanes. One title stays legible above the moving plane. The captions sit below it. At 31.98 s the yellow ruler spans three lanes on the left; at 36.73 s it is part-way across and at 38.68 s it spans the same two gaps on the right. ‘Now slide it to the far end’ can be read against its movement. The rail pair opens to a parallel plan at 88.78 s. At 126.48 s the fourth upper-left stroke acquires a coral dotted extension. At 129.58 s ‘See the clear gap’ coincides with that extension passing above the ring where the three gold guides meet. At 136.08 s the fourth stroke alone is crossed. The original three remain visible, giving four comparable tracks and one miss. Measured cue sheet on this timeline: opening rustle at 0 s, drawing rustle at 3.061 s, hinge click at 28.385 s, chime at 121.861 s, original short G–C cadence at 134.149 s. Cue placement checked against the frames; cue audibility was unobserved. The same comparison failed at 10 s on the held preview: the lower-right bearing switched from almost flat to steep. Both views of this repaired cut now preserve it.",
+  "warning_review": "8.333–17.167 s: The circular plate keeps the bright tracks and dashed construction lines visible through their separate definitions. 42.167–54.500 s: Three grains occupy three distinct parallel lanes; the fit of the gaps remains visible. 59.833–68.167 s: Short far and long near dashed crossbars can be compared from the paper eye. 68.167–80.000 s: The far sleepers look narrow while the near ones fill the width of the drawing. 93.500–102.167 s: The cyan reference strip stays full length; the lower gold projection subsequently shortens. 105.833–117.000 s: The shortened gold projection and unchanged cyan reference are visible together. 123.667–134.167 s: The fourth guide extends from the upper-left stroke and passes above the common ring. 134.167–145.667 s: The coral cross singles out that fourth stroke while the three successful paths and central ring stay on screen.",
+  "publisher_splices": "At 23.79→24.15 s the zoomed ring returns to the hinged window. At 89.49→89.85 s the rail plan gives way to the short projection and its new question. At 116.84→117.20 s the ended projection gives way to the final sky test. The selected whole Q/A pairs 0,3,4,6,8 remain in order.",
+  "observations": {
+    "hook": {
+      "at_s": 0.5,
+      "observed": "At 0.16 s a short left stroke is growing against two already-bright strokes on the paper sky. At 0.50 s all three can be pointed to without the caption. Offline speech places ‘streaks’ at 0.36–0.96 s."
+    },
+    "explanation": {
+      "at_s": 4.2,
+      "observed": "At 3.00 s the bright strokes stand alone. At 3.55 s the gold dotted extensions are growing on ‘Trace them backwards’ (offline ‘Trace’ 3.21–3.63 s). At 4.20 s they meet on a ring; at 5.20 s the same ring is labelled Gemini. Offline speech places ‘Gemini’ at 5.79–6.45 s and ‘direction’ at 7.26–8.04 s. At 7.50 and 8.55 s all three bearings match across the cut to the circular plate."
+    },
+    "payoff": {
+      "at_s": 129.58,
+      "observed": "At 126.48 s the fourth upper-left stroke acquires a coral dotted extension. At 129.58 s ‘See the clear gap’ coincides with that extension passing above the ring where the three gold guides meet. At 136.08 s the fourth stroke alone is crossed. The original three remain visible, giving four comparable tracks and one miss."
+    },
+    "captions": "The closing question ‘Which streak would you cross out?’ is one complete caption on a 2.019 s cue beginning at 145.660 s, read at 145.80 and 147.58 s. The diagram and cross remain above it. Project credit is carried in the posting description. Hashtags are #Geminids #Astronomy #What10Things #Shorts. The posting caption contains the complete project credit and URL.",
+    "sound": "This exact AAC mix measured −16.3 LUFS and −1.3 dBTP; the 56.1–56.2 s peak window and 400 ms about each splice were independently checked. No threshold warning. Fresh per-file offline Whisper recovered the hook and closing question; 11 Short candidate transcript differences include Geminids. Piper northern_english_male and alba supply the two turns. Direct listening was unavailable. No speaker or headphone audition. Actual hook energy, perceived intelligibility of names, speaker distinctness, phrasing, delivery, emotional variation, perceived pacing, audible continuity and foley balance were unobserved. Offline recognition and loudness measurements cover only timing, signal and recovered words.",
+    "warning_disposition": "8.333–17.167 s: The circular plate keeps the bright tracks and dashed construction lines visible through their separate definitions. 42.167–54.500 s: Three grains occupy three distinct parallel lanes; the fit of the gaps remains visible. 59.833–68.167 s: Short far and long near dashed crossbars can be compared from the paper eye. 68.167–80.000 s: The far sleepers look narrow while the near ones fill the width of the drawing. 93.500–102.167 s: The cyan reference strip stays full length; the lower gold projection subsequently shortens. 105.833–117.000 s: The shortened gold projection and unchanged cyan reference are visible together. 123.667–134.167 s: The fourth guide extends from the upper-left stroke and passes above the common ring. 134.167–145.667 s: The coral cross singles out that fourth stroke while the three successful paths and central ring stay on screen. At 23.79→24.15 s the zoomed ring returns to the hinged window. At 89.49→89.85 s the rail plan gives way to the short projection and its new question. At 116.84→117.20 s the ended projection gives way to the final sky test. The selected whole Q/A pairs 0,3,4,6,8 remain in order."
+  }
+}

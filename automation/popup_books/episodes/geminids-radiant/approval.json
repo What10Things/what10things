@@ -1,0 +1,44 @@
+{
+  "head_sha": "dc41b7d4e3882cddf1568fffcc53307460918477",
+  "run_id": 49044935353,
+  "run_attempt": 1,
+  "decision": "release",
+  "master_sha256": "b354e2056764f6d159f9d784627a5df0413734f8981f497c836742a42baf3b7c",
+  "short_sha256": "260bf23e9fd311c7a28918498a666794a79608004dbd769d6920987f5468a33c",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 0.5,
+        "observed": "At 0.16 s a short left stroke is growing against two already-bright strokes on the paper sky. At 0.50 s all three can be pointed to without the caption. Offline speech places ‘streaks’ at 0.36–0.96 s."
+      },
+      "explanation": {
+        "at_s": 4.2,
+        "observed": "At 3.00 s the bright strokes stand alone. At 3.55 s the gold dotted extensions are growing on ‘Trace them backwards’ (offline ‘Trace’ 3.21–3.63 s). At 4.20 s they meet on a ring; at 5.20 s the same ring is labelled Gemini. Offline speech places ‘Gemini’ at 5.79–6.45 s and ‘direction’ at 7.26–8.04 s. At 7.50 and 8.55 s all three bearings match across the cut to the circular plate."
+      },
+      "payoff": {
+        "at_s": 242.4,
+        "observed": "At 239.30 s the fourth upper-left stroke acquires a coral dotted extension. At 242.40 s ‘See the clear gap’ coincides with that extension passing above the ring where the three gold guides meet. At 248.90 s the fourth stroke alone is crossed. The original three remain visible, giving four comparable tracks and one miss."
+      },
+      "captions": "The closing question ‘Which streak would you cross out?’ is one complete caption on a 2.019 s cue beginning at 258.481 s, read at 258.62 and 260.40 s. The diagram and cross remain above it. Project credit is carried in the posting description. Hashtags are #What10Things #Geminids #Astronomy. The posting caption contains the complete project credit and URL.",
+      "sound": "This exact AAC mix measured −16.4 LUFS and −1.3 dBTP; the 138.9–139.0 s peak window was independently checked. No threshold warning. Fresh per-file offline Whisper recovered the hook and closing question; 24 master candidate transcript differences include Geminids and Phaethon. Piper northern_english_male and alba supply the two turns. Direct listening was unavailable. No speaker or headphone audition. Actual hook energy, perceived intelligibility of names, speaker distinctness, phrasing, delivery, emotional variation, perceived pacing, audible continuity and foley balance were unobserved. Offline recognition and loudness measurements cover only timing, signal and recovered words.",
+      "warning_disposition": "8.333–17.167 s: The circular plate keeps the bright tracks and dashed construction lines visible through their separate definitions. 27.500–37.500 s: Earth moves into the gold band of debris on an orbit explicitly labelled not to scale. 37.500–46.167 s: Earth's position changes around its orbit while the debris band provides a stationary annual crossing. 46.167–55.667 s: ‘3200 Phaethon’ identifies the labelled rock beside the debris path; the stars form the backdrop. 64.833–74.167 s: The luminous streak meets the curved air layer as the caption describes the flash. 74.167–86.167 s: Three labelled symbols separate a grain, a flash and a construction guide. 104.333–116.667 s: Three grains occupy three distinct parallel lanes; the fit of the gaps remains visible. 122.000–130.333 s: Short far and long near dashed crossbars can be compared from the paper eye. 130.333–142.000 s: The far sleepers look narrow while the near ones fill the width of the drawing. 169.833–178.333 s: The three construction lines intersect in a ring labelled Gemini, identifying a direction. 182.167–190.833 s: The cyan reference strip stays full length; the lower gold projection subsequently shortens. 194.333–205.667 s: The shortened gold projection and unchanged cyan reference are visible together. 207.833–217.667 s: The sky ring rises above the hill, and the UK night of 13–14 December is stated in the callout. 217.667–229.833 s: A streak forms to the right of the telescope field circle, so the missed part of the sky is visible. 236.500–247.000 s: The fourth guide extends from the upper-left stroke and passes above the common ring. 247.000–258.500 s: The coral cross singles out that fourth stroke while the three successful paths and central ring stay on screen."
+    },
+    "short": {
+      "hook": {
+        "at_s": 0.5,
+        "observed": "At 0.16 s a short left stroke is growing against two already-bright strokes on the paper sky. At 0.50 s all three can be pointed to without the caption. Offline speech places ‘streaks’ at 0.36–0.96 s."
+      },
+      "explanation": {
+        "at_s": 4.2,
+        "observed": "At 3.00 s the bright strokes stand alone. At 3.55 s the gold dotted extensions are growing on ‘Trace them backwards’ (offline ‘Trace’ 3.21–3.63 s). At 4.20 s they meet on a ring; at 5.20 s the same ring is labelled Gemini. Offline speech places ‘Gemini’ at 5.79–6.45 s and ‘direction’ at 7.26–8.04 s. At 7.50 and 8.55 s all three bearings match across the cut to the circular plate."
+      },
+      "payoff": {
+        "at_s": 129.58,
+        "observed": "At 126.48 s the fourth upper-left stroke acquires a coral dotted extension. At 129.58 s ‘See the clear gap’ coincides with that extension passing above the ring where the three gold guides meet. At 136.08 s the fourth stroke alone is crossed. The original three remain visible, giving four comparable tracks and one miss."
+      },
+      "captions": "The closing question ‘Which streak would you cross out?’ is one complete caption on a 2.019 s cue beginning at 145.660 s, read at 145.80 and 147.58 s. The diagram and cross remain above it. Project credit is carried in the posting description. Hashtags are #Geminids #Astronomy #What10Things #Shorts. The posting caption contains the complete project credit and URL.",
+      "sound": "This exact AAC mix measured −16.3 LUFS and −1.3 dBTP; the 56.1–56.2 s peak window and 400 ms about each splice were independently checked. No threshold warning. Fresh per-file offline Whisper recovered the hook and closing question; 11 Short candidate transcript differences include Geminids. Piper northern_english_male and alba supply the two turns. Direct listening was unavailable. No speaker or headphone audition. Actual hook energy, perceived intelligibility of names, speaker distinctness, phrasing, delivery, emotional variation, perceived pacing, audible continuity and foley balance were unobserved. Offline recognition and loudness measurements cover only timing, signal and recovered words.",
+      "warning_disposition": "8.333–17.167 s: The circular plate keeps the bright tracks and dashed construction lines visible through their separate definitions. 42.167–54.500 s: Three grains occupy three distinct parallel lanes; the fit of the gaps remains visible. 59.833–68.167 s: Short far and long near dashed crossbars can be compared from the paper eye. 68.167–80.000 s: The far sleepers look narrow while the near ones fill the width of the drawing. 93.500–102.167 s: The cyan reference strip stays full length; the lower gold projection subsequently shortens. 105.833–117.000 s: The shortened gold projection and unchanged cyan reference are visible together. 123.667–134.167 s: The fourth guide extends from the upper-left stroke and passes above the common ring. 134.167–145.667 s: The coral cross singles out that fourth stroke while the three successful paths and central ring stay on screen. At 23.79→24.15 s the zoomed ring returns to the hinged window. At 89.49→89.85 s the rail plan gives way to the short projection and its new question. At 116.84→117.20 s the ended projection gives way to the final sky test. The selected whole Q/A pairs 0,3,4,6,8 remain in order."
+    }
+  }
+}

@@ -53,7 +53,7 @@ class ActionSoundTests(unittest.TestCase):
         self.assertFalse(target.any())
 
     def test_effects_have_headroom(self):
-        for effect in ("click", "thud", "chime", "splash", "rustle", "rail"):
+        for effect in ("click", "thud", "chime", "splash", "rustle", "rail", "cadence"):
             samples = effect_samples(effect, np.random.default_rng(43))
             self.assertLessEqual(np.max(np.abs(samples)), 1351)
 

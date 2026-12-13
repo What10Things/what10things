@@ -1,0 +1,83 @@
+{
+  "read_utc": "2026-12-13T00:04Z",
+  "episode_elevenlabs_credits": 0,
+  "decision": "Piper for both voices and both cuts",
+  "audition_status": "No audio was generated in ElevenLabs. The first-use performance audition needs actual loudness-matched listening, which is unavailable in this production session. Voice catalogue results did not establish voice-specific rates, durable Infinity classification or commercial rights in the actual workspace.",
+  "availability_checked": "Eleven v4 TTS schema and British voice entries for Eldrin and Tobi returned. No candidate was approved. Current render.sh pins Piper 1.8.0 and provides no ElevenLabs generation path.",
+  "cast": {
+    "questioner": "en_GB-northern_english_male-medium",
+    "explainer": "en_GB-alba-medium"
+  },
+  "hook_assignment": "Three streaks. One starting point? Show each streak before the question ends. Bind the paper rustle to backward extension on Trace them backwards, then expose the direction at the plotted intersection. Check alignment and peak again in each final AAC mix.",
+  "models_sha256": {
+    "northern_english_male": "41199d55776c142c151e018cf77bea80ca5f01b7b834f81cd781df5b751bf2fb",
+    "alba": "1f9da809b6da1ef4190bb5dd6cce4f4af803274539e9cf9e0693085150bac3d7"
+  },
+  "rehearsal": {
+    "renderer": "production.directed_audio with checked Piper 1.8.0 CPU models, matched voice/text/delivery cache. No-network rehearsal.",
+    "delivery": "measured",
+    "master_s": 261.195,
+    "short_s": 147.704,
+    "short_pairs": [
+      0,
+      3,
+      4,
+      6,
+      8
+    ],
+    "opening_cues": [
+      [
+        0.04,
+        2.7514739229024943,
+        0,
+        "Three streaks. One starting point?"
+      ],
+      [
+        3.0314739229024945,
+        1.746485260770975,
+        1,
+        "Trace them backwards."
+      ],
+      [
+        4.942947845804989,
+        3.2170521541950112,
+        1,
+        "They meet in Gemini. That's a direction."
+      ]
+    ],
+    "effects": [
+      {
+        "at": 0.0,
+        "duration": 0.3,
+        "effect": "rustle",
+        "action": "Opening action"
+      },
+      {
+        "at": 3.061496598639456,
+        "duration": 0.3,
+        "effect": "rustle",
+        "action": "Paper guide begins extending along the three observed directions."
+      },
+      {
+        "at": 91.02367346938776,
+        "duration": 0.08997732426303855,
+        "effect": "click",
+        "action": "Hinged sky window releases into the side view."
+      },
+      {
+        "at": 234.9816326530612,
+        "duration": 0.4899773242630385,
+        "effect": "chime",
+        "action": "Fourth streak enters the viewing window; short pitched accent marks the final challenge."
+      },
+      {
+        "at": 247.34566893424036,
+        "duration": 0.6,
+        "effect": "cadence",
+        "action": "Fourth trace is visibly separated from the first three at the missed intersection. A short original G\u2013C figure settles on the comparison."
+      }
+    ],
+    "mix_sha256": "d444c489cc7afc87939f5da4a0f4915c9feefc0760e34da3a28b57aebf55f9a9",
+    "listen": "Direct auditory quality and performance were unobserved. Independently review each final encoded AAC mix."
+  }
+}

@@ -1,0 +1,706 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "sky-0-0",
+      "at": [
+        0,
+        0
+      ],
+      "line": "Three streaks. One starting point?",
+      "kind": "illustration",
+      "beat": "hook",
+      "action": "Draw out the left trace against two already visible streaks; leave the centre empty.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "sky",
+        "state": "open",
+        "title": "The sky window",
+        "note": "Three separate streaks"
+      }
+    },
+    {
+      "id": "sky-1-0",
+      "at": [
+        1,
+        0
+      ],
+      "line": "Trace them backwards.",
+      "kind": "illustration",
+      "beat": "clue",
+      "action": "Grow three dashed extensions back towards their common empty point; keep the bright strokes fixed.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "sky",
+        "state": "trace",
+        "title": "The sky window",
+        "note": "Trace backwards"
+      }
+    },
+    {
+      "id": "sky-1-1",
+      "at": [
+        1,
+        1
+      ],
+      "line": "They meet in Gemini. That's a direction.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Label the ring in Gemini and hold the three separate outer strokes.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "sky",
+        "state": "traced",
+        "title": "The sky window",
+        "note": "One direction in Gemini"
+      }
+    },
+    {
+      "id": "sky-1-2",
+      "at": [
+        1,
+        2
+      ],
+      "line": "The three bright bits are where a watcher saw meteors. The dotted bits are our pencil marks. No meteor lit up those gaps.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Show the three independently legible recorded marks and their yellow construction lines inside the selected circular plate.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "plate",
+        "state": "proof",
+        "title": "The tracing plate",
+        "note": "Bright streaks · dotted guides"
+      },
+      "assetChoice": "three-trails-one-radiant"
+    },
+    {
+      "id": "sky-1-3",
+      "at": [
+        1,
+        3
+      ],
+      "line": "It does look like something went pop in the middle. Let's turn the picture round and see whether anything actually met there.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Push through the shared ring to compare the blank centre with three separate outer marks.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "sky",
+        "state": "close",
+        "title": "Through the window",
+        "note": "Did anything meet here?"
+      }
+    },
+    {
+      "id": "sky-2-0",
+      "at": [
+        2,
+        0
+      ],
+      "line": "If nothing went pop, how did all those bits get into the sky together?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Pull from the idea of a point in the sky to the solar orbit diagram.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "orbits",
+        "state": "band",
+        "title": "The debris stream",
+        "note": "Earth meets the stream"
+      }
+    },
+    {
+      "id": "sky-3-0",
+      "at": [
+        3,
+        0
+      ],
+      "line": "Look at the paper Earth moving through that band of crumbs. Each crumb stands for a small piece of space debris. The band follows an orbit round the Sun.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Carry the paper Earth to the Sun-orbiting stream of separate crumbs.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "orbits",
+        "state": "cross",
+        "title": "The debris stream",
+        "note": "Earth crosses the debris band"
+      }
+    },
+    {
+      "id": "sky-3-1",
+      "at": [
+        3,
+        1
+      ],
+      "line": "Once a year Earth cuts across the stream. That's why the Geminids come round in December, much as a runner passes the same gate on each lap.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Move the Earth around one complete orbit and revisit the illustrated crossing.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "orbits",
+        "state": "lap",
+        "title": "Once each year",
+        "note": "One orbit of Earth"
+      }
+    },
+    {
+      "id": "sky-3-2",
+      "at": [
+        3,
+        2
+      ],
+      "line": "The stream is associated with an asteroid called Phaethon. The stars behind it give us a place to point. They haven't thrown rocks at us.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Flag the asteroid sitting on the associated stream; keep the Sun and Earth as references.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "orbits",
+        "state": "parent",
+        "title": "The parent body",
+        "note": "3200 Phaethon"
+      }
+    },
+    {
+      "id": "sky-4-0",
+      "at": [
+        4,
+        0
+      ],
+      "line": "Then which bit am I actually seeing when I spot a shooting star?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Move to a magnified angular grain prior to atmospheric entry.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/"
+      ],
+      "scene": {
+        "view": "grain",
+        "state": "grain",
+        "title": "One small grain",
+        "note": "A grain in space"
+      }
+    },
+    {
+      "id": "sky-5-0",
+      "at": [
+        5,
+        0
+      ],
+      "line": "Follow one grain. Out in space it's too small and faint for our watcher to pick out.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Hold an enlarged irregular grain above the curved atmosphere, with the grain identified as enlarged.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/"
+      ],
+      "scene": {
+        "view": "grain",
+        "state": "grain",
+        "title": "Object in space",
+        "note": "Enlarged to show its shape"
+      }
+    },
+    {
+      "id": "sky-5-1",
+      "at": [
+        5,
+        1
+      ],
+      "line": "Now it runs into the atmosphere at great speed. For an instant the gas along its path shines. That moving streak of light is the meteor.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Follow the luminous segment as it passes through the outer air.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/"
+      ],
+      "scene": {
+        "view": "grain",
+        "state": "entry",
+        "title": "Light in the air",
+        "note": "The brief flash is the meteor"
+      }
+    },
+    {
+      "id": "sky-5-2",
+      "at": [
+        5,
+        2
+      ],
+      "line": "Here's the difference on the page. The crumb is the object. The bright stroke is the brief event you can see from the ground. The long pencil line we drew is neither of those.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Show the grain, bright flash and long dashed pencil mark simultaneously for the named comparison.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/"
+      ],
+      "scene": {
+        "view": "kinds",
+        "state": "all",
+        "title": "Three different marks",
+        "note": "Object · event · construction"
+      }
+    },
+    {
+      "id": "sky-6-0",
+      "at": [
+        6,
+        0
+      ],
+      "line": "All right. What happens if we turn the sky window on its side?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Pull back from the ring so the full front plate is visible before its hinge turns.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "sky",
+        "state": "wide",
+        "title": "The hinged window",
+        "note": "What did the first view hide?"
+      }
+    },
+    {
+      "id": "sky-7-0",
+      "at": [
+        7,
+        0
+      ],
+      "line": "Turn the window.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Rotate the front plate through its thin edge; expose the three separate straight, parallel side-view lanes.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "hinge",
+        "state": "turn",
+        "title": "The hinged window",
+        "note": "Turn the paper window"
+      }
+    },
+    {
+      "id": "sky-7-1",
+      "at": [
+        7,
+        1
+      ],
+      "line": "From the side, each little grain has its own lane. Lay a ruler across those lanes at this end. Now slide it to the far end. The gaps in our model stay the same.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Hold the three straight lanes fixed and slide a marked ruler from the near end to the far end.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "lanes",
+        "state": "ruler",
+        "title": "Three passing grains",
+        "note": "Measure the same two gaps"
+      }
+    },
+    {
+      "id": "sky-7-2",
+      "at": [
+        7,
+        2
+      ],
+      "line": "That's the part the first picture hid. Shower particles arrive on roughly parallel paths. They go into different patches of air. You could lay a finger in the space between them.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Follow three grains through their own lanes with visible space between.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "lanes",
+        "state": "apart",
+        "title": "Three passing grains",
+        "note": "Separate patches of air"
+      }
+    },
+    {
+      "id": "sky-8-0",
+      "at": [
+        8,
+        0
+      ],
+      "line": "But those same lines opened out like a fan when I looked up. How can both pictures be right?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Change the observers angle into the lane ends; nearest marks spread further apart.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "along",
+        "state": "eye",
+        "title": "Look along the lanes",
+        "note": "What changes at the notch?"
+      }
+    },
+    {
+      "id": "sky-9-0",
+      "at": [
+        9,
+        0
+      ],
+      "line": "Put your eye at the little notch. Now you're looking along the lanes. The far gap takes up less of your view than the near gap.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Use a short distant crossbar and broad near crossbar to identify the different apparent widths.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "along",
+        "state": "eye",
+        "title": "The eye at the notch",
+        "note": "Same separation · different angle"
+      }
+    },
+    {
+      "id": "sky-9-1",
+      "at": [
+        9,
+        1
+      ],
+      "line": "Imagine standing on a bridge looking along a straight pair of railway tracks. You could cover the distant gap with your thumbnail. Nearby, your thumb wouldn't hide a single sleeper.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Lay the closest sleepers broad and equally spaced in depth; distant sleepers and rails converge visually.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "rails",
+        "state": "persp",
+        "title": "Along a pair of rails",
+        "note": "Farther away looks narrower"
+      }
+    },
+    {
+      "id": "sky-9-2",
+      "at": [
+        9,
+        2
+      ],
+      "line": "The rails haven't narrowed. You've changed the angle they take up at your eye. Looking along the meteor paths gives you a vanishing point for just the same reason.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Fold the perspective illustration to plan view so both sides remain the same width.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "rails",
+        "state": "fold",
+        "title": "The same two rails",
+        "note": "The metal stays parallel"
+      }
+    },
+    {
+      "id": "sky-10-0",
+      "at": [
+        10,
+        0
+      ],
+      "line": "So the radiant is a kind of address. What would I find if I went there?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Keep the ring on the line of sight; point the sighting guide toward it.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "sky",
+        "state": "ring",
+        "title": "A direction in the sky",
+        "note": "Does a direction give a distance?"
+      }
+    },
+    {
+      "id": "sky-11-0",
+      "at": [
+        11,
+        0
+      ],
+      "line": "An address needs a distance. The radiant gives you a direction. Lift the sighting ring off our page and hold it at arm's length. A mark on the window and a distant star can sit inside that same ring.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Lift the yellow foreground ring towards the lens while the distant star stays inside it.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "sight",
+        "state": "ring",
+        "title": "The sighting ring",
+        "note": "One sight line"
+      }
+    },
+    {
+      "id": "sky-11-1",
+      "at": [
+        11,
+        1
+      ],
+      "line": "The name Geminids tells us the radiant lies in the part of the sky called Gemini. It doesn't tell us the grains travelled here from the stars in that constellation.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Return to the sky plot and identify the radiant in Gemini throughout the clause.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "sky",
+        "state": "traced",
+        "title": "A direction in Gemini",
+        "note": "A sky direction"
+      }
+    },
+    {
+      "id": "sky-12-0",
+      "at": [
+        12,
+        0
+      ],
+      "line": "Why is one of your streaks so short? Did that grain put the brakes on?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Compare the lengths of apparently unequal strokes before the card model.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "length",
+        "state": "short",
+        "title": "The short streak",
+        "note": "Does shorter mean slower?"
+      }
+    },
+    {
+      "id": "sky-13-0",
+      "at": [
+        13,
+        0
+      ],
+      "line": "Try it with one strip of card. Hold it across the window and you can see it from end to end. Tip it towards your eye and the ends look closer together. It's still the very same strip.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Pivot a lower strip towards the eye while an upper reference strip holds its full apparent length.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "length",
+        "state": "tilt",
+        "title": "Tip the paper strip",
+        "note": "One card in two views"
+      }
+    },
+    {
+      "id": "sky-13-1",
+      "at": [
+        13,
+        1
+      ],
+      "line": "Looking close to the radiant, you're seeing a path more nearly end on. Further away it can stretch across more of your sky. A short streak on its own isn't a speed reading.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Hold the projected separation of both ends against the reference length.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "length",
+        "state": "short",
+        "title": "Across or towards us",
+        "note": "An end-on path appears shorter"
+      }
+    },
+    {
+      "id": "sky-14-0",
+      "at": [
+        14,
+        0
+      ],
+      "line": "Tonight, would you stare straight at that ring?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Frame a field of open sky above the roofline and the small radiant ring.",
+      "sources": [
+        "https://ras.ac.uk/news-and-press/news/geminid-meteor-shower-how-see-it-its-peak"
+      ],
+      "scene": {
+        "view": "horizon",
+        "state": "rise",
+        "title": "The open sky",
+        "note": "Where would you look?"
+      }
+    },
+    {
+      "id": "sky-15-0",
+      "at": [
+        15,
+        0
+      ],
+      "line": "I'd give my eyes more sky. Here in Britain the peak is expected on the night of Sunday the thirteenth into Monday the fourteenth of December, if the sky is clear where you are.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Keep the broad sky view clear above the dated UK observing note.",
+      "sources": [
+        "https://ras.ac.uk/news-and-press/news/geminid-meteor-shower-how-see-it-its-peak"
+      ],
+      "scene": {
+        "view": "horizon",
+        "state": "time",
+        "title": "The December sky",
+        "note": "UK peak · night of 13–14 Dec"
+      }
+    },
+    {
+      "id": "sky-15-1",
+      "at": [
+        15,
+        1
+      ],
+      "line": "Find a dark spot with an open view. Leave the telescope indoors. Its small patch of sky could be perfectly sharp while the best streak of the night flashes past just outside it.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Show the telescope field circle and draw a bright path outside its boundary.",
+      "sources": [
+        "https://ras.ac.uk/news-and-press/news/geminid-meteor-shower-how-see-it-its-peak"
+      ],
+      "scene": {
+        "view": "horizon",
+        "state": "field",
+        "title": "A wider view",
+        "note": "Narrow telescope field"
+      }
+    },
+    {
+      "id": "sky-16-0",
+      "at": [
+        16,
+        0
+      ],
+      "line": "One last streak. It's just as bright. Does that make four Geminids?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Keep the original three marks in place; hold the sky before revealing the new trace.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "sky",
+        "state": "odd",
+        "title": "The final sky test",
+        "note": "A fourth streak?"
+      }
+    },
+    {
+      "id": "sky-17-0",
+      "at": [
+        17,
+        0
+      ],
+      "line": "Test the new streak.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Draw a fourth bright stroke on the chime; keep the first three settled.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "sky",
+        "state": "test",
+        "title": "The final sky test",
+        "note": "Try one more streak"
+      }
+    },
+    {
+      "id": "sky-17-1",
+      "at": [
+        17,
+        1
+      ],
+      "line": "Keep the first three on the page. Extend the new one backwards. See the clear gap between that dotted line and the ring? This path misses our radiant.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Draw its backward extension along the same axis but clearly offset from the fixed Gemini radiant. Hold the miss.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "sky",
+        "state": "miss",
+        "title": "The final sky test",
+        "note": "The new guide misses"
+      }
+    },
+    {
+      "id": "sky-17-2",
+      "at": [
+        17,
+        2
+      ],
+      "line": "Brightness wasn't the clue. Direction was. The first three paths point back towards Gemini. The fourth goes somewhere else, so we'd leave it off this shower's tally.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "Hold all four on the chart. The original three guides meet; the fourth stays well clear.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "sky",
+        "state": "choice",
+        "title": "The final sky test",
+        "note": "Three align · one misses"
+      }
+    },
+    {
+      "id": "sky-17-3",
+      "at": [
+        17,
+        3
+      ],
+      "line": "Which streak would you cross out?",
+      "kind": "illustration",
+      "beat": "outro",
+      "action": "Hold the answered tracing test while the complete closing choice appears in the shared captions.",
+      "sources": [
+        "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/"
+      ],
+      "scene": {
+        "view": "sky",
+        "state": "choice",
+        "title": "The final sky test",
+        "note": "Which streak?"
+      }
+    }
+  ]
+}
