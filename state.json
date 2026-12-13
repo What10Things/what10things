@@ -5112,6 +5112,38 @@
       "title": "Why the Geminid Meteors Seem to Come From One Spot",
       "version": 1
     },
+    "items/c663413876bcc114c03bd58d/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-63/geminids-radiant-63940236485e47ed.png",
+      "bytes": 719393,
+      "headline_lines": [
+        "THREE STREAKS",
+        "ONE SOURCE?"
+      ],
+      "height": 1920,
+      "input_hash": "181bc0ac13e349dd684d66e5c4626255dd7f79c961d110946453764cf5ce5de1",
+      "label": "GEMINIDS",
+      "prepared_at": "2026-12-13T00:32:20.549943+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "63940236485e47edb24ae99a64f96eb4ba3735c54006f3598306ff412190c98c",
+      "slug": "geminids-radiant",
+      "source_key": "popup:2026-12-13:geminids-radiant",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/geminids-radiant/art.mjs",
+          "ref": "02d3c2d2afc7ce2a7502997911c08829b1264550",
+          "sha256": "46068c4df3f67b8629c967e97350a2faccbd40e49a7c21f2ab5dd3e41e8b1f8a"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "02d3c2d2afc7ce2a7502997911c08829b1264550",
+        "run_id": 49046025129,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/c663413876bcc114c03bd58d/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-26/geminids-radiant-youtube-short-260bf23e9fd311c7.mp4"
     },
@@ -5740,9 +5772,9 @@
       ]
     }
   },
-  "generation": 465,
+  "generation": 466,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-13T00:32:13.894491+00:00",
+  "updated_at": "2026-12-13T00:32:20.811598+00:00",
   "writer_id": "d03c1ff1586e4a72a22545d579a2bc39"
 }
