@@ -57,14 +57,15 @@
       "id": "name-the-visible-clue-early",
       "role": "script",
       "mode": "trial",
-      "instruction": "For a visual puzzle where the decisive feature can be shown immediately, try naming that feature in the opening two seconds. Give the director the exact words and the detail that needs to be visible.",
-      "test": "In each final edition record the time of the spoken feature name and a matching phone-sized frame. Check that a muted viewer can point to it. Compare comparable same-age results within the same platform when available.",
+      "instruction": "Open on the event a first-time viewer recognises. Have the questioner name it in everyday words and ask the question the sight naturally raises. Show the event moving before the diagram explains it. Give the director the exact action and spoken cue.",
+      "test": "On each exact cut, cover the title and play the first two seconds at phone size. State what happened, quote the opening question and identify its subject. Then time the first visible answer. If the viewer needs the title or later dialogue to identify the subject, rewrite or restage the opening.",
       "source": {
-        "episode": "north-london-derby-goal-line",
-        "edition": "shorts",
-        "sha256": "5959e2f4eab7fdbaad9c6a7a55d145c3769348b267c6105467715d67064ccbc8",
-        "finding": "name-the-clue-earlier"
-      }
+        "episode": "geminids-radiant",
+        "edition": "tiktok",
+        "sha256": "b354e2056764f6d159f9d784627a5df0413734f8981f497c836742a42baf3b7c",
+        "finding": "guide-on-trace"
+      },
+      "owner_feedback": "13 December 2026. Both cuts open with drawn strokes already in place. At 0.04 s the question calls them 'Three streaks'; at 3.03 s the reply already asks us to trace them. Will wanted to see shooting stars travel and hear where they come from before the explanation. He also found the delivery dull. For casting and the listening check use the producer’s ElevenLabs direction."
     },
     {
       "id": "single-heading-through-fold",
