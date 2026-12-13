@@ -131,6 +131,19 @@
         "sha256": "6a16a7efc34444e3347b1e1aa52b3fa40d4330655d6ba6480d6ffef93d642dbe",
         "finding": "bearings-change-on-plate"
       }
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "role": "edit",
+      "mode": "trial",
+      "instruction": "Before scripting, connect the selected opening to one specific hook-research observation. Give the writer, director and sound lead the original spoken question, first visible action and promised payoff. After the first answer, build the next beat around something the viewer now has a reason to ask. Show the promised payoff in each cut.",
+      "test": "Screen each cut with its title covered. Quote the first spoken line, time its first clear answer, name the question that answer leaves open, and identify the visible payoff. Check the relevant splice in the Short. Record what was heard and any listening gap. Use the encoded evidence and the hook application fields in the critique guide.",
+      "source": {
+        "episode": "geminids-radiant",
+        "edition": "shorts",
+        "sha256": "260bf23e9fd311c7a28918498a666794a79608004dbd769d6920987f5468a33c",
+        "finding": "guide-on-trace"
+      }
     }
   ]
 }

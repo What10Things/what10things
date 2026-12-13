@@ -95,6 +95,46 @@ class FeedbackTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "carry its preview"):
             self.verify()
 
+    def test_researched_opening_must_survive_short_edit_and_screening(self):
+        rule = dict(self.brief["instructions"][0], id="carry-hook-through-payoff")
+        self.brief["instructions"].append(rule)
+        for root in (self.root, self.prior_root):
+            write(root / "briefs" / (self.series + ".json"), self.brief)
+        write(self.snapshot, self.brief)
+        line = "Where did that shooting star come from?"
+        hook = dict(chosen=True, line=line, picture="A meteor crosses a still sky.",
+                    payoff="Classify a fourth trail.",
+                    research_basis=dict(source="Dated sample in research.json", observation="Captions name the event.",
+                                        application="Show a moving meteor and name it in the first question."))
+        write(self.snapshot.parent / "treatments.json", {"hooks": [hook]})
+        write(self.bundle / "timing.json", {"turns": [[.04, 2]], "cues": [[.04, 1.96, 0, line]]})
+        edit = self.bundle / "short.edit.json"
+        write(edit, {"retained_dialogue": [[line]]})
+        for path in self.reports.values():
+            report = critique.read(path)
+            report["follow_up"].append(dict(id=rule["id"], result="met", at_s=2, evidence="Opening checked."))
+            report["hook_review"] = dict(spoken_opening=line, first_frame=hook["picture"],
+                                         listening_evidence="Fixture only.",
+                                         first_answer=dict(at_s=5, observed="Two tracks align."),
+                                         reason_to_stay=dict(at_s=8, observed="Do both start there?"),
+                                         payoff=dict(at_s=65, observed=hook["payoff"]))
+            write(path, report)
+        self.verify()
+        write(edit, {"retained_dialogue": [["Trace it backwards."]]})
+        with self.assertRaisesRegex(ValueError, "first retained speech"):
+            self.verify()
+        write(edit, {"retained_dialogue": [[line]]})
+        path = self.reports["shorts"]
+        short = critique.read(path)
+        short["hook_review"]["payoff"]["at_s"] = 135
+        write(path, short)
+        with self.assertRaisesRegex(ValueError, "outside the cut"):
+            self.verify()
+        del hook["research_basis"]["application"]
+        write(self.snapshot.parent / "treatments.json", {"hooks": [hook]})
+        with self.assertRaisesRegex(ValueError, "application"):
+            self.verify()
+
     def test_missing_bootstrap_does_not_exempt_a_new_series_episode(self):
         (self.prior_root / "briefs" / (self.series + ".json")).unlink()
         with self.assertRaisesRegex(ValueError, "must include"):

@@ -113,6 +113,35 @@ def check(root, series, episode, edition, sha, duration, prior):
     require(record["decision"] == "release" and "block" not in types, "Cut requires revision before posting")
 
 
+def selected_hook(path):
+    choices = [hook for hook in read(path)["hooks"] if hook.get("chosen") is True]
+    require(len(choices) == 1, "Identify one selected opening in treatments.json")
+    hook = choices[0]
+    words(hook, ("line", "picture", "payoff"))
+    # Evidence may come from an authorised alternative when a connector is unavailable.
+    words(hook["research_basis"], ("source", "observation", "application"))
+    return hook
+
+
+def check_hook(hook, report, first_turn, duration):
+    screen = report["hook_review"]
+    words(screen, ("spoken_opening", "first_frame", "listening_evidence"))
+    opening = screen["spoken_opening"]
+    prefixes = {" ".join(first_turn[:end]) for end in range(1, len(first_turn) + 1)}
+    require(opening == hook["line"] and opening in prefixes,
+            "The researched opening must match the screened opening and the first retained speech")
+    previous = -1
+    for name in ("first_answer", "reason_to_stay", "payoff"):
+        beat = screen[name]
+        words(beat, ("observed",))
+        timestamp(beat["at_s"], duration)
+        require(beat["at_s"] >= previous, "Opening, follow-through and payoff must follow the edition timeline")
+        previous = beat["at_s"]
+    require(screen["first_answer"]["at_s"] <= 10, "Find the first visible answer in the opening ten seconds")
+    require(screen["payoff"]["at_s"] > screen["first_answer"]["at_s"],
+            "Identify where the opening promise pays off after the first answer")
+
+
 def daily(root, episode, preview, folder):
     manifest = read(folder / "preview.json")
     require(manifest["slug"] == episode, "Wrong preview episode")
@@ -127,12 +156,24 @@ def daily(root, episode, preview, folder):
                 "New production previews must include the series brief")
         prior = {"series": DAILY, "instructions": []}
     brief(root, DAILY)
+    hook = None
+    if "carry-hook-through-payoff" in keyed(prior["instructions"]):
+        hook = selected_hook(snapshot.parent / "treatments.json")
     for edition, quality, filename in (("tiktok", "master", "episode.mp4"), ("shorts", "short", "short.mp4")):
         qa = read(folder / "quality" / quality / "review.json")
         sha = manifest["files"][filename]
         require(qa["sha256"] == sha and qa["edition"] == edition and qa["technical_pass"] is True,
                 "Critique requires the verified quality report for this edition")
         check(root, DAILY, episode, edition, sha, qa["streams"]["duration_s"], prior)
+        if hook is not None:
+            if edition == "shorts":
+                first_turn = read(folder / "short.edit.json")["retained_dialogue"][0]
+            else:
+                timing = read(folder / "timing.json")
+                end = timing["turns"][0][1]
+                first_turn = [cue[3] for cue in timing["cues"] if cue[0] < end]
+            check_hook(hook, read(review_path(root, DAILY, episode, edition, sha)), first_turn,
+                       qa["streams"]["duration_s"])
 
 
 def main():
