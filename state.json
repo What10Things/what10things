@@ -5099,11 +5099,16 @@
     "items/c663413876bcc114c03bd58d/buffer.json": {
       "attempted_at": "2026-12-13T00:32:04.691258+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+      "checked_at": "2026-12-13T00:32:07.664312+00:00",
       "description": "Trace three meteor trails back across a paper sky, then tip the page to see how separate paths can point to the same spot in Gemini. A fourth streak puts the explanation to the test.\n\nGeminid sighting plate by What10Things. · What10Things original production artwork · Project artwork · https://github.com/What10Things/what10things\n\n#Geminids #Astronomy #What10Things #Shorts",
-      "due_at": "2026-12-13T19:00:00+00:00",
+      "due_at": "2026-12-13T19:00:00.000Z",
+      "external_link": null,
       "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-26/geminids-radiant-youtube-short-260bf23e9fd311c7.mp4",
+      "post_id": "6b1de787bee0e9daaeae5fbe",
+      "remote_status": "scheduled",
+      "sent_at": null,
       "source_key": "popup:2026-12-13:geminids-radiant",
-      "status": "confirm_remote",
+      "status": "queued",
       "title": "Why the Geminid Meteors Seem to Come From One Spot",
       "version": 1
     },
@@ -5735,9 +5740,9 @@
       ]
     }
   },
-  "generation": 462,
+  "generation": 463,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-13T00:32:04.984698+00:00",
+  "updated_at": "2026-12-13T00:32:07.967289+00:00",
   "writer_id": "d03c1ff1586e4a72a22545d579a2bc39"
 }
