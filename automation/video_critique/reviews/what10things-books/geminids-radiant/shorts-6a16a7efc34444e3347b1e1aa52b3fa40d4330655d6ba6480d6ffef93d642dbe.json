@@ -1,0 +1,102 @@
+{
+  "series": "what10things-books",
+  "episode": "geminids-radiant",
+  "edition": "shorts",
+  "sha256": "6a16a7efc34444e3347b1e1aa52b3fa40d4330655d6ba6480d6ffef93d642dbe",
+  "review_method": "Decoded this exact posting file independently at phone width and compared the captioned frames at 1, 4.5, 7 and 10 s. Compared the guide operation with the independently transcribed opening. Checked the exact posting caption.",
+  "decision": "revise",
+  "brief_decision": "Keep the early clue and named-evidence instructions. Repair the mismatched bearings on this same episode before evaluating any new brief change.",
+  "limitations": [
+    "Sampled decoded frames. Direct listening unavailable. Hook energy, prosody, emotional variation, speaker identity, perceived pacing, foley balance and synchrony were unobserved."
+  ],
+  "findings": [
+    {
+      "id": "trace-before-label",
+      "role": "director",
+      "at_s": 4.5,
+      "observed": "At 1 s three bright strokes are separately countable. The gold construction lines grow towards a common point on the same page at 4.5 s. By 7 s a ring and Gemini label answer the opening question.",
+      "viewer_effect": "A muted viewer can infer that extending the streaks is the operation that produces the crossing.",
+      "action": "Preserve the bright evidence and allow only the construction lines to approach the crossing.",
+      "disposition": "keep"
+    },
+    {
+      "id": "bearings-change-on-plate",
+      "role": "animation",
+      "at_s": 10.0,
+      "observed": "At 7 s the upper-right bright stroke climbs steeply and the lower-right one is nearly horizontal. At 10 s the upper-right stroke on the enlarged plate lies much flatter and the lower-right one is steep. Both views claim to trace the same three streaks.",
+      "viewer_effect": "A viewer trying to match the bright paths across the cut will infer a new example or a rotation of individual tracks.",
+      "action": "Match each original dark-sky bearing to its corresponding close-up path. Decode the final hook and first close-up in both editions and compare all three.",
+      "disposition": "block"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "at_s": 4.5,
+      "evidence": "At 1 s three bright strokes are separately countable. The gold construction lines grow towards a common point on the same page at 4.5 s. By 7 s a ring and Gemini label answer the opening question."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "unverified",
+      "at_s": 0,
+      "evidence": "The opening-to-close-up continuity block was sufficient to hold this cut. Retest the complete instruction on the replacement encode."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "missed",
+      "at_s": 10.0,
+      "evidence": "At 7 s the upper-right bright stroke climbs steeply and the lower-right one is nearly horizontal. At 10 s the upper-right stroke on the enlarged plate lies much flatter and the lower-right one is steep. Both views claim to trace the same three streaks."
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "unverified",
+      "at_s": 0,
+      "evidence": "The opening-to-close-up continuity block was sufficient to hold this cut. Retest the complete instruction on the replacement encode."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "at_s": 1.0,
+      "evidence": "The voice names ‘streaks’ at 0.36–0.96 s in offline recognition. Three bright marks appear under the opening caption at 1 s."
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "unverified",
+      "at_s": 0,
+      "evidence": "The opening-to-close-up continuity block was sufficient to hold this cut. Retest the complete instruction on the replacement encode."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "unverified",
+      "at_s": 0,
+      "evidence": "The opening-to-close-up continuity block was sufficient to hold this cut. Retest the complete instruction on the replacement encode."
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "at_s": 0.0,
+      "evidence": "There is no instruction to replace a wrong physical item in the opening. The verb ‘Trace’ begins near 3.21 s; guides converge by 4.5 s."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "at_s": 10.0,
+      "evidence": "One commissioned bank asset is the sighting plate; caption.txt includes its generated credit and complete project URL."
+    }
+  ],
+  "sound_review": {
+    "integrated_lufs": -16.3,
+    "true_peak_dbtp": -1.3,
+    "peak_window_s": [
+      56.1,
+      56.2
+    ],
+    "offline_transcription": "Whisper recovered the opening and closing question. Per-edition discrepancies include Geminids. Vosk placed ‘Trace’ at 3.21–3.63 s and ‘Gemini’ at 5.79–6.45 s.",
+    "listening": false
+  },
+  "publisher_caption": "Trace three meteor trails back across a paper sky, then tip the page to see how separate paths can point to the same spot in Gemini. A fourth streak puts the explanation to the test.\n\nGeminid sighting plate by What10Things. · What10Things original production artwork · Project artwork · https://github.com/What10Things/what10things\n\n#Geminids #Astronomy #What10Things #Shorts",
+  "preview_run": 49044147703,
+  "preview_attempt": 1,
+  "preview_commit": "96a2196dfb768584b280f01c936e865c36513df0"
+}
