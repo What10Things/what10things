@@ -3544,6 +3544,332 @@
           "run_url": "https://github.com/What10Things/what10things/actions/runs/48693161755",
           "slug": "sunrise-on-the-reaping",
           "source_key": "popup:2026-12-11:sunrise-on-the-reaping"
+        },
+        "popup:2026-12-13:geminids-radiant": {
+          "episode": {
+            "analytics_note": "See audience-comparison.json for timed prior hooks, actual snapshot ages and separate channel measurements.",
+            "bank_credits": {
+              "tiktok": "Geminid sighting plate by What10Things. · What10Things original production artwork · Project artwork · https://github.com/What10Things/what10things",
+              "youtube_short": "Geminid sighting plate by What10Things. · What10Things original production artwork · Project artwork · https://github.com/What10Things/what10things"
+            },
+            "closing_question": "Which streak would you cross out?",
+            "dialogue": [
+              [
+                "Three streaks. One starting point?"
+              ],
+              [
+                "Trace them backwards.",
+                "They meet in Gemini. That's a direction.",
+                "The three bright bits are where a watcher saw meteors. The dotted bits are our pencil marks. No meteor lit up those gaps.",
+                "It does look like something went pop in the middle. Let's turn the picture round and see whether anything actually met there."
+              ],
+              [
+                "If nothing went pop, how did all those bits get into the sky together?"
+              ],
+              [
+                "Look at the paper Earth moving through that band of crumbs. Each crumb stands for a small piece of space debris. The band follows an orbit round the Sun.",
+                "Once a year Earth cuts across the stream. That's why the Geminids come round in December, much as a runner passes the same gate on each lap.",
+                "The stream is associated with an asteroid called Phaethon. The stars behind it give us a place to point. They haven't thrown rocks at us."
+              ],
+              [
+                "Then which bit am I actually seeing when I spot a shooting star?"
+              ],
+              [
+                "Follow one grain. Out in space it's too small and faint for our watcher to pick out.",
+                "Now it runs into the atmosphere at great speed. For an instant the gas along its path shines. That moving streak of light is the meteor.",
+                "Here's the difference on the page. The crumb is the object. The bright stroke is the brief event you can see from the ground. The long pencil line we drew is neither of those."
+              ],
+              [
+                "All right. What happens if we turn the sky window on its side?"
+              ],
+              [
+                "Turn the window.",
+                "From the side, each little grain has its own lane. Lay a ruler across those lanes at this end. Now slide it to the far end. The gaps in our model stay the same.",
+                "That's the part the first picture hid. Shower particles arrive on roughly parallel paths. They go into different patches of air. You could lay a finger in the space between them."
+              ],
+              [
+                "But those same lines opened out like a fan when I looked up. How can both pictures be right?"
+              ],
+              [
+                "Put your eye at the little notch. Now you're looking along the lanes. The far gap takes up less of your view than the near gap.",
+                "Imagine standing on a bridge looking along a straight pair of railway tracks. You could cover the distant gap with your thumbnail. Nearby, your thumb wouldn't hide a single sleeper.",
+                "The rails haven't narrowed. You've changed the angle they take up at your eye. Looking along the meteor paths gives you a vanishing point for just the same reason."
+              ],
+              [
+                "So the radiant is a kind of address. What would I find if I went there?"
+              ],
+              [
+                "An address needs a distance. The radiant gives you a direction. Lift the sighting ring off our page and hold it at arm's length. A mark on the window and a distant star can sit inside that same ring.",
+                "The name Geminids tells us the radiant lies in the part of the sky called Gemini. It doesn't tell us the grains travelled here from the stars in that constellation."
+              ],
+              [
+                "Why is one of your streaks so short? Did that grain put the brakes on?"
+              ],
+              [
+                "Try it with one strip of card. Hold it across the window and you can see it from end to end. Tip it towards your eye and the ends look closer together. It's still the very same strip.",
+                "Looking close to the radiant, you're seeing a path more nearly end on. Further away it can stretch across more of your sky. A short streak on its own isn't a speed reading."
+              ],
+              [
+                "Tonight, would you stare straight at that ring?"
+              ],
+              [
+                "I'd give my eyes more sky. Here in Britain the peak is expected on the night of Sunday the thirteenth into Monday the fourteenth of December, if the sky is clear where you are.",
+                "Find a dark spot with an open view. Leave the telescope indoors. Its small patch of sky could be perfectly sharp while the best streak of the night flashes past just outside it."
+              ],
+              [
+                "One last streak. It's just as bright. Does that make four Geminids?"
+              ],
+              [
+                "Test the new streak.",
+                "Keep the first three on the page. Extend the new one backwards. See the clear gap between that dotted line and the ring? This path misses our radiant.",
+                "Brightness wasn't the clue. Direction was. The first three paths point back towards Gemini. The fourth goes somewhere else, so we'd leave it off this shower's tally.",
+                "Which streak would you cross out?"
+              ]
+            ],
+            "editing_trial": "Keep the original three strokes fixed while backward pencil extensions grow. Check the literal clue and action on both encoded hooks at two and five seconds and the first answer by ten. Compare like-aged platform results only. A matching projected direction is consistent with the shower and cannot identify an individual grain conclusively.",
+            "hashtags": [
+              "Geminids",
+              "MeteorShower"
+            ],
+            "measured_voice_timing": {
+              "first_answer_complete_s": 8.16,
+              "master": 261.195,
+              "method": "Local CPU rehearsal with the two pinned Piper models and production measured delivery. Final measurements come from the exact encoded review streams.",
+              "short_planned": 147.704,
+              "short_words": 408,
+              "words": 753
+            },
+            "opening_options": [
+              {
+                "answer_10s": "Guides meet at one apparent direction in Gemini; the actual tracks stay separate.",
+                "change_5s": "On Trace them backwards, dashed guides extend behind the fixed strokes.",
+                "chosen": true,
+                "clue_2s": "Three luminous strokes, each in its own part of the picture.",
+                "line": "Three streaks. One starting point?",
+                "payoff": "One new track misses the convergence when traced back; a similar-looking third meteor can be excluded.",
+                "picture": "Three separate short streaks already visible. The first is finishing its outward stroke.",
+                "score": [
+                  24,
+                  18,
+                  20,
+                  14,
+                  15,
+                  5
+                ],
+                "sound": "Soft paper contact as the sky window seats; brush slide on the drawing cue.",
+                "total": 96
+              },
+              {
+                "answer_10s": "Perspective can create a meeting point.",
+                "change_5s": "Fold the view flat and compare the equal gaps.",
+                "clue_2s": "Rails narrow towards far edge.",
+                "line": "Would you cross where these rails meet?",
+                "payoff": "Apply the same geometry to the sky.",
+                "picture": "Two strips of the same width in a fold-up railway cutout.",
+                "score": [
+                  19,
+                  18,
+                  19,
+                  11,
+                  14,
+                  3
+                ],
+                "sound": "Card hinge",
+                "total": 84
+              },
+              {
+                "answer_10s": "End-on motion looks shorter in this equal-length model.",
+                "change_5s": "Tilt equally long model strips.",
+                "clue_2s": "Compare the apparent lengths.",
+                "line": "Which one came straight at us?",
+                "payoff": "Show why apparent length alone cannot identify the shower.",
+                "picture": "One tiny streak beside a long one on a star chart.",
+                "score": [
+                  20,
+                  17,
+                  16,
+                  13,
+                  14,
+                  4
+                ],
+                "sound": "Paper tab taps",
+                "total": 84
+              },
+              {
+                "answer_10s": "The mark tells a direction of approach.",
+                "change_5s": "Trace back from flash towards it.",
+                "clue_2s": "The flash appears outside the ring.",
+                "line": "Would you watch inside that circle?",
+                "payoff": "Keep a wide patch of sky in view.",
+                "picture": "A circle on an empty patch of sky and a streak well outside it.",
+                "score": [
+                  19,
+                  17,
+                  19,
+                  13,
+                  13,
+                  3
+                ],
+                "sound": "Ring clicks",
+                "total": 84
+              },
+              {
+                "answer_10s": "Perspective gives the fan a centre.",
+                "change_5s": "Move viewpoint down into observer’s window.",
+                "clue_2s": "Parallel paths.",
+                "line": "These little grains travel side by side. Why does the sky draw a fan?",
+                "payoff": "Predict the back-traced crossing.",
+                "picture": "Three miniature lanes above a pop-up Earth.",
+                "score": [
+                  20,
+                  16,
+                  18,
+                  14,
+                  14,
+                  4
+                ],
+                "sound": "Hinge rustle",
+                "total": 86
+              }
+            ],
+            "opening_sound": "rustle",
+            "publication_date": "2026-12-13",
+            "role_assignments": {
+              "captions": "Keep decisive phrases and the complete closing choice on readable cards. Check first and last pages and every physical comparison on phone.",
+              "director": "Keep the bright strokes fixed as the dashed extensions grow only on Trace; identify all three through the named clause. On Turn hold end-on until the hinge moves. Screen both viewpoints and the final fourth line missing the ring.",
+              "edit": "Retain complete ordered exchanges including the opening trace, the side-by-side lanes and the view along them, and the fourth-streak test. Review every Short splice with the question, answer and sky-window position on each side.",
+              "packaging": "Verify generated bank credit and URL against both actual captions or legible end card.",
+              "script": "Write the first spoken feature as three streaks. Introduce the observer, separate paths, and apparent source in separate breath groups. Keep the final viewer question complete.",
+              "sound": "Use distinct consistent question/reply performances. Check intelligibility of names, hook energy, natural pauses and pacing. Measure each final encode true peak independently and listen to the flagged section where playback exists; record limitations."
+            },
+            "search_phrase": "Geminid meteor shower radiant",
+            "sound_design": {
+              "cues": [
+                {
+                  "action": "Paper guide begins extending along the three observed directions.",
+                  "effect": "rustle",
+                  "line": "Trace them backwards.",
+                  "offset_seconds": 0.03
+                },
+                {
+                  "action": "Hinged sky window releases into the side view.",
+                  "effect": "click",
+                  "line": "Turn the window.",
+                  "offset_seconds": 0.06
+                },
+                {
+                  "action": "Fourth streak enters the viewing window; short pitched accent marks the final challenge.",
+                  "effect": "chime",
+                  "line": "Test the new streak.",
+                  "offset_seconds": 0.08
+                },
+                {
+                  "action": "Fourth trace is visibly separated from the first three at the missed intersection. A short original G–C figure settles on the comparison.",
+                  "effect": "cadence",
+                  "line": "Brightness wasn't the clue. Direction was. The first three paths point back towards Gemini. The fourth goes somewhere else, so we'd leave it off this shower's tally.",
+                  "offset_seconds": 0.06
+                }
+              ],
+              "delivery": "measured",
+              "version": 1
+            },
+            "source_evidence": [
+              {
+                "source": "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/",
+                "support": "December shower, association with asteroid 3200 Phaethon, radiant in Gemini. Parallel lanes, end-on convergence and matching back-projections are original perspective diagrams.",
+                "turns": [
+                  1,
+                  3,
+                  7,
+                  9,
+                  11,
+                  17
+                ]
+              },
+              {
+                "source": "https://science.nasa.gov/solar-system/meteors-meteorites/",
+                "support": "Distinguish the particle in space from the luminous event in the atmosphere.",
+                "turns": [
+                  3,
+                  5
+                ]
+              },
+              {
+                "source": "https://static.amsmeteors.org/2026/12/viewing-the-2026-geminid-meteor-shower/",
+                "support": "Direction and apparent length relative to the Geminid radiant. Drawn events are schematic examples, not recordings.",
+                "turns": [
+                  9,
+                  11,
+                  13,
+                  17
+                ]
+              },
+              {
+                "source": "https://ras.ac.uk/news-and-press/news/geminid-meteor-shower-how-see-it-its-peak",
+                "support": "UK peak night 13–14 December 2026. Dark wide naked-eye viewing is weather dependent.",
+                "turns": [
+                  15
+                ]
+              }
+            ],
+            "sources": [
+              "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/",
+              "https://ras.ac.uk/news-and-press/news/geminid-meteor-shower-how-see-it-its-peak",
+              "https://static.amsmeteors.org/2026/12/viewing-the-2026-geminid-meteor-shower/",
+              "https://science.nasa.gov/solar-system/meteors-meteorites/"
+            ],
+            "title": [
+              "Geminids",
+              "in the UK night sky"
+            ],
+            "trend": {
+              "full_evidence": "research.json",
+              "growth_percent": 400,
+              "organic_search_rank": null,
+              "provider": "Google Trends Trending Now",
+              "query": "geminids meteor showers",
+              "region": "GB",
+              "search_volume_lower_bound": 1000,
+              "source": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+              "tied_volume_rank": 125
+            },
+            "visible_bank_ids": {
+              "tiktok": [
+                "commissioned-ad392f0f33917f10a0bca33abb85aa0f4a16185366788a17413c9d51e4f8222e"
+              ],
+              "youtube_short": [
+                "commissioned-ad392f0f33917f10a0bca33abb85aa0f4a16185366788a17413c9d51e4f8222e"
+              ]
+            },
+            "youtube_short": {
+              "cover": {
+                "headline_lines": [
+                  "THREE STREAKS",
+                  "ONE SOURCE?"
+                ],
+                "label": "GEMINIDS"
+              },
+              "description": "Trace three meteor trails back across a paper sky, then tip the page to see how separate paths can point to the same spot in Gemini. A fourth streak puts the explanation to the test.\n\nGeminid sighting plate by What10Things. · What10Things original production artwork · Project artwork · https://github.com/What10Things/what10things",
+              "hashtags": [
+                "Geminids",
+                "Astronomy"
+              ],
+              "pair_indices": [
+                0,
+                3,
+                4,
+                6,
+                8
+              ],
+              "title": "Why the Geminid Meteors Seem to Come From One Spot"
+            }
+          },
+          "head_sha": "02d3c2d2afc7ce2a7502997911c08829b1264550",
+          "publication_date": "2026-12-13",
+          "run_id": 49046025129,
+          "run_url": "https://github.com/What10Things/what10things/actions/runs/49046025129",
+          "slug": "geminids-radiant",
+          "source_key": "popup:2026-12-13:geminids-radiant"
         }
       },
       "runs": {
@@ -3557,7 +3883,8 @@
         "47956500549": "popup:2026-12-08:rain-radar-virga",
         "48200274259": "popup:2026-12-09:offside-from-a-throw-in",
         "48442333862": "popup:2026-12-10:champions-league-eight-opponents",
-        "48693161755": "popup:2026-12-11:sunrise-on-the-reaping"
+        "48693161755": "popup:2026-12-11:sunrise-on-the-reaping",
+        "49046025129": "popup:2026-12-13:geminids-radiant"
       }
     },
     "items/0203db78af00ae13a2e2d2fd/buffer.json": {
@@ -5377,9 +5704,9 @@
       ]
     }
   },
-  "generation": 458,
+  "generation": 459,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-13T00:31:47.952558+00:00",
+  "updated_at": "2026-12-13T00:31:51.652853+00:00",
   "writer_id": "d03c1ff1586e4a72a22545d579a2bc39"
 }
