@@ -1,8 +1,8 @@
 {
   "publication_date": "2026-12-13",
   "title": [
-    "The Geminids",
-    "Three sky trails"
+    "Geminids",
+    "in the UK night sky"
   ],
   "hashtags": [
     "Geminids",
@@ -105,6 +105,12 @@
         "effect": "chime",
         "offset_seconds": 0.08,
         "action": "Fourth streak enters the viewing window; short pitched accent marks the final challenge."
+      },
+      {
+        "line": "Brightness wasn't the clue. Direction was. The first three paths point back towards Gemini. The fourth goes somewhere else, so we'd leave it off this shower's tally.",
+        "effect": "cadence",
+        "offset_seconds": 0.06,
+        "action": "Fourth trace is visibly separated from the first three at the missed intersection. A short original G–C figure settles on the comparison."
       }
     ]
   },
@@ -281,7 +287,7 @@
     }
   ],
   "role_assignments": {
-    "edit": "Retain complete pairs including the initial prediction, the anniversary explanation and the final demonstration across the Short splice. Check each boundary by voice and picture.",
+    "edit": "Retain complete ordered exchanges including the opening trace, the side-by-side lanes and the view along them, and the fourth-streak test. Review every Short splice with the question, answer and sky-window position on each side.",
     "sound": "Use distinct consistent question/reply performances. Check intelligibility of names, hook energy, natural pauses and pacing. Measure each final encode true peak independently and listen to the flagged section where playback exists; record limitations.",
     "script": "Write the first spoken feature as three streaks. Introduce the observer, separate paths, and apparent source in separate breath groups. Keep the final viewer question complete.",
     "director": "Keep the bright strokes fixed as the dashed extensions grow only on Trace; identify all three through the named clause. On Turn hold end-on until the hinge moves. Screen both viewpoints and the final fourth line missing the ring.",

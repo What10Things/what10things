@@ -34,8 +34,8 @@ function sky(g,state,sec,p){
  });
  if(test){const add=state==='odd'?0:state==='test'?ease(sec/.65):1;
    if(add){const x=133,y=199;line(g,x,y,x-47*add,y-12.31*add,mint,5);disc(g,x-47*add,y-12.31*add,4,cream);
-     const a=state==='miss'?ease(sec/2.0):state==='choice'?1:0;
-     line(g,x,y,x+168*a,y+44*a,coral,3,[5,7]);}
+     const a=state==='miss'?ease((sec-2.25)/1.4):state==='choice'?1:0;
+     line(g,x,y,x+168*a,y+44*a,coral,3,[5,7]);if(state==='choice'){const k=ease(sec/.35);line(g,x-58,y-27,x-58+14*k,y-27+14*k,coral,3);line(g,x-44,y-27,x-44-14*k,y-27+14*k,coral,3);}}
  }
  if(trace>.88||test){ring(g,cx,cy,14,sun,2.9);if(['traced','ring','class','match','choice'].includes(state))type(g,'GEMINI',cx+22,cy-16,16,sun,'left');}
  g.restore();fore(g);pointer(g,66,483,cx,cy);}
@@ -52,17 +52,18 @@ function rails(g,state,p){const side=state==='plan'?1:state==='fold'?ease(p):0,v
  for(let i=0;i<11;i++){const u=(i/10)**1.65;line(g,a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u,c[0]+(d[0]-c[0])*u,c[1]+(d[1]-c[1])*u,blue,2+u*6);}
  line(g,...a,...b,mint,6);line(g,...c,...d,mint,6);pointer(g,86,454,237,230);}
 function grain(g,x,y,r){poly(g,[[x-r,y-r*.13],[x-r*.35,y-r],[x+r*.55,y-r*.81],[x+r,y+r*.22],[x+r*.19,y+r],[x-r*.73,y+r*.62]],'#bc856b');poly(g,[[x-r,y-r*.13],[x-r*.35,y-r],[x+r*.55,y-r*.81],[x+r*.19,y+r*.1],[x-r*.73,y+r*.62]],'#edbd88');}
-function entry(g,state,p){dotfield(g);disc(g,245,790,354,'#527c93');disc(g,245,805,351,'#35596f');disc(g,245,830,357,'#296672');g.save();g.beginPath();g.rect(32,138,416,390);g.clip();const sx=99+174*ease(p),sy=225+154*ease(p);if(state==='grain'){grain(g,235,320,63);type(g,'MAGNIFIED',237,424,16,mist);}else{line(g,sx-39,sy-35,sx,sy,mint,8);disc(g,sx,sy,6,cream);type(g,'AIR',375,451,17,cream);}g.restore();}
+function entry(g,state,p){dotfield(g);disc(g,245,731,354,'#527c93');disc(g,245,754,351,'#35596f');disc(g,245,790,357,'#296672');g.save();g.beginPath();g.rect(32,138,416,390);g.clip();const sx=187+83*ease(p),sy=381+41*ease(p);if(state==='grain'){grain(g,235,320,63);type(g,'MAGNIFIED',237,424,16,mist);}else{line(g,sx-39,sy-35,sx,sy,mint,8);disc(g,sx,sy,6,cream);type(g,'AIR',375,451,17,cream);}g.restore();}
 function orbits(g,state,p){dotfield(g);const cx=232,cy=340;g.save();g.beginPath();g.rect(31,140,417,383);g.clip();
  disc(g,cx,cy,22,'#735845');disc(g,cx,cy,15,'#b58253');disc(g,cx,cy,9,sun);
  g.strokeStyle=blue;g.lineWidth=3;g.beginPath();g.ellipse(cx,cy,113,87,0,0,7);g.stroke();
  const points=[];for(let i=0;i<=102;i++){let a=i/102*Math.PI*2;let x=cx-46+166*Math.cos(a),y=cy+48*Math.sin(a)-.35*(x-cx);points.push([x,y]);if(i%2===0)disc(g,x,y,2.8,sun);}
- const a=state==='cross'?-.86+.68*ease(p):-.18;const x=cx+113*Math.cos(a),y=cy+87*Math.sin(a);disc(g,x,y,12,'#446797');disc(g,x-2,y-2,8,mint);type(g,'Earth',x-4,y+25,15,cream);if(state==='parent'){grain(g,points[34][0],points[34][1],12);type(g,'Phaethon',143,238,18,cream);}g.restore();type(g,'ORBIT DIAGRAM · NOT TO SCALE',238,496,15,mist);}
-function foreshorten(g,state,p){const v=state==='short'?1:state==='tilt'?ease(p):0;
+ const crossAngle=-0.24958208;
+ const a=state==='cross'?crossAngle-.85+.85*ease(p):state==='lap'?crossAngle+Math.PI*2*ease(p):crossAngle;const x=cx+113*Math.cos(a),y=cy+87*Math.sin(a);disc(g,x,y,12,'#446797');disc(g,x-2,y-2,8,mint);type(g,'Earth',x-4,y+25,15,cream);if(state==='parent'){grain(g,points[34][0],points[34][1],12);type(g,'Phaethon',143,238,18,cream);}g.restore();type(g,'ORBIT DIAGRAM · NOT TO SCALE',238,496,15,mist);}
+function foreshorten(g,state,p){const v=state==='short'?1:state==='tilt'?ease((p-.53)/.24):0;
  for(let i=0;i<2;i++){const y=258+120*i;line(g,98,y,373,y,blue,1.2,[3,7]);const k=i?.18+(1-v)*.82:1;line(g,120,y,120+223*k,y,i?sun:mint,7);disc(g,120+223*k,y,7,cream);}
  type(g,'ACROSS',104,222,16,mist,'left');type(g,'TOWARDS',104,342,16,mist,'left');}
 function horizon(g,state,p){dotfield(g);fore(g);const y=state==='rise'?349-141*ease(p):347;ring(g,324,y,14,sun,3);line(g,324,y+19,324,482,blue,2,[4,8]);type(g,'GEMINI',324,y-34,16,sun);
- if(state==='field'){ring(g,140,311,69,mint,3);line(g,107,334,156,290,mint,4);disc(g,156,290,4,cream);}
+ if(state==='field'){ring(g,140,311,69,mint,3);const ax=281+56*ease(p),ay=253-46*ease(p);line(g,281,253,ax,ay,mint,4);disc(g,ax,ay,4,cream);}
  pointer(g,79,483,324,y);}
 
 function viewAlong(g,p){dotfield(g);const x=236,y=228;

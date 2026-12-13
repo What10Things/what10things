@@ -12,7 +12,7 @@ import numpy as np
 VOICE_NAMES = ("northern_english_male", "alba")
 RATE = 22050
 DELIVERY_LENGTH = {"conversational": .97, "measured": 1.16}
-EFFECT_SECONDS = {"click": .09, "thud": .23, "chime": .49, "splash": .44, "rustle": .30, "rail": .68}
+EFFECT_SECONDS = {"click": .09, "thud": .23, "chime": .49, "splash": .44, "rustle": .30, "rail": .68, "cadence": .60}
 
 
 def validate_design(episode):
@@ -83,6 +83,15 @@ def effect_samples(kind, rng):
     """Quiet illustrative Foley with soft edges. No recordings or music required."""
     t = np.arange(round(EFFECT_SECONDS[kind] * RATE)) / RATE
     noise = rng.normal(size=len(t))
+    if kind == "cadence":
+        # Two short felted notes, a rising fourth that settles as the evidence appears.
+        samples = np.zeros_like(t)
+        for onset, frequency, gain in ((0., 392., 1.), (.22, 523.25, .82)):
+            note = np.maximum(t - onset, 0.)
+            envelope = np.minimum(note / .009, 1.) * np.exp(-note / .08)
+            samples += gain * envelope * (np.sin(2 * np.pi * frequency * note)
+                                           + .15 * np.sin(4 * np.pi * frequency * note))
+        return samples * (900 / np.max(np.abs(samples)))
     if kind == "rail":
         # A short, low rolling sound with a little wheel chatter.
         body = np.convolve(noise, np.ones(22) / 22, "same") * (0.6 + 0.4 * np.cos(2 * np.pi * 13 * t))

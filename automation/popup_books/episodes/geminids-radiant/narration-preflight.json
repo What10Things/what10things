@@ -69,9 +69,15 @@
         "duration": 0.4899773242630385,
         "effect": "chime",
         "action": "Fourth streak enters the viewing window; short pitched accent marks the final challenge."
+      },
+      {
+        "at": 247.34566893424036,
+        "duration": 0.6,
+        "effect": "cadence",
+        "action": "Fourth trace is visibly separated from the first three at the missed intersection. A short original G\u2013C figure settles on the comparison."
       }
     ],
-    "mix_sha256": "0f3048185e8c105f2b86b3fd90a112a8664dc5540b36391c5d5803659a552f20",
+    "mix_sha256": "d444c489cc7afc87939f5da4a0f4915c9feefc0760e34da3a28b57aebf55f9a9",
     "listen": "Direct auditory quality and performance were unobserved. Independently review each final encoded AAC mix."
   }
 }
