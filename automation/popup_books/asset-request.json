@@ -1,0 +1,24 @@
+{
+  "brief": {
+    "id": "three-trails-one-radiant",
+    "kind": "cutout",
+    "query": "Geminids radiant meteor trail back projection",
+    "queries": [
+      "night sky observer",
+      "parallel meteor trails"
+    ],
+    "action": "Three distinct bright outward meteor streaks extend backwards on dashed construction lines towards one unoccupied point. Keep real streaks separate from tracing marks.",
+    "mustShow": [
+      "three separate streaks",
+      "outward heads",
+      "dashed backward extensions",
+      "one common radiant without a physical star"
+    ],
+    "directions": [
+      "Chart of the observer’s sky with a small open ring marking the apparent intersection.",
+      "Folded tracing-paper card showing the three actual marks and their back-projected construction lines.",
+      "Three field-notebook sighting strips arranged on a single sky plate with their common intersection marked."
+    ],
+    "dataClass": "public"
+  }
+}
