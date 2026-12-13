@@ -14,8 +14,9 @@ from release import refresh, save, submit
 from production.archive_media import archive_credits
 
 def episode_plan(episode, slug):
+    credits = [archive_credits(episode), episode.get('bank_credits', {}).get('tiktok', '')]
     return dict(slug=slug, subject=' '.join(episode['title']), hook=episode['dialogue'][0][0],
-                media_credits=archive_credits(episode), search_phrase=episode['trend']['query'],
+                media_credits='\n'.join(filter(None, credits)), search_phrase=episode['trend']['query'],
                 hashtags=episode.get('hashtags', []),
                 scenes=[{'answer': ' '.join(lines)} for lines in episode['dialogue'][1::2]])
 

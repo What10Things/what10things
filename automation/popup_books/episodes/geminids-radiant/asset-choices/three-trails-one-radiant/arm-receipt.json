@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "source": {
+    "repository": "What10Things/what10things",
+    "branch": "asset-options/geminids-radiant",
+    "requestCommit": "e15d5f777154f61b965a4ee24f1f6e482efcdd2c",
+    "requestPath": "automation/popup_books/asset-request.json",
+    "requestSha256": "b2e952ae869ab62ccbedff21edab0d1aafea647377d0d19869c36f754159afda",
+    "codeCommit": "4b33e17ebac85575095a52e477520f4897c13bf6",
+    "runId": "49043756602",
+    "runAttempt": "1"
+  },
+  "requestId": "three-trails-one-radiant",
+  "status": "needs-artwork",
+  "revision": "6a899aa5f3b8961c1066911a84572efb7bca7a7fda9bfa32193fc195ebcfb8b8",
+  "decision": {
+    "file": "asset-choices/three-trails-one-radiant/request.json",
+    "sha256": "06c589cdcddcbd056340029e0aad3523a91e9f971ca1c97269a746aaf98a360c"
+  },
+  "sheet": null,
+  "candidates": []
+}

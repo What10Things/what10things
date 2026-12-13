@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "id": "three-trails-one-radiant",
+  "brief": {
+    "id": "three-trails-one-radiant",
+    "query": "Geminids radiant meteor trail back projection",
+    "action": "Three distinct bright outward meteor streaks extend backwards on dashed construction lines towards one unoccupied point. Keep real streaks separate from tracing marks.",
+    "kind": "cutout",
+    "queries": [
+      "night sky observer",
+      "parallel meteor trails"
+    ],
+    "mustShow": [
+      "three separate streaks",
+      "outward heads",
+      "dashed backward extensions",
+      "one common radiant without a physical star"
+    ],
+    "dataClass": "public",
+    "directions": [
+      "Chart of the observer’s sky with a small open ring marking the apparent intersection.",
+      "Folded tracing-paper card showing the three actual marks and their back-projected construction lines.",
+      "Three field-notebook sighting strips arranged on a single sky plate with their common intersection marked."
+    ]
+  },
+  "directions": [
+    "Chart of the observer’s sky with a small open ring marking the apparent intersection.",
+    "Folded tracing-paper card showing the three actual marks and their back-projected construction lines.",
+    "Three field-notebook sighting strips arranged on a single sky plate with their common intersection marked."
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Three bearings in an aperture",
+      "view": "Circular sighting plate",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "credit": "Geminid sighting plate by What10Things.",
+      "sha256": "ad392f0f33917f10a0bca33abb85aa0f4a16185366788a17413c9d51e4f8222e",
+      "id": "option-1",
+      "width": 1080,
+      "height": 1080,
+      "kind": "cutout",
+      "file": "files/ad392f0f33917f10a0bca33abb85aa0f4a16185366788a17413c9d51e4f8222e.svg"
+    },
+    {
+      "label": "Traces on a folded sky sheet",
+      "view": "Planar sheet with a raised corner",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "credit": "Geminid sighting plate by What10Things.",
+      "sha256": "37fe19a9c9eeba73ec5890e35045395ed32ef0a1023e9e45894b91de8bacaf46",
+      "id": "option-2",
+      "width": 1080,
+      "height": 1080,
+      "kind": "cutout",
+      "file": "files/37fe19a9c9eeba73ec5890e35045395ed32ef0a1023e9e45894b91de8bacaf46.svg"
+    },
+    {
+      "label": "A hinged finder in a field notebook",
+      "view": "Portrait notebook cutout",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "credit": "Geminid sighting plate by What10Things.",
+      "sha256": "06cd085a381582bb6cfdb158fc0ea0d53fe01bba4945bda01e0186551dc8d018",
+      "id": "option-3",
+      "width": 1080,
+      "height": 1080,
+      "kind": "cutout",
+      "file": "files/06cd085a381582bb6cfdb158fc0ea0d53fe01bba4945bda01e0186551dc8d018.svg"
+    }
+  ],
+  "sheet": "files/1d7c322759bf0752c2bd6569d5029ee00e3fcd75977f821eb8c89cb9b08d844f.png",
+  "rejection": "No bank match for the requested subject and asset type.",
+  "selection": {
+    "candidateId": "option-1",
+    "assetId": "commissioned-ad392f0f33917f10a0bca33abb85aa0f4a16185366788a17413c9d51e4f8222e",
+    "reason": "The broad circular aperture holds three separated bright strokes and the empty ring in one unobstructed field. The fold and the binding on the other two compete with the small construction marks.",
+    "from": "generated",
+    "reviewRevision": "fb29e27161012b576cd7d0757ababf4c5863c9dc2d887001c6e8a2dc2b873eef",
+    "sha256": "ad392f0f33917f10a0bca33abb85aa0f4a16185366788a17413c9d51e4f8222e"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": null,
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "183be2fb5484e604afeef0e8b56064ed82e2c6b5c007dabb853db5b3c2db00e8"
+}

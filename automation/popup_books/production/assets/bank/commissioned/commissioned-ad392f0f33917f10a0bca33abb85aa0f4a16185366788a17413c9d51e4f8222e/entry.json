@@ -1,0 +1,28 @@
+{
+  "title": "Three bearings in an aperture",
+  "view": "Circular sighting plate",
+  "kind": "cutout",
+  "width": 1080,
+  "height": 1080,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "Geminids radiant meteor trail back projection",
+    "night sky observer",
+    "parallel meteor trails",
+    "Circular sighting plate",
+    "Three distinct bright outward meteor streaks extend backwards on dashed construction lines towards one unoccupied point. Keep real streaks separate from tracing marks.",
+    "three separate streaks",
+    "outward heads",
+    "dashed backward extensions",
+    "one common radiant without a physical star"
+  ],
+  "source": "What10Things original production artwork",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "credit": "Geminid sighting plate by What10Things.",
+  "id": "commissioned-ad392f0f33917f10a0bca33abb85aa0f4a16185366788a17413c9d51e4f8222e",
+  "sha256": "ad392f0f33917f10a0bca33abb85aa0f4a16185366788a17413c9d51e4f8222e",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-ad392f0f33917f10a0bca33abb85aa0f4a16185366788a17413c9d51e4f8222e/art.svg"
+}

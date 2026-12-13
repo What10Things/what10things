@@ -1,0 +1,48 @@
+{
+  "selected": "geminids-radiant",
+  "collected_at_utc": "2026-12-13T00:05Z",
+  "signal": "A seasonal UK peak supported by a directly matching Google query and seeded TikTok suggestions.",
+  "google": {
+    "source": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+    "window_hours": 24,
+    "rows": 398,
+    "query": "geminids meteor showers",
+    "region": "GB",
+    "search_volume_lower_bound": 1000,
+    "growth_percent": 400,
+    "tied_volume_rank": 125,
+    "rss": "https://trends.google.com/trending/rss?geo=GB",
+    "status": "No longer marked active when read; seasonal event still upcoming."
+  },
+  "tiktok": {
+    "source": "https://business-api.tiktok.com/open_api/v1.3/discovery/search/recommend/",
+    "seed": "Geminids",
+    "suggestions": [
+      "geminids meteor shower",
+      "geminids meteor",
+      "Geminids",
+      "geminids meteor shower december 2026",
+      "geminid meteors 2026"
+    ],
+    "unseeded_count": 20,
+    "unseeded_geminids": false,
+    "volume": null,
+    "geography": null
+  },
+  "other": {
+    "paper_search": "https://github.com/What10Things/what10things/actions/runs/48972675803",
+    "workflow_error": "TikTok API 40105, no search terms.",
+    "dropbox": "No owner query exports found under /What10Things.",
+    "inayaflow": "Facts and explainers, sampled 60 public posts; last collected 2026-12-09. Eight openings asked a question. The account hook tool returned 10 recent posts and a median 196 views. Neither metric measures organic UK queries.",
+    "vidiq": "Usage history showed the latest weekly UK research charge on 12 December at 23:44 UTC. No new paid discovery call."
+  },
+  "duplicates": {
+    "buffer_records": 59,
+    "native_tiktoks": 36,
+    "status": "No prior Geminids radiant story found in these listings or the versioned episode/batch inventory."
+  },
+  "sources": [
+    "https://science.nasa.gov/solar-system/meteors-meteorites/geminids/",
+    "https://ras.ac.uk/news-and-press/news/geminid-meteor-shower-how-see-it-its-peak"
+  ]
+}
