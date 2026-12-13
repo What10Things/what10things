@@ -5096,6 +5096,9 @@
       "title": "Offside from a throw-in? The touch that changes the decision",
       "width": 1080
     },
+    "items/c663413876bcc114c03bd58d/host.json": {
+      "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-26/geminids-radiant-youtube-short-260bf23e9fd311c7.mp4"
+    },
     "items/ce06389a97ba81717ac60da0/buffer.json": {
       "attempted_at": "2026-12-01T11:15:24.075074+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
@@ -5704,9 +5707,9 @@
       ]
     }
   },
-  "generation": 459,
+  "generation": 460,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-13T00:31:51.652853+00:00",
+  "updated_at": "2026-12-13T00:31:59.258805+00:00",
   "writer_id": "d03c1ff1586e4a72a22545d579a2bc39"
 }
