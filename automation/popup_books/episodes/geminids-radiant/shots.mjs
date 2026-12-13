@@ -20,10 +20,11 @@ function dotfield(g,z=1,ox=0,oy=0){for(let i=0;i<43;i++){const x=232+(((i*131+15
 function callout(g,txt){if(txt)type(g,txt,239,558,23,cream,'center',389);}
 function pointer(g,x,y,targetX,targetY){const angle=Math.atan2(targetY-y,targetX-x);g.save();g.translate(x,y);g.rotate(angle);poly(g,[[-18,-10],[-6,-16],[17,-11],[22,0],[13,11],[-13,10]],'#bc824b');rect(g,-15,-9,30,18,sun,5);disc(g,4,0,8,cream);disc(g,6,0,5,blue);disc(g,8,0,2,night);g.restore();}
 const centre=[222,279];
-const marks=[[-.88,.475,112,65],[.874,.486,102,75],[.42,-.908,64,61]];
+const marks=[[-.95,.312,85,52],[.64,-.768,74,43],[.54,.842,110,60]];
 function sky(g,state,sec,p){
  const test=['odd','test','miss','choice'].includes(state), traced=['traced','ring','class','wide','close','match','choice','miss'].includes(state), trace=traced?1:state==='trace'?ease(sec/1.15):0;
- const z=state==='close'?1+.65*ease(p):state==='wide'?1.35-.35*ease(p):1;
+ const z=state==='close'?Math.exp(Math.log(1.65)*ease(p)):state==='wide'?Math.exp(Math.log(1.35)*(1-ease(p))):1;
+
  const [cx,cy]=centre;g.save();g.beginPath();g.rect(31,136,417,391);g.clip();g.translate(cx,cy);g.scale(z,z);g.translate(-cx,-cy);dotfield(g,1+(z-1)*.1);
  marks.forEach(([dx,dy,start,len],i)=>{const off=0,ax=cx+off+dx*start,ay=cy+dy*start,bx=ax+dx*len,by=ay+dy*len;
  const tmark=state==='open'&&i===0?.68+.32*ease(sec/.40):1;
@@ -38,7 +39,7 @@ function sky(g,state,sec,p){
      line(g,x,y,x+168*a,y+44*a,coral,3,[5,7]);if(state==='choice'){const k=ease(sec/.35);line(g,x-58,y-27,x-58+14*k,y-27+14*k,coral,3);line(g,x-44,y-27,x-44-14*k,y-27+14*k,coral,3);}}
  }
  if(trace>.88||test){ring(g,cx,cy,14,sun,2.9);if(['traced','ring','class','match','choice'].includes(state))type(g,'GEMINI',cx+22,cy-16,16,sun,'left');}
- g.restore();fore(g);pointer(g,66,483,cx,cy);}
+ g.restore();fore(g);pointer(g,66,483,cx,cy);if(state==='close'||state==='wide'){rect(g,318,481,106,30,night,5);type(g,z.toFixed(2)+'× view',371,496,15,sun);}}
 function arrow(g,x,y,X,Y,c,w=3){line(g,x,y,X,Y,c,w);const a=Math.atan2(Y-y,X-x);poly(g,[[X,Y],[X-13*Math.cos(a-.45),Y-13*Math.sin(a-.45)],[X-13*Math.cos(a+.45),Y-13*Math.sin(a+.45)]],c);}
 function lanes(g,state,p){const t=ease(p);dotfield(g);const end=state==='end';const tilt=state==='turn'?t:end?1:0;
  const tx=(x,y)=>[x*(1-tilt)+(239+(x-239)*.28)*tilt, y*(1-tilt)+(329+(y-329)*.81)*tilt];for(let i=0;i<3;i++){const a=tx(72,240+i*58),b=tx(410,216+i*58);arrow(g,...a,...b,mint,3.3);const s=.18+.53*t;disc(g,a[0]+(b[0]-a[0])*s,a[1]+(b[1]-a[1])*s,6.5,cream);}
