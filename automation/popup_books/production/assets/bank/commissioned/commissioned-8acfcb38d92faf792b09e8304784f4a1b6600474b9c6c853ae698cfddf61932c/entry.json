@@ -1,0 +1,28 @@
+{
+  "title": "Shared fence",
+  "view": "Eye-level continuous back gardens",
+  "kind": "scene",
+  "width": 1080,
+  "height": 1920,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "two neighbouring winter gardens observing falling snow beside settled snow",
+    "snow covered garden",
+    "terraced garden snow",
+    "bare winter lawn snow falling",
+    "Eye-level continuous back gardens",
+    "Compare two staged British gardens: on the left the green lawn is exposed below a moving snowflake; on the right the lawn has a white blanket without falling snow.",
+    "bare green grass on the left",
+    "lying snow on right",
+    "dark areas above both lawns where falling or absent flakes can be seen",
+    "clear space for caption"
+  ],
+  "source": "Original What10Things winter garden illustration",
+  "license": "What10Things project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "id": "commissioned-8acfcb38d92faf792b09e8304784f4a1b6600474b9c6c853ae698cfddf61932c",
+  "sha256": "8acfcb38d92faf792b09e8304784f4a1b6600474b9c6c853ae698cfddf61932c",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-8acfcb38d92faf792b09e8304784f4a1b6600474b9c6c853ae698cfddf61932c/art.svg"
+}

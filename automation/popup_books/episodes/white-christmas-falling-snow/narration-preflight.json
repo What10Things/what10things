@@ -1,0 +1,54 @@
+{
+  "status": "hold-before-generation",
+  "read_utc": "2026-12-14T00:06:36Z",
+  "model_candidate": "eleven_v4",
+  "candidate_voices": [
+    {
+      "role": "questioner",
+      "name": "Florence - Atmospheric Storyteller",
+      "id": "22N9cF8z0o7y23njdyaY",
+      "characters": 31,
+      "quoted_credits": 15.49845
+    },
+    {
+      "role": "explainer",
+      "name": "Eldrin - Crisp British Baritone",
+      "id": "6WwXjDDEMyNmFG95zycZ",
+      "characters": 158,
+      "quoted_credits": 78.9921
+    }
+  ],
+  "listening_probe": "On a real 3 s archived MP4 audio slice, native tool reported: audio content omitted because you do not support audio input. No video-understanding tool is exposed. PulseAudio refused connection; /dev/snd absent. No auditory observation of timbre, identity, energy, phrasing or cue sync.",
+  "verdict": "No audition passed; no paid generation, confirmed cast, master or Short approval.",
+  "sources": [
+    "https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices",
+    "https://elevenlabs.io/pricing"
+  ],
+  "audition_reference": "Liverpool opening exchange, first-run fixture; both provider quotes were estimate-only.",
+  "generation_receipts": [],
+  "cast_approved": false,
+  "episode_credits_spent": 0,
+  "decisions": {
+    "master": "held before synthesis",
+    "short": "held before edit",
+    "release_pointer": "not advanced",
+    "reviewed_media_hashes": []
+  },
+  "resume": "Use the saved episode on this branch on a same-date retry. A reviewer must actually hear the loudness-matched exchange and check its visible cue. Verify current rate, balance and runner disk before a generation or render. Only then lock the cast and test the two-turn timed manifest. Do not catch up on another day.",
+  "renderer_capacity": {
+    "machine": "mainbuyer-server2",
+    "latest_root_measurement_utc": "2026-12-13T22:13:59Z",
+    "root_percent_used": 97,
+    "root_free_gib": 3.6,
+    "minimum_free_gib": 4,
+    "maximum_used_percent_exclusive": 90,
+    "current_workspace_and_docker": "Unverified; a fresh reading is required before heavy rendering.",
+    "heavy_render_started": false
+  },
+  "screening": {
+    "exact_master": null,
+    "exact_short": null,
+    "evidence_limit": "No posting bytes or performance audition. No runtime, cue time, listening verdict, per-edition true peak or approval is available."
+  },
+  "series_brief_decision": "Use the new recognisable moving-event and title-hidden checks. Without new screened bytes, there is no new evidence to change the series brief."
+}

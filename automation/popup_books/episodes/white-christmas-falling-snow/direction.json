@@ -1,0 +1,589 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "snow-0-0",
+      "at": [
+        0,
+        0
+      ],
+      "line": "It’s snowing! Which garden gets a white Christmas?",
+      "kind": "illustration",
+      "beat": "hook",
+      "action": "Move large white flakes through the left sky above exposed grass. Keep the snowy right garden in still air.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "garden",
+        "state": "open",
+        "title": "Which garden?"
+      },
+      "assetChoice": "snow-observation"
+    },
+    {
+      "id": "snow-0-1",
+      "at": [
+        0,
+        1
+      ],
+      "line": "I'd pick the white lawn.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Set the prediction beneath the white lawn.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "garden",
+        "state": "pick",
+        "title": "Which garden?"
+      },
+      "assetChoice": "snow-observation"
+    },
+    {
+      "id": "snow-1-0",
+      "at": [
+        1,
+        0
+      ],
+      "line": "The green one has the evidence. See that flake fall?",
+      "kind": "illustration",
+      "beat": "clue",
+      "action": "Turn in a green observation slip while the flakes continue falling.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "garden",
+        "state": "record",
+        "title": "Which garden?"
+      },
+      "assetChoice": "snow-observation"
+    },
+    {
+      "id": "snow-1-1",
+      "at": [
+        1,
+        1
+      ],
+      "line": "These are model weather stations on Christmas Day. The observer on the left has seen snow falling. That's enough for the Met Office definition, even if it melts the moment it lands.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Keep the moving flakes and recorded observation together on the left; the right lawn remains covered.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "garden",
+        "state": "station",
+        "title": "Which garden?"
+      },
+      "assetChoice": "snow-observation"
+    },
+    {
+      "id": "snow-1-2",
+      "at": [
+        1,
+        2
+      ],
+      "line": "The garden on the right would make a lovely Christmas card. But there's a question the card can't answer. When did that snow fall?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Place the unanswered date question beside the white lawn.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "garden",
+        "state": "date",
+        "title": "Which garden?"
+      },
+      "assetChoice": "snow-observation"
+    },
+    {
+      "id": "snow-2-0",
+      "at": [
+        2,
+        0
+      ],
+      "line": "I took a photo. There's snow all over the step, and I can see today's date. Surely that settles it?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Show a dated Christmas Day photograph of prints on the front step.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "photo",
+        "state": 0,
+        "title": "The photo album"
+      }
+    },
+    {
+      "id": "snow-3-0",
+      "at": [
+        3,
+        0
+      ],
+      "line": "Turn the photo over. There's another picture of the same step from Christmas Eve. See the little paw prints? Same prints, same place.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Turn up the older photograph next to the same step; keep both sets of paw prints visible.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "photo",
+        "state": 1,
+        "title": "The photo album"
+      }
+    },
+    {
+      "id": "snow-3-1",
+      "at": [
+        3,
+        1
+      ],
+      "line": "The pictures fit a perfectly ordinary story. The snow fell yesterday and stayed put. They'd look much the same if a few fresh flakes had fallen between the photos. To tell those two stories apart, we'd need another observation.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Hold the unchanged marks while asking what happened between exposures.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "photo",
+        "state": 2,
+        "title": "The photo album"
+      }
+    },
+    {
+      "id": "snow-4-0",
+      "at": [
+        4,
+        0
+      ],
+      "line": "Hang on. If it snows at one station, can they really call it a white Christmas for the whole UK? Even if it's raining here?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Locate the two different questions on the outline of the UK.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_countries.geojson"
+      ],
+      "scene": {
+        "view": "uk",
+        "state": 0,
+        "title": "One observation"
+      }
+    },
+    {
+      "id": "snow-5-0",
+      "at": [
+        5,
+        0
+      ],
+      "line": "Put one pin on the map. It marks where snow was observed falling on the twenty-fifth. That single report can settle the UK question.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Seat one observation pin on the schematic UK map.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_countries.geojson"
+      ],
+      "scene": {
+        "view": "uk",
+        "state": 1,
+        "title": "One observation"
+      }
+    },
+    {
+      "id": "snow-5-1",
+      "at": [
+        5,
+        1
+      ],
+      "line": "Your street is the tiny circle over here. We've put nothing in it yet. You could be wiping rain off your glasses while somebody at the pin watches a flake land on their sleeve. Both accounts can be true.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Ring a second place without a report; keep the two locations separate.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_countries.geojson"
+      ],
+      "scene": {
+        "view": "uk",
+        "state": 2,
+        "title": "One observation"
+      }
+    },
+    {
+      "id": "snow-6-0",
+      "at": [
+        6,
+        0
+      ],
+      "line": "What if I nip out at nine, see green grass, then go back in to put the roast on? What goes in the book?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Mark 09:00 on the timeline.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "diary",
+        "state": 0,
+        "title": "The weather diary"
+      }
+    },
+    {
+      "id": "snow-7-0",
+      "at": [
+        7,
+        0
+      ],
+      "line": "At nine you can describe the ground you saw. Leave room for the rest of the day. Slide the clock to lunchtime. Now a flurry blows past the gate and the observer records it.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Slide the clock to lunchtime and add the flurry observation.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "diary",
+        "state": 1,
+        "title": "The weather diary"
+      }
+    },
+    {
+      "id": "snow-7-1",
+      "at": [
+        7,
+        1
+      ],
+      "line": "By the time you carry out the peelings the grass is green again. You and the observer looked in the same place. Your two visits happened to miss the bit in the middle.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Move on to 15:00 while preserving the middle entry.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "diary",
+        "state": 2,
+        "title": "The weather diary"
+      }
+    },
+    {
+      "id": "snow-8-0",
+      "at": [
+        8,
+        0
+      ],
+      "line": "Has that really happened on a Christmas Day? A white Christmas without snow to make a snowball?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Open an empty 2023 comparison with separate falling and lying rows.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas",
+        "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2024/will-it-be-a-white-christmas"
+      ],
+      "scene": {
+        "view": "bars",
+        "state": 0,
+        "title": "Station records"
+      }
+    },
+    {
+      "id": "snow-9-0",
+      "at": [
+        9,
+        0
+      ],
+      "line": "Open the records for twenty twenty-three. Eleven per cent of UK weather stations recorded snow falling on Christmas Day. Now look at the row for snow lying on the ground. Zero per cent reported it.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Reveal 11% falling and 0% lying on a common zero-to-hundred scale.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas",
+        "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2024/will-it-be-a-white-christmas"
+      ],
+      "scene": {
+        "view": "bars",
+        "state": 1,
+        "title": "Station records"
+      }
+    },
+    {
+      "id": "snow-9-1",
+      "at": [
+        9,
+        1
+      ],
+      "line": "Cover the falling row with your finger and you'd miss the reason that year counted. And that eleven per cent is a share of reporting stations. It doesn't tell us how much of Britain was coloured white.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Keep the reporting-station denominator beneath the values.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas",
+        "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2024/will-it-be-a-white-christmas"
+      ],
+      "scene": {
+        "view": "bars",
+        "state": 2,
+        "title": "Station records"
+      }
+    },
+    {
+      "id": "snow-10-0",
+      "at": [
+        10,
+        0
+      ],
+      "line": "What about the Christmas when people DID wake up to snow everywhere they looked? Would those rows swap places?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Change the year card to 2010 and label both fresh comparison rows.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas",
+        "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2024/will-it-be-a-white-christmas"
+      ],
+      "scene": {
+        "view": "bars",
+        "state": 0,
+        "title": "Station records"
+      }
+    },
+    {
+      "id": "snow-11-0",
+      "at": [
+        11,
+        0
+      ],
+      "line": "Look at twenty ten. Eighty-three per cent of stations reported snow lying on the ground. The other figure for that Christmas was nineteen per cent reporting snow or sleet falling.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Reveal 83% lying and 19% snow or sleet falling.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas",
+        "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2024/will-it-be-a-white-christmas"
+      ],
+      "scene": {
+        "view": "bars",
+        "state": 1,
+        "title": "Station records"
+      }
+    },
+    {
+      "id": "snow-11-1",
+      "at": [
+        11,
+        1
+      ],
+      "line": "Keep the word sleet on that second row. That's what the figure includes. The big bar tells us how widespread the covering was among stations. It can't tell you how much of that covering arrived while people were opening presents.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Keep sleet in the label and show the denominator beside both results.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas",
+        "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2024/will-it-be-a-white-christmas"
+      ],
+      "scene": {
+        "view": "bars",
+        "state": 2,
+        "title": "Station records"
+      }
+    },
+    {
+      "id": "snow-12-0",
+      "at": [
+        12,
+        0
+      ],
+      "line": "Try this one. Snow starts at one minute to midnight on Christmas Eve. I can see it from the window. Does it count?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Show 23:59 on the 24th and a falling flake.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "calendar",
+        "state": 0,
+        "title": "Midnight at the window"
+      }
+    },
+    {
+      "id": "snow-13-0",
+      "at": [
+        13,
+        0
+      ],
+      "line": "Keep watching the clock. If the last flake falls before midnight, you've witnessed Christmas Eve snow. If the observer still sees flakes coming down a minute into Christmas Day, there's evidence for the twenty-fifth.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Move from 23:59 on the 24th to 00:01 on the 25th with the same cloud.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "calendar",
+        "state": 1,
+        "title": "Midnight at the window"
+      }
+    },
+    {
+      "id": "snow-13-1",
+      "at": [
+        13,
+        1
+      ],
+      "line": "Same cloud, same place. The date beside the observation changes the answer. The grass doesn't have to change colour when the clock rolls over.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Hold the changed date with the observed flake.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "calendar",
+        "state": 2,
+        "title": "Midnight at the window"
+      }
+    },
+    {
+      "id": "snow-14-0",
+      "at": [
+        14,
+        0
+      ],
+      "line": "Then what does the little snow symbol on my Christmas forecast actually promise me?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Open with the snow symbol on the forecast card.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "forecast",
+        "state": 0,
+        "title": "Two kinds of evidence"
+      }
+    },
+    {
+      "id": "snow-15-0",
+      "at": [
+        15,
+        0
+      ],
+      "line": "Put the forecast beside the empty observation card. One shows what might happen. The other is for what someone actually records. You can't copy a snow symbol from one to the other in advance.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Set an unfilled observation card beside the symbol.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "forecast",
+        "state": 1,
+        "title": "Two kinds of evidence"
+      }
+    },
+    {
+      "id": "snow-15-1",
+      "at": [
+        15,
+        1
+      ],
+      "line": "And when you hear the UK result afterwards, listen for the place. A single observation can tell you the national answer. You'll still need a local report to know whether your own walk home was snowy.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Keep both records separate and ask which place the report describes.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "forecast",
+        "state": 2,
+        "title": "Two kinds of evidence"
+      }
+    },
+    {
+      "id": "snow-16-0",
+      "at": [
+        16,
+        0
+      ],
+      "line": "Last two cards. One garden has a snowman at breakfast. The other has bare paving at bedtime. I'd better ask to see the sky this time.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Set the snowman breakfast picture alongside the bare paving at bedtime.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "test",
+        "state": 0,
+        "title": "The last two cards"
+      }
+    },
+    {
+      "id": "snow-17-0",
+      "at": [
+        17,
+        0
+      ],
+      "line": "Lift the bedtime flap. It's eleven fifty-nine on Christmas night and the station observer sees a flake drift past the lamp. Put that card in the falling pile.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "Lift the bedtime flap to show the falling illuminated flake and the 25 December 23:59 record.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "test",
+        "state": 1,
+        "title": "The last two cards"
+      }
+    },
+    {
+      "id": "snow-17-1",
+      "at": [
+        17,
+        1
+      ],
+      "line": "Now lift the breakfast flap. There's the snowman, but all we've got is a photo. That one stays in the don't-know pile. Even a fine pair of coal eyes can't tell us when the snow fell.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "Mark the breakfast evidence time unknown and retain the snowman.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "test",
+        "state": 2,
+        "title": "The last two cards"
+      }
+    },
+    {
+      "id": "snow-17-2",
+      "at": [
+        17,
+        2
+      ],
+      "line": "Which card proves it snowed?",
+      "kind": "illustration",
+      "beat": "outro",
+      "action": "Compare the observed flake with unknown time of snowfall in the photo.",
+      "sources": [
+        "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas"
+      ],
+      "scene": {
+        "view": "test",
+        "state": 3,
+        "title": "The last two cards"
+      }
+    }
+  ]
+}

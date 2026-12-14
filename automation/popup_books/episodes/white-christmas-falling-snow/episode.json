@@ -1,0 +1,298 @@
+{
+  "publication_date": "2026-12-14",
+  "title": [
+    "White",
+    "Christmas"
+  ],
+  "hashtags": [
+    "WhiteChristmas",
+    "UKWeather"
+  ],
+  "search_phrase": "christmas day uk snow forecast",
+  "dialogue": [
+    [
+      "It’s snowing! Which garden gets a white Christmas?",
+      "I'd pick the white lawn."
+    ],
+    [
+      "The green one has the evidence. See that flake fall?",
+      "These are model weather stations on Christmas Day. The observer on the left has seen snow falling. That's enough for the Met Office definition, even if it melts the moment it lands.",
+      "The garden on the right would make a lovely Christmas card. But there's a question the card can't answer. When did that snow fall?"
+    ],
+    [
+      "I took a photo. There's snow all over the step, and I can see today's date. Surely that settles it?"
+    ],
+    [
+      "Turn the photo over. There's another picture of the same step from Christmas Eve. See the little paw prints? Same prints, same place.",
+      "The pictures fit a perfectly ordinary story. The snow fell yesterday and stayed put. They'd look much the same if a few fresh flakes had fallen between the photos. To tell those two stories apart, we'd need another observation."
+    ],
+    [
+      "Hang on. If it snows at one station, can they really call it a white Christmas for the whole UK? Even if it's raining here?"
+    ],
+    [
+      "Put one pin on the map. It marks where snow was observed falling on the twenty-fifth. That single report can settle the UK question.",
+      "Your street is the tiny circle over here. We've put nothing in it yet. You could be wiping rain off your glasses while somebody at the pin watches a flake land on their sleeve. Both accounts can be true."
+    ],
+    [
+      "What if I nip out at nine, see green grass, then go back in to put the roast on? What goes in the book?"
+    ],
+    [
+      "At nine you can describe the ground you saw. Leave room for the rest of the day. Slide the clock to lunchtime. Now a flurry blows past the gate and the observer records it.",
+      "By the time you carry out the peelings the grass is green again. You and the observer looked in the same place. Your two visits happened to miss the bit in the middle."
+    ],
+    [
+      "Has that really happened on a Christmas Day? A white Christmas without snow to make a snowball?"
+    ],
+    [
+      "Open the records for twenty twenty-three. Eleven per cent of UK weather stations recorded snow falling on Christmas Day. Now look at the row for snow lying on the ground. Zero per cent reported it.",
+      "Cover the falling row with your finger and you'd miss the reason that year counted. And that eleven per cent is a share of reporting stations. It doesn't tell us how much of Britain was coloured white."
+    ],
+    [
+      "What about the Christmas when people DID wake up to snow everywhere they looked? Would those rows swap places?"
+    ],
+    [
+      "Look at twenty ten. Eighty-three per cent of stations reported snow lying on the ground. The other figure for that Christmas was nineteen per cent reporting snow or sleet falling.",
+      "Keep the word sleet on that second row. That's what the figure includes. The big bar tells us how widespread the covering was among stations. It can't tell you how much of that covering arrived while people were opening presents."
+    ],
+    [
+      "Try this one. Snow starts at one minute to midnight on Christmas Eve. I can see it from the window. Does it count?"
+    ],
+    [
+      "Keep watching the clock. If the last flake falls before midnight, you've witnessed Christmas Eve snow. If the observer still sees flakes coming down a minute into Christmas Day, there's evidence for the twenty-fifth.",
+      "Same cloud, same place. The date beside the observation changes the answer. The grass doesn't have to change colour when the clock rolls over."
+    ],
+    [
+      "Then what does the little snow symbol on my Christmas forecast actually promise me?"
+    ],
+    [
+      "Put the forecast beside the empty observation card. One shows what might happen. The other is for what someone actually records. You can't copy a snow symbol from one to the other in advance.",
+      "And when you hear the UK result afterwards, listen for the place. A single observation can tell you the national answer. You'll still need a local report to know whether your own walk home was snowy."
+    ],
+    [
+      "Last two cards. One garden has a snowman at breakfast. The other has bare paving at bedtime. I'd better ask to see the sky this time."
+    ],
+    [
+      "Lift the bedtime flap. It's eleven fifty-nine on Christmas night and the station observer sees a flake drift past the lamp. Put that card in the falling pile.",
+      "Now lift the breakfast flap. There's the snowman, but all we've got is a photo. That one stays in the don't-know pile. Even a fine pair of coal eyes can't tell us when the snow fell.",
+      "Which card proves it snowed?"
+    ]
+  ],
+  "opening_sound": "click",
+  "closing_question": "Which card proves it snowed?",
+  "sound_design": {
+    "version": 1,
+    "delivery": "conversational",
+    "cues": [
+      {
+        "line": "Turn the photo over. There's another picture of the same step from Christmas Eve. See the little paw prints? Same prints, same place.",
+        "effect": "rustle",
+        "offset_seconds": 0,
+        "action": "Observer turns over the dated photo."
+      },
+      {
+        "line": "Put one pin on the map. It marks where snow was observed falling on the twenty-fifth. That single report can settle the UK question.",
+        "effect": "click",
+        "offset_seconds": 0,
+        "action": "A pin seats in the map."
+      },
+      {
+        "line": "Lift the bedtime flap. It's eleven fifty-nine on Christmas night and the station observer sees a flake drift past the lamp. Put that card in the falling pile.",
+        "effect": "rustle",
+        "offset_seconds": 0,
+        "action": "Bedtime flap lifts to reveal a lit lamp and falling flake."
+      }
+    ]
+  },
+  "youtube_short": {
+    "title": "What Actually Counts as a White Christmas in the UK?",
+    "description": "One garden has falling snow while the other has a white lawn. Try the Met Office test on two Christmas Day observations.\n\nShared fence · Original What10Things winter garden illustration · What10Things project artwork · https://github.com/What10Things/what10things",
+    "hashtags": [
+      "WhiteChristmas",
+      "UKWeather"
+    ],
+    "pair_indices": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "cover": {
+      "headline_lines": [
+        "WHICH GARDEN",
+        "COUNTS?"
+      ],
+      "label": "WHITE CHRISTMAS"
+    }
+  },
+  "trend": {
+    "query": "christmas day uk snow forecast",
+    "source": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+    "region": "GB",
+    "full_evidence": "research.json"
+  },
+  "sources": [
+    "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas",
+    "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2024/will-it-be-a-white-christmas",
+    "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_countries.geojson"
+  ],
+  "source_evidence": [
+    {
+      "source": "https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2024/will-it-be-a-white-christmas",
+      "turns": [
+        1,
+        3,
+        5,
+        7,
+        13,
+        15,
+        17
+      ],
+      "support": "UK criterion is an observation of falling snow in the 24 hours of 25 December by an official Met Office observer or station. All model gardens, pins, photos and clock examples are invented applications, not actual weather reports."
+    },
+    {
+      "source": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas",
+      "turns": [
+        9,
+        11
+      ],
+      "support": "2023 shares of reporting stations for falling and lying are 11% and none respectively. For 2010, 83% reported lying snow and 19% falling snow OR sleet. Keep both series labelled and on a common 0–100% scale; no map-area inference."
+    },
+    {
+      "source": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_countries.geojson",
+      "turns": [
+        4,
+        5
+      ],
+      "support": "UK Admin-0 country geometry from Natural Earth v5.1.2, 1:50m. Public domain under https://www.naturalearthdata.com/about/terms-of-use/ . All 23 polygon rings retained, projected and simplified to a 0.42-pixel tolerance for this illustration. Two original hypothetical UK observation points. On-screen credit in each map scene: Map: Natural Earth."
+    }
+  ],
+  "editing_trial": "First flake moves above a bare lawn on “It’s snowing!” Hold that comparison while the observation card turns at the first answer. Reward the second question by turning over a photograph, then apply the rule to both final cards. Measure actual cues and examine each edition without its title.",
+  "opening_options": [
+    {
+      "chosen": true,
+      "type": "Mid-action prediction",
+      "line": "It’s snowing! Which garden gets a white Christmas?",
+      "picture": "A flake drops through the left station garden above green grass; opposite, white snow already lies on the ground under a still sky.",
+      "sound": "Paper observation shutter clicks open as the falling flake crosses its edge.",
+      "clue_2s": "Falling flake above bare grass; still air above snow.",
+      "change_5s": "Keep both gardens in shot; the official observer turns the falling-snow card on the left.",
+      "answer_10s": "New snow observed falling on Christmas Day counts even on bare grass. Old cover alone supplies no evidence of snowfall that day.",
+      "payoff": "Classify two Christmas station records from the sky and the observation time; then check what the snowy ground alone could tell us.",
+      "score": [
+        23,
+        19,
+        19,
+        15,
+        15,
+        4
+      ],
+      "total": 95,
+      "research_basis": {
+        "source": "InayaFlow @what10things account caption read on 14 December 2026, https://www.tiktok.com/@what10things/video/7715511079958449447 ; owner’s 13 December Geminids screening feedback.",
+        "observation": "The Spurs caption names the pitch and asks where it goes (199 public views; sample median 193 across ten posts). A visible event and a named subject were missing from the Geminids question according to Will. Caption counts do not measure spoken performance or retention.",
+        "application": "Start with 'It’s snowing!' on actual falling motion over the green garden. The contrasting snowy garden gives the viewer a plausible wrong prediction. Keep both in view for the observer’s card turn, then ask what the ground can actually prove."
+      }
+    },
+    {
+      "chosen": false,
+      "type": "Time boundary",
+      "line": "Can one minute change a white Christmas?",
+      "picture": "Flake crosses a dated observation window while a date wheel clicks from 24 to 25 December.",
+      "sound": "Single calendar click.",
+      "clue_2s": "Date wheel and descending flake.",
+      "change_5s": "Compare the same two windows a minute apart.",
+      "answer_10s": "Which day the falling snow was observed changes the record.",
+      "payoff": "Turn over the two day cards to classify the observation.",
+      "score": [
+        21,
+        19,
+        17,
+        14,
+        14,
+        4
+      ],
+      "total": 89
+    },
+    {
+      "chosen": false,
+      "type": "Contradiction",
+      "line": "Can Christmas be white on a green lawn?",
+      "picture": "A dark falling flake shadow passes across green paper turf beneath an official observing post.",
+      "sound": "Shutter flick.",
+      "clue_2s": "Green grass under a falling flake.",
+      "change_5s": "Official observation tab turns while ground stays green.",
+      "answer_10s": "Observed falling snow can qualify before it settles.",
+      "payoff": "Explain the 2023 split between 11% falling and zero reporting lying snow.",
+      "score": [
+        21,
+        18,
+        19,
+        15,
+        15,
+        3
+      ],
+      "total": 91
+    },
+    {
+      "chosen": false,
+      "type": "Evidence test",
+      "line": "Does a snowy Christmas photo prove it snowed?",
+      "picture": "A paper photo of white ground slides across the book while a corner hides its timestamp.",
+      "sound": "Photo slides to a stop.",
+      "clue_2s": "Still image shows cover only.",
+      "change_5s": "Lift the photo to show snowfall the night before.",
+      "answer_10s": "A still of snow on the ground cannot establish that it fell that day.",
+      "payoff": "Pair the photograph with an official time-stamped observation.",
+      "score": [
+        20,
+        18,
+        18,
+        15,
+        14,
+        4
+      ],
+      "total": 89
+    },
+    {
+      "chosen": false,
+      "type": "Historical reveal",
+      "line": "How did Christmas 2023 turn white without snow on the ground?",
+      "picture": "Two labelled 2023 station-percentage counters; the falling counter starts changing above the still zero lying counter.",
+      "sound": "Soft counter click.",
+      "clue_2s": "Different labels and units visible.",
+      "change_5s": "Falling reaches eleven per cent as lying remains zero.",
+      "answer_10s": "The Met Office recorded falling snow at 11% of stations and lying snow at none.",
+      "payoff": "Show why these two measurements can diverge in either direction using 2010's separate readings.",
+      "score": [
+        19,
+        17,
+        16,
+        14,
+        15,
+        4
+      ],
+      "total": 85
+    }
+  ],
+  "role_assignments": {
+    "script": "Open by naming the falling snow, give the green garden answer on the first reply, and ask when the old snow fell. Separate the official UK test from a local or model observation. Keep official station figures as labelled. Check the chosen Short standalone and the actual duration of the two-voice exchange.",
+    "director": "Show a moving flake over green grass on “It’s snowing!”, then turn the observation card on the green side. Keep the snowy lawn and still air visible. At the payoff show the actual flake by the lamp with 23:59 on 25 December, then the snowman photo without evidence of snowfall that day. Inspect each clause at phone size.",
+    "sound": "Give the hook delighted surprise and let the second voice answer the prediction warmly. Preserve distinct licensed English voices and natural breath groups. Verify performance on actual playback; match rustles to card movements and assess the true peak on each encoded edition separately.",
+    "edit": "Keep complete pairs including the evidence at the green lawn, previous-evening photo, national observation and last two-card test. Verify adjacent lines and screen both native cuts.",
+    "captions": "Keep the closing question on one card and preserve the phrase snow or sleet on the 2010 comparison.",
+    "packaging": "Use each edition’s actual visible IDs to run credits.mjs and inspect final caption.txt."
+  },
+  "planned_bank_ids": {
+    "tiktok": [
+      "commissioned-8acfcb38d92faf792b09e8304784f4a1b6600474b9c6c853ae698cfddf61932c"
+    ],
+    "youtube_short": [
+      "commissioned-8acfcb38d92faf792b09e8304784f4a1b6600474b9c6c853ae698cfddf61932c"
+    ]
+  },
+  "bank_credits": {
+    "tiktok": "Shared fence · Original What10Things winter garden illustration · What10Things project artwork · https://github.com/What10Things/what10things",
+    "youtube_short": "Shared fence · Original What10Things winter garden illustration · What10Things project artwork · https://github.com/What10Things/what10things"
+  }
+}

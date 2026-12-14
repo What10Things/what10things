@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "id": "snow-observation",
+  "brief": {
+    "id": "snow-observation",
+    "query": "two neighbouring winter gardens observing falling snow beside settled snow",
+    "action": "Compare two staged British gardens: on the left the green lawn is exposed below a moving snowflake; on the right the lawn has a white blanket without falling snow.",
+    "kind": "scene",
+    "queries": [
+      "snow covered garden",
+      "terraced garden snow",
+      "bare winter lawn snow falling"
+    ],
+    "mustShow": [
+      "bare green grass on the left",
+      "lying snow on right",
+      "dark areas above both lawns where falling or absent flakes can be seen",
+      "clear space for caption"
+    ],
+    "dataClass": "local",
+    "directions": [
+      "Two facing terraced houses share a back fence; compare the lawns side by side.",
+      "Look directly over two gardens from above, showing footprints on one side.",
+      "An observer’s field notebook with adjacent large window frames, matching rulers and opposing ground states."
+    ]
+  },
+  "directions": [
+    "Two facing terraced houses share a back fence; compare the lawns side by side.",
+    "Look directly over two gardens from above, showing footprints on one side.",
+    "An observer’s field notebook with adjacent large window frames, matching rulers and opposing ground states."
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Shared fence",
+      "view": "Eye-level continuous back gardens",
+      "ext": "svg",
+      "source": "Original What10Things winter garden illustration",
+      "license": "What10Things project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "8acfcb38d92faf792b09e8304784f4a1b6600474b9c6c853ae698cfddf61932c",
+      "id": "option-1",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/8acfcb38d92faf792b09e8304784f4a1b6600474b9c6c853ae698cfddf61932c.svg"
+    },
+    {
+      "label": "Looking straight down",
+      "view": "Bird’s-eye winterside paired plots",
+      "ext": "svg",
+      "source": "Original What10Things winter garden illustration",
+      "license": "What10Things project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "e26bde06c7cb7c06ed942642e22542a876e055efb261731c88109a94e487e51b",
+      "id": "option-2",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/e26bde06c7cb7c06ed942642e22542a876e055efb261731c88109a94e487e51b.svg"
+    },
+    {
+      "label": "Two observation slips",
+      "view": "Weather notebook with stacked exposure windows",
+      "ext": "svg",
+      "source": "Original What10Things winter garden illustration",
+      "license": "What10Things project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "28512ef56fb23534956ea13f66fc10dbd375646845aa671a06d3157c26af0d0a",
+      "id": "option-3",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/28512ef56fb23534956ea13f66fc10dbd375646845aa671a06d3157c26af0d0a.svg"
+    }
+  ],
+  "sheet": "files/f162bdc567f57f714987348ab85b3f7cb7261bc84a44d0247aad6e60277e8b2b.png",
+  "rejection": "No bank match for the requested subject and asset type.",
+  "selection": {
+    "candidateId": "option-1",
+    "assetId": "commissioned-8acfcb38d92faf792b09e8304784f4a1b6600474b9c6c853ae698cfddf61932c",
+    "reason": "Two equally sized houses make these recognisable neighbouring gardens even at phone size. One indigo sky leaves room for moving white flakes over bare grass and still air above the snowy lawn. The overhead view makes height ambiguous; the stacked windows divide attention vertically.",
+    "from": "generated",
+    "reviewRevision": "9cdf4d25c7a9b776e0665746d7d22854a0f54088813ee35c8e8e6a5e65b98fc6",
+    "sha256": "8acfcb38d92faf792b09e8304784f4a1b6600474b9c6c853ae698cfddf61932c"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": null,
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "a3a3f5ffae3d9adecdac6393a392940f207a95a1328938b085e1d3479d27b8ff"
+}

@@ -1,0 +1,181 @@
+{
+  "slug": "white-christmas-falling-snow",
+  "publication_date": "2026-12-14",
+  "research_window": "2026-12-14 00:05–00:09 UTC",
+  "selection": "Topically direct verified Google GB demand. TikTok returns related seeded terms, but the non-personalised list of twenty contained no matching unseeded weather query. Other high-volume searches were live fixtures, which do not verify a particular on-pitch incident. This episode explains the definition and makes no forecast for 25 December 2026.",
+  "google": {
+    "url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+    "region": "GB",
+    "window_hours": 24,
+    "rows": 353,
+    "selected_query": "christmas day uk snow forecast",
+    "search_volume_lower_bound": 20000,
+    "tied_volume_rank": 11,
+    "growth_percent": 1000,
+    "active_at_read": true,
+    "rss_url": "https://trends.google.com/trending/rss?geo=GB",
+    "rss_items": 10,
+    "selected_query_in_rss": false,
+    "top_by_volume": [
+      {
+        "query": "palace vs man utd",
+        "lower_bound": 500000
+      },
+      {
+        "query": "arsenal vs bournemouth",
+        "lower_bound": 200000
+      },
+      {
+        "query": "lee majors",
+        "lower_bound": 100000
+      },
+      {
+        "query": "coventry vs aston villa",
+        "lower_bound": 100000
+      },
+      {
+        "query": "bbc sports personality of the year 2026",
+        "lower_bound": 100000
+      },
+      {
+        "query": "hibernian f.c. vs rangers f.c.",
+        "lower_bound": 100000
+      },
+      {
+        "query": "real madrid vs osasuna",
+        "lower_bound": 50000
+      },
+      {
+        "query": "ind vs sl",
+        "lower_bound": 50000
+      },
+      {
+        "query": "sunderland vs nottm forest",
+        "lower_bound": 50000
+      },
+      {
+        "query": "brighton vs everton",
+        "lower_bound": 50000
+      }
+    ]
+  },
+  "tiktok_discovery": {
+    "source": "https://business-api.tiktok.com/open_api/v1.3/discovery/search/recommend/",
+    "seeded": [
+      {
+        "seed": "white christmas",
+        "id": "20261214000634A90F55F61130549DFA34",
+        "returned": [
+          "White christmas tree",
+          "white christmas",
+          "white christmas song",
+          "White christmas nails",
+          "white christmas 1954",
+          "white christmas movie",
+          "white christmas aesthetic",
+          "white christmas uk",
+          "im mister white christmas",
+          "white christmas nails square",
+          "white christmas karaoke",
+          "white christmas bing crosby",
+          "white christmas book",
+          "white fox christmas hoodie",
+          "white christmas michael buble",
+          "white christmas lyrics",
+          "white christmas otis redding",
+          "white christmas bedroom",
+          "red and white christmas decor",
+          "white christmas decoration"
+        ]
+      },
+      {
+        "seed": "christmas day snow forecast",
+        "id": "20261214000858EE40C6A72FE96387532F",
+        "returned": [
+          "uk snow forecast warns new year revellers",
+          "snow forecast for uk in 2 weeks",
+          "snow uk weather forecast",
+          "snow forecast for uk in 2 weeks 2026",
+          "uk snow forecast",
+          "uk weather maps show heavy snow forecast",
+          "carlow weather forecast today",
+          "weather forecast uk snow",
+          "weather forecast uk today",
+          "snow forecast january 7th",
+          "snow weather forecast",
+          "snow uk forecast",
+          "snow in uk forecast",
+          "val thorens snow forecast",
+          "snow forecast europe",
+          "met office maps forecast heavy snow",
+          "uk snowfall forecast by met office",
+          "weather forecast uk",
+          "bbc weather forecast snow",
+          "bbc weather forecast"
+        ]
+      }
+    ],
+    "unseeded": {
+      "request_id": "20261214000802056ADCAB21335F2508F6",
+      "total": 20,
+      "matching_weather_query": false
+    },
+    "region": null,
+    "volume": null
+  },
+  "inayaflow": {
+    "account_sample_count": 10,
+    "account_median_views": 193,
+    "caption_observation": {
+      "first_line": "The Pitch That Parks — Where do Spurs park the pitch?",
+      "caption": "The Pitch That Parks — Where do Spurs park the pitch? #What10Things #ThePitchThatParks",
+      "views": 199,
+      "times_typical": 1,
+      "posted": "2026-12-04",
+      "hashtags": [
+        "what10things",
+        "thepitchthatparks"
+      ],
+      "url": "https://www.tiktok.com/@what10things/video/7715511079958449447"
+    },
+    "niche_sample_count": 49,
+    "niche": "Facts and explainers",
+    "last_collected": "2026-12-09",
+    "window_days": 7,
+    "question_openings": 7,
+    "limits": "Caption observations, public views and stored niche patterns. No spoken-hook or retention evidence from this connector."
+  },
+  "other": {
+    "paper_search_run": "https://github.com/What10Things/what10things/actions/runs/49095268621",
+    "paper_search_error": "TikTok returned no search terms, API code 40105",
+    "dropbox": "No owner query exports in /What10Things; root listing checked.",
+    "vidiq": "Prior cached 12 December 23:44 UTC keyword research. Today’s usage list showed 5 credits for that call, 0 additional discovery charges. No current vidIQ volume asserted."
+  },
+  "duplicates": {
+    "buffer_records": 67,
+    "native_posts": 37,
+    "existing_files": "episode catalogue, paper_shorts batches and Dropbox media checked",
+    "related_but_distinct": [
+      "Weather warning colours",
+      "Ensemble freeze forecast",
+      "Rain on the radar, dry at the bus stop"
+    ]
+  },
+  "claims_and_geometry": [
+    {
+      "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas",
+      "demonstrations": "Official observer/automated station, falling vs lying, 25 December. 2023 reported falling at 11% of stations; zero reported lying. In 2010 83% reported lying and 19% snow or sleet falling. Percentages concern stations; illustrative garden scenes are invented and no actual site is identified."
+    },
+    {
+      "url": "https://www.metoffice.gov.uk/api/assets/file/factsheet_5_white_christmas_2025pdf?prefix=assets",
+      "demonstrations": "Page 13 describes observation changes. Modern rule requires observed snow. Preserve historical snow-or-sleet labels; do not treat the two percentages as disjoint groups of stations."
+    }
+  ],
+  "ledger": {
+    "ideas": 110,
+    "fresh_google_seed_records": 4,
+    "added_today": 4,
+    "unselected_ideas_pending_verification": true
+  },
+  "editing_trial": "Play the question over a recognisable descending flake. Hold the same grass/old-cover comparison until the observer’s card changes, then use the timestamp to turn prediction into a test. Record the first answer and the question it raises separately."
+}

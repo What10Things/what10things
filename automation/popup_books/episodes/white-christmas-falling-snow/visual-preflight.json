@@ -1,0 +1,13 @@
+{
+  "stage": "Storyboard only, 14 December 2026. The shot starts in this test use evenly spaced fixture cues. Posting timestamps, narration alignment, final captions and encoded artwork remain unobserved.",
+  "bank_search": "Garden, winter, snow, observation, station and weather searches did not reveal two matched gardens showing independent falling and lying states. Ordered winter-garden and snow-observation lookup returned no sequence.",
+  "options": {
+    "manual_artwork": true,
+    "first_attempt": "First SVG view rejected by the asset validator for live text. Removed live SVG text; type is set by the shot director.",
+    "final_reviewed_candidates": 3,
+    "decision": "Reviewed the sheet at phone size. Shared fence puts bare grass and lying snow on one horizon, with matching houses for reference. The overhead alternative obscures descent and stacked windows make comparison slower.",
+    "revision": "9cdf4d25c7a9b776e0665746d7d22854a0f54088813ee35c8e8e6a5e65b98fc6"
+  },
+  "artwork_check": "Rendered one static frame from each of 30 shot cues through the production director adapter. Refined the map to 1:50m geometry, placed the UK outline and its islands fully inside the map panel, credited Natural Earth, and retained the two hypothetical sites. Added a dark ground behind flakes on the diary and midnight pages. These are source-stage checks.",
+  "pending": "Check every edition against its encoded bytes with the selected narration, captions and actual timing. Test the spoken hook without its title, first answer, new question, bedtime payoff, credits and each audio cue."
+}
