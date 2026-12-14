@@ -159,6 +159,11 @@ def render(episode, model_dir, output_dir):
             chunks.extend([take, gap])
             position += len(take) + len(gap)
         turns.append([turn_start, (position - len(gap)) / RATE])
+    finish_mix(episode, design, chunks, turns, cues,
+               {"delivery": delivery, "voices": list(VOICE_NAMES)}, output_dir)
+
+
+def finish_mix(episode, design, chunks, turns, cues, metadata, output_dir):
     # Include just enough tail for the final word's release.
     chunks.append(np.zeros(round(.35 * RATE), dtype=np.float32))
     samples = np.concatenate(chunks)
@@ -170,6 +175,6 @@ def render(episode, model_dir, output_dir):
         out.setparams((1, 2, RATE, 0, "NONE", "not compressed"))
         out.writeframes(np.rint(samples).astype("<i2").tobytes())
     timing = {"turns": turns, "cues": cues, "duration": len(samples) / RATE,
-              "sound_design": {"version": 1, "delivery": delivery, "voices": list(VOICE_NAMES), "effects": effects}}
+              "sound_design": {"version": 1, **metadata, "effects": effects}}
     (output_dir / "timing.json").write_text(json.dumps(timing, indent=2) + "\n", encoding="utf-8")
     print(f"Mixed {len(cues)} lines and {len(effects)} action cues in {timing['duration']:.3f}s")
