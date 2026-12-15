@@ -1,6 +1,6 @@
 {
   "publication_date": "2026-12-15",
-  "status": "opening approved; awaiting renderer preflight",
+  "status": "opening approved; full render held",
   "tiktok": {
     "render": null,
     "receipt": null
@@ -9,7 +9,7 @@
     "render": null,
     "receipt": null
   },
-  "reason": "Full production requires a passing preflight on the selected renderer and independent screening of both exact cuts.",
+  "reason": "Most recent Mainbuyer2 root reading is above the owner’s 90% use limit. No independent capacity reading for the target workspace or Docker. The approved two-turn fixture passed the production mixer locally, pending verification on an eligible production runner.",
   "narration": {
     "provider_required": "ElevenLabs",
     "model_candidate": "eleven_v4",
@@ -28,13 +28,15 @@
   "renderer": {
     "last_guard_url": "https://github.com/What10Things/mainbuyer/actions/runs/49171027501",
     "last_report_utc": "2026-12-13T22:13:59Z",
-    "root_percent_used": 97,
-    "root_gib_free": 3.6,
+    "root_percent_used": 92,
     "current_target_and_docker_reading": null,
-    "heavy_preview_started": false
+    "heavy_preview_started": false,
+    "latest_root_measurement_utc": "2026-12-15T14:11:36Z",
+    "root_free_reported": "9.2G in df -h /",
+    "latest_measurement_url": "https://github.com/What10Things/mainbuyer/actions/runs/49559470206/job/152594906946"
   },
   "series_brief_decision": "Retain the title-hidden moving-event test. The Geminids script scored 96/100 but Will could not identify the event in the opening. The approved phone-stand repair also motivates keeping the same physical reference through the reveal. No new posting cut was observed to justify promoting a new series-wide rule.",
-  "resume": "On a same-date retry, use this branch. Verify included rates, licence and eligibility in the live workspace, pass a real listening test and timed-manifest check, then verify actual workspace and Docker capacity before rendering. Use the same reviewed ElevenLabs takes for both cuts. No catch-up.",
+  "resume": "Reuse both approved takes. Verify runner and Docker space, execute the two-turn check on the selected runner, then obtain remaining narration and independently screen both editions before release.",
   "editing_trial": {
     "evidence": "Previous timecoded radar and forecast comparison in the Geminids audience-comparison record. At about 54 and 50 hours, both retained 5% at 20 seconds despite different earlier curves. These observational figures do not isolate the effect of an edit.",
     "keep": "Leave the ball and both corner flags visible so the viewer can track the decision.",
