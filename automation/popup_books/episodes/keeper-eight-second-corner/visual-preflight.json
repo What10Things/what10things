@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-15",
+  "stage": "unencoded local art preflight",
+  "query": {
+    "id": "keeper-catches-ball",
+    "query": "football goalkeeper catching a ball",
+    "action": "Face a football goalkeeper on a model pitch with both padded gloves ready to catch the incoming ball at chest height; animate the ball separately.",
+    "kind": "cutout",
+    "queries": [
+      "goalkeeper gloved hands",
+      "football goalkeeper save",
+      "goalkeeper",
+      "football stadium"
+    ],
+    "mustShow": [
+      "goalkeeper in football kit",
+      "two padded gloves open at chest height",
+      "gap for incoming ball"
+    ],
+    "dataClass": "local",
+    "directions": [
+      "Face the keeper from the goalmouth with separated gloves",
+      "Show a leaping keeper reaching across goal in profile",
+      "Frame the gloved arms at chest height from the shooter's view"
+    ]
+  },
+  "bank_matches": {
+    "sheet": "files/4a5c103799410b82632d752e7952769d82fde858287abb028aad981cf2d1b5ef.png",
+    "ids": [
+      "people-sports-fan-section"
+    ],
+    "reason": "The phone-size sheet shows cheering spectators; no keeper, gloves or catch position."
+  },
+  "sequence_check": "sequenceAssets(\"goalkeeper-catch\") returned 0; plotted the catch, hold, award and corner directly.",
+  "options_received": 3,
+  "options_seen_at_phone_size": 3,
+  "manual_artwork": true,
+  "selected": {
+    "candidateId": "option-1",
+    "assetId": "commissioned-dd2e7b6d4079681d84b988acc9b8e2089fb3451de248f4ad1caec8940c193d80",
+    "reason": "At phone size the two pale gloves frame the arriving ball and the planted boots leave it clear that the keeper stays on the pitch. The dive would need a landing; the tighter crop hides the pitch position.",
+    "from": "generated",
+    "reviewRevision": "668d4a7a24c02b7077b48c041fef50d0b6f79a632e37af1ff43ffb79829a422e",
+    "sha256": "dd2e7b6d4079681d84b988acc9b8e2089fb3451de248f4ad1caec8940c193d80"
+  },
+  "role": "director",
+  "clause": "He caught it! How’s that a corner?",
+  "observations": [
+    "Local shot samples at 0.0, 4.0 and 9.0 seconds showed an incoming ball, ball centred between gloves and referee pointing to the same left side. The right-side example moves the keeper and the choice of corner together. Both flags keep their screen positions.",
+    "At phone size the raised hand reads as a signal; the separate clock carries the precise elapsed time. Count discrete fingers and screen the referee/clock/word sync on both encodes before considering release.",
+    "Removed a foreground referee from the hand close-up after sampling to keep that enlargement isolated.",
+    "Rescaled the goalkeeper and widened the projected penalty area. The six-state rescreen via the real selected-asset draw path shows the boots and ball inside the front line, a visible strip of grass between the boots and line, the goal larger behind him, and the same flags across the left/right test."
+  ],
+  "credit_by_planned_edition": {
+    "tiktok": "What10Things studio · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+    "shorts": "What10Things studio · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things"
+  },
+  "planned_visible_ids": [
+    "commissioned-dd2e7b6d4079681d84b988acc9b8e2089fb3451de248f4ad1caec8940c193d80"
+  ],
+  "encoded_visible_ids": null,
+  "limits": "No measured speech or posting bytes. First frame and cue times are provisional. No audio or actual edition has been screened."
+}
