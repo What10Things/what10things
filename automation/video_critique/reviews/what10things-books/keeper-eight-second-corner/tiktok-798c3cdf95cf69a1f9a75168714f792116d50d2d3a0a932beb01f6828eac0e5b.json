@@ -1,0 +1,637 @@
+{
+  "series": "what10things-books",
+  "episode": "keeper-eight-second-corner",
+  "edition": "tiktok",
+  "sha256": "798c3cdf95cf69a1f9a75168714f792116d50d2d3a0a932beb01f6828eac0e5b",
+  "head_sha": "0ab92ff97dc3d3a532f97faf7396dc663ec86581",
+  "run_id": 49615439565,
+  "run_attempt": 1,
+  "duration_s": 281.2,
+  "promise": "Show how a keeper who catches the ball can give away a corner without it going out, and let the viewer pick the correct flag.",
+  "review_method": "Viewed the anonymous master before script, title or metadata. First ten seconds at 225 px wide, one frame per second. Rechecked the arriving ball at 12 samples per second. Surveyed the full master at 11-second intervals, first 50 seconds and final 33 seconds at two-second intervals, and specific frames at 38, 43, 46, 48, 50, 52, 54, 56, 64, 72, 81, 86, 137, 151, 155, 157, 158.5, 160, 161, 162, 163, 166, 170, 181, 197, 203, 224, 229, 233, 237, 244, 250, 261 and 278.6 seconds. After the blind read, matched hashes, looked up the cited IFAB laws, ran the bank credit generator, compared the posting caption and inspected the previous hash-bound critiques, the current QA and independent audio evidence.",
+  "limitations": [
+    "Reduced frames viewed in sequence with selective finer sampling. No continuous playback, physical phone, platform interface or audience-retention data. Viewer effects below are editorial judgements.",
+    "Human performance and audio-to-picture playback at this final encoding were unavailable. The video tool recorded playable samples but the model received an audio-input-omitted notice.",
+    "Two no-charge audio-language reviewers provided intelligible wording and some control recognition but failed to reliably distinguish natural intonation from mechanically flattened controls and single from multiple voices. Both multimodal opening checks explicitly declined to judge vocal delivery. Their other claims about voice or absence of distortion are not trusted as a listening verdict.",
+    "Isolated UTMOS22 Strong scores predict synthetic-speech quality rather than the intended emotion. The model detects the pitch-flattening stress control but its Piper/ElevenLabs preference differs from the owner’s listening.",
+    "Audio-to-picture proof must come from the separately recorded fresh visual checks."
+  ],
+  "decision": "revise",
+  "brief_decision": "Hold this exact master for a real listening check. The previous picture defects are resolved, and the encoded dialogue, levels and provider records support a listening pass on these existing bytes. No new render is prescribed. Retain the moving catch and physically staged recovery. For a future comparable scene, make the first visible signal easier to spot. The already-approved audition is a casting reference.",
+  "hook_review": {
+    "spoken_opening": "He caught it! How’s that a corner?",
+    "first_frame": "An incoming ball low to the left of a purple keeper, gloves open in front of the goal. The catch is identifiable before the timer appears.",
+    "listening_evidence": "Direct audio return was omitted. Quoted words are supported by burned captions and the independently transcribed encoded audio. The question ends at 2.34 s. Its timing, the voice IDs and the owner’s approval of the private audition are distinct from a finished-master performance judgement.",
+    "first_answer": {
+      "at_s": 8.75,
+      "observed": "The eight-second release rule is transcribed by 7.22 s. At 8.75 s the clock has frozen at 8.1, the official points and Corner awarded is on screen. The spoken consequence completes at 11.36 s."
+    },
+    "reason_to_stay": {
+      "at_s": 11.912,
+      "observed": "Where did it go out? The familiar deflection over the goal line is compared with the ball still in the gloves. The next actual prediction is which touch starts the count."
+    },
+    "payoff": {
+      "at_s": 263,
+      "observed": "The keeper remains in possession on the other side of the goal. A dotted line now reaches the right flag, reversing the earlier left-flag example. The final recap ties control, delay and position together."
+    }
+  },
+  "findings": [
+    {
+      "id": "opening-award",
+      "role": "director",
+      "at_s": 8.75,
+      "observed": "The incoming ball moves from lower left and stops in the gloves at about half a second. The timer begins on control. The pointing arm and 8.1 s award occupy the same set.",
+      "viewer_effect": "I could explain the corner by the tenth second with the title hidden.",
+      "action": "Keep the moving ball and unchanged goal as visual references.",
+      "disposition": "keep"
+    },
+    {
+      "id": "keeper-gathers-loose-ball",
+      "role": "animation",
+      "at_s": 52,
+      "observed": "At 46 s the ball is at a glove, at 48 s loose to the right. By 50 s the keeper has moved and leans towards it. At 52 s the keeper is down with the ball and by 54 s rises holding it at the new location.",
+      "viewer_effect": "The change from a parry to control has a visible cause.",
+      "action": "Retain this body-to-ball path through the recovery line.",
+      "disposition": "keep"
+    },
+    {
+      "id": "rollout-clear",
+      "role": "animation",
+      "at_s": 161,
+      "observed": "Keeper stoops to release at 157 s. From 158.5 through 163 s the ball travels right to the receiving player. The official stays left of the keeper throughout.",
+      "viewer_effect": "I can follow the intended pass without mistaking the official for a recipient.",
+      "action": "Keep this clear passing lane.",
+      "disposition": "keep"
+    },
+    {
+      "id": "boot-and-ball",
+      "role": "director",
+      "at_s": 233,
+      "observed": "At 229 and 233 s the boot overlaps the stationary ball. At 237 s the ball has travelled away; by 250 s a second boot can meet it inside the arc.",
+      "viewer_effect": "Holding the grass and arc steady makes the change in the ball readable.",
+      "action": "Keep the fixed landmarks through this close-up.",
+      "disposition": "keep"
+    },
+    {
+      "id": "opening-referee-scale",
+      "role": "set-design",
+      "at_s": 4,
+      "observed": "The raised hand appears very small beside the keeper while the caption is below the pitch. The middle replay supplies a much larger hand detail.",
+      "viewer_effect": "I could read the initial decision from the timer and point more easily than the fingers.",
+      "action": "On the next comparable film, try bringing the hand closer on the first signal and check whether a muted viewer spots it.",
+      "disposition": "improve"
+    },
+    {
+      "id": "late-corner-restart",
+      "role": "edit",
+      "at_s": 225.5,
+      "observed": "The stationary-ball test follows the already-resolved question of which flag to use. The close-up remains through the rest, tap and second player until about 251 s.",
+      "viewer_effect": "This is a useful second rule, but I was waiting to try the promised opposite-side quiz. No retention curve is available.",
+      "action": "In the next comparable long cut, try the nearer-flag prediction immediately after its first demonstration.",
+      "disposition": "improve"
+    },
+    {
+      "id": "listen-to-exact-master",
+      "role": "performance",
+      "at_s": 2.34,
+      "observed": "The cast and exact audio track are identified, and the audition was approved. This screening could not hear the finished question, the reply or the ending. Calibrated surrogate reviewers could not reliably judge delivery.",
+      "viewer_effect": "The impact of the first speaker handover, intelligibility against the effects, and how the final choice lands remain unverified.",
+      "action": "A listener should play this master, especially 0–12 s, the control explanation at 48–57 s, the peak at 56.7–56.8 s, and 269–281.2 s. Judge surprise, warmth, separation, pronunciation, pauses and masking against picture. Record timecoded verdict on this hash.",
+      "disposition": "block"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "evidence": "Keeper receives the ball in the opening half-second. A visible timer and an official pointing at 8.1 allow the muted viewer to connect the delay with the award.",
+      "at_s": 0.5
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "not-applicable",
+      "evidence": "The last question compares locations on either side of the goal. It has no group of small values to count."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "evidence": "“both gloves close over it” accompanies the keeper at the loose ball on the turf. At 54 s the same keeper and ball are together at the new position. The seven-second rollout separately leaves a clear lane to the full-back.",
+      "at_s": 52
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "evidence": "Caption-region changes at 276.375, 278.542 and 280.542 s. “Which would you watch first next time:” leads to “the gloves or the ref’s hand?” for about 2.00 s. Artwork credit is in the posting text.",
+      "at_s": 278.542
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "evidence": "The first half-second shows a catch. By 1.5 s the question asks how it can be a corner. The clock and pointing official answer by 8.5 s. All three were recognisable blind.",
+      "at_s": 8.5
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "evidence": "The drawings cut directly from pitch to corner diagram with no folding transition between headings."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "met",
+      "evidence": "“The catch started the count,” and “holding on too long gave away the kick,” retain the two decisive verb phrases. The following card keeps “which corner” together.",
+      "at_s": 272
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "evidence": "The opposite-side example asks for a fresh prediction. It contains no instruction to replace a wrong item."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "evidence": "Ran credits.mjs for the single visible commissioned asset. Its entire output exactly matches the last line in quality/master/caption.txt, including https://github.com/What10Things/what10things. The keeper appears in the first frame.",
+      "at_s": 0
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "met",
+      "evidence": "At the left flag in the wide view the line goes right behind goal, with the side line running toward the foreground. In the close-up these lines go right and down, with the arc between them.",
+      "at_s": 202
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "met",
+      "evidence": "The selected treatment uses an observed account caption question and interest in the rule. An original moving catch supplies the subject. The on-screen decision leads to the separate out-of-play comparison; the right-flag replay lets the viewer test the result. The opening words are preserved in the master audio per ASR. Final delivery remains unverified.",
+      "at_s": 8.75
+    }
+  ],
+  "actor_and_director": {
+    "actor": "Approved ElevenLabs questioner and explainer deliver distinct characters on paper. The performer should convey a surprised specific question and a conversational release-rule reply. Only listening can establish whether this mix delivers that exchange.",
+    "director": "The keeper and official stage the action while the two offscreen voices discuss it. The recover-and-rise, independent referee, unobstructed rollout, static boot and mirrored final geometry make the physical proof legible. There is no on-camera dialogue to lip-read."
+  },
+  "sources_and_credits": {
+    "sources": [
+      {
+        "source": "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+        "turns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          20,
+          21
+        ],
+        "support": "12.3 and associated examples. Control starts the eight seconds. Secure hand or arm possession including bounce, grounding and open palm. The raised hand signals the final five. No opponent challenge during control."
+      },
+      {
+        "source": "https://www.theifab.com/laws/latest/the-corner-kick/",
+        "turns": [
+          2,
+          3,
+          16,
+          17,
+          20,
+          21
+        ],
+        "support": "Law 17 restart and placement, nearest side to keeper position when penalised. Original schematic examples, fixed posts and flags, no match recreation."
+      },
+      {
+        "source": "https://www.theifab.com/laws/latest/the-corner-kick/",
+        "turns": [
+          18,
+          19
+        ],
+        "support": "Law 17.1. The attacking player kicks the stationary ball. Clear movement puts it in play even inside the corner area."
+      },
+      {
+        "source": "https://www.theifab.com/laws/latest/the-field-of-play/",
+        "turns": [
+          18,
+          19
+        ],
+        "support": "Law 1.7. The corner marking is a quarter-circle with radius one metre centred on the flag, inside the field."
+      }
+    ],
+    "crosscheck": "Consulted IFAB Laws 12, 17 and 1. The penalty follows more than eight seconds of hand/arm control inside the penalty area. The final five are signalled, and the nearest side is determined at the offence. A kick that clearly moves the stationary ball can put it in play within the quarter-circle. The graphics are original demonstrations.",
+    "posting_credit": "What10Things studio · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+    "selected_hook_evidence": {
+      "collected_utc": "2026-12-15T00:12Z (minute precision)",
+      "demand": {
+        "url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+        "scope": "GB last 24h; sorted 214 returned rows locally by volume",
+        "query": "hull vs spurs",
+        "volume_band": "200,000+",
+        "rank_by_volume": 1,
+        "limit": "Audience interest in fixture only. Original hypothetical rule demonstration; no claim it happened in this match."
+      },
+      "caption_observation": {
+        "source": "https://www.tiktok.com/@what10things/video/7715511079958449447",
+        "method": "InayaFlow @what10things 10 public captions; median 193 views. The Spurs pitch caption asked a concrete where question and the video had 199 views. Samples of different ages. Among 58 stored Facts and explainers captions over seven days, ten asked a question. Geography unspecified.",
+        "creative_choice": "Start with the save in motion and ask about the referee’s puzzling decision. Keep the same ball visible until the award."
+      },
+      "retention_limit": "Caption patterns and view counts do not measure audience retention or establish causation.",
+      "official_law": [
+        "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+        "https://www.theifab.com/laws/latest/the-corner-kick/"
+      ],
+      "organic_discovery": "Unseeded request returned 40131; paper-search run 49265837178 returned no terms (40105). Non-personalised suggestion request for goalkeeper eight second rule returned seven strings including goalkeeper 8 second rule. Geography and volumes unspecified; response order is not platform-wide rank."
+    }
+  },
+  "audio_evidence": {
+    "method": "Independent offline full encoded-mix transcription, waveform-conditioned speaker comparison and naturalness tests, true peak/flagged interval checks.",
+    "edition": {
+      "sha256": "798c3cdf95cf69a1f9a75168714f792116d50d2d3a0a932beb01f6828eac0e5b",
+      "asr_model": "faster-whisper 1.2.1 / Systran/faster-whisper-small.en / CPU int8",
+      "asr_lexical": {
+        "source_sha256": "ca54921079ea5e1a2c865aae9c5e63de2836835a7bc47a52a66496c4078f8e3d",
+        "script_words": 771,
+        "recognized_words": 771,
+        "differences": [
+          {
+            "type": "replace",
+            "expected": "full back",
+            "asr": "fullback",
+            "at_seconds": 157.62
+          },
+          {
+            "type": "replace",
+            "expected": "touchline",
+            "asr": "touch line",
+            "at_seconds": 210.12
+          }
+        ]
+      },
+      "word_timings": {
+        "opening_question_end": 2.34,
+        "eight_seconds": [
+          5.38,
+          6.3
+        ],
+        "first_rule_answer_end": 7.22,
+        "corner_consequence_end": 11.36
+      },
+      "true_peak_intervals": [
+        {
+          "start": 56.7,
+          "end": 56.8,
+          "peak_dbtp": -1.2
+        }
+      ],
+      "integrated_lufs": -16.6,
+      "opening_approved_voice_embedding": {
+        "first_voice_vs_approved_question": 0.9349,
+        "first_voice_vs_approved_reply": 0.2115,
+        "second_voice_vs_approved_question": 0.1514,
+        "second_voice_vs_approved_reply": 0.9834,
+        "first_voice_pitch": {
+          "median_hz": 299.0,
+          "p10_hz": 239.2,
+          "p90_hz": 393.6,
+          "p10_to_p90_semitones": 8.62
+        },
+        "second_voice_pitch": {
+          "median_hz": 124.2,
+          "p10_hz": 81.5,
+          "p90_hz": 239.1,
+          "p10_to_p90_semitones": 18.63
+        }
+      },
+      "estimated_speech_quality": {
+        "question_0_to_2.5s": 3.46,
+        "reply_3_to_7.15s": 3.9497,
+        "audio_sha256": "fa97348dcef6315354f0ef3a75ce615ea2daf9aabc3f571a8a47464b5697f0a7"
+      },
+      "clip_review": "final per-cut listening to warmth and question inflection unverified",
+      "audio_identity": {
+        "previous": {
+          "sha256": "ca54921079ea5e1a2c865aae9c5e63de2836835a7bc47a52a66496c4078f8e3d",
+          "aac_payload_sha256": "8bacebd2e2ed15869d91315d32a5fefad7addbcdabecba8e0a55fe55250b8e82",
+          "decoded_48k_float32le_sha256": "9ecc90027c54921fbf3b201b8a2a859b60bb3afc677c8f8d1c8826bb8f0ee6a2",
+          "per_packet_digests_and_timestamps_sha256": "9eec95bbc7a33df6765a94c9663bcca0b316d8b3fa022ecd6899c80bf7b7581a",
+          "aac_packets": 13178,
+          "config": {
+            "codec_name": "aac",
+            "channels": 1,
+            "channel_layout": "mono",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "duration_ts": 13497600,
+            "sample_rate": "48000",
+            "extradata_hash": "SHA256:643b0e23faf2831be78dddd3de11c0f1b4aac4d4f762554c9bdaab7cc1e9e409"
+          }
+        },
+        "new": {
+          "sha256": "798c3cdf95cf69a1f9a75168714f792116d50d2d3a0a932beb01f6828eac0e5b",
+          "aac_payload_sha256": "8bacebd2e2ed15869d91315d32a5fefad7addbcdabecba8e0a55fe55250b8e82",
+          "decoded_48k_float32le_sha256": "9ecc90027c54921fbf3b201b8a2a859b60bb3afc677c8f8d1c8826bb8f0ee6a2",
+          "per_packet_digests_and_timestamps_sha256": "9eec95bbc7a33df6765a94c9663bcca0b316d8b3fa022ecd6899c80bf7b7581a",
+          "aac_packets": 13178,
+          "config": {
+            "codec_name": "aac",
+            "channels": 1,
+            "channel_layout": "mono",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "duration_ts": 13497600,
+            "sample_rate": "48000",
+            "extradata_hash": "SHA256:643b0e23faf2831be78dddd3de11c0f1b4aac4d4f762554c9bdaab7cc1e9e409"
+          }
+        },
+        "all_audio_fields_identical": true
+      },
+      "asr_basis": "Full unprompted independent previous revision ASR (previous sha in audio_identity); exact encoded AAC payload, packet hashes, packet timestamp/priming metadata and decoded float PCM are identical in this edition."
+    },
+    "controls": {
+      "natural_question_pitch_semitones_p10_p90": 8.6,
+      "flat_control_pitch_semitones_p10_p90": 0.06,
+      "natural_question_predicted_mos": 3.7234,
+      "flat_control_predicted_mos": 2.4534,
+      "same_speaker_different_clause_cosine": 0.7393,
+      "different_audition_voice_cosine": 0.168
+    },
+    "audition": "Owner heard and approved revised no-countdown exchange before encoding",
+    "provider": {
+      "provider_required": "ElevenLabs",
+      "model_candidate": "eleven_v4",
+      "candidate_questioner_id": "22N9cF8z0o7y23njdyaY",
+      "candidate_explainer_id": "6WwXjDDEMyNmFG95zycZ",
+      "approved_cast": true,
+      "receipts": [
+        "CrFETOFiZwuKRZBq4D3k",
+        "T1hutuMSCxw9PjqMr5m4",
+        "rrVkpTGYRJBWGvLwpHRz",
+        "hl2Z7EgrnF6TAHveWtup",
+        "HCdU1hnHHsNstFdlzF3p",
+        "VxXqEoqEw82CIQFCBn3L",
+        "Z7Da9hEkgwCeiAMHaj1o",
+        "nO3PK98c3eYv4vwW5tMB",
+        "FK8CLGBaB5LnUzGag5hs",
+        "M8Ub1y2z8XPxXWIlYD3F",
+        "d8EMJ533tUXItAS2iI3v",
+        "UjL2kjeaS5B3cvdxJjOl",
+        "uEdzwEw97DEuGh1PKnYV",
+        "lp8jThCOXlkhQlAN22h2",
+        "kyAkT55n2qgyhFOE372r",
+        "TRVur06OlnDgC1m3GJ2F",
+        "UGDTwInJOfOOzSWlMkV0",
+        "UZrUM6FZ6b6fTBtvp3Ui",
+        "2VUg9voILdr91QKVjoNX",
+        "1BveLDGmxhk4ibCCWRea",
+        "Ui19pyqUdupCoNVL4rls",
+        "SchL0JG0QcV2jfGjnD4u"
+      ],
+      "episode_credits_spent": 2066.29335,
+      "listening_verdict": "Will approved the revised private audition. No separate assistant listening claim.",
+      "timed_manifest": "narration/manifest.json",
+      "unused_audition_receipt": "0ADQzJXaxSrr63SSqs6D",
+      "remaining_included_credits_as_checked": 111453
+    },
+    "generation_evidence": [
+      {
+        "generation_id": "CrFETOFiZwuKRZBq4D3k",
+        "voice_id": "22N9cF8z0o7y23njdyaY",
+        "model_id": "eleven_v4",
+        "audio_sha256": "06c0b5a90560d19283dd648278430486cf7ad6c5c57c2313df905932619d8aa3"
+      },
+      {
+        "generation_id": "T1hutuMSCxw9PjqMr5m4",
+        "voice_id": "6WwXjDDEMyNmFG95zycZ",
+        "model_id": "eleven_v4",
+        "audio_sha256": "cb7b84bb8b959877feff1f581d3e149ba6fa8a125ca0c67405c466db5ff2148a"
+      },
+      {
+        "generation_id": "rrVkpTGYRJBWGvLwpHRz",
+        "voice_id": "22N9cF8z0o7y23njdyaY",
+        "model_id": "eleven_v4",
+        "audio_sha256": "90e3190d1b076d126fc28e1081c3d0ee21baaf948c2a2fff7f7df58afccfc389"
+      },
+      {
+        "generation_id": "hl2Z7EgrnF6TAHveWtup",
+        "voice_id": "6WwXjDDEMyNmFG95zycZ",
+        "model_id": "eleven_v4",
+        "audio_sha256": "0631dbc888dc59a5d71bdf406622137ff7f43a87294bef8d4478a875236eabbf"
+      },
+      {
+        "generation_id": "HCdU1hnHHsNstFdlzF3p",
+        "voice_id": "22N9cF8z0o7y23njdyaY",
+        "model_id": "eleven_v4",
+        "audio_sha256": "3c689c77f919469f47069225629ace1228cb92eddad6e003dbf28f5e5d7b45d5"
+      },
+      {
+        "generation_id": "VxXqEoqEw82CIQFCBn3L",
+        "voice_id": "6WwXjDDEMyNmFG95zycZ",
+        "model_id": "eleven_v4",
+        "audio_sha256": "3401ade106ac656808a990339f452052f4455129666209ee9c609341a3039cb6"
+      },
+      {
+        "generation_id": "Z7Da9hEkgwCeiAMHaj1o",
+        "voice_id": "22N9cF8z0o7y23njdyaY",
+        "model_id": "eleven_v4",
+        "audio_sha256": "2b8c7bcfedd267dc5311aab9c3a680a8f25c8724f9a9c7998dad2c22c86074e7"
+      },
+      {
+        "generation_id": "nO3PK98c3eYv4vwW5tMB",
+        "voice_id": "6WwXjDDEMyNmFG95zycZ",
+        "model_id": "eleven_v4",
+        "audio_sha256": "43e6796c0fc6b807cf62403bb699effec57f9c53156a00115fd30e5fbff51c88"
+      },
+      {
+        "generation_id": "FK8CLGBaB5LnUzGag5hs",
+        "voice_id": "22N9cF8z0o7y23njdyaY",
+        "model_id": "eleven_v4",
+        "audio_sha256": "386a0e2986c1e8c44a829e014b5b721b9c3d35031958baed49b74d919bb56566"
+      },
+      {
+        "generation_id": "M8Ub1y2z8XPxXWIlYD3F",
+        "voice_id": "6WwXjDDEMyNmFG95zycZ",
+        "model_id": "eleven_v4",
+        "audio_sha256": "53646620b4405ae775eb4634450bfb3fa6dae1d529bb6a760a2dbf42561d8c8b"
+      },
+      {
+        "generation_id": "d8EMJ533tUXItAS2iI3v",
+        "voice_id": "22N9cF8z0o7y23njdyaY",
+        "model_id": "eleven_v4",
+        "audio_sha256": "72285da6ff2b53d171f8ea12d6d48a2e6045bfd66d6ec6c62939b9187c920fc9"
+      },
+      {
+        "generation_id": "UjL2kjeaS5B3cvdxJjOl",
+        "voice_id": "6WwXjDDEMyNmFG95zycZ",
+        "model_id": "eleven_v4",
+        "audio_sha256": "259df3480350c05d87cec87016bd3121a7368fa36a9637bc0a53a0b35796870c"
+      },
+      {
+        "generation_id": "uEdzwEw97DEuGh1PKnYV",
+        "voice_id": "22N9cF8z0o7y23njdyaY",
+        "model_id": "eleven_v4",
+        "audio_sha256": "d9b4088ee1ab4102d57a4aa4fd909f729c21f7f9c9e2e0bc328c6a3564a5bc02"
+      },
+      {
+        "generation_id": "lp8jThCOXlkhQlAN22h2",
+        "voice_id": "6WwXjDDEMyNmFG95zycZ",
+        "model_id": "eleven_v4",
+        "audio_sha256": "af9f9e65c33a509add5d19723a4106f945fc06ca79166c04971e501f1f3b904a"
+      },
+      {
+        "generation_id": "kyAkT55n2qgyhFOE372r",
+        "voice_id": "22N9cF8z0o7y23njdyaY",
+        "model_id": "eleven_v4",
+        "audio_sha256": "893e22513b4dcc9f8d3470d097a4a1e86ed91dd890415cb506a232e4d4abc024"
+      },
+      {
+        "generation_id": "TRVur06OlnDgC1m3GJ2F",
+        "voice_id": "6WwXjDDEMyNmFG95zycZ",
+        "model_id": "eleven_v4",
+        "audio_sha256": "60875beab5fb8476eeddd4e639aa7af5c8d0e3ed1906b147401867e83444fc5a"
+      },
+      {
+        "generation_id": "UGDTwInJOfOOzSWlMkV0",
+        "voice_id": "22N9cF8z0o7y23njdyaY",
+        "model_id": "eleven_v4",
+        "audio_sha256": "955671749b4ae52b03fd666356a27d0b4c6765dc1099472cda5f4f06c8c11e2c"
+      },
+      {
+        "generation_id": "UZrUM6FZ6b6fTBtvp3Ui",
+        "voice_id": "6WwXjDDEMyNmFG95zycZ",
+        "model_id": "eleven_v4",
+        "audio_sha256": "dcc00aa62ca239595f929155ed465ae3e6f854369a2f3c6a91e8d914afb7a4da"
+      },
+      {
+        "generation_id": "2VUg9voILdr91QKVjoNX",
+        "voice_id": "22N9cF8z0o7y23njdyaY",
+        "model_id": "eleven_v4",
+        "audio_sha256": "fde28e4cf04e06d27fe843c578feb399f0df9ffbd3b9f75d589903610016709b"
+      },
+      {
+        "generation_id": "1BveLDGmxhk4ibCCWRea",
+        "voice_id": "6WwXjDDEMyNmFG95zycZ",
+        "model_id": "eleven_v4",
+        "audio_sha256": "3cc025b8c8c0a2163de5b93962438ef9d0c176e2722f7820d23bbe831cdf4375"
+      },
+      {
+        "generation_id": "Ui19pyqUdupCoNVL4rls",
+        "voice_id": "22N9cF8z0o7y23njdyaY",
+        "model_id": "eleven_v4",
+        "audio_sha256": "c4e022af14a627507f88697fe6f559fe1eeae538dd490a5d037bb1851ee54872"
+      },
+      {
+        "generation_id": "SchL0JG0QcV2jfGjnD4u",
+        "voice_id": "6WwXjDDEMyNmFG95zycZ",
+        "model_id": "eleven_v4",
+        "audio_sha256": "7ffd2e850930203c615a2fca89ec3419b2bc798508f611991f3658334b6fbeb5"
+      }
+    ]
+  },
+  "held_picture_review": {
+    "qa_intervals_s": [
+      [
+        0.5,
+        8.5
+      ],
+      [
+        12.0,
+        29.167
+      ],
+      [
+        29.5,
+        38.0
+      ],
+      [
+        54.333,
+        64.167
+      ],
+      [
+        64.167,
+        76.5
+      ],
+      [
+        76.5,
+        86.167
+      ],
+      [
+        102.667,
+        109.667
+      ],
+      [
+        137.0,
+        155.0
+      ],
+      [
+        158.167,
+        170.5
+      ],
+      [
+        173.5,
+        180.0
+      ],
+      [
+        180.0,
+        188.333
+      ],
+      [
+        188.333,
+        199.5
+      ],
+      [
+        199.5,
+        220.667
+      ],
+      [
+        225.5,
+        234.0
+      ],
+      [
+        239.333,
+        251.333
+      ],
+      [
+        251.333,
+        262.333
+      ],
+      [
+        262.333,
+        269.333
+      ]
+    ],
+    "assessment": "Opening hold shows the clock advance. At 12–38 s the deflection and held-ball comparison change the explanation. The 54–86 s holds establish new possession, grounded pressure and palm support. Later holds mark the end of a signal, protected keeper and completed pass, then make the viewer predict the restart. The longest late corner close-ups prolong a secondary question. None of these samples reproduced the stationary recovery or referee collision from the prior hash."
+  },
+  "previous_reviews": [
+    "tiktok-3001068051a22e48d04ba692de0d7af26c19527677b2214d85274d8c1ae35c16.json",
+    "tiktok-ca54921079ea5e1a2c865aae9c5e63de2836835a7bc47a52a66496c4078f8e3d.json"
+  ],
+  "publication_status": {
+    "queue": "No matching sent, scheduled or draft goalkeeper record in 67 Buffer records checked on both target channels on 15 December after the render. No release submitted.",
+    "remaining_condition": "An independent listener must assess actual delivery and the audio-to-picture cues in both existing posting mixes. Reuse these exact files and receipts if the hold clears within the valid day."
+  },
+  "audience_evidence": {
+    "sampled_at_utc": "2026-12-15T18:06:38Z",
+    "source": "TikTok Accounts API video_view_retention for published Geminids 7718850670182305057",
+    "age": "48h03m59s",
+    "views": 187,
+    "reach": 183,
+    "mean_watch_s": 4.19,
+    "retention_pct_at_1_2_3_6_10_20s": [
+      67,
+      35,
+      22,
+      17,
+      9,
+      4
+    ],
+    "interpretation": "The first-second to second-second loss motivates the title-hidden moving-catch test. The earlier Geminids score of 96/100 was a script rating. Will reported that the event was hard to recognise. The goalkeeper catch is a different subject and has no post data.",
+    "freeze_comparison": "The private 7 December snapshot was actually captured at 19:45:49 UTC at age 49h43m43s. The rain-radar comparison was captured 11 December at 00:03:02 UTC at age 53h59m20s. Ages and subjects differ."
+  }
+}

@@ -144,6 +144,19 @@
         "sha256": "260bf23e9fd311c7a28918498a666794a79608004dbd769d6920987f5468a33c",
         "finding": "guide-on-trace"
       }
+    },
+    {
+      "id": "track-the-loose-object",
+      "role": "animation",
+      "mode": "trial",
+      "instruction": "When an object leaves a hand, show what changes its direction and who moves to recover it. Keep the object and the person in the same view through the next contact.",
+      "test": "On each applicable posting encode, mute the sequence and identify the last contact, the free path, the approach to recovery and the first new contact. Check the route also clears stationary people and scenery. Record the four frames and times.",
+      "source": {
+        "episode": "keeper-eight-second-corner",
+        "edition": "shorts",
+        "sha256": "fe5e92c9e31488accb5a768efa2b5d5f272ac7f2d4fe3c0ad7eeda50fcace262",
+        "finding": "loose-ball-returns"
+      }
     }
   ]
 }

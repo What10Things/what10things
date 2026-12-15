@@ -1,0 +1,293 @@
+{
+  "series": "what10things-books",
+  "episode": "keeper-eight-second-corner",
+  "edition": "shorts",
+  "sha256": "d84560afeb76180b95e2f54c1e02a95d96979d5edc8b165aae807137e4c1e67f",
+  "run_id": 49615439565,
+  "run_attempt": 1,
+  "head_sha": "0ab92ff97dc3d3a532f97faf7396dc663ec86581",
+  "duration_s": 140.889,
+  "decision": "revise",
+  "viewer_promise": "Explain how a catch can lead to a corner and show which flag the attackers get.",
+  "review_method": "First viewed the anonymous opening with title, clock and subtitles cropped out, sampling once a second. Then inspected ordered three-second samples across the whole Short, half-second samples of the save, one-second samples of the countdown and individual encoded frames of the catch, threshold, edit joins and closing question. Checked the posting copy, generated credit, edit manifest and recorded audio measurements afterward. The supplied anonymous file and posting Short have the same full digest.",
+  "limitations": [
+    "Frame sampling does not establish full-speed movement, speech delivery or audiovisual sync. The owner approved the earlier audition. No reviewer who could hear and judge the exact final mix confirmed the performances. Audio-capable attempts did not reliably distinguish flattened or single-speaker controls. Predicted voice quality measures do not resolve that gap.",
+    "Viewer effects are editorial assessments. Geminids YouTube showed 67 views at age 28h16m. Comparable native stayed-to-watch, watch-time and drop-point data were unavailable."
+  ],
+  "brief_decision": "Hold this encode for a listening pass on its existing bytes. The repaired catch, threshold caption, rollout, flag selection and measured audio headroom pass. Preserve the corrected motion and timing. Only repair and regenerate if listening finds a concrete defect.",
+  "findings": [
+    {
+      "id": "catch-and-threshold",
+      "role": "director",
+      "at_s": 8.54,
+      "observed": "An incoming ball reaches the open gloves at 0.5 s. At 7.9 displayed seconds the caption reads “He held on”; only after the clock reads >8.0 do the official and Corner awarded label give the verdict. “longer than that,” follows on the 8.1 s image.",
+      "viewer_effect": "The picture first establishes possession and then shows exactly when it costs a corner.",
+      "action": "Preserve the timing of the gesture and caption.",
+      "disposition": "keep"
+    },
+    {
+      "id": "retrieve-at-the-ball",
+      "role": "animation",
+      "at_s": 25,
+      "observed": "The first touch sends the ball away. The keeper leaves his original position, leans down to the loose ball and gathers it with both gloves before standing up there.",
+      "viewer_effect": "A viewer can locate the start of control in the action.",
+      "action": "Keep the recovery at the ball’s resting place.",
+      "disposition": "keep"
+    },
+    {
+      "id": "unobstructed-release",
+      "role": "set-design",
+      "at_s": 73,
+      "observed": "Ball rolls right toward the teammate with the official standing left of the keeper, outside its path.",
+      "viewer_effect": "The timely release has a visible recipient and clearly supports play on.",
+      "action": "Preserve this pass lane.",
+      "disposition": "keep"
+    },
+    {
+      "id": "replay-count",
+      "role": "edit",
+      "at_s": 53,
+      "observed": "Signal replay labels the rewound clock; a second traversal holds at three elapsed seconds with five fingers raised.",
+      "viewer_effect": "The two counts agree, although the second traversal can slow the explanation.",
+      "action": "On a future edit, trial a shorter second replay that still shows the hand rising and the full 0–8 reference.",
+      "disposition": "improve"
+    },
+    {
+      "id": "conditional-clause",
+      "role": "captions",
+      "at_s": 34,
+      "observed": "“Start at the first touch and you’d count” stays on one card before the loose-ball consequence.",
+      "viewer_effect": "This reads as an explanation of an incorrect count.",
+      "action": "Keep the conditional intact.",
+      "disposition": "keep"
+    },
+    {
+      "id": "opposite-side-test",
+      "role": "director",
+      "at_s": 123,
+      "observed": "Left case maps the keeper to the left flag. The new case puts him right of centre; both flags stay visible and the line and referee indicate the right flag.",
+      "viewer_effect": "The viewer can predict the answer before the second reveal.",
+      "action": "Keep the two-sided test. A future ending could show the opposition placing the ball or taking the kick; this cut delivers the promised flag selection.",
+      "disposition": "keep"
+    },
+    {
+      "id": "gain-correction",
+      "role": "sound",
+      "at_s": 0.75,
+      "observed": "Exact-encode FFmpeg scan: −17.8 LUFS integrated, −2.4 dBTP overall (5.6–5.7, 28.0–28.1, 30.7–30.8 s). The original −0.2 dBTP window at 0.7–0.8 s now reads −2.6 dBTP. Production technical_pass is true.",
+      "viewer_effect": "Headroom is restored at the flagged line.",
+      "action": "Keep this gain.",
+      "disposition": "keep"
+    },
+    {
+      "id": "listen-to-final-delivery",
+      "role": "sound",
+      "at_s": 0,
+      "observed": "Independent ASR confirms the opening and rule wording, and speaker embeddings align the question and reply with their approved voices. Final-encode listening for conversational curiosity, warmth and audio-picture timing remains unverified.",
+      "viewer_effect": "A flat question or poorly timed reply could blunt the opening even with intelligible words and safe peaks.",
+      "action": "Listen to the existing Short in sequence, including the opening exchange, retrieval, replay and joins, and closing choice. Record timing, intelligibility and delivery observations against this exact hash.",
+      "disposition": "block"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "evidence": "Opening crop showed a held football and raised arm. At ~9 s the visible Corner awarded label resolves the gesture; full-frame threshold is visible by 8.54 s.",
+      "at_s": 8.54
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "evidence": "The five-finger inset and 3.0 s display sit over the complete 0–8 scale on the pitch.",
+      "at_s": 55
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "evidence": "“the corner on the nearer side” accompanies the keeper, both flags and dotted line to the left flag.",
+      "at_s": 102
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "evidence": "The stem “Which would you watch first next time:” precedes “the gloves or the ref’s hand?” Both choices share the final card from approximately 138.25 to 140.25 s, about two seconds. The credit is in the posting copy.",
+      "at_s": 138.25
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "evidence": "The first-frame ball is detached at the left, moving into the gloves by 0.5 s. “He caught it! How’s that a corner?” names the event. The surprise award is visible by 8.54 s.",
+      "at_s": 0.5
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "evidence": "No labelled fold between two views occurs."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "met",
+      "evidence": "“where he stood settled which corner” is intact at the end of the proof. Separate non-closing questions/explanations strand “glove?” and “theirs.”; these are opportunities for future caption breaks.",
+      "at_s": 135
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "evidence": "A new case moves the keeper to the other side. No instruction replaces a wrong item on a spoken verb."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "evidence": "Regenerated the single visible commissioned asset’s credit with credits.mjs and matched the entire line in quality/short/caption.txt: What10Things studio · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+      "at_s": 0
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "not-applicable",
+      "evidence": "The inset is a hand signal, not a second drawing of the same marked diagram. Both flags retain their locations across the change of case."
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "met",
+      "evidence": "The chosen treatment used the account’s concrete question-style caption as a prompt for the catch/award question. The result raises the control question at the first splice, and the final splice preserves the right-side prediction. Spoken wording is supported by ASR; final delivery is independently held.",
+      "at_s": 123
+    }
+  ],
+  "hook_review": {
+    "spoken_opening": "He caught it! How’s that a corner?",
+    "first_frame": "An incoming ball lies left and below the purple keeper’s open gloves in front of goal. The referee and both flags are visible.",
+    "listening_evidence": "No direct listening verdict. Independent decoded-audio recognition times the opening through 2.34 s and “eight seconds” from 5.38 to 6.30 s. It matches the captions and retained dialogue.",
+    "first_answer": {
+      "at_s": 8.54,
+      "observed": "The keeper still holds the ball as the timer passes eight, the referee points, and Corner awarded appears."
+    },
+    "reason_to_stay": {
+      "at_s": 11.92,
+      "observed": "The new loose-ball example asks whether a touch starts the clock or the keeper must gain control."
+    },
+    "payoff": {
+      "at_s": 123,
+      "observed": "With the keeper now on the opposite side, the guide and referee select the right flag, reversing the earlier left-side answer."
+    }
+  },
+  "splice_review": [
+    {
+      "at_s": 11.91,
+      "observed": "Award cuts to Touch or control? with a loose ball and a new question."
+    },
+    {
+      "at_s": 38.1,
+      "observed": "A two-glove hold cuts to the hand at three seconds and a question about the final five."
+    },
+    {
+      "at_s": 66.61,
+      "observed": "Finished eight-second signal demonstration cuts to a labelled seven-second release example with the teammate ready."
+    },
+    {
+      "at_s": 111.04,
+      "observed": "Left verdict and line resolve before Try the other side opens. Same goal, both flags and the keeper across the pitch make the new prediction legible."
+    }
+  ],
+  "independent_audio_evidence": {
+    "asr_model": "faster-whisper 1.2.1 / Systran/faster-whisper-small.en / CPU int8",
+    "basis": "Full unprompted independent previous revision ASR (previous sha in audio_identity); exact encoded AAC payload, packet hashes, packet timestamp/priming metadata and decoded float PCM are identical in this edition.",
+    "lexical": {
+      "source_sha256": "fe5e92c9e31488accb5a768efa2b5d5f272ac7f2d4fe3c0ad7eeda50fcace262",
+      "script_words": 378,
+      "recognized_words": 378,
+      "differences": [
+        {
+          "type": "insert",
+          "expected": "",
+          "asr": "it",
+          "at_seconds": 24.94
+        },
+        {
+          "type": "replace",
+          "expected": "full back",
+          "asr": "fullback",
+          "at_seconds": 69.26
+        },
+        {
+          "type": "replace",
+          "expected": "travelling",
+          "asr": "traveling",
+          "at_seconds": 72.86
+        },
+        {
+          "type": "replace",
+          "expected": "ref's",
+          "asr": "refs",
+          "at_seconds": 139.2
+        }
+      ]
+    },
+    "boundary_recheck": "The word “it” at 24.94 s had 0.037 posterior probability in the full pass and was absent from a separate 13-second unprompted decode across the same audio.",
+    "word_timings": {
+      "opening_question_end": 2.34,
+      "eight_seconds": [
+        5.38,
+        6.3
+      ],
+      "first_rule_answer_end": 7.22,
+      "corner_consequence_end": 11.34
+    },
+    "approved_cast": {
+      "first_voice_vs_approved_question": 0.9265,
+      "first_voice_vs_approved_reply": 0.2166,
+      "second_voice_vs_approved_question": 0.1559,
+      "second_voice_vs_approved_reply": 0.9822,
+      "first_voice_pitch": {
+        "median_hz": 299.0,
+        "p10_hz": 239.2,
+        "p90_hz": 393.7,
+        "p10_to_p90_semitones": 8.63
+      },
+      "second_voice_pitch": {
+        "median_hz": 125.3,
+        "p10_hz": 81.6,
+        "p90_hz": 239.1,
+        "p10_to_p90_semitones": 18.62
+      }
+    },
+    "same_audio_packets": 6601,
+    "pcm_sha256": "6257d69cb7afbc2c3c3df70648bfa42809417e47c5cb6733f89f8b145becf52d",
+    "gain_check": {
+      "time": [
+        0.7,
+        0.8
+      ],
+      "before_dbtp": -0.2,
+      "after_dbtp": -2.6,
+      "rechecked_new_frame_meter": "[Parsed_ebur128_0 @ 0x7f1c88003340] t: 0.799979   TARGET:-23 LUFS    M: -15.2 S:-120.7     I: -16.0 LUFS       LRA:   0.0 LU  FTPK:  -2.6 dBFS  TPK:  -2.5 dBFS"
+    },
+    "true_peak_intervals": [
+      {
+        "start": 5.6,
+        "end": 5.7,
+        "peak_dbtp": -2.4
+      },
+      {
+        "start": 28.0,
+        "end": 28.1,
+        "peak_dbtp": -2.4
+      },
+      {
+        "start": 30.7,
+        "end": 30.8,
+        "peak_dbtp": -2.4
+      }
+    ],
+    "estimated_quality": {
+      "question_0_to_2.5s": 3.4442,
+      "reply_3_to_7.15s": 3.9266,
+      "audio_sha256": "6e8c3c40c59df92cc447515b73726f3ade260d0715b724d757f84183d9b86dfe"
+    },
+    "listening_limit": "final per-cut listening to warmth and question inflection unverified"
+  },
+  "publication_status": {
+    "queue": "No matching sent, scheduled or draft goalkeeper record in 67 Buffer records checked on both target channels on 15 December after the render. No release submitted.",
+    "remaining_condition": "An independent listener must assess actual delivery and the audio-to-picture cues in both existing posting mixes. Reuse these exact files and receipts if the hold clears within the valid day."
+  }
+}
