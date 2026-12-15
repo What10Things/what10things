@@ -1,0 +1,62 @@
+name: Verify approved keeper narration on ARM
+on:
+  push:
+    branches: [ops/keeper-audition-20261215]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 10
+    steps:
+      - name: Verify renderer and Docker have room
+        shell: bash
+        run: |
+          set -euo pipefail
+          hostname
+          uname -m
+          root=$(docker info --format '{{.DockerRootDir}}' 2>/dev/null || sudo -n docker info --format '{{.DockerRootDir}}')
+          for dir in "$GITHUB_WORKSPACE" "$root"; do
+            echo "Filesystem for $dir"
+            sudo -n df -B1 --output=source,size,used,avail,pcent,target "$dir"
+            sudo -n df -B1 --output=avail,pcent "$dir" | awk 'NR==2 {gsub(/%/,"",$2); if ($1<4294967296 || $2>=90) exit 1}'
+          done
+      - uses: actions/checkout@v4
+        with:
+          ref: 907ef9232609cb60972ba4222ccdcf71839b61f0
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /automation/popup_books/episodes/keeper-eight-second-corner/episode.json
+            /automation/popup_books/episodes/keeper-eight-second-corner/narration/
+            /automation/popup_books/production/elevenlabs_takes.py
+            /automation/popup_books/production/directed_audio.py
+            /automation/popup_books/production/narration-cast.json
+      - name: Decode actual takes and validate provider receipts and phrase spans
+        working-directory: automation/popup_books
+        shell: bash
+        run: |
+          set -euo pipefail
+          fixture=$(mktemp -d)
+          trap 'rm -rf -- "$fixture"' EXIT
+          ep=episodes/keeper-eight-second-corner
+          mkdir -p "$fixture/narration"
+          ln -s "$PWD/$ep/narration/takes" "$fixture/narration/takes"
+          cp "$ep/narration/audition.json" "$fixture/narration/manifest.json"
+          python3 - "$ep/episode.json" "$fixture/episode.json" <<'PY'
+          import sys,json
+          d=json.load(open(sys.argv[1]))
+          d['dialogue']=d['dialogue'][:2]
+          d['sound_design']['cues']=[c for c in d['sound_design']['cues'] if c['line'] in sum(d['dialogue'],[])]
+          open(sys.argv[2],'w').write(json.dumps(d))
+          PY
+          py=python3
+          if ! "$py" -c 'import numpy' 2>/dev/null; then py="$HOME/.local/share/what10things-popups/venv/bin/python"; fi
+          "$py" production/elevenlabs_takes.py "$fixture/episode.json" --out "$fixture"
+          python3 - "$fixture/timing.json" <<'PY'
+          import json, sys
+          d=json.load(open(sys.argv[1])); s=d['sound_design']
+          assert s['provider']=='ElevenLabs' and len(s['takes'])==2 and len(d['cues'])==3
+          print(s['model'],s['voices'],[t['generation_id'] for t in s['takes']],d['duration'], d['cues'])
+          PY
+          sha256sum "$fixture/mix.wav" "$fixture/timing.json"
