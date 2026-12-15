@@ -29,7 +29,7 @@ function referee(g,x,y,count,point){
  g.save();g.translate(x,y);
  line(g,-5,49,-10,73,ink,7);line(g,6,49,10,73,ink,7);rect(g,-12,13,24,39,ink);disc(g,0,2,9,'#bb8168');
  line(g,-11,19,-17,45,'#bb8168',5);
- if(point){line(g,10,20,point*51,1,'#bb8168',6);disc(g,point*51,1,3,chalk);}
+ if(point){line(g,point*9,20,point*55,0,'#ddac85',8);line(g,point*50,2,point*62,-4,'#ffe1ae',4);}
  else if(count!==null){line(g,10,20,19,-10,'#bb8168',6);line(g,19,-10,18,-32,'#bb8168',6);disc(g,18,-32,6,'#f8cb90');for(let i=0;i<count;i++)line(g,15+i*1.5,-34,10+i*4,-43+Math.abs(2-i),'#f8cb90',2);}
  else line(g,12,19,18,44,'#bb8168',5);
  g.restore();
@@ -81,26 +81,47 @@ export function renderShot(g,id,p,{t,shot,assetChoice}){
  }else if(state==='bounce')countTime=Math.min(7.9,1.0+sec);
  else if(state==='award')countTime=Math.min(8.1,5+sec);
  pitch(g);const x=state==='opposite'?296:174, y=273, side=state==='opposite'?1:-1;
- if(assetChoice)assetChoice.draw(g,x-83,y,166,166,"contain");
- else draw(g,keeperId,x-83,y,166,166);
  let bx=x,by=y+80,r=15;
+ const feetY=432,armHeight=feetY-by;
+ let feetX=x,lean=0,depth=1;
+ const smooth=v=>{const a=clamp(v);return a*a*(3-2*a);};
  if(opening||state==='clock-running'){const u=clamp((opening?t:sec)/.5);bx=x-78*(1-u);by+=77*(1-u);r+=6*(1-u);}
  if(state==='parry'){
-  // First contact, loose rebound, then a later catch on the recorded clauses.
-  const age=turn===5&&phrase>0?11:sec;
-  const points=[[0,105,35],[2.68,16,0],[4.2,86,43],[8.72,86,43],[10.08,0,0],[11,0,0]];
-  const i=points.findIndex((key,index)=>index>0&&age<=key[0]);
-  if(i>0){const [a,X,Y]=points[i-1],[b,U,V]=points[i],f=clamp((age-a)/(b-a));bx+=X+(U-X)*f;by+=Y+(V-Y)*f;}
+  // Incoming shot touches the right glove. The rebound travels away, loses
+  // speed on the turf and stays there until the keeper collects it.
+  const age=turn===5&&phrase>0?12:sec, angle=65*Math.PI/180, crouch=.67;
+  const restX=x+98, restY=feetY-armHeight*crouch*Math.cos(angle);
+  const follow=smooth((age-4.2)/(10.08-4.2)), rise=smooth((age-10.08)/1.32);
+  lean=angle*follow*(1-rise);depth=1-(1-crouch)*follow*(1-rise);
+  feetX=x+(restX-armHeight*crouch*Math.sin(angle)-x)*follow;
+  if(age>=10.08)feetX=restX-armHeight*depth*Math.sin(lean);
+  if(age<=2.68){
+   const u=clamp(age/2.68);bx=x+105-89*u;by+=35*(1-u);
+  }else if(age<10.08){
+   const u=clamp((age-2.68)/2.92),deceleration=1-(1-u)**2;
+   bx=x+16+(restX-x-16)*deceleration;
+   by+=(restY-by)*deceleration-12*Math.sin(Math.PI*deceleration);
+  }else{bx=restX;by=feetY-armHeight*depth*Math.cos(lean);}
  }
+ if(state==='release'){
+  // Lower the ball in both gloves, then roll it on the turf to the
+  // full-back's near boot. Keep the official to the left of this lane.
+  const lower=turn===14?smooth((sec-.96)/1.08):1,angle=28*Math.PI/180,crouch=.42;
+  const roll=turn===14?.44*clamp((sec-2.04)/1.36):.44+.56*clamp(sec/3.04);
+  const stand=smooth(roll/.40);lean=angle*lower*(1-stand);depth=1-(1-crouch)*lower*(1-stand);
+  const launchX=x+armHeight*crouch*Math.sin(angle),launchY=feetY-armHeight*crouch*Math.cos(angle);
+  if(roll===0){bx=x+armHeight*depth*Math.sin(lean);by=feetY-armHeight*depth*Math.cos(lean);}
+  else{bx=launchX+(322-launchX)*roll;by=launchY+(397-launchY)*roll;}
+ }
+ g.save();g.translate(feetX,feetY);g.rotate(lean);g.scale(1,depth);g.translate(-x,-feetY);
+ if(assetChoice)assetChoice.draw(g,x-83,y,166,166,"contain");
+ else draw(g,keeperId,x-83,y,166,166);
+ g.restore();
  if(state==='bounce'){
   const toss=shot.line.includes('toss');
   if(!toss)line(g,bx-17,y+162,bx+17,y+162,'#315444',3);
   const u=toss?clamp((sec-.28)/1.5):turn===11?clamp((sec-.36)/2):clamp(sec/1.1);
   by+=(toss?-49:67)*Math.sin(Math.PI*u);
- }
- if(state==='release'){
-  const u=turn===15?Math.min(1,.44+.56*clamp(sec/3.04)):clamp((sec-1.76)/1.3)*.44;
-  bx+=161*u;by+=45*u+35*Math.sin(Math.PI*Math.min(1,u/.4));
  }
  if(state==='boundary'){
   // At 5.88s the defender touches the ball. At 9.44s its trailing edge clears the line.
@@ -140,7 +161,7 @@ export function renderShot(g,id,p,{t,shot,assetChoice}){
  const expired=countTime!==null&&countTime>8;
  const fingers=countTime!==null&&countTime>=3&&countTime<8?8-Math.floor(countTime):null;
  const pointMap=isMap&&!prediction&&!catchProof&&(phrase>0||sec>=(recap?2.76:4.2));
- if(!['palm','ground'].includes(state)) referee(g,state==='opposite'?169:309,330,fingers,expired||pointMap?side:0);
+ if(!['palm','ground'].includes(state)) referee(g,state==='opposite'?169:state==='release'?86:state==='parry'?352:309,330,fingers,expired||pointMap?side:0);
  if(state==='five'){
   const left=110,right=370;
   if(fingers!==null)countHandInset(g,fingers);
@@ -152,5 +173,7 @@ export function renderShot(g,id,p,{t,shot,assetChoice}){
  if(state==='release'){rect(g,194,126,92,35,ink);label(g,'7.0 s',240,151,21,chalk);disc(g,350,334,8,'#b98165');rect(g,341,343,19,32,'#7452ac');line(g,346,376,336,397,ink,5);line(g,354,376,359,395,ink,5);}
  if(state==='challenge'){g.save();const approach=turn===13&&phrase>0?0:34*(1-clamp(sec/1.04));g.translate(approach,0);line(g,265,370,246,370,amber,4);disc(g,274,338,8,'#c39774');rect(g,264,346,20,31,'#ca674d');line(g,269,375,260,395,ink,5);line(g,277,375,281,393,ink,5);g.restore();}
  if(countTime!==null&&countTime>=0){rect(g,179,119,122,46,ink);const shown=expired&&countTime<8.1?'>8.0':(Math.floor(Math.min(8.1,countTime)*10+1e-8)/10).toFixed(1);label(g,shown+' s',240,150,27,chalk);}
- label(g,expired?'Corner awarded':opening?'':legends[state]||'',240,519,21,chalk);return true;
+ if(expired){rect(g,95,482,290,50,ink);label(g,'Corner awarded',240,517,32,chalk);}
+ else label(g,opening?'':legends[state]||'',240,519,21,chalk);
+ return true;
 }

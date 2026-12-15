@@ -369,8 +369,12 @@
     ],
     "He held on longer than that, so the other team gets a corner.": [
       {
-        "at": 0.0,
-        "text": "He held on longer than that,"
+        "at": 0,
+        "text": "He held on"
+      },
+      {
+        "at": 0.68,
+        "text": "longer than that,"
       },
       {
         "at": 1.84,

@@ -1,0 +1,183 @@
+{
+  "series": "what10things-books",
+  "episode": "keeper-eight-second-corner",
+  "edition": "shorts",
+  "sha256": "fe5e92c9e31488accb5a768efa2b5d5f272ac7f2d4fe3c0ad7eeda50fcace262",
+  "run_id": 49612978373,
+  "run_attempt": 1,
+  "head_sha": "dab740f3b87afacfab3b8bf4b3434abe3a2cffac",
+  "duration_s": 140.889,
+  "decision": "revise",
+  "viewer_promise": "Understand how a keeper who caught the ball concedes a corner and decide which flag the attackers use.",
+  "review_method": "Independently inspected the unlabeled opening at 180 pixels wide twice per second before reading any title or script. Screened the full 140.9-second timeline in ordered two-second samples, revisited the loose-ball sequence in half-second samples, and decoded the threshold at 12 samples per second. Compared the posting text, treatment and incoming brief afterward. Consulted the hash-matching FFmpeg technical report for audio measurements and replay timing.",
+  "limitations": [
+    "Audio playback was requested and the interface could not render audio input. Caption and retained dialogue support the wording. Delivery, intelligibility, mix and audiovisual sync remain unverified.",
+    "Frame sampling can establish the depicted positions but does not reproduce continuous playback. Audience impact is editorial judgment."
+  ],
+  "brief_decision": "Revise the loose-ball retrieval and clear the official from the pass lane. Time the result clause to the threshold. Keep the opening catch, labelled rewind, complete closing options and two-sided prediction.",
+  "findings": [
+    {
+      "id": "catch-and-threshold",
+      "role": "director",
+      "at_s": 8.58,
+      "observed": "Detached ball enters the gloves. The official points and Corner awarded appears after the displayed clock passes 8.0.",
+      "viewer_effect": "The visual explains the unexpected decision within ten seconds.",
+      "action": "Preserve this order and keep the threshold visible.",
+      "disposition": "keep"
+    },
+    {
+      "id": "caption-ahead-of-clock",
+      "role": "captions",
+      "at_s": 8.0,
+      "observed": "The full corner verdict no longer appears on the caption before the offence, but “He held on longer than that,” already appears with 7.5 s displayed.",
+      "viewer_effect": "The first clause still describes an event that the viewer can see has yet to happen.",
+      "action": "Delay the outcome clause until the clock passes eight, keeping the dialogue and caption aligned.",
+      "disposition": "block"
+    },
+    {
+      "id": "loose-ball-returns",
+      "role": "animation",
+      "at_s": 26,
+      "observed": "After glancing off the glove, the ball settles away from the keeper. It then moves back to his gloves while he remains planted, with no intervening touch.",
+      "viewer_effect": "The movement obscures the difference between chasing a free ball and bringing it under control.",
+      "action": "Animate the keeper reaching the loose ball and gathering it there, or explicitly cut to a second incoming shot and show a separate catch.",
+      "disposition": "block"
+    },
+    {
+      "id": "rollout-crosses-official",
+      "role": "set-design",
+      "at_s": 73,
+      "observed": "The released ball passes across the black-clad official’s feet on its way to the purple teammate.",
+      "viewer_effect": "The official appears to touch or obstruct the pass in the play-on example.",
+      "action": "Move the official outside the whole pass lane and inspect the ball at the closest approach.",
+      "disposition": "improve"
+    },
+    {
+      "id": "conditional-card",
+      "role": "captions",
+      "at_s": 34,
+      "observed": "“Start at the first touch and you’d count” remains together before the loose-ball consequence.",
+      "viewer_effect": "The conditional now reads as a warning about an incorrect start.",
+      "action": "Preserve this break through the next encode.",
+      "disposition": "keep"
+    },
+    {
+      "id": "labelled-rewind",
+      "role": "edit",
+      "at_s": 52.833,
+      "observed": "Signal replay is visible above the timer on the rewound 1.2 s picture.",
+      "viewer_effect": "The repeated count has a clear reset cue.",
+      "action": "Preserve the replay label from the first rewound frame.",
+      "disposition": "keep"
+    },
+    {
+      "id": "mirrored-payoff",
+      "role": "director",
+      "at_s": 123,
+      "observed": "After the left-hand example the keeper stands on the other side. The path now points to the right flag.",
+      "viewer_effect": "The viewer can predict which restart changes when the keeper changes sides.",
+      "action": "Keep both flags in frame.",
+      "disposition": "keep"
+    },
+    {
+      "id": "complete-final-card",
+      "role": "captions",
+      "at_s": 139,
+      "observed": "The final card contains both alternatives: “the gloves or the ref’s hand?”",
+      "viewer_effect": "Both options can be compared on one card.",
+      "action": "Preserve the pair together.",
+      "disposition": "keep"
+    },
+    {
+      "id": "peak-headroom",
+      "role": "sound",
+      "at_s": 0.707,
+      "observed": "Exact-encode scan measures −2.606 dBTP in the previously flagged opening window; overall −2.421 dBTP, −17.88 LUFS integrated, zero full-scale crossings.",
+      "viewer_effect": "The opening has measurable headroom; perceptual quality still requires listening.",
+      "action": "Preserve the corrected gain and remeasure the replacement encode.",
+      "disposition": "keep"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "evidence": "Ball is caught, stays in gloves while elapsed time advances, and the referee points past eight.",
+      "at_s": 8.6
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "evidence": "Enlarged five-finger inset and 3.0 s readout make the count visible above a full 0–8 scale.",
+      "at_s": 55
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "evidence": "The “nearer side” explanation shows both flags, the keeper and a dotted line to the left.",
+      "at_s": 102
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "evidence": "The first page asks which to watch, and the last page shows both alternatives together, “the gloves or the ref’s hand?” It is visible around 139 s through the end at 140.83 s. The credit is in the posting caption.",
+      "at_s": 139
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "evidence": "Without a title the incoming ball and purple keeper’s catch are recognizable. Opening captions ask why that catch means a corner. The penalty is clear at 8.6 s.",
+      "at_s": 0.5
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "evidence": "No fold between two labelled views occurs."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "met",
+      "evidence": "The proof retains “where he stood settled which corner.” The first-touch card also preserves “and you’d count” with its premise.",
+      "at_s": 135
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "evidence": "Opposite-side example begins as a new case; it does not replace a wrong object on a spoken cue."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "evidence": "The short posting caption matches the episode’s full What10Things studio commissioned project artwork credit and GitHub source URL.",
+      "at_s": 0
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "not-applicable",
+      "evidence": "Counts use an enlarged hand inset on the same field. There is no separately redrawn marked diagram close-up."
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "met",
+      "evidence": "Chosen treatment adapts a concrete caption question to the visible catch. The threshold answers it in the opening; the splice at 11.91 s introduces control and the 111.04 s splice keeps the opposite-side test. Retrieval motion still needs repair. No performance claim.",
+      "at_s": 123
+    }
+  ],
+  "hook_review": {
+    "spoken_opening": "He caught it! How’s that a corner?",
+    "first_frame": "A ball approaches from below and left of a purple keeper in front of a goal. Open gloves, both flags and a black-clad official are visible.",
+    "listening_evidence": "The audio input could not be rendered for hearing. The encoded captions and retained first dialogue line provide the words.",
+    "first_answer": {
+      "at_s": 8.6,
+      "observed": "Clock passes eight with ball still in gloves; the official points and Corner awarded appears."
+    },
+    "reason_to_stay": {
+      "at_s": 13,
+      "observed": "Does the clock start when the ball first touches a glove, or only once it is controlled?"
+    },
+    "payoff": {
+      "at_s": 123,
+      "observed": "After the seven-second pass and left-side penalty, moving the overdue keeper to the right changes the award to the right corner. The dotted path and referee show the answer."
+    }
+  }
+}

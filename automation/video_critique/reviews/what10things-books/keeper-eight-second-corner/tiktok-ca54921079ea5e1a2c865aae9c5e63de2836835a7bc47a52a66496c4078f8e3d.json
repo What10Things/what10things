@@ -1,0 +1,148 @@
+{
+  "series": "what10things-books",
+  "episode": "keeper-eight-second-corner",
+  "edition": "tiktok",
+  "sha256": "ca54921079ea5e1a2c865aae9c5e63de2836835a7bc47a52a66496c4078f8e3d",
+  "head_sha": "dab740f3b87afacfab3b8bf4b3434abe3a2cffac",
+  "run_id": 49612978373,
+  "run_attempt": 1,
+  "promise": "Show why a clean catch can result in a corner and how to choose the flag.",
+  "review_method": "First screened neutral cut-one.mp4 without a title, description, script or report. Read the first ten seconds at 180 px wide in half-second steps, sampled the full film at four-second intervals, and the final fifteen seconds at one-second intervals. Subsequently compared both revisions at 225, 229, 233, 237, 278 and 280 s. Independently decoded the two disputed sequences in both current editions, then checked their positions against the editing map, QA report and source shot definitions. Verified the master hash against preview.json, production QA and the final audio report.",
+  "limitations": [
+    "One reviewer sampled reduced frames. No physical handset, platform controls, uninterrupted projection or retention measurements.",
+    "The interface omitted the decoded audio. I heard no part of the final mix. Voice character, line delivery, intelligibility, effects and lip/action sync are unverified by ear. The audition and final media metadata identify ElevenLabs eleven_v4, questioner 22N9cF8z0o7y23njdyaY and explainer 6WwXjDDEMyNmFG95zycZ. Production evidence of casting and the prior audition listening do not constitute a finished-cut listening pass.",
+    "My full-master FFmpeg scan measured −16.6 LUFS integrated, 2.5 LU loudness range and −1.16 dBTP. The independent hash-matched scan located the maximum at 56.755 s with zero full-scale crossings and no silence below −45 dB longer than 800 ms. QA passed technically and flagged long picture holds, including the parry.",
+    "Caption and picture match is visual. Rule accuracy and source audience research were outside this screening."
+  ],
+  "decision": "revise",
+  "brief_decision": "Restage the keeper collecting the loose ball and clear the official from the rollout. Both cuts retain these shots. Preserve the improved final choice and the more readable boot contact, then check both new encodes at phone size.",
+  "findings": [
+    {
+      "id": "opening-award",
+      "role": "director",
+      "at_s": 8.5,
+      "observed": "The approaching ball meets both gloves. By 8.5 s the clock says 8.1, the official points and the caption below the picture says Corner awarded.",
+      "viewer_effect": "The catch, clock and call answered my opening question on mute.",
+      "action": "Keep the uninterrupted geography and the clock visible.",
+      "disposition": "keep"
+    },
+    {
+      "id": "loose-ball-recovery",
+      "role": "animation",
+      "at_s": 52,
+      "observed": "At 46 s the ball meets a glove. At 48 and 50 s it is away to the keeper’s right. At 52 s it travels back and by 54 s it is between the gloves. The keeper stays planted in the same pose. Short frames at 20, 22, 24, 26 and 28 s show the same path. QA flags the master 38.0–64.167 s as mostly still. The source parry points send the ball from an 86-unit offset back to zero while the keeper stays fixed.",
+      "viewer_effect": "The loose ball seems to collect itself. I cannot see the recovery that distinguishes touch from control.",
+      "action": "Keep the ball at a credible landing point and animate the keeper moving and gathering it. Check where both bodies and the ball are when control starts in both encodes.",
+      "disposition": "block"
+    },
+    {
+      "id": "roll-through-official",
+      "role": "animation",
+      "at_s": 161,
+      "observed": "At 157 s the ball leaves the keeper. At 160 s it approaches the black-clad official, overlaps the official’s legs at 161–162 s and settles beside the purple recipient by 163 s. Independently decoded Short frames at 71.8, 72.8, 73.8 and 74.8 s show the same crossing. The edition map retains the master sequence beginning at 154.978 s.",
+      "viewer_effect": "The official appears to intercept the pass to the full-back.",
+      "action": "Move the official outside the entire ball corridor, separating the two receiving-side figures. Inspect approach, transit and arrival in each encode.",
+      "disposition": "block"
+    },
+    {
+      "id": "boot-contact",
+      "role": "animation",
+      "at_s": 229,
+      "observed": "Compared with revision one at 229 and 233 s, the toe now overlaps the centre of the stationary ball rather than grazing its lower-left edge. At 237 s the ball has travelled away from the boot.",
+      "viewer_effect": "I can distinguish the stationary pose from the tap.",
+      "action": "Keep the patch visible while the boot rests.",
+      "disposition": "keep"
+    },
+    {
+      "id": "closing-options",
+      "role": "captions",
+      "at_s": 278.542,
+      "observed": "Revision one ended on “ref’s hand?” alone. The revised final card shows “the gloves or the ref’s hand?” from about 278.542 to 280.542 s.",
+      "viewer_effect": "I can read both options together as the right-hand flag remains on screen.",
+      "action": "Keep the complete alternatives on that final card.",
+      "disposition": "keep"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "evidence": "Keeper receives the ball in the opening half-second. A visible timer and an official pointing at 8.1 allow the muted viewer to connect the delay with the award.",
+      "at_s": 0.5
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "not-applicable",
+      "evidence": "The last question compares locations on either side of the goal. It has no group of small values to count."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "missed",
+      "evidence": "“Now both gloves close over it” is illustrated by the loose ball returning to a keeper whose arms and position do not change. A later centred ball shows the result, but the gathering action is missing.",
+      "at_s": 52
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "evidence": "Caption-region changes at 276.375, 278.542 and 280.542 s. “Which would you watch first next time:” leads to “the gloves or the ref’s hand?” for about 2.00 s. Artwork credit is in the posting text.",
+      "at_s": 278.542
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "evidence": "The first half-second shows a catch. By 1.5 s the question asks how it can be a corner. The clock and pointing official answer by 8.5 s. All three were recognisable blind.",
+      "at_s": 8.5
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "evidence": "The drawings cut directly from pitch to corner diagram with no folding transition between headings."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "met",
+      "evidence": "“The catch started the count,” and “holding on too long gave away the kick,” retain the two decisive verb phrases. The following card keeps “which corner” together.",
+      "at_s": 272
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "evidence": "The opposite-side example asks for a fresh prediction. It contains no instruction to replace a wrong item."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "evidence": "At 0 s the commissioned keeper is visible. credits.mjs for commissioned-dd2e7b6d4079681d84b988acc9b8e2089fb3451de248f4ad1caec8940c193d80 emitted the exact final credit line including its What10Things GitHub URL in quality/master/caption.txt.",
+      "at_s": 0
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "met",
+      "evidence": "At the left flag in the wide view the line goes right behind goal, with the side line running toward the foreground. In the close-up these lines go right and down, with the arc between them.",
+      "at_s": 202
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "met",
+      "evidence": "Treatment connects a concrete-question caption and search for the eight-second rule to the fictional catch. The clock and point resolve the hook by 8.5 s. The next turn challenges the expectation that the ball went out. The opposite-side example changes the flag. Voice delivery is unverified.",
+      "at_s": 8.5
+    }
+  ],
+  "hook_review": {
+    "spoken_opening": "He caught it! How’s that a corner?",
+    "first_frame": "Ball approaching a purple goalkeeper in front of the goal, with gloves, pitch lines, two flags and a second figure visible.",
+    "listening_evidence": "Quoted from the captions and matched to the archived audition text and retained cue beginning at 0.04 s. Audio playback was unavailable. No finished voice performance was heard.",
+    "first_answer": {
+      "at_s": 8.5,
+      "observed": "Caption explains the keeper has eight seconds to release, then the clock freezes at 8.1 and the referee points. The award is printed beneath the picture."
+    },
+    "reason_to_stay": {
+      "at_s": 11.912,
+      "observed": "The next question asks why the ball did not have to cross the goal line. The following familiar deflection illustrates that separate route to a corner."
+    },
+    "payoff": {
+      "at_s": 262,
+      "observed": "The keeper stands on the other side. The dotted trace now connects him to the right-hand flag, followed by the recap of catch, eight seconds and position."
+    }
+  }
+}
