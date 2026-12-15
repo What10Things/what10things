@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-15",
+  "slug": "keeper-eight-second-corner",
+  "chosen_hook": 0,
+  "score_weights": [
+    25,
+    20,
+    20,
+    15,
+    15,
+    5
+  ],
+  "score_order": [
+    "scroll stop",
+    "curiosity",
+    "visual clarity",
+    "audience relevance",
+    "payoff",
+    "originality"
+  ],
+  "hooks": [
+    {
+      "name": "Catch and call",
+      "line": "He caught it! How’s that a corner?",
+      "audio_cue": "Quiet glove slap on contact; surprised upward question.",
+      "clue_by_2s": "The ball stays inside the painted pitch, secure in both gloves.",
+      "change_by_5s": "The referee raises five fingers at the start of the final five seconds; show the count beginning while the same keeper still holds the ball.",
+      "first_answer_by_10s": "Let the real eight seconds elapse from secure control, then whistle and point towards the near corner as the explainer names the restart.",
+      "scores": [
+        24,
+        19,
+        20,
+        14,
+        15,
+        4
+      ],
+      "total": 96,
+      "chosen": true,
+      "picture": "A gloved keeper catches a moving ball inside the goal area. Keep goalposts and corner flag in view.",
+      "payoff": "With the keeper on the opposite side in the last test, the nearer flag changes; a timely release in a control example avoids this offence.",
+      "research_basis": {
+        "source": "15 December 2026, Google Trends GB 24h https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume ; TikTok Discovery /discovery/search/recommend/ (goalkeeper eight second rule); InayaFlow @what10things public caption sample.",
+        "observation": "Hull vs Spurs led the GB table at 200,000+. Seeded TikTok suggestions included goalkeeper 8 second rule. A previous Spurs caption asked a concrete question about a pitch. Neither source demonstrates that the rule affected this match.",
+        "application": "Show a fictional keeper making a save on frame one. Ask why that catch could lead to a corner. Demonstrate control, elapsed time, and the correct corner in an uninterrupted example."
+      }
+    },
+    {
+      "name": "Predict the signal",
+      "line": "Why’s the ref counting at the keeper?",
+      "audio_cue": "Ball thud, curious voice.",
+      "clue_by_2s": "Keeper has secured the ball.",
+      "change_by_5s": "Referee raises the countdown hand.",
+      "first_answer_by_10s": "Once eight seconds have been exceeded, show corner award.",
+      "scores": [
+        20,
+        17,
+        18,
+        14,
+        14,
+        4
+      ],
+      "total": 87,
+      "chosen": false,
+      "picture": "Keeper gathers ball with the referee in shot.",
+      "payoff": "Viewers predict when the count starts on a parry and catch."
+    },
+    {
+      "name": "The boundary test",
+      "line": "How did they win a corner without the ball going out?",
+      "audio_cue": "Fabric shuffle as gloves meet turf.",
+      "clue_by_2s": "Chalk line stays visibly separate.",
+      "change_by_5s": "Referee begins final-five signal while ball stays put.",
+      "first_answer_by_10s": "Keeper held it too long, so opponents get a corner.",
+      "scores": [
+        22,
+        19,
+        17,
+        14,
+        15,
+        3
+      ],
+      "total": 90,
+      "chosen": false,
+      "picture": "Keeper falls on a spinning ball well inside the line.",
+      "payoff": "Trace the ball's whole path inside the field, then mark the awarded corner."
+    },
+    {
+      "name": "The release test",
+      "line": "He’s made the save. When does his clock start?",
+      "audio_cue": "Two differently timed glove taps for parry and secure grip.",
+      "clue_by_2s": "Loose ball is visible between gloves.",
+      "change_by_5s": "Ball is secured on second attempt; only now does the counter run.",
+      "first_answer_by_10s": "Keeper gets eight seconds from control, which the referee judges.",
+      "scores": [
+        19,
+        17,
+        18,
+        13,
+        14,
+        4
+      ],
+      "total": 85,
+      "chosen": false,
+      "picture": "Ball glances off fingertips and rises.",
+      "payoff": "Side by side, first touch and secure control yield different start points."
+    },
+    {
+      "name": "The bounce test",
+      "line": "He’s bouncing the ball. Does that reset the clock?",
+      "audio_cue": "Ball taps turf.",
+      "clue_by_2s": "Keeper’s hand tracks the bounce.",
+      "change_by_5s": "Same timer continues as the ball returns to the glove.",
+      "first_answer_by_10s": "Bouncing the ball remains control; the count continues.",
+      "scores": [
+        23,
+        18,
+        19,
+        14,
+        14,
+        4
+      ],
+      "total": 92,
+      "chosen": false,
+      "picture": "Ball moving towards the ground beneath the keeper’s hand.",
+      "payoff": "Compare one bounce with an actual release downfield."
+    }
+  ],
+  "selected_reason": "The catch, the ball remaining in play and the unexpected award are visible in one continuous view. It sets up the next question about control, timing and which corner.",
+  "research_basis": {
+    "collected_utc": "2026-12-15T00:12Z (minute precision)",
+    "demand": {
+      "url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+      "scope": "GB last 24h; sorted 214 returned rows locally by volume",
+      "query": "hull vs spurs",
+      "volume_band": "200,000+",
+      "rank_by_volume": 1,
+      "limit": "Audience interest in fixture only. Original hypothetical rule demonstration; no claim it happened in this match."
+    },
+    "caption_observation": {
+      "source": "https://www.tiktok.com/@what10things/video/7715511079958449447",
+      "method": "InayaFlow @what10things 10 public captions; median 193 views. The Spurs pitch caption asked a concrete where question and the video had 199 views. Samples of different ages. Among 58 stored Facts and explainers captions over seven days, ten asked a question. Geography unspecified.",
+      "creative_choice": "Start with the save in motion and ask about the referee’s puzzling decision. Keep the same ball visible until the award."
+    },
+    "retention_limit": "Caption patterns and view counts do not measure audience retention or establish causation.",
+    "official_law": [
+      "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+      "https://www.theifab.com/laws/latest/the-corner-kick/"
+    ],
+    "organic_discovery": "Unseeded request returned 40131; paper-search run 49265837178 returned no terms (40105). Non-personalised suggestion request for goalkeeper eight second rule returned seven strings including goalkeeper 8 second rule. Geography and volumes unspecified; response order is not platform-wide rank."
+  },
+  "handoff": {
+    "writer": "He caught it! How’s that a corner? Show the moving ball caught inside the pitch on frame one, then show the referee counting, the continuing grip, and the near-corner restart. Verify actual cue and frame in each cut.",
+    "director": "He caught it! How’s that a corner? Show the moving ball caught inside the pitch on frame one, then show the referee counting, the continuing grip, and the near-corner restart. Verify actual cue and frame in each cut.",
+    "sound": "He caught it! How’s that a corner? Show the moving ball caught inside the pitch on frame one, then show the referee counting, the continuing grip, and the near-corner restart. Verify actual cue and frame in each cut."
+  }
+}

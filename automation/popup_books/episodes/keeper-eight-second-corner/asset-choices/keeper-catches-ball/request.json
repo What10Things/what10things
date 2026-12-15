@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "id": "keeper-catches-ball",
+  "brief": {
+    "id": "keeper-catches-ball",
+    "query": "football goalkeeper catching a ball",
+    "action": "Face a football goalkeeper on a model pitch with both padded gloves ready to catch the incoming ball at chest height; animate the ball separately.",
+    "kind": "cutout",
+    "queries": [
+      "goalkeeper gloved hands",
+      "football goalkeeper save",
+      "goalkeeper",
+      "football stadium"
+    ],
+    "mustShow": [
+      "goalkeeper in football kit",
+      "two padded gloves open at chest height",
+      "gap for incoming ball"
+    ],
+    "dataClass": "local",
+    "directions": [
+      "Face the keeper from the goalmouth with separated gloves",
+      "Show a leaping keeper reaching across goal in profile",
+      "Frame the gloved arms at chest height from the shooter's view"
+    ]
+  },
+  "directions": [
+    "Face the keeper from the goalmouth with separated gloves",
+    "Show a leaping keeper reaching across goal in profile",
+    "Frame the gloved arms at chest height from the shooter's view"
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Keeper square to the shot",
+      "view": "Full figure in front of goal",
+      "ext": "svg",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "dd2e7b6d4079681d84b988acc9b8e2089fb3451de248f4ad1caec8940c193d80",
+      "id": "option-1",
+      "width": 768,
+      "height": 768,
+      "kind": "cutout",
+      "file": "files/dd2e7b6d4079681d84b988acc9b8e2089fb3451de248f4ad1caec8940c193d80.svg"
+    },
+    {
+      "label": "Keeper diving across goal",
+      "view": "Diagonal full-body reach",
+      "ext": "svg",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "d246e8d0df9ce1bd682e33fd51487e0c92582f34ed408746f3797afdc0843a6a",
+      "id": "option-2",
+      "width": 768,
+      "height": 768,
+      "kind": "cutout",
+      "file": "files/d246e8d0df9ce1bd682e33fd51487e0c92582f34ed408746f3797afdc0843a6a.svg"
+    },
+    {
+      "label": "Chest and gloves",
+      "view": "Close-up on padded palms",
+      "ext": "svg",
+      "source": "What10Things studio",
+      "license": "Project artwork",
+      "source_url": "https://github.com/What10Things/what10things",
+      "sha256": "7536f9a08a32c23bddc946d5258cf088a609930b4ef103ff803d722b9ddc64d6",
+      "id": "option-3",
+      "width": 768,
+      "height": 768,
+      "kind": "cutout",
+      "file": "files/7536f9a08a32c23bddc946d5258cf088a609930b4ef103ff803d722b9ddc64d6.svg"
+    }
+  ],
+  "sheet": "files/a7df097aa12962b7a9e856f1c2c0a977a77bab0e0eebd1a505e03fa0a15569de.png",
+  "rejection": "The phone-size sheet shows cheering spectators; no keeper, gloves or catch position.",
+  "selection": {
+    "candidateId": "option-1",
+    "assetId": "commissioned-dd2e7b6d4079681d84b988acc9b8e2089fb3451de248f4ad1caec8940c193d80",
+    "reason": "At phone size the two pale gloves frame the arriving ball and the planted boots leave it clear that the keeper stays on the pitch. The dive would need a landing; the tighter crop hides the pitch position.",
+    "from": "generated",
+    "reviewRevision": "668d4a7a24c02b7077b48c041fef50d0b6f79a632e37af1ff43ffb79829a422e",
+    "sha256": "dd2e7b6d4079681d84b988acc9b8e2089fb3451de248f4ad1caec8940c193d80"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": {
+    "sheet": "files/4a5c103799410b82632d752e7952769d82fde858287abb028aad981cf2d1b5ef.png",
+    "ids": [
+      "people-sports-fan-section"
+    ],
+    "reason": "The phone-size sheet shows cheering spectators; no keeper, gloves or catch position."
+  },
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "2f283166f7af09881ec3030342b620dc497479d7f87b57df0cd59a8527e57eae"
+}

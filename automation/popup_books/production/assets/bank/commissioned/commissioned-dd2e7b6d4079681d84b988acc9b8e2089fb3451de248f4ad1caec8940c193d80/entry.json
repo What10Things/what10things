@@ -1,0 +1,28 @@
+{
+  "title": "Keeper square to the shot",
+  "view": "Full figure in front of goal",
+  "kind": "cutout",
+  "width": 768,
+  "height": 768,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "football goalkeeper catching a ball",
+    "goalkeeper gloved hands",
+    "football goalkeeper save",
+    "goalkeeper",
+    "football stadium",
+    "Full figure in front of goal",
+    "Face a football goalkeeper on a model pitch with both padded gloves ready to catch the incoming ball at chest height; animate the ball separately.",
+    "goalkeeper in football kit",
+    "two padded gloves open at chest height",
+    "gap for incoming ball"
+  ],
+  "source": "What10Things studio",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "id": "commissioned-dd2e7b6d4079681d84b988acc9b8e2089fb3451de248f4ad1caec8940c193d80",
+  "sha256": "dd2e7b6d4079681d84b988acc9b8e2089fb3451de248f4ad1caec8940c193d80",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-dd2e7b6d4079681d84b988acc9b8e2089fb3451de248f4ad1caec8940c193d80/art.svg"
+}
