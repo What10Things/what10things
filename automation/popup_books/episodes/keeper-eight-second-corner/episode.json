@@ -1,0 +1,312 @@
+{
+  "publication_date": "2026-12-15",
+  "title": [
+    "A clean catch",
+    "and a corner?"
+  ],
+  "hashtags": [
+    "FootballRules",
+    "Goalkeeper"
+  ],
+  "search_phrase": "goalkeeper eight second rule corner",
+  "dialogue": [
+    [
+      "He caught it! How’s that a corner?"
+    ],
+    [
+      "Watch the ref’s hand. Five fingers. Four. The ball’s still tucked into those gloves.",
+      "Past eight seconds. Corner.",
+      "The clock started when the keeper had the ball under control. He’s still holding it. The other side gets the kick. But what if those gloves had only knocked the shot away?"
+    ],
+    [
+      "Hang on. I thought a defender had to knock it over the goal line. Where did the ball go out?"
+    ],
+    [
+      "Follow the white line behind the goal. Here’s the corner you’re thinking of. A defender gets a touch, the ball goes wide of the post and the whole ball crosses that line.",
+      "Now look at the catch again. There’s green grass between the gloves and the line the whole time. Same restart, different reason."
+    ],
+    [
+      "So when do I start counting? The instant the shot touches a glove?"
+    ],
+    [
+      "Look at the first save. It clips his fingertips and skips away. He’s made a save, but he hasn’t got hold of anything yet. Now both gloves close over it. That’s the moment to mark on this replay.",
+      "The referee decides when he’s got it. Start at the first touch and you’d count the time he spent chasing a loose ball."
+    ],
+    [
+      "Suppose he’s still flat on the ground. Does he get to his feet first?"
+    ],
+    [
+      "See the ball pinned between his glove and the turf? He already has it. Getting up doesn’t give him a fresh start.",
+      "One hand can be enough. See the ball on his open palm? That counts too. Look at what supports it. Counting gloves can send you wrong."
+    ],
+    [
+      "Then why can I only see the referee counting from five? Did I miss something?"
+    ],
+    [
+      "You did, and so might half the crowd. The raised hand shows the last five seconds. The first part has already gone by.",
+      "Watch the clock as the hand comes up. Three seconds have already gone. Five seconds left, five fingers. If the keeper waits for the hand and then counts another eight, he’s allowed himself too long."
+    ],
+    [
+      "What if he bounces it like a basketball? There’s a gap there. I can see daylight under his glove."
+    ],
+    [
+      "Follow that bounce down and back up. It’s one of the ways a keeper can keep control. The count carries straight on through the bounce.",
+      "A little toss up to himself counts too. The ball leaves his fingers, but he hasn’t released it into play."
+    ],
+    [
+      "Could the striker nip in while it’s on the way back up?"
+    ],
+    [
+      "See where the striker stops? While the keeper has that control, an opponent can’t challenge him. The striker must let him release it. The keeper must decide when.",
+      "Give the keeper room. See what he does with it."
+    ],
+    [
+      "Seven seconds gone. He rolls it to his full-back. Corner?"
+    ],
+    [
+      "Play on. Look at the ball travelling away from him. This time he really has released it. His team can still have the ball, but his hands no longer do.",
+      "Change that one choice. He holds on past eight. Now the referee gives the opponents a corner. Suddenly the ball is theirs."
+    ],
+    [
+      "Which flag? Both ends of that goal line have one."
+    ],
+    [
+      "Put a pin where the keeper was when he was penalised. Pick the corner on the nearer side. That’s where the opposition will take it.",
+      "The shot could have come from either wing. The keeper’s position when he’s penalised settles where the corner goes."
+    ],
+    [
+      "One last go. Same keeper, other side of his goal. He’s still holding it past eight. Same flag as before?"
+    ],
+    [
+      "Move the pin across with him. Now the other flag is nearer, so the attackers take their corner there. The ball never had to cross that line. The catch started the count, holding on too long gave away the kick, and where he stood settled which corner.",
+      "Which would you watch first next time: the gloves or the ref’s hand?"
+    ]
+  ],
+  "opening_sound": "rustle",
+  "closing_question": "Which would you watch first next time: the gloves or the ref’s hand?",
+  "narration": {
+    "provider": "elevenlabs",
+    "status": "held-before-generation"
+  },
+  "sound_design": {
+    "version": 1,
+    "delivery": "measured",
+    "cues": [
+      {
+        "line": "He caught it! How’s that a corner?",
+        "effect": "thud",
+        "offset_seconds": 0.5,
+        "action": "Paper ball moves on frame one with a quiet rustle. Gloves meet it at half a second; compare against actual first-line onset and adjust to the encoded contact frame before approval."
+      },
+      {
+        "line": "Follow that bounce down and back up. It’s one of the ways a keeper can keep control. The count carries straight on through the bounce.",
+        "effect": "thud",
+        "offset_seconds": 0.24,
+        "action": "Soft bounce as the tracked ball reaches the turf; retime on the actual take."
+      }
+    ]
+  },
+  "youtube_short": {
+    "pair_indices": [
+      0,
+      2,
+      4,
+      7,
+      9
+    ],
+    "title": "Why a Goalkeeper Can Catch the Ball and Still Give Away a Corner",
+    "description": "Watch the gloves and the referee’s hand. Two replays show when the eight seconds begin and which corner the attackers get.\n\nWhat10Things studio · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+    "hashtags": [
+      "FootballRules",
+      "Goalkeeper"
+    ],
+    "cover": {
+      "headline_lines": [
+        "A CATCH",
+        "A CORNER?"
+      ]
+    }
+  },
+  "sources": [
+    "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+    "https://www.theifab.com/laws/latest/the-corner-kick/"
+  ],
+  "source_evidence": [
+    {
+      "source": "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
+      "turns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "support": "12.3 and associated examples. Control starts the eight seconds. Secure hand or arm possession including bounce, grounding and open palm. The raised hand signals the final five. No opponent challenge during control."
+    },
+    {
+      "source": "https://www.theifab.com/laws/latest/the-corner-kick/",
+      "turns": [
+        2,
+        3,
+        16,
+        17,
+        18,
+        19
+      ],
+      "support": "Law 17 restart and placement, nearest side to keeper position when penalised. Original schematic examples, fixed posts and flags, no match recreation."
+    }
+  ],
+  "trend": {
+    "url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+    "scope": "GB last 24h; sorted 214 returned rows locally by volume",
+    "query": "hull vs spurs",
+    "volume_band": "200,000+",
+    "rank_by_volume": 1,
+    "limit": "Audience interest in fixture only. Original hypothetical rule demonstration; no claim it happened in this match."
+  },
+  "opening_options": [
+    {
+      "name": "Catch and call",
+      "line": "He caught it! How’s that a corner?",
+      "audio_cue": "Quiet glove slap on contact; surprised upward question.",
+      "clue_by_2s": "The ball stays inside the painted pitch, secure in both gloves.",
+      "change_by_5s": "The referee raises five fingers at the start of the final five seconds; show the count beginning while the same keeper still holds the ball.",
+      "first_answer_by_10s": "Let the real eight seconds elapse from secure control, then whistle and point towards the near corner as the explainer names the restart.",
+      "scores": [
+        24,
+        19,
+        20,
+        14,
+        15,
+        4
+      ],
+      "total": 96,
+      "chosen": true,
+      "picture": "A gloved keeper catches a moving ball inside the goal area. Keep goalposts and corner flag in view.",
+      "payoff": "With the keeper on the opposite side in the last test, the nearer flag changes; a timely release in a control example avoids this offence.",
+      "research_basis": {
+        "source": "15 December 2026, Google Trends GB 24h https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume ; TikTok Discovery /discovery/search/recommend/ (goalkeeper eight second rule); InayaFlow @what10things public caption sample.",
+        "observation": "Hull vs Spurs led the GB table at 200,000+. Seeded TikTok suggestions included goalkeeper 8 second rule. A previous Spurs caption asked a concrete question about a pitch. Neither source demonstrates that the rule affected this match.",
+        "application": "Show a fictional keeper making a save on frame one. Ask why that catch could lead to a corner. Demonstrate control, elapsed time, and the correct corner in an uninterrupted example."
+      }
+    },
+    {
+      "name": "Predict the signal",
+      "line": "Why’s the ref counting at the keeper?",
+      "audio_cue": "Ball thud, curious voice.",
+      "clue_by_2s": "Keeper has secured the ball.",
+      "change_by_5s": "Referee raises the countdown hand.",
+      "first_answer_by_10s": "Once eight seconds have been exceeded, show corner award.",
+      "scores": [
+        20,
+        17,
+        18,
+        14,
+        14,
+        4
+      ],
+      "total": 87,
+      "chosen": false,
+      "picture": "Keeper gathers ball with the referee in shot.",
+      "payoff": "Viewers predict when the count starts on a parry and catch."
+    },
+    {
+      "name": "The boundary test",
+      "line": "How did they win a corner without the ball going out?",
+      "audio_cue": "Fabric shuffle as gloves meet turf.",
+      "clue_by_2s": "Chalk line stays visibly separate.",
+      "change_by_5s": "Referee begins final-five signal while ball stays put.",
+      "first_answer_by_10s": "Keeper held it too long, so opponents get a corner.",
+      "scores": [
+        22,
+        19,
+        17,
+        14,
+        15,
+        3
+      ],
+      "total": 90,
+      "chosen": false,
+      "picture": "Keeper falls on a spinning ball well inside the line.",
+      "payoff": "Trace the ball's whole path inside the field, then mark the awarded corner."
+    },
+    {
+      "name": "The release test",
+      "line": "He’s made the save. When does his clock start?",
+      "audio_cue": "Two differently timed glove taps for parry and secure grip.",
+      "clue_by_2s": "Loose ball is visible between gloves.",
+      "change_by_5s": "Ball is secured on second attempt; only now does the counter run.",
+      "first_answer_by_10s": "Keeper gets eight seconds from control, which the referee judges.",
+      "scores": [
+        19,
+        17,
+        18,
+        13,
+        14,
+        4
+      ],
+      "total": 85,
+      "chosen": false,
+      "picture": "Ball glances off fingertips and rises.",
+      "payoff": "Side by side, first touch and secure control yield different start points."
+    },
+    {
+      "name": "The bounce test",
+      "line": "He’s bouncing the ball. Does that reset the clock?",
+      "audio_cue": "Ball taps turf.",
+      "clue_by_2s": "Keeper’s hand tracks the bounce.",
+      "change_by_5s": "Same timer continues as the ball returns to the glove.",
+      "first_answer_by_10s": "Bouncing the ball remains control; the count continues.",
+      "scores": [
+        23,
+        18,
+        19,
+        14,
+        14,
+        4
+      ],
+      "total": 92,
+      "chosen": false,
+      "picture": "Ball moving towards the ground beneath the keeper’s hand.",
+      "payoff": "Compare one bounce with an actual release downfield."
+    }
+  ],
+  "role_assignments": {
+    "writer": "He caught it! How’s that a corner? Show the moving ball caught inside the pitch on frame one, then show the referee counting, the continuing grip, and the near-corner restart. Verify actual cue and frame in each cut.",
+    "director": "He caught it! How’s that a corner? Show the moving ball caught inside the pitch on frame one, then show the referee counting, the continuing grip, and the near-corner restart. Verify actual cue and frame in each cut. Keep the goalposts and flags fixed through each close-up. Observe the exact “Past eight seconds. Corner.” against the first frame after expiry, and the pin against the changed side in each edition.",
+    "sound": "He caught it! How’s that a corner? Show the moving ball caught inside the pitch on frame one, then show the referee counting, the continuing grip, and the near-corner restart. Verify actual cue and frame in each cut. A quiet glove thud belongs on the catch; check the real-time count against the actual spoken cue and listen to each encoded true-peak interval.",
+    "edit": "Retain complete selected pairs and the changed-side flag in the Short. Check actual first answer by ten seconds; give the visible count eight real seconds from catch to penalty. If the narration misses that timing, change the take and screen again.",
+    "captions": "Keep eight seconds, corner kick and the closing choice together at phone size.",
+    "packaging": "Verify captions and credit URL on actual delivered descriptions.",
+    "performance": "Listen blind for a plausible surprised question, then for a reply directed to the questioner. Record the two receipts, actual names and IDs; hold without real listening."
+  },
+  "visible_bank_ids": {
+    "tiktok": [
+      "commissioned-dd2e7b6d4079681d84b988acc9b8e2089fb3451de248f4ad1caec8940c193d80"
+    ],
+    "youtube_short": [
+      "commissioned-dd2e7b6d4079681d84b988acc9b8e2089fb3451de248f4ad1caec8940c193d80"
+    ]
+  },
+  "bank_credits": {
+    "tiktok": "What10Things studio · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+    "youtube_short": "What10Things studio · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things"
+  },
+  "editing_trial": "A catch, a clock and a raised hand share the opening shot. Keep the ball visible from secure grasp through expiry. Test the different corner on both final edits.",
+  "measured_voice_timing": null
+}

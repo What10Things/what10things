@@ -1,11 +1,45 @@
 {
   "publication_date": "2026-12-15",
   "status": "held before narration",
-  "tiktok": {"render": null, "receipt": null},
-  "youtube_short": {"render": null, "receipt": null},
+  "tiktok": {
+    "render": null,
+    "receipt": null
+  },
+  "youtube_short": {
+    "render": null,
+    "receipt": null
+  },
   "reason": "A fresh attempt to hear an archived 1.7-second sound sample returned 'audio content omitted because you do not support audio input'. No audio device or usable audiovisual reviewer was available. No first-run loudness-matched two-voice audition has passed.",
-  "narration": {"provider_required": "ElevenLabs", "model_candidate": "eleven_v4", "candidate_questioner_id": "22N9cF8z0o7y23njdyaY", "candidate_explainer_id": "6WwXjDDEMyNmFG95zycZ", "approved_cast": false, "receipts": [], "episode_credits_spent": 0, "listening_verdict": null, "timed_manifest": null},
-  "renderer": {"last_guard_url": "https://github.com/What10Things/mainbuyer/actions/runs/49171027501", "last_report_utc": "2026-12-13T22:13:59Z", "root_percent_used": 97, "root_gib_free": 3.60, "current_target_and_docker_reading": null, "heavy_preview_started": false},
+  "narration": {
+    "provider_required": "ElevenLabs",
+    "model_candidate": "eleven_v4",
+    "candidate_questioner_id": "22N9cF8z0o7y23njdyaY",
+    "candidate_explainer_id": "6WwXjDDEMyNmFG95zycZ",
+    "approved_cast": false,
+    "receipts": [],
+    "episode_credits_spent": 0,
+    "listening_verdict": null,
+    "timed_manifest": null
+  },
+  "renderer": {
+    "last_guard_url": "https://github.com/What10Things/mainbuyer/actions/runs/49171027501",
+    "last_report_utc": "2026-12-13T22:13:59Z",
+    "root_percent_used": 97,
+    "root_gib_free": 3.6,
+    "current_target_and_docker_reading": null,
+    "heavy_preview_started": false
+  },
   "series_brief_decision": "Retain the title-hidden moving-event test. The Geminids script scored 96/100 but Will could not identify the event in the opening. The approved phone-stand repair also motivates keeping the same physical reference through the reveal. No new posting cut was observed to justify promoting a new series-wide rule.",
-  "resume": "On a same-date retry, use this branch. Verify included rates, licence and eligibility in the live workspace, pass a real listening test and timed-manifest check, then verify actual workspace and Docker capacity before rendering. Use the same reviewed ElevenLabs takes for both cuts. No catch-up."
+  "resume": "On a same-date retry, use this branch. Verify included rates, licence and eligibility in the live workspace, pass a real listening test and timed-manifest check, then verify actual workspace and Docker capacity before rendering. Use the same reviewed ElevenLabs takes for both cuts. No catch-up.",
+  "editing_trial": {
+    "evidence": "Previous timecoded radar and forecast comparison in the Geminids audience-comparison record. At about 54 and 50 hours, both retained 5% at 20 seconds despite different earlier curves. These observational figures do not isolate the effect of an edit.",
+    "keep": "Leave the ball and both corner flags visible so the viewer can track the decision.",
+    "priority": "After the award, show a loose parry and a secure catch. Ask which touch starts the count.",
+    "owners": [
+      "director",
+      "edit",
+      "sound"
+    ],
+    "test": "For each posting encode, cover title, identify the catch and opening question, time the award, then identify the first new prediction and resolve it by tracing the nearer flag. Audition the first speaker handover by ear."
+  }
 }
