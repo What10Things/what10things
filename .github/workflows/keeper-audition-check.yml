@@ -1,22 +1,33 @@
-name: Check renderer and Docker free space
+name: Verify rescued renderer checkout
 on:
   push:
     branches: ['ops/keeper-audition-20261215']
 permissions:
   contents: read
 jobs:
-  check:
+  inspect:
     runs-on: [self-hosted, Linux, ARM64]
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
-      - name: Check actual filesystems before render
+      - name: Inspect and restore any omitted tracked inputs on the idle runner
         run: |
           set -euo pipefail
           hostname
-          date -u +%FT%TZ
-          docker_root=$(docker info --format '{{.DockerRootDir}}' 2>/dev/null || sudo -n docker info --format '{{.DockerRootDir}}')
-          for path in "$GITHUB_WORKSPACE" "$docker_root"; do
-            echo "$path"
-            sudo -n df -B1 --output=source,size,used,avail,pcent,target "$path"
-            sudo -n df -B1 --output=avail,pcent "$path" | awk 'NR==2 {gsub(/%/,"",$2); if ($1<4294967296 || $2>=90) exit 1}'
-          done
+          test "$(git rev-parse --show-toplevel)" = "$GITHUB_WORKSPACE"
+          expected=dffe34e2d4c095006f7ea235316c2b58a7a9408d
+          git rev-parse HEAD
+          echo "Sparse checkout settings before repair"
+          git config --show-origin --get-regexp '[Ss]parse' || true
+          echo "Skip-worktree entries before repair"
+          git ls-files -v | awk '/^S /{n++}END{print n+0}'
+          echo "Missing tracked paths before repair"
+          git ls-files --deleted | wc -l
+          test "$(git rev-parse HEAD)" = "$expected"
+          if [[ "$(git config --bool core.sparseCheckout || true)" == true ]]; then git sparse-checkout disable; fi
+          git ls-files -z -t | python3 -c 'import sys; sys.stdout.buffer.write(b"".join(v[2:]+b"\0" for v in sys.stdin.buffer.read().split(b"\0") if v.startswith(b"S ")))' | git update-index --no-skip-worktree -z --stdin
+          git ls-files --deleted -z | xargs -r -0 git restore --worktree --source=HEAD --
+          git ls-files -z | python3 -c 'import os,sys; absent=[v for v in sys.stdin.buffer.read().split(b"\0") if v and not os.path.lexists(v)]; print("Missing paths after repair:",len(absent)); assert not absent'
+          test -f automation/popup_books/episodes/keeper-eight-second-corner/direction.json
+          test "$(git hash-object automation/popup_books/episodes/keeper-eight-second-corner/direction.json)" = "$(git rev-parse HEAD:automation/popup_books/episodes/keeper-eight-second-corner/direction.json)"
+          git ls-files -v | awk '/^S /{n++}END{print "Remaining skip entries:",n+0; exit n>0?1:0}'
+          git status --short --branch
