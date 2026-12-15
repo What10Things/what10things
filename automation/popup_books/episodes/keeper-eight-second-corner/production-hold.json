@@ -1,6 +1,6 @@
 {
   "publication_date": "2026-12-15",
-  "status": "opening approved; full render held",
+  "status": "opening approved; storage check passed; narration preflight pending",
   "tiktok": {
     "render": null,
     "receipt": null
@@ -9,7 +9,7 @@
     "render": null,
     "receipt": null
   },
-  "reason": "Most recent Mainbuyer2 root reading is above the owner’s 90% use limit. No independent capacity reading for the target workspace or Docker. The approved two-turn fixture passed the production mixer locally, pending verification on an eligible production runner.",
+  "reason": "The renderer and Docker capacity check passed. The approved two-turn audition has passed the local mixer; verification on the selected runner and both edition reviews remain outstanding.",
   "narration": {
     "provider_required": "ElevenLabs",
     "model_candidate": "eleven_v4",
@@ -26,14 +26,20 @@
     "timed_manifest": "narration/audition.json"
   },
   "renderer": {
-    "last_guard_url": "https://github.com/What10Things/mainbuyer/actions/runs/49171027501",
-    "last_report_utc": "2026-12-13T22:13:59Z",
-    "root_percent_used": 92,
-    "current_target_and_docker_reading": null,
-    "heavy_preview_started": false,
-    "latest_root_measurement_utc": "2026-12-15T14:11:36Z",
-    "root_free_reported": "9.2G in df -h /",
-    "latest_measurement_url": "https://github.com/What10Things/mainbuyer/actions/runs/49559470206/job/152594906946"
+    "checked_at_utc": "2026-12-15T17:50:38Z",
+    "host": "mainbuyer-server2",
+    "physical_disk_bytes": 161061273600,
+    "filesystem_bytes": 154894188544,
+    "available_bytes": 55572295680,
+    "used_percent": 65,
+    "checked_locations": [
+      "/",
+      "runner workspace",
+      "/var/lib/docker"
+    ],
+    "storage_guard_passed": true,
+    "latest_measurement_url": "https://github.com/What10Things/what10things/actions/runs/49607413999/job/152767065731",
+    "heavy_render_started": false
   },
   "series_brief_decision": "Retain the title-hidden moving-event test. The Geminids script scored 96/100 but Will could not identify the event in the opening. The approved phone-stand repair also motivates keeping the same physical reference through the reveal. No new posting cut was observed to justify promoting a new series-wide rule.",
   "resume": "Reuse both approved takes. Verify runner and Docker space, execute the two-turn check on the selected runner, then obtain remaining narration and independently screen both editions before release.",
