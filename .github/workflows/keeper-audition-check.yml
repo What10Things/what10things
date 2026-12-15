@@ -1,25 +1,22 @@
-name: Restore full runner checkout
+name: Check renderer and Docker free space
 on:
   push:
     branches: ['ops/keeper-audition-20261215']
 permissions:
   contents: read
 jobs:
-  restore:
+  check:
     runs-on: [self-hosted, Linux, ARM64]
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - name: Restore complete checked-out working tree
+      - name: Check actual filesystems before render
         run: |
           set -euo pipefail
           hostname
-          if [[ "$(git config --bool core.sparseCheckout || true)" == true ]]; then
-            git sparse-checkout disable
-          fi
-          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
-          test -f automation/popup_books/episodes/keeper-eight-second-corner/direction.json
-          git status --short --branch
-          test "$(git config --bool core.sparseCheckout || true)" != true
+          date -u +%FT%TZ
+          docker_root=$(docker info --format '{{.DockerRootDir}}' 2>/dev/null || sudo -n docker info --format '{{.DockerRootDir}}')
+          for path in "$GITHUB_WORKSPACE" "$docker_root"; do
+            echo "$path"
+            sudo -n df -B1 --output=source,size,used,avail,pcent,target "$path"
+            sudo -n df -B1 --output=avail,pcent "$path" | awk 'NR==2 {gsub(/%/,"",$2); if ($1<4294967296 || $2>=90) exit 1}'
+          done
