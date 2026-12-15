@@ -1,32 +1,44 @@
-name: Inspect Mainbuyer2 storage
+name: Grow Mainbuyer2 root into allocated space
 on:
   push:
     branches: [ops/mainbuyer2-storage-check-20261215]
+    paths: ['.github/workflows/mainbuyer2-storage-check.yml']
 permissions: {}
 jobs:
-  storage:
+  grow:
     runs-on: [self-hosted, Linux, ARM64]
-    timeout-minutes: 4
+    timeout-minutes: 10
     steps:
-      - name: Inspect block devices and mounted capacity
+      - name: Grow verified root and check renderer and Docker mounts
         shell: bash
         run: |
           set -euo pipefail
+          [[ "$(hostname -s)" == mainbuyer-server2 ]]
+          [[ "$(findmnt -no SOURCE,FSTYPE / | xargs)" == "/dev/sda1 ext4" ]]
+          [[ "$(lsblk -dnbo SIZE /dev/sda)" -eq 161061273600 ]]
+          [[ "$(cat /sys/class/block/sda1/start)" == 2099200 ]]
+          [[ "$(lsblk -ndo PARTUUID /dev/sda1 | tr A-Z a-z)" == daa9a574-99f0-449e-b43a-463650870efb ]]
+          command -v growpart resize2fs
+          docker_root=$(docker info --format '{{.DockerRootDir}}' 2>/dev/null || sudo -n docker info --format '{{.DockerRootDir}}')
+          [[ "$docker_root" == /* ]]
+          echo BEFORE
+          lsblk -b -o NAME,TYPE,SIZE,START,FSTYPE,MOUNTPOINT /dev/sda
+          sudo -n df -B1 --output=source,size,used,avail,pcent,target / "$GITHUB_WORKSPACE" "$docker_root"
+          sudo -n install -d -m 700 /var/backups/mainbuyer2-storage
+          sudo -n sfdisk --dump /dev/sda | sudo -n tee "/var/backups/mainbuyer2-storage/sda-before-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT.sfdisk" >/dev/null
+          if (( $(cat /sys/class/block/sda1/size) < 312473567 )); then
+            sudo -n growpart --dry-run /dev/sda 1
+            sudo -n growpart /dev/sda 1
+          fi
+          sudo -n udevadm settle --timeout=30
+          [[ "$(cat /sys/class/block/sda1/start)" == 2099200 ]]
+          (( $(cat /sys/class/block/sda1/size) >= 312473567 ))
+          sudo -n resize2fs /dev/sda1
+          echo AFTER
           date -u
-          hostname
-          uptime -s
-          df -B1 --output=source,fstype,size,used,avail,pcent,target / "$GITHUB_WORKSPACE"
-          lsblk -b -o NAME,TYPE,SIZE,FSTYPE,MOUNTPOINT
-          if test -e /var/run/reboot-required; then echo "OS reboot-required flag present"; else echo "No OS reboot-required flag"; fi
-          root=$(docker info --format '{{.DockerRootDir}}' 2>/dev/null || sudo -n docker info --format '{{.DockerRootDir}}')
-          echo "Docker data directory: $root"
-          df -B1 --output=source,fstype,size,used,avail,pcent,target "$root" || sudo -n df -B1 --output=source,fstype,size,used,avail,pcent,target "$root"
-
-          [[ "$(hostname -s)" == "mainbuyer-server2" && "$(findmnt -no SOURCE /)" == "/dev/sda1" ]]
-          sudo -n dd if=/dev/sda iflag=direct of=/dev/null count=1 status=none
-          echo 1 | sudo -n tee /sys/class/block/sda/device/rescan >/dev/null
-          udevadm settle --timeout=15
-          echo "After online disk rescan"
-          lsblk -b -e 7 -o NAME,TYPE,SIZE,START,FSTYPE,MOUNTPOINT /dev/sda
-          df -h / "$GITHUB_WORKSPACE"
-          if command -v growpart >/dev/null; then sudo -n growpart -N /dev/sda 1 || echo "dry-run exit $?"; fi
+          lsblk -b -o NAME,TYPE,SIZE,START,FSTYPE,MOUNTPOINT /dev/sda
+          for dir in / "$GITHUB_WORKSPACE" "$docker_root"; do
+            echo "CHECK $dir"
+            sudo -n df -B1 --output=source,size,used,avail,pcent,target "$dir"
+            sudo -n df -B1 --output=avail,pcent "$dir" | awk 'NR==2 {gsub(/%/,"",$2); if ($1<4294967296 || $2>=90) exit 1}'
+          done
