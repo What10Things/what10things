@@ -1,0 +1,23 @@
+name: Inspect Mainbuyer2 storage
+on:
+  push:
+    branches: [ops/mainbuyer2-storage-check-20261215]
+permissions: {}
+jobs:
+  storage:
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 4
+    steps:
+      - name: Inspect block devices and mounted capacity
+        shell: bash
+        run: |
+          set -euo pipefail
+          date -u
+          hostname
+          uptime -s
+          df -B1 --output=source,fstype,size,used,avail,pcent,target / "$GITHUB_WORKSPACE"
+          lsblk -b -o NAME,TYPE,SIZE,FSTYPE,MOUNTPOINT
+          if test -e /var/run/reboot-required; then echo "OS reboot-required flag present"; else echo "No OS reboot-required flag"; fi
+          root=$(docker info --format '{{.DockerRootDir}}' 2>/dev/null || sudo -n docker info --format '{{.DockerRootDir}}')
+          echo "Docker data directory: $root"
+          df -B1 --output=source,fstype,size,used,avail,pcent,target "$root" || sudo -n df -B1 --output=source,fstype,size,used,avail,pcent,target "$root"
