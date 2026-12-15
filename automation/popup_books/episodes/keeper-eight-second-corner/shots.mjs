@@ -45,10 +45,14 @@ export function renderShot(g,id,p,{t,shot,assetChoice}){
  if(opening){const u=clamp(t/.5);bx=x+130*(1-u);by+=69*(1-u);r+=6*(1-u);}
  if(state==='parry'){const parryTime=shot.at?.[0]===5&&shot.at?.[1]>0?4:sec;const path=[[100,35],[16,0],[86,42],[44,30],[0,0]];const phase=clamp(parryTime/3.2)*4,i=Math.min(3,Math.floor(phase)),f=phase-i;bx+=path[i][0]*(1-f)+path[i+1][0]*f;by+=path[i][1]*(1-f)+path[i+1][1]*f;}
  if(state==='bounce'){const toss=shot.line?.includes('toss');by+=(toss?-49:67)*Math.sin(Math.PI*clamp(sec/1.1));}
- if(state==='release'){const u=clamp((sec-1)/1.2);bx+=161*u;by+=47*u-35*Math.sin(Math.PI*u);}
+ if(state==='release'){const u=shot.at?.[0]===15?1:clamp((sec-1)/1.2);bx+=161*u;by+=47*u-35*Math.sin(Math.PI*u);}
  if(state==='boundary'){const u=clamp(sec/2);bx=98;by=320-66*u;line(g,98,318,98,261,amber,2);disc(g,78,277,7,'#c89070');rect(g,72,285,14,21,'#7452ac');line(g,75,305,70,321,ink,5);line(g,82,306,95,323,ink,5);}
  const isMap=['nearest','opposite'].includes(state);
- if(isMap){arcToCorner(g,x,side<0?48:432,clamp((sec-1.5)/1.5));}
+ if(isMap){
+ const prediction=[16,18].includes(shot.at?.[0]);
+ if(prediction)ball(g,bx,by,r);
+ else{arcToCorner(g,x,side<0?48:432,shot.at?.[1]>0?1:clamp((sec-1.5)/1.5));disc(g,x,371,5,amber);}
+ }
  else if(state==='ground'||state==='palm'){
  rect(g,80,275,320,195,'#254b45');const h=state==='ground'?420:364;
  if(state==='ground')line(g,104,446,378,446,'#86bf70',6);
@@ -57,7 +61,7 @@ export function renderShot(g,id,p,{t,shot,assetChoice}){
  }else ball(g,bx,by,r);
  const expired=countTime!==null&&countTime>8;
  const fingers=countTime!==null&&countTime>=3&&!expired?Math.max(1,8-Math.floor(countTime)):null;
- if(!['palm','ground'].includes(state)) referee(g,state==='opposite'?169:309,330,fingers,expired||isMap?side:0);
+ if(!['palm','ground'].includes(state)) referee(g,state==='opposite'?169:309,330,fingers,expired||(isMap&&![16,18].includes(shot.at?.[0]))?side:0);
  if(state==='five'){
   const left=110,right=370;
   rect(g,73,432,334,59,ink);
