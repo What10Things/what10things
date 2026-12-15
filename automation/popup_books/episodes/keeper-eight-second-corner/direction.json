@@ -25,10 +25,10 @@
         1,
         0
       ],
-      "line": "Watch the ref’s hand. Five fingers. Four. The ball’s still tucked into those gloves.",
+      "line": "Once he catches the ball, the keeper’s got eight seconds to let it go.",
       "kind": "illustration",
       "beat": "clue",
-      "action": "Show five fingers on the final-five cue in the same view.",
+      "action": "Keep the held ball in view. The referee signals the last five seconds silently while the explanation gives the full limit.",
       "scene": {
         "state": "clock-start"
       },
@@ -43,7 +43,7 @@
         1,
         1
       ],
-      "line": "Past eight seconds. Corner.",
+      "line": "He held on longer than that, so the other team gets a corner.",
       "kind": "illustration",
       "beat": "development",
       "action": "Keep ball in gloves. Point toward the near corner only after more than eight real seconds of control.",
@@ -61,7 +61,7 @@
         1,
         2
       ],
-      "line": "The clock started when the keeper had the ball under control. He’s still holding it. The other side gets the kick. But what if those gloves had only knocked the shot away?",
+      "line": "But what if those gloves had only knocked the shot away?",
       "kind": "illustration",
       "beat": "development",
       "action": "Keep ball in gloves. Point toward the near corner only after more than eight real seconds of control.",

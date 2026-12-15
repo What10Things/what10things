@@ -14,9 +14,9 @@
       "He caught it! How’s that a corner?"
     ],
     [
-      "Watch the ref’s hand. Five fingers. Four. The ball’s still tucked into those gloves.",
-      "Past eight seconds. Corner.",
-      "The clock started when the keeper had the ball under control. He’s still holding it. The other side gets the kick. But what if those gloves had only knocked the shot away?"
+      "Once he catches the ball, the keeper’s got eight seconds to let it go.",
+      "He held on longer than that, so the other team gets a corner.",
+      "But what if those gloves had only knocked the shot away?"
     ],
     [
       "Hang on. I thought a defender had to knock it over the goal line. Where did the ball go out?"
@@ -288,7 +288,7 @@
   ],
   "role_assignments": {
     "writer": "He caught it! How’s that a corner? Show the moving ball caught inside the pitch on frame one, then show the referee counting, the continuing grip, and the near-corner restart. Verify actual cue and frame in each cut.",
-    "director": "He caught it! How’s that a corner? Show the moving ball caught inside the pitch on frame one, then show the referee counting, the continuing grip, and the near-corner restart. Verify actual cue and frame in each cut. Keep the goalposts and flags fixed through each close-up. Observe the exact “Past eight seconds. Corner.” against the first frame after expiry, and the pin against the changed side in each edition.",
+    "director": "He caught it! How’s that a corner? Show the moving ball caught inside the pitch on frame one, then show the referee counting, the continuing grip, and the near-corner restart. Verify actual cue and frame in each cut. Keep the goalposts and flags fixed through each close-up. Observe the exact “so the other team gets a corner” against the first frame after expiry, and the pin against the changed side in each edition.",
     "sound": "He caught it! How’s that a corner? Show the moving ball caught inside the pitch on frame one, then show the referee counting, the continuing grip, and the near-corner restart. Verify actual cue and frame in each cut. A quiet glove thud belongs on the catch; check the real-time count against the actual spoken cue and listen to each encoded true-peak interval.",
     "edit": "Retain complete selected pairs and the changed-side flag in the Short. Check actual first answer by ten seconds; give the visible count eight real seconds from catch to penalty. If the narration misses that timing, change the take and screen again.",
     "captions": "Keep eight seconds, corner kick and the closing choice together at phone size.",

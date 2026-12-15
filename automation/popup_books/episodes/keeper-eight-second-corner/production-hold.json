@@ -1,6 +1,6 @@
 {
   "publication_date": "2026-12-15",
-  "status": "held before narration",
+  "status": "held before full narration",
   "tiktok": {
     "render": null,
     "receipt": null
@@ -9,16 +9,20 @@
     "render": null,
     "receipt": null
   },
-  "reason": "A fresh attempt to hear an archived 1.7-second sound sample returned 'audio content omitted because you do not support audio input'. No audio device or usable audiovisual reviewer was available. No first-run loudness-matched two-voice audition has passed.",
+  "reason": "Will heard the first two-voice audition and found the delivery more natural, but the spoken count unclear. A revised audition uses the original question and a new reply explaining the eight-second decision. Revised listening and final cut reviews are pending.",
   "narration": {
     "provider_required": "ElevenLabs",
     "model_candidate": "eleven_v4",
     "candidate_questioner_id": "22N9cF8z0o7y23njdyaY",
     "candidate_explainer_id": "6WwXjDDEMyNmFG95zycZ",
     "approved_cast": false,
-    "receipts": [],
-    "episode_credits_spent": 0,
-    "listening_verdict": null,
+    "receipts": [
+      "CrFETOFiZwuKRZBq4D3k",
+      "0ADQzJXaxSrr63SSqs6D",
+      "T1hutuMSCxw9PjqMr5m4"
+    ],
+    "episode_credits_spent": 138.9861,
+    "listening_verdict": "Owner heard first exchange. Revised exchange pending by-ear review.",
     "timed_manifest": null
   },
   "renderer": {
