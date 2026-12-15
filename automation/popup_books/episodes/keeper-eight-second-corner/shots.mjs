@@ -1,6 +1,7 @@
 // One fixed attacking view. Left and right always belong to the same end line.
 import {readFileSync} from 'node:fs';
 import {draw,preloadAssets} from '../../production/assets/bank/bank.mjs';
+import {renderCornerRestart} from './corner-restart.mjs';
 import {studioPaper} from '../../production/assets/studio.mjs';
 const choice=JSON.parse(readFileSync(new URL('./asset-choices/keeper-catches-ball/request.json',import.meta.url)));
 const keeperId=choice.selection.assetId;
@@ -33,25 +34,73 @@ function referee(g,x,y,count,point){
  else line(g,12,19,18,44,'#bb8168',5);
  g.restore();
 }
-function arcToCorner(g,x,target,u){const X=x+(target-x)*u,Y=358+(277-358)*u-28*Math.sin(Math.PI*u);g.setLineDash([3,7]);line(g,x,365,target,282,amber,2);g.setLineDash([]);disc(g,target,277,11,'#f6a83c');ball(g,X,Y,9);}
+function markNearestCorner(g,x,target,u){
+ const pinY=370,endY=284;
+ disc(g,x,pinY,6,amber);
+ g.setLineDash([3,7]);
+ line(g,x,pinY,x+(target-x)*u,pinY+(endY-pinY)*u,amber,3);
+ g.setLineDash([]);
+ if(u>=1){g.beginPath();g.arc(target,endY,12,0,Math.PI*2);g.strokeStyle=amber;g.lineWidth=4;g.stroke();}
+}
+function countHandInset(g,count){
+ const x=359,y=176,skin='#ffd097';
+ disc(g,x,y,36,ink);
+ // Each finger has its own silhouette at phone size. The thumb folds last.
+ line(g,x-1,y+19,x,y+4,skin,13);disc(g,x,y+3,11,skin);
+ for(const [i,dx,dy] of [[1,-19,-5],[2,-10,-20],[3,-2,-25],[4,7,-22],[5,16,-17]]){
+  if(i<=count)line(g,x+dx*.42,y+1,x+dx,y+dy,skin,4);
+ }
+}
 const legends={boundary:'Over the goal line',parry:'Touch or control?',palm:'Held on an open hand',ground:'Hand and ground',five:'Watch the final five',bounce:'Still in control',challenge:'Give the keeper space',release:'Released in time',nearest:'Which corner?',opposite:'Try the other side'};
 export function renderShot(g,id,p,{t,shot,assetChoice}){
- const state=shot.scene?.state||'catch', opening=['catch','clock-start','clock-running','award'].includes(state);
- const sec=t-(shot.start??0), countTime=opening?t-.5:state==='five'?3+Math.min(sec,5.2):null;
+ const state=shot.scene?.state||'catch';
+ if(state.startsWith('corner-'))return renderCornerRestart(g,id,p,{t,shot,assetChoice});
+ const [turn,phrase]=shot.at;
+ const opening=turn<=1, sec=t-(shot.start??0);
+ let countTime=null;
+ if(opening)countTime=t-.5;
+ else if(state==='five'){
+  // The question freezes the five-finger clue. The answer plays it, then
+  // replays the instant the hand rises on "Watch the clock as the hand comes up".
+  if(turn===8)countTime=3;
+  else if(phrase===0)countTime=Math.min(8,sec);
+  else if(sec<1.8)countTime=1.2+sec;
+  else countTime=Math.min(8,3+Math.max(0,sec-7.7));
+ }else if(state==='bounce')countTime=Math.min(7.9,1.0+sec);
+ else if(state==='award')countTime=Math.min(8.1,5+sec);
  pitch(g);const x=state==='opposite'?296:174, y=273, side=state==='opposite'?1:-1;
  if(assetChoice)assetChoice.draw(g,x-83,y,166,166,"contain");
  else draw(g,keeperId,x-83,y,166,166);
  let bx=x,by=y+80,r=15;
- if(opening){const u=clamp(t/.5);bx=x+130*(1-u);by+=69*(1-u);r+=6*(1-u);}
- if(state==='parry'){const parryTime=shot.at?.[0]===5&&shot.at?.[1]>0?4:sec;const path=[[100,35],[16,0],[86,42],[44,30],[0,0]];const phase=clamp(parryTime/3.2)*4,i=Math.min(3,Math.floor(phase)),f=phase-i;bx+=path[i][0]*(1-f)+path[i+1][0]*f;by+=path[i][1]*(1-f)+path[i+1][1]*f;}
- if(state==='bounce'){const toss=shot.line?.includes('toss');by+=(toss?-49:67)*Math.sin(Math.PI*clamp(sec/1.1));}
- if(state==='release'){const u=shot.at?.[0]===15?1:clamp((sec-1)/1.2);bx+=161*u;by+=47*u-35*Math.sin(Math.PI*u);}
- if(state==='boundary'){const u=clamp(sec/2);bx=98;by=320-66*u;line(g,98,318,98,261,amber,2);disc(g,78,277,7,'#c89070');rect(g,72,285,14,21,'#7452ac');line(g,75,305,70,321,ink,5);line(g,82,306,95,323,ink,5);}
+ if(opening||state==='clock-running'){const u=clamp((opening?t:sec)/.5);bx=x+130*(1-u);by+=69*(1-u);r+=6*(1-u);}
+ if(state==='parry'){
+  // First contact, loose rebound, then a later catch on the recorded clauses.
+  const age=turn===5&&phrase>0?11:sec;
+  const points=[[0,105,35],[2.68,16,0],[4.2,86,43],[8.72,86,43],[10.08,0,0],[11,0,0]];
+  const i=points.findIndex((key,index)=>index>0&&age<=key[0]);
+  if(i>0){const [a,X,Y]=points[i-1],[b,U,V]=points[i],f=clamp((age-a)/(b-a));bx+=X+(U-X)*f;by+=Y+(V-Y)*f;}
+ }
+ if(state==='bounce'){
+  const toss=shot.line.includes('toss');
+  if(!toss)line(g,bx-17,y+162,bx+17,y+162,'#315444',3);
+  const u=toss?clamp((sec-.28)/1.5):turn===11?clamp((sec-.36)/2):clamp(sec/1.1);
+  by+=(toss?-49:67)*Math.sin(Math.PI*u);
+ }
+ if(state==='release'){
+  const u=turn===15?Math.min(1,.44+.56*clamp(sec/3.04)):clamp((sec-1.76)/1.3)*.44;
+  bx+=161*u;by+=45*u+35*Math.sin(Math.PI*Math.min(1,u/.4));
+ }
+ if(state==='boundary'){
+  // At 5.88s the defender touches the ball. At 9.44s its trailing edge clears the line.
+  const age=turn===3?sec:0,travel=clamp((age-5.88)/4.1);
+  bx=98+14*(1-clamp(age/5.88));by=320-68*travel;
+  line(g,98,318,98,261,amber,2);disc(g,78,277,7,'#c89070');rect(g,72,285,14,21,'#7452ac');line(g,75,305,70,321,ink,5);line(g,82,306,95,323,ink,5);
+ }
  const isMap=['nearest','opposite'].includes(state);
  if(isMap){
- const prediction=[16,18].includes(shot.at?.[0]);
+ const prediction=[16,20].includes(shot.at?.[0]);
  if(prediction)ball(g,bx,by,r);
- else{arcToCorner(g,x,side<0?48:432,shot.at?.[1]>0?1:clamp((sec-1.5)/1.5));disc(g,x,371,5,amber);}
+ else{ball(g,bx,by,r);markNearestCorner(g,x,side<0?52:428,phrase>0?1:state==='opposite'?clamp((sec-1.35)/1.6):clamp((sec-2.9)/1.3));}
  }
  else if(state==='ground'||state==='palm'){
  rect(g,80,275,320,195,'#254b45');const h=state==='ground'?420:364;
@@ -60,16 +109,18 @@ export function renderShot(g,id,p,{t,shot,assetChoice}){
  line(g,121,palmY+12,209,palmY, '#8255ac',30);line(g,209,palmY,256,palmY,chalk,17);ball(g,236,h,24);
  }else ball(g,bx,by,r);
  const expired=countTime!==null&&countTime>8;
- const fingers=countTime!==null&&countTime>=3&&!expired?Math.max(1,8-Math.floor(countTime)):null;
- if(!['palm','ground'].includes(state)) referee(g,state==='opposite'?169:309,330,fingers,expired||(isMap&&![16,18].includes(shot.at?.[0]))?side:0);
+ const fingers=countTime!==null&&countTime>=3&&countTime<8?8-Math.floor(countTime):null;
+ if(!['palm','ground'].includes(state)) referee(g,state==='opposite'?169:309,330,fingers,expired||(isMap&&![16,20].includes(shot.at?.[0]))?side:0);
  if(state==='five'){
   const left=110,right=370;
+  if(fingers!==null)countHandInset(g,fingers);
+  if(turn===9&&phrase===1&&sec>=1.8&&sec<7.7)label(g,'Signal replay',240,109,16,chalk);
   rect(g,73,432,334,59,ink);
-  for(const [yy,from,col] of [[451,0,chalk],[474,3,amber]]){const start=left+(right-left)*from/8;line(g,start,yy,right,yy,'#526862',6);line(g,start,yy,start+(right-start)*clamp((sec-from)/(8-from)),yy,col,6);}
+  for(const [yy,from,col] of [[451,0,chalk],[474,3,amber]]){const start=left+(right-left)*from/8;line(g,start,yy,right,yy,'#526862',6);line(g,start,yy,start+(right-start)*clamp((countTime-from)/(8-from)),yy,col,6);}
   label(g,'0',92,456,15,chalk);label(g,'3',193,482,15,amber);label(g,'8',386,466,17,chalk);
  }
  if(state==='release'){rect(g,194,126,92,35,ink);label(g,'7.0 s',240,151,21,chalk);disc(g,350,334,8,'#b98165');rect(g,341,343,19,32,'#7452ac');line(g,346,376,336,397,ink,5);line(g,354,376,359,395,ink,5);}
- if(state==='challenge'){line(g,265,370,246,370,amber,4);disc(g,274,338,8,'#c39774');rect(g,264,346,20,31,'#ca674d');line(g,269,375,260,395,ink,5);line(g,277,375,281,393,ink,5);}
- if(countTime!==null&&countTime>=0){rect(g,179,119,122,46,ink);label(g,Math.min(8.1,countTime).toFixed(1)+' s',240,150,27,chalk);}
+ if(state==='challenge'){g.save();const approach=turn===13&&phrase>0?0:34*(1-clamp(sec/1.04));g.translate(approach,0);line(g,265,370,246,370,amber,4);disc(g,274,338,8,'#c39774');rect(g,264,346,20,31,'#ca674d');line(g,269,375,260,395,ink,5);line(g,277,375,281,393,ink,5);g.restore();}
+ if(countTime!==null&&countTime>=0){rect(g,179,119,122,46,ink);const shown=expired&&countTime<8.1?'>8.0':(Math.floor(Math.min(8.1,countTime)*10+1e-8)/10).toFixed(1);label(g,shown+' s',240,150,27,chalk);}
  label(g,expired?'Corner awarded':opening?'':legends[state]||'',240,519,21,chalk);return true;
 }

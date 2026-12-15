@@ -493,6 +493,78 @@
         18,
         0
       ],
+      "line": "We’ve found the right flag. If the striker just nudges the ball, does it have to cross that little white arc before anyone can play it?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Show the flag, ball and entire chalk arc overhead before the question names it.",
+      "scene": {
+        "state": "corner-predict"
+      },
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-corner-kick/",
+        "https://www.theifab.com/laws/latest/the-field-of-play/"
+      ]
+    },
+    {
+      "id": "keeper-19-0",
+      "at": [
+        19,
+        0
+      ],
+      "line": "Look down from above. The touchline and the goal line meet at the flag. The curved chalk line marks out a quarter of a circle. That’s the corner area. The attacker puts the ball down inside it and waits for it to settle.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Hold the two touchlines and curved marking in view as the player positions the ball.",
+      "scene": {
+        "state": "corner-place"
+      },
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-corner-kick/",
+        "https://www.theifab.com/laws/latest/the-field-of-play/"
+      ]
+    },
+    {
+      "id": "keeper-19-1",
+      "at": [
+        19,
+        1
+      ],
+      "line": "First try: a boot rests on top. Pick a dark patch on the ball and watch it. Same patch, same place. Nothing’s moved.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "The boot meets the stationary ball. Its dark patch stays fixed on the grass.",
+      "scene": {
+        "state": "corner-touch"
+      },
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-corner-kick/",
+        "https://www.theifab.com/laws/latest/the-field-of-play/"
+      ]
+    },
+    {
+      "id": "keeper-19-2",
+      "at": [
+        19,
+        2
+      ],
+      "line": "Now the boot gives it a tap. There goes the patch, and the ball rolls across a blade of grass. It’s clearly moved, so it’s in play. See the gap between the ball and the curved line? It can still be inside the corner area when the next player meets it.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Show the boot kick, the ball and its dark patch move, with visible clear space to the chalk arc.",
+      "scene": {
+        "state": "corner-roll"
+      },
+      "sources": [
+        "https://www.theifab.com/laws/latest/the-corner-kick/",
+        "https://www.theifab.com/laws/latest/the-field-of-play/"
+      ]
+    },
+    {
+      "id": "keeper-20-0",
+      "at": [
+        20,
+        0
+      ],
       "line": "One last go. Same keeper, other side of his goal. He’s still holding it past eight. Same flag as before?",
       "kind": "illustration",
       "beat": "development",
@@ -506,9 +578,9 @@
       ]
     },
     {
-      "id": "keeper-19-0",
+      "id": "keeper-21-0",
       "at": [
-        19,
+        21,
         0
       ],
       "line": "Move the pin across with him. Now the other flag is nearer, so the attackers take their corner there. The ball never had to cross that line. The catch started the count, holding on too long gave away the kick, and where he stood settled which corner.",
@@ -524,9 +596,9 @@
       ]
     },
     {
-      "id": "keeper-19-1",
+      "id": "keeper-21-1",
       "at": [
-        19,
+        21,
         1
       ],
       "line": "Which would you watch first next time: the gloves or the ref’s hand?",

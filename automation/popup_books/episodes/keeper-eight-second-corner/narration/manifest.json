@@ -1,0 +1,393 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "generation_id": "CrFETOFiZwuKRZBq4D3k",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "06c0b5a90560d19283dd648278430486cf7ad6c5c57c2313df905932619d8aa3",
+      "request_key": "1e146a5948aae53159b976a48ac12432a2bb80dd11cd980e035691921487b7be",
+      "phrases": [
+        {
+          "text": "He caught it! How’s that a corner?",
+          "start_s": 0,
+          "end_s": 2.72
+        }
+      ]
+    },
+    {
+      "generation_id": "T1hutuMSCxw9PjqMr5m4",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "cb7b84bb8b959877feff1f581d3e149ba6fa8a125ca0c67405c466db5ff2148a",
+      "request_key": "8d23bddf218edd09d245f21740a9e4ae0a6d4a452a3000c0aa14746dbf10fcbd",
+      "phrases": [
+        {
+          "text": "Once he catches the ball, the keeper’s got eight seconds to let it go.",
+          "start_s": 0,
+          "end_s": 4.8
+        },
+        {
+          "text": "He held on longer than that, so the other team gets a corner.",
+          "start_s": 4.88,
+          "end_s": 8.64
+        }
+      ]
+    },
+    {
+      "generation_id": "rrVkpTGYRJBWGvLwpHRz",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "90e3190d1b076d126fc28e1081c3d0ee21baaf948c2a2fff7f7df58afccfc389",
+      "request_key": "d3fdef74e2aa54bbc76521afa1c83cd1e7fd425eab98f79b8313b66ce98a3407",
+      "phrases": [
+        {
+          "text": "Hang on. I thought a defender had to knock it over the goal line. Where did the ball go out?",
+          "start_s": 0,
+          "end_s": 5.774149659863945
+        }
+      ],
+      "credits": 45.99540000000001
+    },
+    {
+      "generation_id": "hl2Z7EgrnF6TAHveWtup",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "0631dbc888dc59a5d71bdf406622137ff7f43a87294bef8d4478a875236eabbf",
+      "request_key": "484c68f8922ef39ac9929725bbfb08d583c724c601a60b2bbd6538b9060a7bc1",
+      "phrases": [
+        {
+          "text": "Follow the white line behind the goal. Here’s the corner you’re thinking of. A defender gets a touch, the ball goes wide of the post and the whole ball crosses that line.",
+          "start_s": 0,
+          "end_s": 11.12
+        },
+        {
+          "text": "Now look at the catch again. There’s green grass between the gloves and the line the whole time. Same restart, different reason.",
+          "start_s": 11.24,
+          "end_s": 19.77578231292517
+        }
+      ],
+      "credits": 149.48505
+    },
+    {
+      "generation_id": "HCdU1hnHHsNstFdlzF3p",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "3c689c77f919469f47069225629ace1228cb92eddad6e003dbf28f5e5d7b45d5",
+      "request_key": "7a0456b25648bd7a63c02453f9be08ebce6a655ebab6e11fcd767cc0f01d2cd8",
+      "phrases": [
+        {
+          "text": "So when do I start counting? The instant the shot touches a glove?",
+          "start_s": 0,
+          "end_s": 4.729251700680272
+        }
+      ],
+      "credits": 32.996700000000004
+    },
+    {
+      "generation_id": "VxXqEoqEw82CIQFCBn3L",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "3401ade106ac656808a990339f452052f4455129666209ee9c609341a3039cb6",
+      "request_key": "3febd0fd473df6ae326af7b4a9bfe97c79a6d5346a1e58296ae0309b00e13463",
+      "phrases": [
+        {
+          "text": "Look at the first save. It clips his fingertips and skips away. He’s made a save, but he hasn’t got hold of anything yet. Now both gloves close over it. That’s the moment to mark on this replay.",
+          "start_s": 0,
+          "end_s": 13.76
+        },
+        {
+          "text": "The referee decides when he’s got it. Start at the first touch and you’d count the time he spent chasing a loose ball.",
+          "start_s": 13.8,
+          "end_s": 20.977414965986394
+        }
+      ],
+      "credits": 156.48435
+    },
+    {
+      "generation_id": "Z7Da9hEkgwCeiAMHaj1o",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "2b8c7bcfedd267dc5311aab9c3a680a8f25c8724f9a9c7998dad2c22c86074e7",
+      "request_key": "34affc442b53ca2419a5b5527a666d4ec78f7f4824564503f5e1c90bcc4b36b8",
+      "phrases": [
+        {
+          "text": "Suppose he’s still flat on the ground. Does he get to his feet first?",
+          "start_s": 0,
+          "end_s": 4.494149659863946
+        }
+      ],
+      "credits": 34.496550000000006
+    },
+    {
+      "generation_id": "nO3PK98c3eYv4vwW5tMB",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "43e6796c0fc6b807cf62403bb699effec57f9c53156a00115fd30e5fbff51c88",
+      "request_key": "8a683efa1119e5c3f51e61bc9f2f97929c8a1a24b48e1e70f20dc5127f03c020",
+      "phrases": [
+        {
+          "text": "See the ball pinned between his glove and the turf? He already has it. Getting up doesn’t give him a fresh start.",
+          "start_s": 0,
+          "end_s": 7.36
+        },
+        {
+          "text": "One hand can be enough. See the ball on his open palm? That counts too. Look at what supports it. Counting gloves can send you wrong.",
+          "start_s": 7.6,
+          "end_s": 16.980680272108845
+        }
+      ],
+      "credits": 123.48765
+    },
+    {
+      "generation_id": "FK8CLGBaB5LnUzGag5hs",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "386a0e2986c1e8c44a829e014b5b721b9c3d35031958baed49b74d919bb56566",
+      "request_key": "0b58132c623896b5d027a9dce2be5cf106f8265aac4f9361fde74a37d66a1716",
+      "phrases": [
+        {
+          "text": "Then why can I only see the referee counting from five? Did I miss something?",
+          "start_s": 0,
+          "end_s": 5.225578231292517
+        }
+      ],
+      "credits": 38.49615
+    },
+    {
+      "generation_id": "M8Ub1y2z8XPxXWIlYD3F",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "53646620b4405ae775eb4634450bfb3fa6dae1d529bb6a760a2dbf42561d8c8b",
+      "request_key": "e889787dac7b19a709d7def77ed6fff84cd00767f8be23b8a93309a7ea8f0720",
+      "phrases": [
+        {
+          "text": "You did, and so might half the crowd. The raised hand shows the last five seconds. The first part has already gone by.",
+          "start_s": 0,
+          "end_s": 9.12
+        },
+        {
+          "text": "Watch the clock as the hand comes up. Three seconds have already gone. Five seconds left, five fingers. If the keeper waits for the hand and then counts another eight, he’s allowed himself too long.",
+          "start_s": 9.24,
+          "end_s": 22.805986394557824
+        }
+      ],
+      "credits": 158.48415000000003
+    },
+    {
+      "generation_id": "d8EMJ533tUXItAS2iI3v",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "72285da6ff2b53d171f8ea12d6d48a2e6045bfd66d6ec6c62939b9187c920fc9",
+      "request_key": "fca7d23b311678933eabc6f2d32b443f65936adf0fe0f8b67b984e679228006b",
+      "phrases": [
+        {
+          "text": "What if he bounces it like a basketball? There’s a gap there. I can see daylight under his glove.",
+          "start_s": 0,
+          "end_s": 6.0876190476190475
+        }
+      ],
+      "credits": 48.49515000000001
+    },
+    {
+      "generation_id": "UjL2kjeaS5B3cvdxJjOl",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "259df3480350c05d87cec87016bd3121a7368fa36a9637bc0a53a0b35796870c",
+      "request_key": "c056497cb968b54c1958bc95ce2f2fe8ac4428481012984c057b2c51fe444e41",
+      "phrases": [
+        {
+          "text": "Follow that bounce down and back up. It’s one of the ways a keeper can keep control. The count carries straight on through the bounce.",
+          "start_s": 0,
+          "end_s": 8.8
+        },
+        {
+          "text": "A little toss up to himself counts too. The ball leaves his fingers, but he hasn’t released it into play.",
+          "start_s": 9.04,
+          "end_s": 15.857414965986395
+        }
+      ],
+      "credits": 119.98800000000001
+    },
+    {
+      "generation_id": "uEdzwEw97DEuGh1PKnYV",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "d9b4088ee1ab4102d57a4aa4fd909f729c21f7f9c9e2e0bc328c6a3564a5bc02",
+      "request_key": "e0b90099344723825656af65c2820516485a40cfdd0ec22710bf18d480d65bc1",
+      "phrases": [
+        {
+          "text": "Could the striker nip in while it’s on the way back up?",
+          "start_s": 0,
+          "end_s": 3.0574149659863945
+        }
+      ],
+      "credits": 27.497250000000005
+    },
+    {
+      "generation_id": "lp8jThCOXlkhQlAN22h2",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "af9f9e65c33a509add5d19723a4106f945fc06ca79166c04971e501f1f3b904a",
+      "request_key": "6cb661f1d428982882f85725d767786cbe2de705f5bde7505ea865977b0b8600",
+      "phrases": [
+        {
+          "text": "See where the striker stops? While the keeper has that control, an opponent can’t challenge him. The striker must let him release it. The keeper must decide when.",
+          "start_s": 0,
+          "end_s": 11.12
+        },
+        {
+          "text": "Give the keeper room. See what he does with it.",
+          "start_s": 11.68,
+          "end_s": 14.420680272108843
+        }
+      ],
+      "credits": 104.9895
+    },
+    {
+      "generation_id": "kyAkT55n2qgyhFOE372r",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "893e22513b4dcc9f8d3470d097a4a1e86ed91dd890415cb506a232e4d4abc024",
+      "request_key": "01657602b1ba1bfc890edb4de80e0ff3b87e463a06d58df841dedd1433cfebb0",
+      "phrases": [
+        {
+          "text": "Seven seconds gone. He rolls it to his full-back. Corner?",
+          "start_s": 0,
+          "end_s": 4.259047619047619
+        }
+      ],
+      "credits": 28.49715
+    },
+    {
+      "generation_id": "TRVur06OlnDgC1m3GJ2F",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "60875beab5fb8476eeddd4e639aa7af5c8d0e3ed1906b147401867e83444fc5a",
+      "request_key": "e87400dd2a8a65129c1e6fdd582c2a25a52cfa11752ac8d2ce7e18e9aa2b2c0b",
+      "phrases": [
+        {
+          "text": "Play on. Look at the ball travelling away from him. This time he really has released it. His team can still have the ball, but his hands no longer do.",
+          "start_s": 0,
+          "end_s": 10.6
+        },
+        {
+          "text": "Change that one choice. He holds on past eight. Now the referee gives the opponents a corner. Suddenly the ball is theirs.",
+          "start_s": 10.96,
+          "end_s": 20.324353741496598
+        }
+      ],
+      "credits": 136.48635000000002
+    },
+    {
+      "generation_id": "UGDTwInJOfOOzSWlMkV0",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "955671749b4ae52b03fd666356a27d0b4c6765dc1099472cda5f4f06c8c11e2c",
+      "request_key": "efda259f0e4e5ba777e10caf60db5c3260b0608ecda7f4aae7d8ef943995ae8f",
+      "phrases": [
+        {
+          "text": "Which flag? Both ends of that goal line have one.",
+          "start_s": 0,
+          "end_s": 3.762721088435374
+        }
+      ],
+      "credits": 24.497550000000004
+    },
+    {
+      "generation_id": "UZrUM6FZ6b6fTBtvp3Ui",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "dcc00aa62ca239595f929155ed465ae3e6f854369a2f3c6a91e8d914afb7a4da",
+      "request_key": "ab844304be4eabff9237254ece7d03c800d6bf9ab9069800596b3609c7a6b5ba",
+      "phrases": [
+        {
+          "text": "Put a pin where the keeper was when he was penalised. Pick the corner on the nearer side. That’s where the opposition will take it.",
+          "start_s": 0,
+          "end_s": 8.32
+        },
+        {
+          "text": "The shot could have come from either wing. The keeper’s position when he’s penalised settles where the corner goes.",
+          "start_s": 8.4,
+          "end_s": 15.125986394557824
+        }
+      ],
+      "credits": 123.48765
+    },
+    {
+      "generation_id": "2VUg9voILdr91QKVjoNX",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "fde28e4cf04e06d27fe843c578feb399f0df9ffbd3b9f75d589903610016709b",
+      "request_key": "753291316e2a9f217228b67174e1927f3ee616378dcd3b26d5f08a36e9090702",
+      "phrases": [
+        {
+          "text": "We’ve found the right flag. If the striker just nudges the ball, does it have to cross that little white arc before anyone can play it?",
+          "start_s": 0,
+          "end_s": 8.412517006802721
+        }
+      ],
+      "credits": 67.49325
+    },
+    {
+      "generation_id": "1BveLDGmxhk4ibCCWRea",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "3cc025b8c8c0a2163de5b93962438ef9d0c176e2722f7820d23bbe831cdf4375",
+      "request_key": "370d5e164b10d125557f6485bf5081656fc2220f5be922106c942e2308ab1fbb",
+      "phrases": [
+        {
+          "text": "Look down from above. The touchline and the goal line meet at the flag. The curved chalk line marks out a quarter of a circle. That’s the corner area. The attacker puts the ball down inside it and waits for it to settle.",
+          "start_s": 0,
+          "end_s": 16
+        },
+        {
+          "text": "First try: a boot rests on top. Pick a dark patch on the ball and watch it. Same patch, same place. Nothing’s moved.",
+          "start_s": 16.12,
+          "end_s": 25.76
+        },
+        {
+          "text": "Now the boot gives it a tap. There goes the patch, and the ball rolls across a blade of grass. It’s clearly moved, so it’s in play. See the gap between the ball and the curved line? It can still be inside the corner area when the next player meets it.",
+          "start_s": 25.84,
+          "end_s": 43.050884353741495
+        }
+      ],
+      "credits": 294.47055
+    },
+    {
+      "generation_id": "Ui19pyqUdupCoNVL4rls",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "c4e022af14a627507f88697fe6f559fe1eeae538dd490a5d037bb1851ee54872",
+      "request_key": "d89530cd4a7f45a6ab6a6c6bfe3a693e68453a24e3fd3805ef99db315cd78591",
+      "phrases": [
+        {
+          "text": "One last go. Same keeper, other side of his goal. He’s still holding it past eight. Same flag as before?",
+          "start_s": 0,
+          "end_s": 7.84
+        }
+      ],
+      "credits": 51.994800000000005
+    },
+    {
+      "generation_id": "SchL0JG0QcV2jfGjnD4u",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "7ffd2e850930203c615a2fca89ec3419b2bc798508f611991f3658334b6fbeb5",
+      "request_key": "49112b485ae970baab60a4101f009642a64efd54b010a234a3d6e8cd3fae0788",
+      "phrases": [
+        {
+          "text": "Move the pin across with him. Now the other flag is nearer, so the attackers take their corner there. The ball never had to cross that line. The catch started the count, holding on too long gave away the kick, and where he stood settled which corner.",
+          "start_s": 0,
+          "end_s": 16.8
+        },
+        {
+          "text": "Which would you watch first next time: the gloves or the ref’s hand?",
+          "start_s": 16.88,
+          "end_s": 21.05578231292517
+        }
+      ],
+      "credits": 159.48405
+    }
+  ]
+}

@@ -74,6 +74,14 @@
       "The shot could have come from either wing. The keeper’s position when he’s penalised settles where the corner goes."
     ],
     [
+      "We’ve found the right flag. If the striker just nudges the ball, does it have to cross that little white arc before anyone can play it?"
+    ],
+    [
+      "Look down from above. The touchline and the goal line meet at the flag. The curved chalk line marks out a quarter of a circle. That’s the corner area. The attacker puts the ball down inside it and waits for it to settle.",
+      "First try: a boot rests on top. Pick a dark patch on the ball and watch it. Same patch, same place. Nothing’s moved.",
+      "Now the boot gives it a tap. There goes the patch, and the ball rolls across a blade of grass. It’s clearly moved, so it’s in play. See the gap between the ball and the curved line? It can still be inside the corner area when the next player meets it."
+    ],
+    [
       "One last go. Same keeper, other side of his goal. He’s still holding it past eight. Same flag as before?"
     ],
     [
@@ -85,7 +93,7 @@
   "closing_question": "Which would you watch first next time: the gloves or the ref’s hand?",
   "narration": {
     "provider": "elevenlabs",
-    "status": "opening approved; full narration pending"
+    "status": "22 receipt-bound takes verified and mixed offline"
   },
   "sound_design": {
     "version": 1,
@@ -94,13 +102,13 @@
       {
         "line": "He caught it! How’s that a corner?",
         "effect": "thud",
-        "offset_seconds": 0.5,
+        "offset_seconds": 0.46,
         "action": "Paper ball moves on frame one with a quiet rustle. Gloves meet it at half a second; compare against actual first-line onset and adjust to the encoded contact frame before approval."
       },
       {
         "line": "Follow that bounce down and back up. It’s one of the ways a keeper can keep control. The count carries straight on through the bounce.",
         "effect": "thud",
-        "offset_seconds": 0.24,
+        "offset_seconds": 1.36,
         "action": "Soft bounce as the tracked ball reaches the turf; retime on the actual take."
       }
     ]
@@ -111,7 +119,8 @@
       2,
       4,
       7,
-      9
+      8,
+      10
     ],
     "title": "Why a Goalkeeper Can Catch the Ball and Still Give Away a Corner",
     "description": "Watch the gloves and the referee’s hand. Two replays show when the eight seconds begin and which corner the attackers get.\n\nWhat10Things studio · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
@@ -128,7 +137,8 @@
   },
   "sources": [
     "https://www.theifab.com/laws/latest/fouls-and-misconduct/",
-    "https://www.theifab.com/laws/latest/the-corner-kick/"
+    "https://www.theifab.com/laws/latest/the-corner-kick/",
+    "https://www.theifab.com/laws/latest/the-field-of-play/"
   ],
   "source_evidence": [
     {
@@ -152,8 +162,8 @@
         15,
         16,
         17,
-        18,
-        19
+        20,
+        21
       ],
       "support": "12.3 and associated examples. Control starts the eight seconds. Secure hand or arm possession including bounce, grounding and open palm. The raised hand signals the final five. No opponent challenge during control."
     },
@@ -164,10 +174,26 @@
         3,
         16,
         17,
+        20,
+        21
+      ],
+      "support": "Law 17 restart and placement, nearest side to keeper position when penalised. Original schematic examples, fixed posts and flags, no match recreation."
+    },
+    {
+      "source": "https://www.theifab.com/laws/latest/the-corner-kick/",
+      "turns": [
         18,
         19
       ],
-      "support": "Law 17 restart and placement, nearest side to keeper position when penalised. Original schematic examples, fixed posts and flags, no match recreation."
+      "support": "Law 17.1. The attacking player kicks the stationary ball. Clear movement puts it in play even inside the corner area."
+    },
+    {
+      "source": "https://www.theifab.com/laws/latest/the-field-of-play/",
+      "turns": [
+        18,
+        19
+      ],
+      "support": "Law 1.7. The corner marking is a quarter-circle with radius one metre centred on the flag, inside the field."
     }
   ],
   "trend": {
@@ -307,5 +333,11 @@
     "youtube_short": "What10Things studio · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things"
   },
   "editing_trial": "A catch, a clock and a raised hand share the opening shot. Keep the ball visible from secure grasp through expiry. Test the different corner on both final edits.",
-  "measured_voice_timing": null
+  "measured_voice_timing": {
+    "source": "offline decode of all saved ElevenLabs takes with production mixer",
+    "master_mix_seconds": 281.1029024943311,
+    "short_planned_seconds": 140.7916099773243,
+    "turn_count": 22,
+    "spoken_words": 770
+  }
 }

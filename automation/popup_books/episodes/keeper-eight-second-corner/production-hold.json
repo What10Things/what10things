@@ -1,6 +1,6 @@
 {
   "publication_date": "2026-12-15",
-  "status": "opening approved; storage check passed; narration preflight pending",
+  "status": "Narration and ARM preflight passed; awaiting exact-cut screening",
   "tiktok": {
     "render": null,
     "receipt": null
@@ -9,7 +9,7 @@
     "render": null,
     "receipt": null
   },
-  "reason": "The renderer and Docker capacity check passed. The approved two-turn audition has passed the local mixer; verification on the selected runner and both edition reviews remain outstanding.",
+  "reason": "Each encoded cut requires its own technical, editorial and performance verdict.",
   "narration": {
     "provider_required": "ElevenLabs",
     "model_candidate": "eleven_v4",
@@ -18,12 +18,33 @@
     "approved_cast": true,
     "receipts": [
       "CrFETOFiZwuKRZBq4D3k",
-      "0ADQzJXaxSrr63SSqs6D",
-      "T1hutuMSCxw9PjqMr5m4"
+      "T1hutuMSCxw9PjqMr5m4",
+      "rrVkpTGYRJBWGvLwpHRz",
+      "hl2Z7EgrnF6TAHveWtup",
+      "HCdU1hnHHsNstFdlzF3p",
+      "VxXqEoqEw82CIQFCBn3L",
+      "Z7Da9hEkgwCeiAMHaj1o",
+      "nO3PK98c3eYv4vwW5tMB",
+      "FK8CLGBaB5LnUzGag5hs",
+      "M8Ub1y2z8XPxXWIlYD3F",
+      "d8EMJ533tUXItAS2iI3v",
+      "UjL2kjeaS5B3cvdxJjOl",
+      "uEdzwEw97DEuGh1PKnYV",
+      "lp8jThCOXlkhQlAN22h2",
+      "kyAkT55n2qgyhFOE372r",
+      "TRVur06OlnDgC1m3GJ2F",
+      "UGDTwInJOfOOzSWlMkV0",
+      "UZrUM6FZ6b6fTBtvp3Ui",
+      "2VUg9voILdr91QKVjoNX",
+      "1BveLDGmxhk4ibCCWRea",
+      "Ui19pyqUdupCoNVL4rls",
+      "SchL0JG0QcV2jfGjnD4u"
     ],
-    "episode_credits_spent": 138.9861,
+    "episode_credits_spent": 2066.29335,
     "listening_verdict": "Will approved the revised private audition. No separate assistant listening claim.",
-    "timed_manifest": "narration/audition.json"
+    "timed_manifest": "narration/manifest.json",
+    "unused_audition_receipt": "0ADQzJXaxSrr63SSqs6D",
+    "remaining_included_credits_as_checked": 111453
   },
   "renderer": {
     "checked_at_utc": "2026-12-15T17:50:38Z",
@@ -39,10 +60,10 @@
     ],
     "storage_guard_passed": true,
     "latest_measurement_url": "https://github.com/What10Things/what10things/actions/runs/49607413999/job/152767065731",
-    "heavy_render_started": false
+    "audition_preflight": "https://github.com/What10Things/what10things/actions/runs/49609281549/job/152773824732"
   },
   "series_brief_decision": "Retain the title-hidden moving-event test. The Geminids script scored 96/100 but Will could not identify the event in the opening. The approved phone-stand repair also motivates keeping the same physical reference through the reveal. No new posting cut was observed to justify promoting a new series-wide rule.",
-  "resume": "Reuse both approved takes. Verify runner and Docker space, execute the two-turn check on the selected runner, then obtain remaining narration and independently screen both editions before release.",
+  "resume": "Reuse 22 verified versioned takes. Check preview state and record exact per-edition outcomes.",
   "editing_trial": {
     "evidence": "Previous timecoded radar and forecast comparison in the Geminids audience-comparison record. At about 54 and 50 hours, both retained 5% at 20 seconds despite different earlier curves. These observational figures do not isolate the effect of an edit.",
     "keep": "Leave the ball and both corner flags visible so the viewer can track the decision.",
