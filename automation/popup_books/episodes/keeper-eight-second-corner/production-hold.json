@@ -1,6 +1,6 @@
 {
   "publication_date": "2026-12-15",
-  "status": "held before full narration",
+  "status": "opening approved; awaiting renderer preflight",
   "tiktok": {
     "render": null,
     "receipt": null
@@ -9,21 +9,21 @@
     "render": null,
     "receipt": null
   },
-  "reason": "Will heard the first two-voice audition and found the delivery more natural, but the spoken count unclear. A revised audition uses the original question and a new reply explaining the eight-second decision. Revised listening and final cut reviews are pending.",
+  "reason": "Full production requires a passing preflight on the selected renderer and independent screening of both exact cuts.",
   "narration": {
     "provider_required": "ElevenLabs",
     "model_candidate": "eleven_v4",
     "candidate_questioner_id": "22N9cF8z0o7y23njdyaY",
     "candidate_explainer_id": "6WwXjDDEMyNmFG95zycZ",
-    "approved_cast": false,
+    "approved_cast": true,
     "receipts": [
       "CrFETOFiZwuKRZBq4D3k",
       "0ADQzJXaxSrr63SSqs6D",
       "T1hutuMSCxw9PjqMr5m4"
     ],
     "episode_credits_spent": 138.9861,
-    "listening_verdict": "Owner heard first exchange. Revised exchange pending by-ear review.",
-    "timed_manifest": null
+    "listening_verdict": "Will approved the revised private audition. No separate assistant listening claim.",
+    "timed_manifest": "narration/audition.json"
   },
   "renderer": {
     "last_guard_url": "https://github.com/What10Things/mainbuyer/actions/runs/49171027501",

@@ -15,8 +15,7 @@
     ],
     [
       "Once he catches the ball, the keeper’s got eight seconds to let it go.",
-      "He held on longer than that, so the other team gets a corner.",
-      "But what if those gloves had only knocked the shot away?"
+      "He held on longer than that, so the other team gets a corner."
     ],
     [
       "Hang on. I thought a defender had to knock it over the goal line. Where did the ball go out?"
@@ -86,7 +85,7 @@
   "closing_question": "Which would you watch first next time: the gloves or the ref’s hand?",
   "narration": {
     "provider": "elevenlabs",
-    "status": "held-before-generation"
+    "status": "opening approved; full narration pending"
   },
   "sound_design": {
     "version": 1,

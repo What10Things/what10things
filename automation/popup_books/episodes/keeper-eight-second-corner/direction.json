@@ -56,24 +56,6 @@
       ]
     },
     {
-      "id": "keeper-1-2",
-      "at": [
-        1,
-        2
-      ],
-      "line": "But what if those gloves had only knocked the shot away?",
-      "kind": "illustration",
-      "beat": "development",
-      "action": "Keep ball in gloves. Point toward the near corner only after more than eight real seconds of control.",
-      "scene": {
-        "state": "award"
-      },
-      "assetChoice": "keeper-catches-ball",
-      "sources": [
-        "https://www.theifab.com/laws/latest/fouls-and-misconduct/"
-      ]
-    },
-    {
       "id": "keeper-2-0",
       "at": [
         2,

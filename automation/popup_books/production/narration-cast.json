@@ -1,0 +1,10 @@
+{
+  "provider": "ElevenLabs",
+  "model": "eleven_v4",
+  "settings": {},
+  "voices": {
+    "questioner": "22N9cF8z0o7y23njdyaY",
+    "explainer": "6WwXjDDEMyNmFG95zycZ"
+  },
+  "audition_evidence": "Will listened to the revised two-voice goalkeeper exchange and accepted it on 15 December 2026. Connector default voice settings. See the episode narration/audition.json."
+}

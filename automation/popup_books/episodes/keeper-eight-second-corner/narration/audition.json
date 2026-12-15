@@ -1,0 +1,38 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "generation_id": "CrFETOFiZwuKRZBq4D3k",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "06c0b5a90560d19283dd648278430486cf7ad6c5c57c2313df905932619d8aa3",
+      "request_key": "1e146a5948aae53159b976a48ac12432a2bb80dd11cd980e035691921487b7be",
+      "phrases": [
+        {
+          "text": "He caught it! How’s that a corner?",
+          "start_s": 0,
+          "end_s": 2.72
+        }
+      ]
+    },
+    {
+      "generation_id": "T1hutuMSCxw9PjqMr5m4",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "cb7b84bb8b959877feff1f581d3e149ba6fa8a125ca0c67405c466db5ff2148a",
+      "request_key": "8d23bddf218edd09d245f21740a9e4ae0a6d4a452a3000c0aa14746dbf10fcbd",
+      "phrases": [
+        {
+          "text": "Once he catches the ball, the keeper’s got eight seconds to let it go.",
+          "start_s": 0,
+          "end_s": 4.8
+        },
+        {
+          "text": "He held on longer than that, so the other team gets a corner.",
+          "start_s": 4.88,
+          "end_s": 8.64
+        }
+      ]
+    }
+  ]
+}
