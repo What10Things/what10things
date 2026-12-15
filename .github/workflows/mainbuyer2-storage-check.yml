@@ -21,3 +21,12 @@ jobs:
           root=$(docker info --format '{{.DockerRootDir}}' 2>/dev/null || sudo -n docker info --format '{{.DockerRootDir}}')
           echo "Docker data directory: $root"
           df -B1 --output=source,fstype,size,used,avail,pcent,target "$root" || sudo -n df -B1 --output=source,fstype,size,used,avail,pcent,target "$root"
+
+          [[ "$(hostname -s)" == "mainbuyer-server2" && "$(findmnt -no SOURCE /)" == "/dev/sda1" ]]
+          sudo -n dd if=/dev/sda iflag=direct of=/dev/null count=1 status=none
+          echo 1 | sudo -n tee /sys/class/block/sda/device/rescan >/dev/null
+          udevadm settle --timeout=15
+          echo "After online disk rescan"
+          lsblk -b -e 7 -o NAME,TYPE,SIZE,START,FSTYPE,MOUNTPOINT /dev/sda
+          df -h / "$GITHUB_WORKSPACE"
+          if command -v growpart >/dev/null; then sudo -n growpart -N /dev/sda 1 || echo "dry-run exit $?"; fi
