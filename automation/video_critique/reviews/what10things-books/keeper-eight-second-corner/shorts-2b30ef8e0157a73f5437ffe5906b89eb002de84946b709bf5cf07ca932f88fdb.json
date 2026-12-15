@@ -1,0 +1,165 @@
+{
+  "series": "what10things-books",
+  "episode": "keeper-eight-second-corner",
+  "edition": "shorts",
+  "sha256": "2b30ef8e0157a73f5437ffe5906b89eb002de84946b709bf5cf07ca932f88fdb",
+  "run_id": 49610877374,
+  "run_attempt": 1,
+  "head_sha": "61db9f97807720405381e9af1d5bda9883317fb0",
+  "duration_s": 140.889,
+  "decision": "revise",
+  "viewer_promise": "Explain how catching a shot can concede a corner and let the viewer predict which flag the attackers use.",
+  "review_method": "Screened the neutral filename without title or script. First inspected 0–10s using one phone-width frame per second and requested audio. Read across the remaining Short with timestamped frames, then inspected the opening caption changes, control sequence, countdown reset and closing caption at closer intervals. Afterwards compared the retained dialogue, incoming brief, final posting caption, bank credit and the exact encode's sound measurements.",
+  "limitations": [
+    "The audio block was unavailable to this reviewer's hearing. Caption words and retained dialogue establish text. Acting, pronunciation, sync, masking and audible distortion remain unverified.",
+    "Frames were sampled. Timecodes describe observed states to the stated precision. Viewer effects are editorial judgments. There are no audience retention data."
+  ],
+  "brief_decision": "Keep the moving catch and mirrored flag test. Relabel the replay at the rewind, hold the outcome caption for the actual offence, and make the first-touch conditional clear on a muted screen. Recheck the Short's opening true peak.",
+  "findings": [
+    {
+      "id": "catch-to-corner",
+      "role": "director",
+      "at_s": 9,
+      "observed": "Ball moves into the purple keeper’s gloves, clock advances, then referee points with 8.1s displayed.",
+      "viewer_effect": "An unfamiliar viewer can answer how a catch conceded a corner within ten seconds.",
+      "action": "Retain the single-view catch, count and signal.",
+      "disposition": "keep"
+    },
+    {
+      "id": "outcome-precedes-expiry",
+      "role": "captions",
+      "at_s": 8,
+      "observed": "The clock shows 7.5s while the outcome card already says he held on longer than eight.",
+      "viewer_effect": "Reading the verdict at that instant implies an in-time hold is already penalised.",
+      "action": "Start the outcome caption when the displayed time passes eight.",
+      "disposition": "block"
+    },
+    {
+      "id": "first-touch-conditional",
+      "role": "captions",
+      "at_s": 32,
+      "observed": "The card ends with “Start at the first touch”. Only the next card explains that doing so wrongly counts time chasing a loose ball.",
+      "viewer_effect": "A viewer reading one card may take the wrong instruction away.",
+      "action": "Keep the conditional explicit on the first card and align the copy with the spoken words.",
+      "disposition": "block"
+    },
+    {
+      "id": "unmarked-clock-reset",
+      "role": "edit",
+      "at_s": 52.5,
+      "observed": "Same keeper holds the ball as the clock drops from 8.0s at 52s to 1.3s at 53s. “Signal replay” only appears by 55s at the 3.0s freeze.",
+      "viewer_effect": "This can look like the clock restarted during possession.",
+      "action": "Show the replay heading from the first rewound frame.",
+      "disposition": "block"
+    },
+    {
+      "id": "nearest-flag-test",
+      "role": "director",
+      "at_s": 123.33,
+      "observed": "After the first left corner, the keeper is on the right and a dotted path connects him to the nearer right flag.",
+      "viewer_effect": "The viewer can predict the changed restart with both flags visible.",
+      "action": "Keep the stationary goal and show the endpoint on each side.",
+      "disposition": "keep"
+    },
+    {
+      "id": "closing-option-break",
+      "role": "captions",
+      "at_s": 139.5,
+      "observed": "The first card ends “the gloves or the”. The last card reads “ref’s hand?” and remains visible at 140s.",
+      "viewer_effect": "The two options cannot be compared on one card.",
+      "action": "Fit both options into one caption or put a whole option on each.",
+      "disposition": "improve"
+    },
+    {
+      "id": "opening-peak",
+      "role": "sound",
+      "at_s": 0.704,
+      "observed": "Short-specific 192 kHz scan finds −0.166 dBTP on the first line, zero full-scale crossings. Integrated level is −16.63 LUFS, LRA 2.2 LU. No measured silence above 800 ms below −45 dB.",
+      "viewer_effect": "The opening has little peak headroom. Measurements alone cannot identify audible distortion.",
+      "action": "Check the opening in the final Short after re-encoding and compare the measured true peak.",
+      "disposition": "improve"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "evidence": "The ball travels to the keeper; on the same field the referee points to the corner at 8.1s.",
+      "at_s": 9
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "evidence": "At the 3.0s hold an enlarged open hand shows five fingers. The lower bar shows the 3-to-8 segment inside the full 0-to-8 scale.",
+      "at_s": 55
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "evidence": "“Pick the corner on the nearer side” is illustrated by a line from the keeper to the left flag; both flags and the keeper remain on screen.",
+      "at_s": 103.33
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "missed",
+      "evidence": "Credit appears in posting copy. Closing caption breaks after “the gloves or the” and ends with “ref’s hand?” visible at 139.5 and 140.0s, about one second before the end.",
+      "at_s": 139.5
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "evidence": "Title hidden. Shot travels into gloves before 1s. “He caught it! How’s that a corner?” appears, followed by a running clock and a corner award by 9s. Dialogue text was cross-checked separately.",
+      "at_s": 1
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "evidence": "These field diagrams change by straight cuts and resets. No two labelled views fold together."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "missed",
+      "evidence": "The proof is split at “where he stood settled” / “which corner.” The control explanation also leaves “Start at the first touch” as a complete-looking instruction until the next caption.",
+      "at_s": 135.5
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "evidence": "The mirrored example establishes the keeper on the other side as a new case. No wrong item is removed or replaced at a spoken verb."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "evidence": "Compared credits.mjs output for the selected commissioned asset with quality/short/caption.txt. Full What10Things studio credit and https://github.com/What10Things/what10things are present in the posting copy.",
+      "at_s": 0
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "not-applicable",
+      "evidence": "The Short uses a common full-pitch orientation. Its inset enlarges a counting hand; there is no cut into a separately drawn close-up of the same marked diagram."
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "met",
+      "evidence": "Selected treatment uses a concrete question drawn from a caption example. The first answer survives by 9s. At the 11.91s splice the Short asks when the count begins. The 111.04s splice keeps the opposite-side test and its right-flag answer. Audio wording follows retained dialogue; no listening claim.",
+      "at_s": 123.33
+    }
+  ],
+  "hook_review": {
+    "spoken_opening": "He caught it! How’s that a corner?",
+    "first_frame": "A goal, flags, a ball, a purple keeper with open gloves and a black-clad figure. The ball is at the right side of the keeper before the catch.",
+    "listening_evidence": "Audio present in the 0–10s request, but the audio block was unavailable to hearing. Opening words were read in the encoded caption and matched to the retained first turn.",
+    "first_answer": {
+      "at_s": 9,
+      "observed": "The keeper still holds the ball when the clock reads 8.1s and the referee points. The caption awards the other team a corner."
+    },
+    "reason_to_stay": {
+      "at_s": 13.33,
+      "observed": "Now that time decides the restart, does the count start at the first touch? The replay contrasts a deflection with the catch."
+    },
+    "payoff": {
+      "at_s": 123.33,
+      "observed": "The seven-second release kept play going earlier. On a hold past eight the nearer flag follows the penalised keeper’s position. When he swaps sides, the pointed arm and dotted line identify the right corner."
+    }
+  }
+}

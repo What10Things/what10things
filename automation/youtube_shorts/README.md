@@ -55,6 +55,13 @@ ending and admits whole middle pairs only when they fit. A story that cannot
 retain its complete opening/ending within budget fails visibly for editorial
 repair rather than publishing a truncated video.
 
+When an edited Short needs more headroom based on its measured AAC peak,
+set its optional `youtube_short.aac_gain_db` to a number from −3 to 0 dB
+and record the prior measurement in the episode. This attenuates the joined
+audio before AAC encoding. The default is 0 dB. The master and byte-for-byte
+copies of already-short sources retain their original audio. Screen the
+resulting Short and measure its own encoded peak.
+
 Use the subject people would search for naturally in the title and first line
 of the description. Keep the promise accurate. The publisher uses at most three
 subject hashtags plus the channel/Shorts hashtags. Buffer does not expose

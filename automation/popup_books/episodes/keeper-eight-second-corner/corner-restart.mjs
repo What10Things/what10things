@@ -45,7 +45,7 @@ function paintBall(g,x,y,travel,lift) {
   // Each panel rotates around a transverse axis as the sphere moves right.
   // Visible hemispherical panels narrow at the rim rather than spinning flat.
   const rotation=travel/ballRadius;
-  for(const [theta,h,w] of [[-.24,-.21,.39],[1.22,.60,.32],[-1.7,.44,.32],[2.8,-.38,.37],[.70,-.87,.24],[-2.0,-.82,.22]]){
+  for(const [theta,h,w] of [[-.12,-.59,.32],[1.22,.60,.32],[-1.7,.44,.32],[2.8,-.38,.37],[.70,-.87,.24],[-2.0,-.82,.22]]){
     const a=theta+rotation;
     if(Math.cos(a)<-.24)continue;
     const pts=[];
@@ -95,17 +95,17 @@ export function renderCornerRestart(g,id,p,{t,shot}) {
     paintBall(g,...start,0,13*(1-drop));if(retreat<1)setDownHand(g,start[0],start[1]-13*(1-drop),retreat);
   } else if(state==='corner-touch') {
     paintBall(g,...start,0,0);
-    const approach=ease((seconds-cue)/.36);
-    boot(g,start[0]-38+approach*34,start[1]+44-approach*29,-.72);
+    const approach=ease((seconds-.18)/1.22);
+    boot(g,start[0]-36+approach*49,start[1]+42-approach*38,-.22);
   } else if(state==='corner-roll') {
     const pull=ease(seconds/.32), kick=ease((seconds-cue+.24)/.24);
     const rolled=1-(1-clamp((seconds-cue)/4.45))**2;
     const x=start[0]+(finishX-start[0])*rolled;
     const leftEdge=start[0]-ballRadius;
-    const toeX=start[0]-4-45*pull+22*kick;
-    const toeY=start[1]+15-15*pull;
+    const toeX=start[0]+13-62*pull+22*kick;
+    const toeY=start[1]+4-4*pull;
     if(rolled===0&&pull<1){
-      paintBall(g,x,start[1],0,0);boot(g,toeX,toeY,-.72*(1-pull));
+      paintBall(g,x,start[1],0,0);boot(g,toeX,toeY,-.22*(1-pull));
     }else{
       boot(g,Math.min(leftEdge,toeX),toeY,0);paintBall(g,x,start[1],x-start[0],0);
     }

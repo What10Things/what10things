@@ -17,7 +17,7 @@ const archiveShot = episode.archive_shots?.length
   : () => false;
 const width = director ? 1080 : 720, height = width * 16 / 9;
 const C = createCanvas(width, height); let g = C.getContext('2d');
-const captions = director ? prepareCaptions(g, meta.cues) : (_, t) => textLines(t);
+const captions = director ? prepareCaptions(g, meta.cues, episode.caption_groups) : (_, t) => textLines(t);
 const PI=Math.PI,cl=x=>Math.min(1,Math.max(0,x)),mix=(a,b,v)=>a+(b-a)*v,paper='#f3e4c9',dark='#22333b',gold='#eac688',navy='#21475d',cream='#fff0d4',red='#c65140';
 const tex=new Map();function mat(c){if(!tex.has(c))tex.set(c,paperSheet({size:160,color:c,seed:715,mottle:.06,tooth:.065,grain:.052,fibres:.9}));return g.createPattern(tex.get(c),'repeat')}
 function path(a){g.beginPath();a.forEach(([x,y],i)=>i?g.lineTo(x,y):g.moveTo(x,y));g.closePath()}

@@ -102,6 +102,9 @@ def plan_edit(episode: dict[str, Any], timing: dict[str, Any], source_duration: 
     configured = episode.get("youtube_short", {})
     if not isinstance(configured, dict):
         raise EditError("youtube_short must be an object")
+    gain_db = configured.get("aac_gain_db", 0)
+    if type(gain_db) not in (float, int) or not -3 <= gain_db <= 0:
+        raise EditError("aac_gain_db must be a finite number between -3 and 0 dB")
     supplied = pair_indices if pair_indices is not None else configured.get("pair_indices")
     method = "editorial_pairs" if supplied is not None else "whole_pair_fallback"
     if supplied is not None:
@@ -132,6 +135,7 @@ def plan_edit(episode: dict[str, Any], timing: dict[str, Any], source_duration: 
     return {"schema_version": 1, "method": method, "selected_pairs": selected,
             "source_duration": source_duration, "max_duration": max_duration,
             "planned_duration": duration, "segments": segments,
+            **({"aac_gain_db": gain_db} if gain_db else {}),
             "retained_dialogue": [dialogue[i] for pair in selected for i in (pair * 2, pair * 2 + 1)]}
 
 
@@ -191,7 +195,10 @@ def export_short(source: Path | str, output: Path | str, *, episode: dict[str, A
                 audio_labels.append(f"[a{index}]")
             offset = "+".join(gaps) or "0"
             video = f"[0:v:0]select='{'+'.join(selections)}',setpts='PTS-({offset})/TB'[vout]"
-            audio = "".join(audio_labels) + f"concat=n={len(audio_labels)}:v=0:a=1[aout]"
+            audio = "".join(audio_labels) + f"concat=n={len(audio_labels)}:v=0:a=1"
+            if "aac_gain_db" in plan:
+                audio += f",volume={plan['aac_gain_db']}dB"
+            audio += "[aout]"
             filters = [video, *audio_filters, audio]
             subprocess.run([
                 "ffmpeg", "-nostdin", "-hide_banner", "-loglevel", "error", "-y",

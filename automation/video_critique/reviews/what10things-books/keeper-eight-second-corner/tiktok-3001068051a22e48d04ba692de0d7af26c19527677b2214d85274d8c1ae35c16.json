@@ -1,0 +1,139 @@
+{
+  "series": "what10things-books",
+  "episode": "keeper-eight-second-corner",
+  "edition": "tiktok",
+  "sha256": "3001068051a22e48d04ba692de0d7af26c19527677b2214d85274d8c1ae35c16",
+  "head_sha": "61db9f97807720405381e9af1d5bda9883317fb0",
+  "run_id": 49610877374,
+  "run_attempt": 1,
+  "promise": "Explain how a keeper's clean catch can give the opponents a corner and which flag the referee chooses.",
+  "review_method": "Blind first pass on neutral screen-a.mp4 before accessing title, script, QA or production files. Read successive half-second portrait frames of the first ten seconds, then sampled every five seconds across the film and every second from 259 s to the end. Inspected 225, 229, 233 and 237 s separately in Video Tool. Subsequently verified the SHA-256, timing.json, FFmpeg caption-region scene changes, master technical report and bank credit against the posting caption. Checked the hash-bound decoded-audio measurements in final-sound.json.",
+  "limitations": [
+    "A single independent reviewer viewed reduced portrait frames, without a physical phone or a live platform overlay. Sampling cannot establish every intervening movement or audience retention.",
+    "Video Tool returned 240,000 audio samples for seconds 0–10, but the interface omitted audio playback. I did not hear the final film, assess intelligibility, voice character, rhythm, masking or confirm spoken timing by ear. Owner listening covered the audition only.",
+    "Master QA passed, with several long picture holds flagged for editorial review. The AAC scan measured −16.6 LUFS, 2.5 LU LRA and −1.16 dBTP at 56.755 s. No full-scale crossings or silence below −45 dB for over 800 ms were reported. These are measurements only.",
+    "Research attribution here describes the treatment and the sampled images. This audience review did not independently verify the laws or measure retention."
+  ],
+  "decision": "revise",
+  "brief_decision": "Keep the real-time catch, countdown and near-flag test. Repair the demonstration of a stationary ball under a boot and the split closing question. Rescreen those shots and the first ten seconds on the new encode before posting.",
+  "findings": [
+    {
+      "id": "clean-catch-and-corner",
+      "role": "director",
+      "at_s": 8.75,
+      "observed": "A ball reaches the gloves within the opening second. The same keeper holds it as the timer advances, the referee raises a hand, then points when the timer freezes at 8.1 and ‘Corner awarded’ appears.",
+      "viewer_effect": "The uninterrupted example let me infer the call without knowing the title.",
+      "action": "Preserve the timing and the fixed goal and flags in the opening wide shot.",
+      "disposition": "keep"
+    },
+    {
+      "id": "opposite-flag-test",
+      "role": "edit",
+      "at_s": 262,
+      "observed": "Keeper and referee exchange sides in the last scenario. A dotted trace now connects the keeper to the right-hand corner.",
+      "viewer_effect": "I could predict a different restart location and check my answer before the closing question.",
+      "action": "Retain the left-side example before the right-side test.",
+      "disposition": "keep"
+    },
+    {
+      "id": "boot-contact-proof",
+      "role": "animation",
+      "at_s": 225,
+      "observed": "The caption says a boot rests on top. At 225 s the boot is separated from the ball. At 229 and 233 s its toe just overlaps the ball’s lower-left edge. The rotating, travelling ball after the tap is clear at 237 s.",
+      "viewer_effect": "The initial pose can read as a side tap, obscuring the distinction the viewer is asked to judge.",
+      "action": "Put the sole visibly over the stationary ball when the first-try caption is on screen, retain a visible patch, then separate the approach, kick contact and departure.",
+      "disposition": "block"
+    },
+    {
+      "id": "closing-question-break",
+      "role": "captions",
+      "at_s": 279.792,
+      "observed": "The first card ends in ‘the’. The last card contains only ‘ref’s hand?’ for about 1.33 s of picture. Earlier short carries include ‘let it go.’ near 7 s and ‘which corner.’ near 275 s.",
+      "viewer_effect": "The ending makes me assemble the two options across cards while still looking at the flag.",
+      "action": "Keep the entire closing choice on one readable card or give each option its own complete phrase.",
+      "disposition": "improve"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "evidence": "The ball is visibly in the gloves by the one-second sample. The clock subsequently passes eight in the same wide view and the referee points.",
+      "at_s": 0.5
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "not-applicable",
+      "evidence": "The flag payoff compares positions rather than an aggregate made up of several small items. The complete count in a wide shot is not a test this payoff calls for."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "missed",
+      "evidence": "The caption already says a boot rests on top at 225 s. Contact is absent there and ambiguous at 229 s.",
+      "at_s": 225
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "missed",
+      "evidence": "At 276.375 s the first page ends with “the”; the last page is “ref’s hand?” from 279.792 s to the picture end at 281.125 s. Caption-region scene changes establish a 1.33 s hold. Credit is in the posting caption.",
+      "at_s": 279.792
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "evidence": "Without a title, the approach and catch were identifiable in the first second. “He caught it! How’s that a corner?” names the puzzle. The on-screen answer begins at roughly 3 s.",
+      "at_s": 0.5
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "evidence": "These direct cuts between pitch and corner illustrations do not fold two labelled views together."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "met",
+      "evidence": "The opening consequence stays on one readable card: “He held on longer than that, so the other team gets a corner.” The later recap isolates “which corner.” but preserves the phrase.",
+      "at_s": 8
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "evidence": "The ending presents a new scenario on the other side. It asks for a prediction, with no incorrect item to replace."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "evidence": "The commissioned keeper is visible in the opening wide shot. Generated credits.mjs output for commissioned-dd2e7b6d4079681d84b988acc9b8e2089fb3451de248f4ad1caec8940c193d80 matches the entire project-artwork credit and GitHub source URL in quality/master/caption.txt.",
+      "at_s": 0
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "met",
+      "evidence": "In the left-flag wide shot, the goal line runs right from the chosen flag and the touchline continues toward the foreground. In the corner close-up they extend right and down from the flag. The corner area remains on the inside of both lines.",
+      "at_s": 202
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "met",
+      "evidence": "Chosen treatment applies a concrete-question caption observation and search interest to an original catch. Blind pictures and captions gave the eight-second answer in ten seconds. At 11.91 s the new question asks where the ball went out, and the ending visibly picks the opposite flag. Listening limitations are recorded separately.",
+      "at_s": 8.75
+    }
+  ],
+  "hook_review": {
+    "spoken_opening": "He caught it! How’s that a corner?",
+    "first_frame": "A football is separated from the gloved figure on a marked pitch in front of a goal, with flags and a second figure visible. It moves into the gloves within the opening second.",
+    "listening_evidence": "Opening quoted from the blind on-screen caption and corroborated by the retained cue at 0.04 s. Audio samples were returned but omitted for this reviewer. Owner heard the audition only.",
+    "first_answer": {
+      "at_s": 8.75,
+      "observed": "Reply begins at 3.02 s with the eight seconds to release. By 8.75 s the 8.1 s reading, pointing referee, caption and corner label resolve the call."
+    },
+    "reason_to_stay": {
+      "at_s": 11.912,
+      "observed": "Where did the ball go out? The next example shows the familiar over-the-line corner. My own immediate questions were when the clock starts and why the hand comes up, both answered later."
+    },
+    "payoff": {
+      "at_s": 262,
+      "observed": "After the opposite-side prediction, the trace now reaches the right flag while the keeper still holds the ball; the recap connects the initial catch, elapsed time and restart location."
+    }
+  }
+}

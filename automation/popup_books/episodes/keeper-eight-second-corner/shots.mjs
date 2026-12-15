@@ -34,13 +34,25 @@ function referee(g,x,y,count,point){
  else line(g,12,19,18,44,'#bb8168',5);
  g.restore();
 }
+function ring(g,x,y,r,colour,width){
+ g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.strokeStyle=colour;g.lineWidth=width;g.stroke();
+}
 function markNearestCorner(g,x,target,u){
- const pinY=370,endY=284;
- disc(g,x,pinY,6,amber);
- g.setLineDash([3,7]);
- line(g,x,pinY,x+(target-x)*u,pinY+(endY-pinY)*u,amber,3);
+ const pinY=432,endY=277;
+ // The map pin is anchored on the turf where the keeper stands.
+ ring(g,x,pinY,10,ink,5);ring(g,x,pinY,10,amber,3);disc(g,x,pinY,3,chalk);
+ if(u===0)return;
+ g.setLineDash([5,7]);
+ line(g,x,pinY,x+(target-x)*u,pinY+(endY-pinY)*u,amber,4);
  g.setLineDash([]);
- if(u>=1){g.beginPath();g.arc(target,endY,12,0,Math.PI*2);g.strokeStyle=amber;g.lineWidth=4;g.stroke();}
+ if(u>=1){
+  ring(g,target,endY,13,amber,4);
+  ring(g,target+6,229,16,amber,3);
+ }
+}
+function recapCard(g,text){
+ rect(g,105,117,270,46,ink);
+ label(g,text,240,149,23,chalk);
 }
 function countHandInset(g,count){
  const x=359,y=176,skin='#ffd097';
@@ -72,7 +84,7 @@ export function renderShot(g,id,p,{t,shot,assetChoice}){
  if(assetChoice)assetChoice.draw(g,x-83,y,166,166,"contain");
  else draw(g,keeperId,x-83,y,166,166);
  let bx=x,by=y+80,r=15;
- if(opening||state==='clock-running'){const u=clamp((opening?t:sec)/.5);bx=x+130*(1-u);by+=69*(1-u);r+=6*(1-u);}
+ if(opening||state==='clock-running'){const u=clamp((opening?t:sec)/.5);bx=x-78*(1-u);by+=77*(1-u);r+=6*(1-u);}
  if(state==='parry'){
   // First contact, loose rebound, then a later catch on the recorded clauses.
   const age=turn===5&&phrase>0?11:sec;
@@ -97,10 +109,27 @@ export function renderShot(g,id,p,{t,shot,assetChoice}){
   line(g,98,318,98,261,amber,2);disc(g,78,277,7,'#c89070');rect(g,72,285,14,21,'#7452ac');line(g,75,305,70,321,ink,5);line(g,82,306,95,323,ink,5);
  }
  const isMap=['nearest','opposite'].includes(state);
+ const prediction=turn===16||turn===20;
+ const recap=turn===21&&phrase===0;
+ const catchProof=recap&&sec>=9.76&&sec<11.49;
+ const lateProof=recap&&sec>=11.49&&sec<13.87;
  if(isMap){
- const prediction=[16,20].includes(shot.at?.[0]);
- if(prediction)ball(g,bx,by,r);
- else{ball(g,bx,by,r);markNearestCorner(g,x,side<0?52:428,phrase>0?1:state==='opposite'?clamp((sec-1.35)/1.6):clamp((sec-2.9)/1.3));}
+  ball(g,bx,by,r);
+  if(!prediction){
+   const target=side<0?48:432;
+   const pinX=recap&&sec<1.48?174+(x-174)*clamp((sec-.60)/.88):x;
+   const route=phrase>0?1:recap?clamp((sec-1.48)/1.28):clamp((sec-2.9)/1.3);
+   if(!catchProof&&!lateProof)markNearestCorner(g,pinX,target,route);
+   if(catchProof){
+    ring(g,bx,by,25,amber,4);
+    recapCard(g,'Catch: clock starts');
+   }else if(lateProof){
+    recapCard(g,'Held past 8.0 s');
+    ring(g,bx,by,24,amber,3);
+   }else if(recap&&sec>=13.87){
+    recapCard(g,'Keeper → nearer flag');
+   }
+  }
  }
  else if(state==='ground'||state==='palm'){
  rect(g,80,275,320,195,'#254b45');const h=state==='ground'?420:364;
@@ -110,11 +139,12 @@ export function renderShot(g,id,p,{t,shot,assetChoice}){
  }else ball(g,bx,by,r);
  const expired=countTime!==null&&countTime>8;
  const fingers=countTime!==null&&countTime>=3&&countTime<8?8-Math.floor(countTime):null;
- if(!['palm','ground'].includes(state)) referee(g,state==='opposite'?169:309,330,fingers,expired||(isMap&&![16,20].includes(shot.at?.[0]))?side:0);
+ const pointMap=isMap&&!prediction&&!catchProof&&(phrase>0||sec>=(recap?2.76:4.2));
+ if(!['palm','ground'].includes(state)) referee(g,state==='opposite'?169:309,330,fingers,expired||pointMap?side:0);
  if(state==='five'){
   const left=110,right=370;
   if(fingers!==null)countHandInset(g,fingers);
-  if(turn===9&&phrase===1&&sec>=1.8&&sec<7.7)label(g,'Signal replay',240,109,16,chalk);
+  if(turn===9&&((phrase===0&&sec<3)||(phrase===1&&sec<7.7)))label(g,'Signal replay',240,109,16,chalk);
   rect(g,73,432,334,59,ink);
   for(const [yy,from,col] of [[451,0,chalk],[474,3,amber]]){const start=left+(right-left)*from/8;line(g,start,yy,right,yy,'#526862',6);line(g,start,yy,start+(right-start)*clamp((countTime-from)/(8-from)),yy,col,6);}
   label(g,'0',92,456,15,chalk);label(g,'3',193,482,15,amber);label(g,'8',386,466,17,chalk);

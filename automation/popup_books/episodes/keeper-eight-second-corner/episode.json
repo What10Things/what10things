@@ -1,8 +1,8 @@
 {
   "publication_date": "2026-12-15",
   "title": [
-    "A clean catch",
-    "and a corner?"
+    "Football rules",
+    "and the goalkeeper’s clock"
   ],
   "hashtags": [
     "FootballRules",
@@ -114,6 +114,8 @@
     ]
   },
   "youtube_short": {
+    "aac_gain_db": -1.25,
+    "aac_gain_evidence": "Review 49610877374/1 Short 2b30ef8e0157a73f5437ffe5906b89eb002de84946b709bf5cf07ca932f88fdb measured -0.17 dBTP at 0.70351 s. Lower only this edited track before AAC encoding and measure the new posting file independently.",
     "pair_indices": [
       0,
       2,
@@ -339,5 +341,99 @@
     "short_planned_seconds": 140.7916099773243,
     "turn_count": 22,
     "spoken_words": 770
+  },
+  "caption_groups": {
+    "He caught it! How’s that a corner?": [
+      {
+        "at": 0,
+        "text": "He caught it!"
+      },
+      {
+        "at": 1.36,
+        "text": "How’s that a corner?"
+      }
+    ],
+    "Once he catches the ball, the keeper’s got eight seconds to let it go.": [
+      {
+        "at": 0,
+        "text": "Once he catches the ball,"
+      },
+      {
+        "at": 1.72,
+        "text": "the keeper’s got eight seconds"
+      },
+      {
+        "at": 3.52,
+        "text": "to let it go."
+      }
+    ],
+    "He held on longer than that, so the other team gets a corner.": [
+      {
+        "at": 0.0,
+        "text": "He held on longer than that,"
+      },
+      {
+        "at": 1.84,
+        "text": "so the other team"
+      },
+      {
+        "at": 2.88,
+        "text": "gets a corner."
+      }
+    ],
+    "The referee decides when he’s got it. Start at the first touch and you’d count the time he spent chasing a loose ball.": [
+      {
+        "at": 0.0,
+        "text": "The referee decides when he’s got it."
+      },
+      {
+        "at": 2.68,
+        "text": "Start at the first touch and you’d count"
+      },
+      {
+        "at": 4.76,
+        "text": "the time he spent chasing a loose ball."
+      }
+    ],
+    "Move the pin across with him. Now the other flag is nearer, so the attackers take their corner there. The ball never had to cross that line. The catch started the count, holding on too long gave away the kick, and where he stood settled which corner.": [
+      {
+        "at": 0,
+        "text": "Move the pin across with him."
+      },
+      {
+        "at": 2.16,
+        "text": "Now the other flag is nearer,"
+      },
+      {
+        "at": 4.24,
+        "text": "so the attackers take their corner there."
+      },
+      {
+        "at": 6.88,
+        "text": "The ball never had to cross that line."
+      },
+      {
+        "at": 9.627,
+        "text": "The catch started the count,"
+      },
+      {
+        "at": 11.493,
+        "text": "holding on too long gave away the kick,"
+      },
+      {
+        "at": 13.867,
+        "text": "and where he stood settled which corner."
+      }
+    ],
+    "Which would you watch first next time: the gloves or the ref’s hand?": [
+      {
+        "at": 0.0,
+        "text": "Which would you watch first next time:"
+      },
+      {
+        "at": 2.187,
+        "text": "the gloves or the ref’s hand?"
+      }
+    ]
   }
 }
