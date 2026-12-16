@@ -4775,6 +4775,38 @@
       "title": "Why One Sainsbury's Data Breach Didn't Stop Everything",
       "version": 1
     },
+    "items/4d32edef9a10b2e538c0516c/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-48/sainsburys-one-site-breach-4827518587c6581f.png",
+      "bytes": 718095,
+      "headline_lines": [
+        "ONE SITE",
+        "HACKED"
+      ],
+      "height": 1920,
+      "input_hash": "f1b80958948eb9eb85f5b982c787ab15dc5fdb4644c39de35fcacf1682168bd6",
+      "label": "SAINSBURY’S",
+      "prepared_at": "2026-12-16T17:08:40.077877+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "4827518587c6581facb105e51788090c798a2f8561a9fb91d5201c8606724ef4",
+      "slug": "sainsburys-one-site-breach",
+      "source_key": "popup:2026-12-16:sainsburys-one-site-breach",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/sainsburys-one-site-breach/art.mjs",
+          "ref": "62413533b37b18ecd24bf9967e69ea5efcc46818",
+          "sha256": "3eb108c858e783836b8468f7b4067cbef73dca1c1ad9dec0b5899c5d87fcd14f"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "62413533b37b18ecd24bf9967e69ea5efcc46818",
+        "run_id": 49854347120,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/4d32edef9a10b2e538c0516c/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-e1/sainsburys-one-site-breach-youtube-short-e123f5bc202a4c79.mp4"
     },
@@ -6069,9 +6101,9 @@
       ]
     }
   },
-  "generation": 496,
+  "generation": 497,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-16T17:08:32.300180+00:00",
+  "updated_at": "2026-12-16T17:08:40.440621+00:00",
   "writer_id": "83c2e9dd75ea4a1aaa70a28bc1bf2363"
 }
