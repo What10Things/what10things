@@ -4762,6 +4762,24 @@
     "items/4d32edef9a10b2e538c0516c/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-e1/sainsburys-one-site-breach-youtube-short-e123f5bc202a4c79.mp4"
     },
+    "items/4d32edef9a10b2e538c0516c/ready.json": {
+      "description": "A moving drawer model separates what Sainsbury's reported affected from the services and information it said were untouched. It also shows why familiar personal details do not prove a follow-up message is genuine.\n\nWhat10Things original editorial illustration · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things\n3D models by Kenney · mini market · Rendered by What10Things studio · CC0-1.0 · https://kenney.nl/assets/mini-shop · https://creativecommons.org/publicdomain/zero/1.0/\n\n#CyberSecurity #DataBreach #Sainsburys #What10Things #Shorts",
+      "duration_seconds": 163.892,
+      "height": 1920,
+      "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-e1/sainsburys-one-site-breach-youtube-short-e123f5bc202a4c79.mp4",
+      "selected_pairs": [
+        0,
+        1,
+        2,
+        6,
+        7,
+        9
+      ],
+      "source_key": "popup:2026-12-16:sainsburys-one-site-breach",
+      "source_run": 49854347120,
+      "title": "Why One Sainsbury's Data Breach Didn't Stop Everything",
+      "width": 1080
+    },
     "items/535746937ee2a2c9de7ad21c/buffer.json": {
       "attempted_at": "2026-12-01T11:14:47.564907+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
@@ -6015,9 +6033,9 @@
       ]
     }
   },
-  "generation": 486,
+  "generation": 487,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-16T17:06:23.827534+00:00",
+  "updated_at": "2026-12-16T17:06:26.624472+00:00",
   "writer_id": "b8fdbb58bd43424ab914f9b1c369b2af"
 }
