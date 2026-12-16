@@ -10,6 +10,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import publish
 
 
+class ArchiveReceiptTests(unittest.TestCase):
+    def test_only_confirmed_historic_failure_is_a_warning(self):
+        original = dict(source_key="backfill:6b0b57e25e276ead9fdc923a",
+                        post_id="6b15fc6dae5ec0475a7e32dc", status="delivery_failed")
+        self.assertTrue(publish.acknowledged_archive_failure(original))
+        for changes in (dict(post_id="another"), dict(source_key="popup:today"),
+                        dict(status="confirm_remote"), dict(error="refresh failed")):
+            self.assertFalse(publish.acknowledged_archive_failure({**original, **changes}))
+
+
 class ArtifactGitHub:
     def __init__(self, run_id, files, *, interrupt=False):
         self.run_id = run_id

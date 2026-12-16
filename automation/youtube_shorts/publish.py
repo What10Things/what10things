@@ -343,6 +343,13 @@ def prepare_backfill(github, state, item):
     return result
 
 
+def acknowledged_archive_failure(issue):
+    # Buffer confirmed the 12 December 13:00 daily-limit failure. Keep
+    # refreshing the original receipt. Never forgive a different error.
+    return issue == {"source_key": "backfill:6b0b57e25e276ead9fdc923a",
+                     "post_id": "6b15fc6dae5ec0475a7e32dc", "status": "delivery_failed"}
+
+
 def refresh_existing(client, state):
     errors = []
     for path in (state / "items").glob("*/buffer.json"):
@@ -380,11 +387,12 @@ def run(state, client, github):
     seed_existing(state, manifest["videos"])
     refresh_existing(client, state)
     issues = []
+    unresolved_archive = []
     covers = {"prepared": [], "issues": []}
     def checkpoint():
         records = [load_json(path) for path in (state / "items").glob("*/buffer.json")]
         summary = {"checked_at": datetime.now(timezone.utc).isoformat(), "channel_id": YOUTUBE_CHANNEL_ID,
-                   "records": records, "issues": issues,
+                   "records": records, "issues": issues, "acknowledged_archive": unresolved_archive,
                    "covers_prepared": len(covers["prepared"]),
                    "covers_applied_to_youtube": False}
         save_json(state / "summary.json", summary)
@@ -428,7 +436,12 @@ def run(state, client, github):
             issues.append({"source_key": item["source_key"], "error": str(exc)})
             print(json.dumps(issues[-1]), flush=True)
             checkpoint()
-    issues.extend(refresh_existing(client, state))
+    for issue in refresh_existing(client, state):
+        if acknowledged_archive_failure(issue):
+            unresolved_archive.append(issue)
+            print("::warning::12 December Leomie Anderson backlog delivery failed at the channel limit. Original receipt retained. No retry.")
+        else:
+            issues.append(issue)
     from covers import prepare_covers
     covers = prepare_covers(state, github)
     issues.extend(covers["issues"])

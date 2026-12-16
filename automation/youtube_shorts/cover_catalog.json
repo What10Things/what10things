@@ -1,4 +1,9 @@
 {
+  "popup:2026-12-16:sainsburys-one-site-breach": {
+    "slug": "sainsburys-one-site-breach",
+    "headline_lines": ["ONE SITE", "HACKED"],
+    "label": "SAINSBURY’S"
+  },
   "backfill:6b0d9a63519a87044999d551": {
     "slug": "london-christmas-lights",
     "headline_lines": ["LONDON", "IN MINIATURE"],

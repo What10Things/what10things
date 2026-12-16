@@ -98,7 +98,10 @@ without publishing when they eventually start.
 `youtube-shorts.yml` runs after successful book renders, on relevant changes,
 four times daily for queue recovery, or by manual dispatch. It uploads a JSON
 status artifact; `sent`, `queued`, `delivery_failed` and `confirm_remote` remain
-distinct. Publishing errors are surfaced as failed workflow runs.
+distinct. Publishing errors fail the workflow. The confirmed 12 December Leomie Anderson
+backlog failure remains visible as a warning and in `acknowledged_archive` while
+its original receipt still reports delivery failure. It is never requeued.
+A failed receipt lookup or any new delivery failure still fails the job.
 
 Local verification:
 
