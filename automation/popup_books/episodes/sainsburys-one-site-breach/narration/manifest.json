@@ -264,12 +264,14 @@
       "request_key": "8c8091e78fc6f5344c1b3e7d4e734739efd6c31e3908df33dd155e6291be820f",
       "phrases": [
         {
-          "text": "Forward suspicious emails to report@phishing.gov.uk and suspicious texts to 7726, both routes given by the NCSC. If you already shared sensitive information, follow the official recovery guidance. The safe action belongs on screen with the suspicious message, not hidden in an end note.",
+          "text": "Forward suspicious emails to report@phishing.gov.uk and suspicious texts to 7726, both routes given by the NCSC. If you already shared sensitive information, follow the official recovery guidance.",
           "start_s": 0,
-          "end_s": 23.039083
+          "end_s": 16.6
         }
       ],
-      "credits": 142.9857
+      "credits": 142.9857,
+      "source_text": "Forward suspicious emails to report@phishing.gov.uk and suspicious texts to 7726, both routes given by the NCSC. If you already shared sensitive information, follow the official recovery guidance. The safe action belongs on screen with the suspicious message, not hidden in an end note.",
+      "keep_prefix_s": 16.79
     },
     {
       "generation_id": "i065m2RUmkdMVwmfAWcN",
@@ -303,4 +305,3 @@
     }
   ]
 }
-

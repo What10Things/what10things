@@ -27,8 +27,10 @@ function miniTill(g,x,y,scale=1){draw(g,'model-mini-market-cash-register',x,y,11
 function selectedModel(g,assetChoice,t,cardOut=1){
   if(!assetChoice)return drawerModel(g,{t,cardOut});
   assetChoice.draw(g,55,92,370,478,'contain');
-  const u=ease(cardOut);card(g,268+104*u,204+42*u,118,62,'NAME','EMAIL · PHONE',.20*u,C.white);
-  miniTill(g,326,402,.72);const receipt=(t*.34)%1;rect(g,337+54*receipt,486,47,7,C.cream,2);
+  rect(g,272,220,78,51,C.navy,0);
+  rect(g,272,204,78,27,'#f05b61',0);
+  const u=ease(cardOut);card(g,300+35*u,207+22*u,114,54,'NAME','EMAIL · PHONE',.20*u,C.white);
+  miniTill(g,326,402,.72);const receipt=cardOut;rect(g,356,422-24*receipt,22,7+24*receipt,C.cream,2);
   footer(g,'SIMPLIFIED RECONSTRUCTION');
 }
 function drawerModel(g,{t=0,cardOut=0,active=true,labels=true}={}){
@@ -79,7 +81,7 @@ function excluded(g,question=false){
   [['PASSWORDS',110],['NECTAR',240],['PAYMENT CARD',370]].forEach(([s,x])=>card(g,x,478,112,58,s,'CLOSED SIDE',0,C.cream));
   rect(g,46,436,388,6,C.yellow,3);if(question){txt(g,'WHAT STAYED BEHIND?',240,554,23,C.yellow);}
 }
-function dial(g,x,y,r,label,on){disc(g,x,y,r+7,C.deep);disc(g,x,y,r,C.cream);line(g,x,y,x+(on?-.75:.5)*r,y-(on?.45:.7)*r,on?C.red:C.green,9);txt(g,label,x,y+r+27,13,C.muted);txt(g,on?'CHANGED':'WORKING',x,y,12,on?C.red:C.green);}
+function dial(g,x,y,r,label,on){disc(g,x,y,r+7,C.deep);disc(g,x,y,r,C.cream);line(g,x,y,x+(on?-.75:.5)*r,y-(on?.45:.7)*r,on?C.red:C.green,9);txt(g,label,x,y+r+27,13,C.muted);txt(g,on?'CHANGED':'WORKING',x,y+31,15,C.ink);}
 function dials(g,t){dial(g,145,285,80,'WHO CAN SEE IT',true);dial(g,335,285,80,'CAN I USE IT',false);const u=(t*.18)%1;card(g,70+340*u,452,78,46,'ORDER','MOVING',0,C.green);line(g,55,505,425,505,C.green,7);footer(g,'TWO DIFFERENT EFFECTS');}
 function reportPanel(g){
   rect(g,90,92,300,34,C.yellow,10);txt(g,'EXAMPLE MESSAGE · SUSPICIOUS',240,109,14,C.ink);

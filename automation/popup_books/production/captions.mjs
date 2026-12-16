@@ -7,18 +7,32 @@ export function prepareCaptions(g, cues) {
   const captions = [];
   for (const [start, duration, who, text] of cues) {
     const words = text.trim().split(/\s+/);
-    const lines = [''];
-    for (const word of words) {
-      const last = lines.length - 1;
-      const candidate = `${lines[last]} ${word}`.trim();
-      if (g.measureText(word).width > right - left - 22) throw new Error(`Caption word exceeds safe width: ${word}`);
-      if (lines[last] && g.measureText(candidate).width > right - left - 22) lines.push(word);
-      else lines[last] = candidate;
+    // Balance each two-line page and prefer complete clauses over isolated tails.
+    const n = words.length, max = right-left-22;
+    const fit = Array.from({length:n},()=>[]);
+    for(let i=0;i<n;i++){
+      for(let j=i+1;j<=n;j++){
+        const line=words.slice(i,j).join(' '), w=g.measureText(line).width;
+        if(w>max)break;
+        fit[i].push({line,w,j});
+      }
+      if(!fit[i].length)throw new Error("Caption word exceeds safe width: "+words[i]);
+    }
+    const best=Array(n+1);best[n]={cost:0};
+    for(let i=n-1;i>=0;i--){
+      for(const first of fit[i])for(const second of [null,...(fit[first.j]||[])]){
+        const j=second?.j??first.j;
+        const ragged=second?Math.abs(first.w-second.w)/max:0.3;
+        const boundary=/[.!?;:]$/.test(words[j-1])?0:/,$/.test(words[j-1])?3:9;
+        const split=j<n&&/^(do|does|did|not|the|to|or|and|a|of|is|are|may|were|can|be|your|you|personal|what|been|why|nectar)$/i.test(words[j-1]);
+        const cost=best[j].cost+10+boundary*1.8+ragged*6+(split?60:0)+(j-i<3?60:0);
+        if(!best[i]||cost<best[i].cost)best[i]={cost,j,page:second?[first.line,second.line]:[first.line]};
+      }
     }
     const weight = words.join(' ').length + 1;
     let consumed = 0;
-    for (let index = 0; index < lines.length; index += 2) {
-      const page = lines.slice(index, index + 2);
+    for (let i=0;i<n;i=best[i].j) {
+      const page=best[i].page;
       const time = start + duration * consumed / weight;
       consumed += page.join(' ').length + 1;
       captions.push({start: time, end: start + duration * consumed / weight, who, lines: page,

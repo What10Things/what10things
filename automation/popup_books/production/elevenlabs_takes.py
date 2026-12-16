@@ -44,7 +44,14 @@ def mix(episode_path, cast_path, output_dir):
     turns, cues, receipts = [], [], []
     for index, (lines, turn) in enumerate(zip(episode["dialogue"], manifest["turns"])):
         voice = voices[index % 2]
-        key = request_key(" ".join(lines), cast["model"], voice, cast["settings"])
+        spoken = " ".join(lines)
+        original = turn.get("source_text", spoken)
+        trim = turn.get("keep_prefix_s")
+        if original != spoken or trim is not None:
+            if (type(trim) not in (int, float) or not math.isfinite(trim) or trim <= 0
+                    or not original.startswith(spoken + " ") or not spoken.endswith((".", "!", "?"))):
+                raise ValueError("Editorial cut must retain a complete prefix of the receipt-bound turn")
+        key = request_key(original, cast["model"], voice, cast["settings"])
         if (turn.get("request_key") != key or turn.get("voice_id") != voice or turn.get("model_id") != cast["model"]
                 or not isinstance(turn.get("generation_id"), str) or not turn["generation_id"].strip()):
             raise ValueError(f"Turn {index} differs from the script, cast, settings or provider receipt")
@@ -58,6 +65,11 @@ def mix(episode_path, cast_path, output_dir):
                               "-i", "pipe:0", "-map", "0:a:0", "-f", "s16le", "-ar", str(RATE),
                               "-ac", "1", "pipe:1"], input=audio, stdout=subprocess.PIPE, check=True).stdout
         samples = np.frombuffer(pcm, dtype="<i2").astype(np.float32)
+        if trim is not None:
+            stop = round(trim * RATE)
+            if stop >= len(samples) or stop < RATE // 50 or np.max(np.abs(samples[stop-RATE//50:stop])) > 500:
+                raise ValueError("Expected a measured pause inside the source take")
+            samples = samples[:stop]
         if not samples.size or np.max(np.abs(samples)) <= 65:
             raise ValueError(f"Empty or silent provider audio for turn {index}")
         spans = turn["phrases"]
