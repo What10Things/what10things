@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "status": "held",
+  "publication_date": "2026-12-16",
+  "reason": "The exact TikTok and Short passed technical and visual screening, but this runtime could not perform the required real listening check on the new ElevenLabs performances and Short joins. The owner-approved cast is not a substitute for hearing this exact performance.",
+  "release_pointer_moved": false,
+  "buffer_submission_made": false,
+  "approval_created": false,
+  "preview": {
+    "run_id": 49689157430,
+    "run_attempt": 1,
+    "head_sha": "8a5b205c86a47408f46858585a12165d05c2e59d",
+    "inputs_sha256": "83933437468a0925c1a439d4e3f76612aa218c3e0c68526ab164b1bf91704abd",
+    "artifact_id": 16950461755
+  },
+  "encodes": {
+    "tiktok": {
+      "sha256": "5491e4dc26308648e6874913739d18e3e0f87b0f2f70c5e880e5456f5e2dcbc6",
+      "duration_s": 279.0,
+      "integrated_lufs": -16.5,
+      "true_peak_dbtp": -1.2,
+      "flagged_interval_s": [216.85, 217.95],
+      "flagged_interval_true_peak_dbtp": -1.2
+    },
+    "youtube_short": {
+      "sha256": "baff21c4e93eb4aff2a369104a111c724788bda2e51fca4526d24a437aa0ae83",
+      "duration_s": 164.274,
+      "integrated_lufs": -16.6,
+      "true_peak_dbtp": -1.2,
+      "flagged_interval_s": [17.85, 18.95],
+      "flagged_interval_true_peak_dbtp": -1.2
+    }
+  },
+  "narration": {
+    "provider": "ElevenLabs",
+    "model_id": "eleven_v4",
+    "questioner_voice_id": "22N9cF8z0o7y23njdyaY",
+    "explainer_voice_id": "6WwXjDDEMyNmFG95zycZ",
+    "generation_receipts": 20,
+    "credits_used": 1951.8048,
+    "balance_before_generation": 111453,
+    "estimated_balance_after_this_episode_only": 109501.1952,
+    "overage": 0,
+    "listened_to_exact_encodes": false
+  },
+  "repairs": [
+    "Moved all four labelled personal-data cards from inside Food to Order across the reported boundary during the spoken action.",
+    "Delayed the isolation shutter movement to the spoken close instruction while the other service indicators continue.",
+    "Added the compatibility hook fields required by the versioned daily critique checker."
+  ],
+  "private_listening_excerpt": {
+    "file_name": "Sainsburys-Opening-Exact-Review.mp4",
+    "library_file_id": "libfile_fde3_f-8ac8f85d3aa48191b3e7a10f72dcac9a_6301fe838edc81918b94bed450cb562e",
+    "sha256": "f00d69a0382d7356269eda12c5a798f81bee9768e91b9bbc5cca7bd96fa7c863",
+    "duration_s": 24.083333,
+    "source": "Packet-copy excerpt from the exact reviewed YouTube Short."
+  },
+  "series_brief_decision": "No brief change is justified from this held cut. The existing show-the-named-evidence and carry-hook-through-payoff instructions already caused the successful card-action repair. The next evidence needed is a real exact-cut listening verdict, not another standing instruction.",
+  "resume_rule": "Resume this same date, branch and slug only. If the exact performance passes listening while the 16 December slot remains eligible and duplicate checks still pass, create approval.json for these same hashes and proceed through the established publishers. If bytes change, rescreen both changed posting cuts."
+}
