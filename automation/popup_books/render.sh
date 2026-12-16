@@ -12,25 +12,31 @@ if episode.get('sound_design', {}).get('version') != 1 or not episode.get('youtu
     raise SystemExit('Author the sound cues and choose the complete Shorts pairs before preview')
 PYCODE
 fi
-state="${XDG_DATA_HOME:-$HOME/.local/share}/what10things-popups"
-mkdir -p "$state/models"
-if [[ ! -x "$state/venv/bin/python" ]]; then python3 -m venv "$state/venv"; fi
-"$state/venv/bin/python" -m pip install --disable-pip-version-check -q 'piper-tts==1.8.0'
-download() {
-  local name="$1" suffix="$2" hash="$3" target="$state/models/$1.onnx$2"
-  if [[ -f "$target" ]] && echo "$hash  $target" | sha256sum -c --status; then return; fi
-  local stage
-  stage=$(mktemp "$state/models/download.XXXXXX")
-  curl --fail --silent --show-error --location --retry 3 --max-time 240 "https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/$name/medium/en_GB-$name-medium.onnx$suffix?download=true" -o "$stage"
-  echo "$hash  $stage" | sha256sum -c --status
-  mv "$stage" "$target"
-}
-download northern_english_male '' 41199d55776c142c151e018cf77bea80ca5f01b7b834f81cd781df5b751bf2fb
-download northern_english_male .json 0159d481609238e47e31114496d004b86d7b49d1f95a81adfb6e5ff758d99013
-download alba '' 1f9da809b6da1ef4190bb5dd6cce4f4af803274539e9cf9e0693085150bac3d7
-download alba .json ed4b1f015a8aae5eb26d4bdeed7b712c660f5698a0dd954aa6df9c8be60b900b
+# Only a historical replay may enter the old synthesizer. Every production
+# preview and every new episode consumes the producer's verified ElevenLabs audio.
+case "$episode" in
+  amoc-ocean-current|champions-league-eight-opponents|ensemble-freeze-forecast|geminids-radiant|\
+london-christmas-lights|michael-caine-two-names|north-london-derby-goal-line|offside-from-a-throw-in|\
+planet-x2|premier-league-table-tiebreak|rain-radar-virga|spurs-sliding-pitch|sunrise-on-the-reaping)
+    historical=true ;;
+  *) historical=false ;;
+esac
+if [[ "$historical" == true && "${GITHUB_REF_NAME:-}" != production-review/* && ! -f "episodes/$episode/narration/manifest.json" ]]; then
+  bash production/legacy_voices.sh "$episode"
+else
+  if [[ ! -s production/narration-cast.json || ! -s "episodes/$episode/narration/manifest.json" ]]; then
+    echo 'ElevenLabs narration held: the auditioned cast or saved episode takes are missing.' >&2
+    exit 1
+  fi
+  state="${XDG_DATA_HOME:-$HOME/.local/share}/what10things-popups"
+  mkdir -p "$state"
+  if [[ ! -x "$state/venv/bin/python" ]]; then python3 -m venv "$state/venv"; fi
+  if ! "$state/venv/bin/python" -c 'import numpy' 2>/dev/null; then
+    "$state/venv/bin/python" -m pip install --disable-pip-version-check -q 'numpy>=1.24,<3'
+  fi
+  "$state/venv/bin/python" production/elevenlabs_takes.py "episodes/$episode/episode.json"
+fi
 npm ci --no-fund --no-audit
-"$state/venv/bin/python" voices.py "episodes/$episode/episode.json" "$state/models"
 python3 production/archive_media.py prepare "episodes/$episode" --output "$PWD/.archive-$episode"
 node book.mjs "$episode"
 ffmpeg -nostdin -v error -xerror -i episode.mp4 -f null -
