@@ -5650,7 +5650,7 @@
     },
     "summary.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-16T17:05:32.295027+00:00",
+      "checked_at": "2026-12-16T17:06:45.042285+00:00",
       "covers_applied_to_youtube": false,
       "covers_prepared": 25,
       "issues": [
@@ -5658,6 +5658,10 @@
           "post_id": "6b15fc6dae5ec0475a7e32dc",
           "source_key": "backfill:6b0b57e25e276ead9fdc923a",
           "status": "delivery_failed"
+        },
+        {
+          "error": "Cover preparation failed: Cover renderer failed: Cover generation failed: Headline line is too long to render boldly: SERVICES STILL WORK",
+          "source_key": "popup:2026-12-16:sainsburys-one-site-breach"
         }
       ],
       "records": [
@@ -5702,6 +5706,22 @@
           "source_key": "popup:2026-12-01:planet-x2",
           "status": "sent",
           "title": "Planet X2: Could a hidden planet be shaping our Solar System?",
+          "version": 1
+        },
+        {
+          "attempted_at": "2026-12-16T17:06:29.407721+00:00",
+          "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+          "checked_at": "2026-12-16T17:06:38.150866+00:00",
+          "description": "A moving drawer model separates what Sainsbury's reported affected from the services and information it said were untouched. It also shows why familiar personal details do not prove a follow-up message is genuine.\n\nWhat10Things original editorial illustration · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things\n3D models by Kenney · mini market · Rendered by What10Things studio · CC0-1.0 · https://kenney.nl/assets/mini-shop · https://creativecommons.org/publicdomain/zero/1.0/\n\n#CyberSecurity #DataBreach #Sainsburys #What10Things #Shorts",
+          "due_at": "2026-12-16T19:00:00.000Z",
+          "external_link": null,
+          "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-e1/sainsburys-one-site-breach-youtube-short-e123f5bc202a4c79.mp4",
+          "post_id": "6b22c51b7a580eacd93f39f1",
+          "remote_status": "scheduled",
+          "sent_at": null,
+          "source_key": "popup:2026-12-16:sainsburys-one-site-breach",
+          "status": "queued",
+          "title": "Why One Sainsbury's Data Breach Didn't Stop Everything",
           "version": 1
         },
         {
@@ -5985,7 +6005,7 @@
         {
           "attempted_at": "2026-12-07T00:23:06.196950+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-16T17:05:28.428853+00:00",
+          "checked_at": "2026-12-16T17:06:41.246013+00:00",
           "description": "What did Leomie Anderson want to do before she stepped onto a catwalk? Explore the British model's earlier ambition in this short animated explainer.\n\n#LeomieAnderson #BritishFashion #Modelling #What10Things #Shorts",
           "due_at": "2026-12-12T13:00:00.000Z",
           "external_link": null,
@@ -6049,9 +6069,9 @@
       ]
     }
   },
-  "generation": 491,
+  "generation": 492,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-16T17:06:41.479305+00:00",
+  "updated_at": "2026-12-16T17:06:45.278319+00:00",
   "writer_id": "b8fdbb58bd43424ab914f9b1c369b2af"
 }
