@@ -35,15 +35,23 @@ function drawerModel(g,{t=0,cardOut=0,active=true,shutter=0,labels=true}={}){
   if(shutter>0){const s=ease(shutter);rect(g,44+365*s,112,18,135,C.yellow,5);txt(g,'ISOLATED',416,103,10,C.yellow);}
   if(labels)footer(g);
 }
-function categoryCards(g,u=1){
+function categoryCards(g,u=1,labelled=true){
   const labels=[['NAME',C.yellow],['EMAIL',C.blue],['HOME ADDRESS',C.green],['PHONE',C.mint]];
-  labels.forEach(([s,c],i)=>{const row=i%2,col=Math.floor(i/2),p=ease(clamp(u*1.35-i*.12));card(g,130+220*col,205+118*row-(1-p)*42,150,72,s,'MAY HAVE BEEN ACCESSED',0,c);});
-  line(g,240,126,240,476,C.red,8,[13,10]);txt(g,'REPORTED BOUNDARY',240,503,12,C.red);
+  rect(g,42,86,396,142,C.red,14);txt(g,'FOOD TO ORDER',240,105,18,C.ink);txt(g,'FOUR DETAILS INSIDE ONE SERVICE',240,124,10,C.ink);
+  line(g,52,250,428,250,C.red,8,[13,10]);txt(g,'REPORTED BOUNDARY',240,270,12,C.red);
+  const starts=[[130,156],[130,202],[350,156],[350,202]];
+  const targets=[[130,310],[130,382],[350,310],[350,382]];
+  labels.forEach(([s,c],i)=>{
+    const p=ease(clamp(u*1.45-i*.13));
+    const [startX,startY]=starts[i];
+    const [endX,endY]=targets[i];
+    card(g,startX+(endX-startX)*p,startY+(endY-startY)*p,150,68,labelled?s:'?',labelled?'MAY HAVE BEEN ACCESSED':'',0,c);
+  });
 }
 function excluded(g,question=false){
-  categoryCards(g,1);rect(g,45,380,390,140,C.deep,18);txt(g,'REPORTED NOT ACCESSED',240,402,14,C.muted);
-  [['PASSWORDS',110],['NECTAR',240],['PAYMENT CARD',370]].forEach(([s,x])=>card(g,x,458,112,60,s,'CLOSED SIDE',0,C.cream));
-  rect(g,46,420,388,8,C.yellow,4);if(question){txt(g,'WHAT STAYED BEHIND?',240,554,23,C.yellow);}
+  categoryCards(g,1);rect(g,45,402,390,126,C.deep,18);txt(g,'REPORTED NOT ACCESSED',240,420,14,C.muted);
+  [['PASSWORDS',110],['NECTAR',240],['PAYMENT CARD',370]].forEach(([s,x])=>card(g,x,476,112,58,s,'CLOSED SIDE',0,C.cream));
+  rect(g,46,438,388,8,C.yellow,4);if(question){txt(g,'WHAT STAYED BEHIND?',240,554,23,C.yellow);}
 }
 function dial(g,x,y,r,label,on){disc(g,x,y,r+7,C.deep);disc(g,x,y,r,C.cream);line(g,x,y,x+(on?-.75:.5)*r,y-(on?.45:.7)*r,on?C.red:C.green,9);txt(g,label,x,y+r+27,13,C.muted);txt(g,on?'CHANGED':'WORKING',x,y,12,on?C.red:C.green);}
 function dials(g,t){dial(g,145,285,80,'WHO CAN SEE IT',true);dial(g,335,285,80,'CAN I USE IT',false);const u=(t*.18)%1;card(g,70+340*u,452,78,46,'ORDER','MOVING',0,C.green);line(g,55,505,425,505,C.green,7);footer(g,'TWO DIFFERENT EFFECTS');}
@@ -58,14 +66,14 @@ export function renderShot(g,id,p,{t,shot,assetChoice}){
   const state=shot.scene?.state||'hook',sec=t-(shot.start??0);base(g,state.includes('question')?C.yellow:C.green);
   if(state==='hook'){selectedModel(g,assetChoice,sec,clamp(sec/1.4));txt(g,'ONE BREACH · ONE WORKING TILL',240,548,18,C.yellow);}
   else if(state==='separate'){selectedModel(g,assetChoice,sec,1);}
-  else if(state==='categories-question'){txt(g,'WHAT CROSSED THE LINE?',240,106,22,C.yellow);categoryCards(g,0);}
-  else if(state==='categories'){categoryCards(g,clamp(sec/3.2));txt(g,'MAY HAVE BEEN ACCESSED',240,548,17,C.yellow);}
+  else if(state==='categories-question'){categoryCards(g,0,false);txt(g,'WHAT CROSSED THE LINE?',240,548,22,C.yellow);}
+  else if(state==='categories'){categoryCards(g,clamp((sec-6.0)/3.2));txt(g,sec<6?'NAME THE FOUR DETAILS':'WATCH ALL FOUR CROSS',240,548,17,C.yellow);}
   else if(state==='excluded-question'){excluded(g,true);}
   else if(state==='excluded'){excluded(g,false);}
   else if(state==='dials'){dials(g,sec);}
   else if(state==='model-question'||state==='model'){if(assetChoice)assetChoice.draw(g,55,95,370,520,'contain');else drawerModel(g,{t:sec,cardOut:1});rect(g,86,519,308,42,C.deep,9);txt(g,"NOT SAINSBURY'S ACTUAL NETWORK",240,540,13,C.yellow);}
   else if(state==='shutter-question'){drawerModel(g,{t:sec,cardOut:1,shutter:0});txt(g,'WHY SEPARATE?',240,548,21,C.yellow);}
-  else if(state==='shutter'){drawerModel(g,{t:sec,cardOut:1,shutter:clamp((sec-4)/1.8)});}
+  else if(state==='shutter'){drawerModel(g,{t:sec,cardOut:1,shutter:clamp((sec-14.2)/2.2)});}
   else if(state==='phish-question'){message(g,{filled:false});txt(g,'WHY DO CONTACT DETAILS MATTER?',240,558,16,C.yellow);}
   else if(state==='phish'){message(g,{filled:sec>2.2});txt(g,'REAL DETAIL ≠ REAL SENDER',240,558,17,C.yellow);}
   else if(state==='verify-question'){message(g,{filled:true});}
