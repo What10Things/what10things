@@ -34,7 +34,9 @@
     {
       "name": "Breach beside a working till",
       "first_frame": "A red personal-data card moves out of the Food to Order drawer while a separate till receipt moves on frame one.",
+      "picture": "A red personal-data card moves out of the Food to Order drawer while a separate till receipt moves on frame one.",
       "spoken_line": "One Sainsbury's website was hacked. Why didn't everything stop?",
+      "line": "One Sainsbury's website was hacked. Why didn't everything stop?",
       "audio_cue": "A quick paper rip on the escaping card, followed by a quiet till click.",
       "visible_clue_by_2s": "The red Food to Order drawer and the green moving shop till are both identifiable.",
       "change_by_5s": "The shared brand cover slides aside and exposes separate service drawers.",
