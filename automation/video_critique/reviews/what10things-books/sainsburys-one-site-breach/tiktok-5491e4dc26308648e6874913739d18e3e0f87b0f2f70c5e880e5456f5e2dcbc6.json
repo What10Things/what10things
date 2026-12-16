@@ -178,4 +178,22 @@
     "model-mini-market-cash-register"
   ],
   "publisher_caption_sha256": "765b42312ebde412ae8eb569035e108b891766a8b1e4a2838535fb89ec95a5c2"
+  ,
+  "analytics_context": {
+    "platform": "TikTok",
+    "captured_at": "2026-12-16T01:18:33Z",
+    "comparison_post": "7718850670182305057",
+    "comparison_age": "approximately 55 hours 13 minutes after the confirmed 13 December 18:05:55 UTC send",
+    "video_duration_s": 261.125,
+    "views": 187,
+    "reach": 187,
+    "average_time_watched_s": 4.19,
+    "retention": {
+      "1s": 0.67,
+      "3s": 0.22,
+      "10s": 0.09
+    },
+    "interpretation_limit": "This is the original Geminids cut at a later age, not an A/B test. It supports inspecting whether the subject, question and first answer are clear; it does not identify a single cause of viewing behaviour.",
+    "editing_decision": "Keep the new frame-one moving event and deliver the separate-service answer by 5.17 seconds; judge the visible event separately from the proof that follows."
+  }
 }
