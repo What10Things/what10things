@@ -19,13 +19,17 @@ jobs:
   render:
     runs-on: [self-hosted, Linux, ARM64]
     timeout-minutes: 300
+    defaults:
+      run:
+        working-directory: release-${{ github.run_id }}-${{ github.run_attempt }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
+          path: release-${{ github.run_id }}-${{ github.run_attempt }}
           persist-credentials: false
       - name: Identify the approved preview and episode
         id: release
-        working-directory: automation/popup_books
+        working-directory: release-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books
         env:
           EPISODE: ${{ inputs.episode }}
           GH_TOKEN: ${{ github.token }}
@@ -33,13 +37,13 @@ jobs:
           set -euo pipefail
           python3 production/release_review.py gate "${EPISODE:-$(cat request.txt)}"
           echo "dir=$(mktemp -d "$RUNNER_TEMP/approved-production.XXXXXXXX")" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         if: steps.release.outputs.mode == 'legacy'
         with:
           node-version: 22
       - name: Render original archived episode
         if: steps.release.outputs.mode == 'legacy'
-        working-directory: automation/popup_books
+        working-directory: release-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books
         env:
           EPISODE: ${{ steps.release.outputs.slug }}
           DEST: ${{ steps.release.outputs.dir }}
@@ -51,14 +55,14 @@ jobs:
           cp episode.mp4 probe.json timing.json "$DEST/"
       - name: Get the immutable preview source
         if: steps.release.outputs.mode == 'reviewed'
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           ref: ${{ steps.release.outputs.ref }}
-          path: .review-source
+          path: release-${{ github.run_id }}-${{ github.run_attempt }}/.review-source
           persist-credentials: false
       - name: Download the reviewed encodes
         if: steps.release.outputs.mode == 'reviewed'
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v7
         with:
           name: ${{ steps.release.outputs.artifact }}
           run-id: ${{ steps.release.outputs.run }}
@@ -73,7 +77,7 @@ jobs:
           set -euo pipefail
           python3 automation/popup_books/production/release_review.py verify "$EPISODE" --preview-checkout .review-source --folder "$DEST"
           python3 automation/video_critique/critique.py daily "$EPISODE" .review-source "$DEST"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: what10things-popup-book-${{ github.run_id }}
           path: ${{ steps.release.outputs.dir }}/
@@ -85,3 +89,17 @@ jobs:
         env:
           DEST: ${{ steps.release.outputs.dir }}
         run: rm -rf -- "$DEST"
+
+      - name: Remove only this job's disposable ARM checkout
+        if: always() && runner.arch == 'ARM64'
+        working-directory: ${{ runner.temp }}
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, shutil
+          root = pathlib.Path(os.environ["GITHUB_WORKSPACE"]).resolve(strict=True)
+          run, attempt = os.environ["GITHUB_RUN_ID"], os.environ["GITHUB_RUN_ATTEMPT"]
+          assert run.isdecimal() and attempt.isdecimal()
+          checkout = root / f"release-{run}-{attempt}"
+          if checkout.exists() and checkout.resolve() == checkout and (checkout / ".git").is_dir():
+              shutil.rmtree(checkout)
+          PY

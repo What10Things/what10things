@@ -17,6 +17,10 @@ jobs:
     if: github.event.deleted == false && github.event.repository.private == false
     runs-on: ${{ fromJSON(contains(github.event.head_commit.message, '[public-cpu-retry]') && '["ubuntu-latest"]' || '["self-hosted","Linux","ARM64"]') }}
     timeout-minutes: 300
+    defaults:
+      run:
+        working-directory: master-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books
+        shell: bash
     outputs:
       slug: ${{ steps.scope.outputs.slug }}
       artifact_id: ${{ steps.checkpoint.outputs.artifact-id }}
@@ -24,10 +28,21 @@ jobs:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '2'
     steps:
-      - uses: actions/checkout@v4
+      - name: Check actual ARM host and both filesystems
+        if: runner.arch == 'ARM64'
+        working-directory: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          case "$(hostname)" in *mainbuyer-server2*|*mainbuyer2*) ;; *) exit 42;; esac
+          root=$(docker info --format '{{.DockerRootDir}}')
+          for target in "$GITHUB_WORKSPACE" "$root"; do
+            sudo -n df -B1 --output=avail,pcent "$target" | awk 'NR==2 {print $0;gsub(/%/,"",$2);if ($1<4294967296 || $2>=90) exit 1}'
+          done
+      - uses: actions/checkout@v6
         with:
+          path: master-${{ github.run_id }}-${{ github.run_attempt }}
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
       - name: Prepare standard CPU recovery runner
@@ -50,35 +65,48 @@ jobs:
         run: bash render.sh "$EPISODE"
       - name: Save verified master for the Shorts edit
         id: checkpoint
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: verified-master-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            automation/popup_books/episode.mp4
-            automation/popup_books/timing.json
-            automation/popup_books/probe.json
-            automation/popup_books/quality/master/
+            master-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books/episode.mp4
+            master-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books/timing.json
+            master-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books/probe.json
+            master-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books/quality/master/
           compression-level: 0
           if-no-files-found: error
           retention-days: 7
       - name: Keep diagnostics from held masters
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: held-master-${{ github.run_id }}-${{ github.run_attempt }}
-          path: automation/popup_books/quality/master/
+          path: master-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books/quality/master/
           if-no-files-found: ignore
           retention-days: 3
+      - name: Remove only this job's disposable ARM checkout
+        if: always() && runner.arch == 'ARM64'
+        working-directory: ${{ runner.temp }}
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, shutil
+          root = pathlib.Path(os.environ["GITHUB_WORKSPACE"]).resolve(strict=True)
+          run, attempt = os.environ["GITHUB_RUN_ID"], os.environ["GITHUB_RUN_ATTEMPT"]
+          assert run.isdecimal() and attempt.isdecimal()
+          checkout = root / f"master-{run}-{attempt}"
+          if checkout.exists() and checkout.resolve() == checkout and (checkout / ".git").is_dir():
+              shutil.rmtree(checkout)
+          PY
   preview:
     needs: master
     if: github.event.repository.private == false
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
       - name: Install the free video tools if needed
@@ -92,7 +120,7 @@ jobs:
           CHECKPOINT_ID: ${{ needs.master.outputs.artifact_id }}
         run: '[[ "$CHECKPOINT_ID" =~ ^[1-9][0-9]*$ ]]'
       - name: Retrieve this master job's immutable checkpoint
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v7
         with:
           artifact-ids: ${{ needs.master.outputs.artifact_id }}
           github-token: ${{ github.token }}
@@ -121,7 +149,7 @@ jobs:
           python3 publish.py --preview-caption "episodes/$EPISODE" > quality/master/caption.txt
           python3 -c 'import json,sys; sys.path.insert(0,"../youtube_shorts"); from publish import short_description; print(short_description(json.load(open(sys.argv[1])), json.load(open("short.edit.json"))["selected_pairs"]))' "episodes/$EPISODE/episode.json" > quality/short/caption.txt
           python3 production/release_review.py bundle "$EPISODE" --folder "$BUNDLE_DIR"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: video-review-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/review-bundle/
@@ -130,7 +158,7 @@ jobs:
           retention-days: 7
       - name: Keep diagnostics from held Shorts edits
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: held-review-${{ github.run_id }}-${{ github.run_attempt }}
           path: automation/popup_books/quality/

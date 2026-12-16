@@ -10,10 +10,19 @@ function rect(g,x,y,w,h,c,r=0){g.fillStyle=c;if(!r){g.fillRect(x,y,w,h);return;}
 function line(g,x,y,X,Y,c,w=3,dash=[]){g.save();g.strokeStyle=c;g.lineWidth=w;g.lineCap='round';g.setLineDash(dash);g.beginPath();g.moveTo(x,y);g.lineTo(X,Y);g.stroke();g.restore();}
 function disc(g,x,y,r,c){g.fillStyle=c;g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fill();}
 function txt(g,s,x,y,n=18,c=C.cream,align='center',weight='700'){g.textAlign=align;g.textBaseline='middle';g.fillStyle=c;g.font=`${weight} ${n}px sans-serif`;g.fillText(s,x,y);}
-function base(g,accent=C.green){studioPaper(g,'midnight');rect(g,17,35,446,572,C.navy,24);rect(g,31,49,418,6,accent,3);disc(g,53,78,8,accent);disc(g,77,78,5,C.yellow);txt(g,'WHAT10THINGS · EXPLAINED',98,78,12,C.muted,'left');}
+function frame(g,x,y,w,h,c,lw=4,r=10){g.save();g.strokeStyle=c;g.lineWidth=lw;g.beginPath();g.roundRect(x,y,w,h,r);g.stroke();g.restore();}
+function base(g,accent=C.green){studioPaper(g,'midnight');g.save();g.translate(240,322);g.rotate(-.012);rect(g,-224,-290,448,580,'#d9c590',26);g.restore();rect(g,23,43,446,572,'#0a162b99',24);rect(g,17,35,446,572,C.navy,24);rect(g,31,49,418,6,accent,3);rect(g,31,57,418,2,'#ffffff22',1);disc(g,53,78,8,accent);disc(g,77,78,5,C.yellow);txt(g,'WHAT10THINGS · EXPLAINED',98,78,12,C.muted,'left');}
 function footer(g,label='SIMPLIFIED RECONSTRUCTION'){rect(g,304,560,130,30,C.deep,10);txt(g,label,369,575,9,C.muted);}
-function service(g,x,y,w,h,label,col,sub=''){rect(g,x+5,y+7,w,h,'#0a162b',13);rect(g,x,y,w,h,col,13);txt(g,label,x+w/2,y+h*.42,17,C.ink);if(sub)txt(g,sub,x+w/2,y+h*.70,10,C.ink);}
-function card(g,x,y,w,h,label,sub='',rot=0,col=C.white){g.save();g.translate(x,y);g.rotate(rot);rect(g,-w/2+4,-h/2+5,w,h,'#0c1628',9);rect(g,-w/2,-h/2,w,h,col,9);txt(g,label,0,sub?-5:0,14,C.ink);if(sub)txt(g,sub,0,14,9,C.rust);g.restore();}
+function service(g,x,y,w,h,label,col,sub=''){rect(g,x+5,y+7,w,h,'#0a162b',13);rect(g,x,y,w,h,col,13);txt(g,label,x+w/2,y+h*.42,17,C.ink);if(sub)txt(g,sub,x+w/2,y+h*.70,11,C.ink);}
+function card(g,x,y,w,h,label,sub='',rot=0,col=C.white,dash=false){
+  g.save();g.translate(x,y);g.rotate(rot);
+  rect(g,-w/2+5,-h/2+7,w,h,'#0c1628',9);rect(g,-w/2,-h/2,w,h,col,9);rect(g,-w/2+4,-h/2+3,w-8,3,'#ffffff66',2);
+  if(dash){g.save();g.strokeStyle=C.ink;g.lineWidth=2;g.setLineDash([7,5]);g.beginPath();g.roundRect(-w/2+4,-h/2+4,w-8,h-8,6);g.stroke();g.restore();}
+  const n=Math.min(Math.max(13,Math.round(h*.26)),Math.floor((w-16)/(label.length*.62)));
+  txt(g,label,0,sub?-h*.1:0,n,C.ink);
+  if(sub){const m=Math.min(11,Math.floor((w-16)/(sub.length*.6)));txt(g,sub,0,h*.24,m,C.rust);}
+  g.restore();
+}
 function miniTill(g,x,y,scale=1){draw(g,'model-mini-market-cash-register',x,y,110*scale,110*scale,{fit:'contain'});}
 function selectedModel(g,assetChoice,t,cardOut=1){
   if(!assetChoice)return drawerModel(g,{t,cardOut});
@@ -22,7 +31,7 @@ function selectedModel(g,assetChoice,t,cardOut=1){
   miniTill(g,326,402,.72);const receipt=(t*.34)%1;rect(g,337+54*receipt,486,47,7,C.cream,2);
   footer(g,'SIMPLIFIED RECONSTRUCTION');
 }
-function drawerModel(g,{t=0,cardOut=0,active=true,shutter=0,labels=true}={}){
+function drawerModel(g,{t=0,cardOut=0,active=true,labels=true}={}){
   const pulse=.5+.5*Math.sin(t*4);
   service(g,55,125,370,108,'FOOD TO ORDER',C.red,'SEPARATE WEBSITE');
   service(g,55,262,172,96,'GROCERIES',C.green,'WEBSITE');
@@ -32,56 +41,107 @@ function drawerModel(g,{t=0,cardOut=0,active=true,shutter=0,labels=true}={}){
   if(active){disc(g,205,432,5+2*pulse,C.cream);disc(g,403,310,5+2*(1-pulse),C.cream);}
   const u=ease(cardOut); card(g,282+105*u,176+45*u,118,62,'NAME','EMAIL · PHONE',.20*u,C.white);
   line(g,274,178,384,224,C.yellow,6,[10,8]);
-  if(shutter>0){const s=ease(shutter);rect(g,44+365*s,112,18,135,C.yellow,5);txt(g,'ISOLATED',416,103,10,C.yellow);}
   if(labels)footer(g);
 }
-function categoryCards(g,u=1,labelled=true){
-  const labels=[['NAME',C.yellow],['EMAIL',C.blue],['HOME ADDRESS',C.green],['PHONE',C.mint]];
-  rect(g,42,86,396,142,C.red,14);txt(g,'FOOD TO ORDER',240,105,18,C.ink);txt(g,'FOUR DETAILS INSIDE ONE SERVICE',240,124,10,C.ink);
-  line(g,52,250,428,250,C.red,8,[13,10]);txt(g,'REPORTED BOUNDARY',240,270,12,C.red);
-  const starts=[[130,156],[130,202],[350,156],[350,202]];
-  const targets=[[130,310],[130,382],[350,310],[350,382]];
-  labels.forEach(([s,c],i)=>{
-    const p=ease(clamp(u*1.45-i*.13));
-    const [startX,startY]=starts[i];
-    const [endX,endY]=targets[i];
-    card(g,startX+(endX-startX)*p,startY+(endY-startY)*p,150,68,labelled?s:'?',labelled?'MAY HAVE BEEN ACCESSED':'',0,c);
+function shutterModel(g,t,s){
+  const e=ease(s),pulse=.5+.5*Math.sin(t*4);
+  rect(g,60,107,370,140,'#0a162b',13);rect(g,55,100,370,140,C.orange,13);
+  txt(g,'FOOD TO ORDER',75,122,18,C.ink,'left');
+  card(g,170,194,150,62,'NAME','EMAIL · PHONE',0,C.white);
+  line(g,250,194,340,194,C.ink,5,[10,8]);
+  rect(g,350,140,66,96,'#0a162b',8);
+  if(e>0){const h=96*e;rect(g,350,140,66,h,C.red,6);for(let y=152;y<140+h-4;y+=12)line(g,352,y,414,y,'#8e2638',2);rect(g,350,140+h-7,66,7,'#8e2638',3);}
+  frame(g,348,138,70,100,C.yellow,4,9);
+  txt(g,e>.95?'ISOLATED':'DEDICATED OPENING',372,254,10,C.yellow);
+  service(g,55,262,172,96,'GROCERIES',C.green,'WEBSITE');
+  service(g,253,262,172,96,'APP',C.green,'UNAFFECTED');
+  service(g,55,384,172,96,'SHOP TILL',C.mint,'WORKING');
+  service(g,253,384,172,96,'ARGOS',C.blue,'UNAFFECTED');
+  disc(g,205,432,5+2*pulse,C.cream);disc(g,403,310,5+2*(1-pulse),C.cream);
+  footer(g,'ILLUSTRATION ONLY');
+}
+function categoryCards(g,{m=0,labelled=true,compact=false}={}){
+  const dH=compact?120:192,dy=compact?124:190,h=compact?48:60;
+  const rows=compact?[152,208]:[164,238];
+  const bY=84+dH+20;
+  rect(g,42,84,396,dH,C.red,14);
+  if(!compact)rect(g,54,132,372,138,'#a93f4a',10);
+  txt(g,'FOOD TO ORDER',240,104,18,C.ink);txt(g,'FOUR DETAILS INSIDE ONE SERVICE',240,122,11,C.ink);
+  line(g,52,bY,428,bY,C.red,8,[13,10]);txt(g,'REPORTED BOUNDARY',240,bY+(compact?16:18),12,C.red);
+  const items=[['NAME',C.yellow,130,0],['EMAIL',C.blue,350,0],['HOME ADDRESS',C.green,130,1],['PHONE',C.mint,350,1]];
+  const p=ease(m);
+  items.forEach(([s,c,x,r])=>{
+    card(g,x,rows[r]+dy*p,140,h,labelled?s:'?',labelled?'POSSIBLE ACCESS':'',0,c,true);
   });
 }
 function excluded(g,question=false){
-  categoryCards(g,1);rect(g,45,402,390,126,C.deep,18);txt(g,'REPORTED NOT ACCESSED',240,420,14,C.muted);
-  [['PASSWORDS',110],['NECTAR',240],['PAYMENT CARD',370]].forEach(([s,x])=>card(g,x,476,112,58,s,'CLOSED SIDE',0,C.cream));
-  rect(g,46,438,388,8,C.yellow,4);if(question){txt(g,'WHAT STAYED BEHIND?',240,554,23,C.yellow);}
+  categoryCards(g,{m:1,compact:true});rect(g,45,402,390,126,C.deep,18);txt(g,'REPORTED NOT ACCESSED',240,420,14,C.muted);
+  [['PASSWORDS',110],['NECTAR',240],['PAYMENT CARD',370]].forEach(([s,x])=>card(g,x,478,112,58,s,'CLOSED SIDE',0,C.cream));
+  rect(g,46,436,388,6,C.yellow,3);if(question){txt(g,'WHAT STAYED BEHIND?',240,554,23,C.yellow);}
 }
 function dial(g,x,y,r,label,on){disc(g,x,y,r+7,C.deep);disc(g,x,y,r,C.cream);line(g,x,y,x+(on?-.75:.5)*r,y-(on?.45:.7)*r,on?C.red:C.green,9);txt(g,label,x,y+r+27,13,C.muted);txt(g,on?'CHANGED':'WORKING',x,y,12,on?C.red:C.green);}
 function dials(g,t){dial(g,145,285,80,'WHO CAN SEE IT',true);dial(g,335,285,80,'CAN I USE IT',false);const u=(t*.18)%1;card(g,70+340*u,452,78,46,'ORDER','MOVING',0,C.green);line(g,55,505,425,505,C.green,7);footer(g,'TWO DIFFERENT EFFECTS');}
-function message(g,{filled=false,verified=false,report=false}={}){
-  rect(g,74,126,332,400,C.deep,28);rect(g,92,150,296,64,C.red,16);txt(g,'CHRISTMAS ORDER',240,179,20,C.white);txt(g,filled?'12 EXAMPLE STREET':'ADDRESS',118,260,17,C.cream,'left');line(g,110,287,370,287,C.muted,3);txt(g,filled?'PAY NOW — URGENT':'MESSAGE',118,328,19,filled?C.red:C.muted,'left');rect(g,109,360,262,61,filled?C.red:C.muted,15);txt(g,filled?'UNVERIFIED LINK':'LINK',240,391,16,C.white);
-  if(verified){rect(g,92,438,296,66,C.green,15);txt(g,'OPEN OFFICIAL ROUTE',240,471,17,C.ink);line(g,114,391,363,471,C.yellow,8);txt(g,'✕',240,391,28,C.white);}
-  if(report){rect(g,50,434,178,100,C.blue,16);rect(g,252,434,178,100,C.mint,16);txt(g,'EMAIL',139,457,13,C.ink);txt(g,'report@phishing.gov.uk',139,490,11,C.ink);txt(g,'TEXT',341,457,13,C.ink);txt(g,'7726',341,492,24,C.ink);}
+function reportPanel(g){
+  rect(g,90,92,300,34,C.yellow,10);txt(g,'EXAMPLE MESSAGE · SUSPICIOUS',240,109,14,C.ink);
+  rect(g,50,142,380,176,C.blue,18);txt(g,'FORWARD THE EMAIL TO',240,174,22,C.ink);txt(g,'report@phishing.gov.uk',240,236,25,C.ink);txt(g,'EMAIL',240,288,16,C.deep);
+  rect(g,50,338,380,200,C.mint,18);txt(g,'FORWARD THE TEXT TO',240,370,22,C.ink);txt(g,'7726',240,442,72,C.ink);txt(g,'TEXT',240,508,16,C.deep);
 }
-function payoff(g,t,assetChoice){if(assetChoice)assetChoice.draw(g,55,88,370,500,'contain');else drawerModel(g,{t,cardOut:1});rect(g,54,487,372,67,C.deep,12);txt(g,'4 MAY · 3 NOT ACCESSED · OTHER SERVICES WORKING',240,512,12,C.cream);rect(g,300,527,126,25,C.green,8);txt(g,'VERIFY THE ROUTE',363,540,10,C.ink);}
+function message(g,{address=false,link=false,verified=false,report=false}={}){
+  if(report){reportPanel(g);return;}
+  rect(g,74,126,332,400,C.deep,28);rect(g,80,132,332,400,'#0a162b44',28);rect(g,74,126,332,400,C.deep,28);
+  rect(g,140,92,200,28,C.yellow,9);txt(g,'EXAMPLE MESSAGE',240,106,15,C.ink);
+  rect(g,92,150,296,64,C.red,16);txt(g,'CHRISTMAS ORDER',240,179,20,C.white);
+  txt(g,address?'12 EXAMPLE STREET':'ADDRESS',118,260,address?19:17,address?C.cream:C.muted,'left');line(g,110,287,370,287,C.muted,3);
+  txt(g,link?'PAY NOW — URGENT':'MESSAGE',118,328,link?20:19,link?C.red:C.muted,'left');
+  if(verified){
+    rect(g,109,360,262,61,C.cream,15);txt(g,'UNVERIFIED LINK',250,391,16,C.ink);
+    line(g,176,406,324,406,C.red,4);disc(g,138,391,16,C.red);txt(g,'✕',138,392,20,C.white);
+    rect(g,92,438,296,66,C.green,15);frame(g,92,438,296,66,C.mint,4,15);disc(g,118,471,13,C.ink);txt(g,'✓',118,472,17,C.green);
+    txt(g,'Open official app yourself',254,471,16,C.ink);
+  } else {
+    rect(g,109,360,262,61,link?C.red:C.muted,15);txt(g,link?'UNVERIFIED LINK':'LINK',240,391,16,C.white);
+  }
+}
+function payoff(g,t,assetChoice,question=false){
+  if(assetChoice)assetChoice.draw(g,55,76,370,380,'contain');else drawerModel(g,{t,cardOut:1,labels:false});
+  rect(g,36,462,408,130,C.deep,16);rect(g,36,462,408,5,C.yellow,2);
+  txt(g,'4 POSSIBLY ACCESSED',240,488,21,C.yellow);
+  txt(g,'3 REPORTED NOT ACCESSED',240,516,21,C.cream);
+  txt(g,'OTHER SERVICES WORKING',240,543,18,C.mint);
+  if(question){txt(g,'EXPLAIN IT WITHOUT GUESSING',240,572,17,C.yellow);}
+  else{rect(g,120,557,240,28,C.green,9);txt(g,'USE THE OFFICIAL APP',240,571,16,C.ink);}
+}
 
 export function renderShot(g,id,p,{t,shot,assetChoice}){
   const state=shot.scene?.state||'hook',sec=t-(shot.start??0);base(g,state.includes('question')?C.yellow:C.green);
   if(state==='hook'){selectedModel(g,assetChoice,sec,clamp(sec/1.4));txt(g,'ONE BREACH · ONE WORKING TILL',240,548,18,C.yellow);}
   else if(state==='separate'){selectedModel(g,assetChoice,sec,1);}
-  else if(state==='categories-question'){categoryCards(g,0,false);txt(g,'WHAT CROSSED THE LINE?',240,548,22,C.yellow);}
-  else if(state==='categories'){categoryCards(g,clamp((sec-6.0)/3.2));txt(g,sec<6?'NAME THE FOUR DETAILS':'WATCH ALL FOUR CROSS',240,548,17,C.yellow);}
+  else if(state==='categories-question'){categoryCards(g,{m:0,labelled:false});txt(g,'WHAT CROSSED THE LINE?',240,548,22,C.yellow);}
+  else if(state==='categories'){
+    const m=clamp((sec-9.6)/2.8);categoryCards(g,{m,labelled:true});
+    txt(g,sec<9.6?'FOUR DETAILS MAY HAVE BEEN ACCESSED':(m<1?'ALL FOUR MOVE TOGETHER · UNCERTAIN':'POSSIBLY ACCESSED · NOT CONFIRMED'),240,548,17,C.yellow);
+  }
   else if(state==='excluded-question'){excluded(g,true);}
   else if(state==='excluded'){excluded(g,false);}
   else if(state==='dials'){dials(g,sec);}
-  else if(state==='model-question'||state==='model'){if(assetChoice)assetChoice.draw(g,55,95,370,520,'contain');else drawerModel(g,{t:sec,cardOut:1});rect(g,86,519,308,42,C.deep,9);txt(g,"NOT SAINSBURY'S ACTUAL NETWORK",240,540,13,C.yellow);}
-  else if(state==='shutter-question'){drawerModel(g,{t:sec,cardOut:1,shutter:0});txt(g,'WHY SEPARATE?',240,548,21,C.yellow);}
-  else if(state==='shutter'){drawerModel(g,{t:sec,cardOut:1,shutter:clamp((sec-14.2)/2.2)});}
-  else if(state==='phish-question'){message(g,{filled:false});txt(g,'WHY DO CONTACT DETAILS MATTER?',240,558,16,C.yellow);}
-  else if(state==='phish'){message(g,{filled:sec>2.2});txt(g,'REAL DETAIL ≠ REAL SENDER',240,558,17,C.yellow);}
-  else if(state==='verify-question'){message(g,{filled:true});}
-  else if(state==='verify'){message(g,{filled:true,verified:sec>2.7});}
-  else if(state==='report-question'){message(g,{filled:true});txt(g,'WHERE SHOULD IT GO?',240,558,20,C.yellow);}
-  else if(state==='report'){message(g,{filled:true,report:true});}
-  else if(state==='recap-question'){payoff(g,sec,assetChoice);txt(g,'EXPLAIN IT WITHOUT GUESSING',240,581,14,C.yellow);}
-  else if(state==='payoff'){payoff(g,sec,assetChoice);}
+  else if(state==='model-question'||state==='model'){
+    if(assetChoice){g.save();g.beginPath();g.rect(31,49,418,447);g.clip();assetChoice.draw(g,55,95,370,520,'contain');g.restore();rect(g,31,496,418,102,C.navy);}
+    else drawerModel(g,{t:sec,cardOut:1,labels:false});
+    rect(g,60,512,360,46,C.deep,10);txt(g,`NOT SAINSBURY'S ACTUAL NETWORK`,240,535,15,C.yellow);
+  }
+  else if(state==='shutter-question'){shutterModel(g,sec,0);txt(g,'WHY SEPARATE?',200,548,21,C.yellow);}
+  else if(state==='shutter'){shutterModel(g,sec,clamp((sec-14.2)/2.2));}
+  else if(state==='phish-question'){message(g,{});txt(g,'WHY DO CONTACT DETAILS MATTER?',240,558,16,C.yellow);}
+  else if(state==='phish'){
+    message(g,{address:sec>=13.0,link:sec>=18.0});
+    txt(g,sec>=18.0?'REAL DETAIL ≠ REAL SENDER':(sec>=13.0?'AN ADDRESS ARRIVES FIRST':'EXAMPLE ONLY · NOTHING REAL'),240,558,17,C.yellow);
+  }
+  else if(state==='verify-question'){message(g,{address:true,link:true});}
+  else if(state==='verify'){message(g,{address:true,link:true,verified:sec>2.7});}
+  else if(state==='report-question'){message(g,{address:true,link:true});txt(g,'WHERE SHOULD IT GO?',240,558,20,C.yellow);}
+  else if(state==='report'){message(g,{report:true});}
+  else if(state==='recap-question'){payoff(g,sec,assetChoice,true);}
+  else if(state==='payoff'){payoff(g,sec,assetChoice,false);}
   else {drawerModel(g,{t:sec,cardOut:1});}
   return true;
 }

@@ -18,9 +18,13 @@ jobs:
     if: github.event_name == 'push' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push' && github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: [self-hosted, Linux, ARM64]
     timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: release-${{ github.run_id }}-${{ github.run_attempt }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
+          path: release-${{ github.run_id }}-${{ github.run_attempt }}
           persist-credentials: false
       - name: Identify verified production run and original subject
         id: source
@@ -43,7 +47,7 @@ jobs:
           read_at_commit "episodes/$slug/episode.json" > "$RUNNER_TEMP/popup-subject.json"
           echo "slug=$slug" >> "$GITHUB_OUTPUT"
           echo "run=$run" >> "$GITHUB_OUTPUT"
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v7
         with:
           name: what10things-popup-book-${{ steps.source.outputs.run }}
           run-id: ${{ steps.source.outputs.run }}
@@ -57,3 +61,17 @@ jobs:
           BOOK_SLUG: ${{ steps.source.outputs.slug }}
           POST_NOW: ${{ github.event_name == 'push' }}
         run: python3 automation/popup_books/publish.py
+
+      - name: Remove only this job's disposable ARM checkout
+        if: always() && runner.arch == 'ARM64'
+        working-directory: ${{ runner.temp }}
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, shutil
+          root = pathlib.Path(os.environ["GITHUB_WORKSPACE"]).resolve(strict=True)
+          run, attempt = os.environ["GITHUB_RUN_ID"], os.environ["GITHUB_RUN_ATTEMPT"]
+          assert run.isdecimal() and attempt.isdecimal()
+          checkout = root / f"release-{run}-{attempt}"
+          if checkout.exists() and checkout.resolve() == checkout and (checkout / ".git").is_dir():
+              shutil.rmtree(checkout)
+          PY
