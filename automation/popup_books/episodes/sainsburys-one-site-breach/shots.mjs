@@ -26,12 +26,12 @@ function card(g,x,y,w,h,label,sub='',rot=0,col=C.white,dash=false){
 function miniTill(g,x,y,scale=1){draw(g,'model-mini-market-cash-register',x,y,110*scale,110*scale,{fit:'contain'});}
 function selectedModel(g,assetChoice,t,cardOut=1){
   if(!assetChoice)return drawerModel(g,{t,cardOut});
-  assetChoice.draw(g,55,92,370,478,'contain');
+  g.save();g.beginPath();g.rect(36,92,408,374);g.clip();assetChoice.draw(g,55,92,370,478,'contain');g.restore();
   rect(g,272,220,78,51,C.navy,0);
   rect(g,272,204,78,27,'#f05b61',0);
-  const u=ease(cardOut);card(g,300+35*u,207+22*u,114,54,'NAME','EMAIL · PHONE',.20*u,C.white);
+  const u=ease(cardOut);card(g,317+18*u,207+22*u,114,54,'NAME','EMAIL · PHONE',.20*u,C.white);
   miniTill(g,326,402,.72);const receipt=cardOut;rect(g,356,422-24*receipt,22,7+24*receipt,C.cream,2);
-  footer(g,'SIMPLIFIED RECONSTRUCTION');
+  txt(g,'ONE SITE · OTHER SERVICES STILL WORK',240,496,15,C.cream);footer(g,'SIMPLIFIED RECONSTRUCTION');
 }
 function drawerModel(g,{t=0,cardOut=0,active=true,labels=true}={}){
   const pulse=.5+.5*Math.sin(t*4);
@@ -66,10 +66,10 @@ function categoryCards(g,{m=0,labelled=true,compact=false}={}){
   const dH=compact?120:192,dy=compact?124:190,h=compact?48:60;
   const rows=compact?[152,208]:[164,238];
   const bY=84+dH+20;
-  rect(g,42,84,396,dH,C.red,14);
+  rect(g,42,90,396,dH-6,C.red,14);
   if(!compact)rect(g,54,132,372,138,'#a93f4a',10);
   txt(g,'FOOD TO ORDER',240,104,18,C.ink);txt(g,'FOUR DETAILS INSIDE ONE SERVICE',240,122,11,C.ink);
-  line(g,52,bY,428,bY,C.red,8,[13,10]);txt(g,'REPORTED BOUNDARY',240,bY+(compact?16:18),12,C.red);
+  line(g,52,bY,428,bY,C.red,8,[13,10]);if(m===0||m===1)txt(g,'REPORTED BOUNDARY',240,bY+(compact?16:18),12,C.red);
   const items=[['NAME',C.yellow,130,0],['EMAIL',C.blue,350,0],['HOME ADDRESS',C.green,130,1],['PHONE',C.mint,350,1]];
   const p=ease(m);
   items.forEach(([s,c,x,r])=>{
@@ -84,7 +84,7 @@ function excluded(g,question=false){
 function dial(g,x,y,r,label,on){disc(g,x,y,r+7,C.deep);disc(g,x,y,r,C.cream);line(g,x,y,x+(on?-.75:.5)*r,y-(on?.45:.7)*r,on?C.red:C.green,9);txt(g,label,x,y+r+27,13,C.muted);txt(g,on?'CHANGED':'WORKING',x,y+31,15,C.ink);}
 function dials(g,t){dial(g,145,285,80,'WHO CAN SEE IT',true);dial(g,335,285,80,'CAN I USE IT',false);const u=(t*.18)%1;card(g,70+340*u,452,78,46,'ORDER','MOVING',0,C.green);line(g,55,505,425,505,C.green,7);footer(g,'TWO DIFFERENT EFFECTS');}
 function reportPanel(g){
-  rect(g,90,92,300,34,C.yellow,10);txt(g,'EXAMPLE MESSAGE · SUSPICIOUS',240,109,14,C.ink);
+  rect(g,90,92,300,34,C.yellow,10);txt(g,'REPORT A SUSPICIOUS MESSAGE',240,109,14,C.ink);
   rect(g,50,142,380,176,C.blue,18);txt(g,'FORWARD THE EMAIL TO',240,174,22,C.ink);txt(g,'report@phishing.gov.uk',240,236,25,C.ink);txt(g,'EMAIL',240,288,16,C.deep);
   rect(g,50,338,380,200,C.mint,18);txt(g,'FORWARD THE TEXT TO',240,370,22,C.ink);txt(g,'7726',240,442,72,C.ink);txt(g,'TEXT',240,508,16,C.deep);
 }
@@ -105,7 +105,10 @@ function message(g,{address=false,link=false,verified=false,report=false}={}){
   }
 }
 function payoff(g,t,assetChoice,question=false){
-  if(assetChoice)assetChoice.draw(g,55,76,370,380,'contain');else drawerModel(g,{t,cardOut:1,labels:false});
+  if(assetChoice){
+    g.save();g.beginPath();g.rect(36,100,408,340);g.clip();
+    assetChoice.draw(g,55,100,370,432,'contain');g.restore();
+  }else drawerModel(g,{t,cardOut:1,labels:false});
   rect(g,36,462,408,130,C.deep,16);rect(g,36,462,408,5,C.yellow,2);
   txt(g,'4 POSSIBLY ACCESSED',240,488,21,C.yellow);
   txt(g,'3 REPORTED NOT ACCESSED',240,516,21,C.cream);
@@ -129,7 +132,7 @@ export function renderShot(g,id,p,{t,shot,assetChoice}){
   else if(state==='model-question'||state==='model'){
     if(assetChoice){g.save();g.beginPath();g.rect(31,49,418,447);g.clip();assetChoice.draw(g,55,95,370,520,'contain');g.restore();rect(g,31,496,418,102,C.navy);}
     else drawerModel(g,{t:sec,cardOut:1,labels:false});
-    rect(g,60,512,360,46,C.deep,10);txt(g,`NOT SAINSBURY'S ACTUAL NETWORK`,240,535,15,C.yellow);
+    rect(g,82,95,316,58,C.orange,8);txt(g,"SAINSBURY’S",240,124,21,C.ink);rect(g,60,512,360,46,C.deep,10);txt(g,`NOT SAINSBURY'S ACTUAL NETWORK`,240,535,15,C.yellow);
   }
   else if(state==='shutter-question'){shutterModel(g,sec,0);txt(g,'WHY SEPARATE?',200,548,21,C.yellow);}
   else if(state==='shutter'){shutterModel(g,sec,clamp((sec-14.2)/2.2));}
