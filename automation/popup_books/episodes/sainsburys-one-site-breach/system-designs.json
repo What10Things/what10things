@@ -1,0 +1,25 @@
+{
+  "designs": [
+    {
+      "label": "Separate paper drawers",
+      "view": "Four stacked service drawers with only Food to Order open and leaking a personal-data card",
+      "file": "system-drawers.png",
+      "source": "What10Things original editorial illustration",
+      "license": "Project artwork"
+    },
+    {
+      "label": "Digital fire doors",
+      "view": "A corridor of service doors with one red open door and three green or blue closed doors",
+      "file": "system-firedoors.png",
+      "source": "What10Things original editorial illustration",
+      "license": "Project artwork"
+    },
+    {
+      "label": "Separate service lines",
+      "view": "Four coloured routes from one brand sign, with only the Food to Order route broken",
+      "file": "system-lines.png",
+      "source": "What10Things original editorial illustration",
+      "license": "Project artwork"
+    }
+  ]
+}

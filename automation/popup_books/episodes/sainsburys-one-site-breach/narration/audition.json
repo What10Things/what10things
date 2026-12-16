@@ -1,0 +1,47 @@
+{
+  "provider": "ElevenLabs",
+  "model_id": "eleven_v4",
+  "questioner_voice_id": "22N9cF8z0o7y23njdyaY",
+  "explainer_voice_id": "6WwXjDDEMyNmFG95zycZ",
+  "questioner_voice_name": "Florence - Atmospheric Storyteller",
+  "explainer_voice_name": "Eldrin - Crisp British Baritone",
+  "sample_turns": [
+    {
+      "generation_id": "fa0smcP066jLT4k6PKhQ",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "cef4092eb59c101135edccf366a5695278212a50b5bf30f122db9b866310f933",
+      "request_key": "7dbb0ebaa98befd94271501d8c2dfabc8752fb362501cc29c587f3ba815d4b28",
+      "phrases": [
+        {
+          "text": "One Sainsbury's website was hacked. Why didn't everything stop?",
+          "start_s": 0,
+          "end_s": 4.494184
+        }
+      ],
+      "credits": 31.49685
+    },
+    {
+      "generation_id": "uWnDmG2yf2bsCVbRSttv",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "a5d9a78dc7400200243e9833c3d615f6a17e672262802720d66ed9c30a2bbf09",
+      "request_key": "74245b588a553d82f4ef2fb63ad3a66d51bb655f9e565ae92b048b84f736b47b",
+      "phrases": [
+        {
+          "text": "Because the incident was limited to Food to Order, a separate website. Sainsbury's said its main groceries site, app, Argos and other services were unaffected, so the working till beside it is the clue, not a contradiction.",
+          "start_s": 0,
+          "end_s": 15.52
+        }
+      ],
+      "credits": 111.48885
+    }
+  ],
+  "credits": 142.9857,
+  "listening_evidence": {
+    "cast": "Will listened to and accepted this Florence/Eldrin v4 cast on 15 December 2026 after the countdown wording was removed.",
+    "current_performance": "The 16 December two-turn audio was generated and measured; this runtime cannot play audio, so cadence and emotional delivery remain unobserved here and must be checked on the exact encoded cuts before release."
+  },
+  "verdict": "cast previously approved; exact new performance pending encoded-cut listening"
+}
+

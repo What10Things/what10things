@@ -1,0 +1,86 @@
+{
+  "publication_date": "2026-12-16",
+  "title": ["One breach", "four separate services"],
+  "hashtags": ["CyberSecurity", "DataBreach", "Sainsburys"],
+  "search_phrase": "Sainsbury's cyber attack Food to Order data breach explained",
+  "dialogue": [
+    ["One Sainsbury's website was hacked. Why didn't everything stop?"],
+    ["Because the incident was limited to Food to Order, a separate website. Sainsbury's said its main groceries site, app, Argos and other services were unaffected, so the working till beside it is the clue, not a contradiction."],
+    ["So what actually crossed that red line? Show me the information, not just a warning symbol."],
+    ["Four kinds of personal detail may have been accessed: names, email addresses, home addresses and phone numbers. Watch those four cards leave the Food to Order drawer together. The word may matters, because the company described possible unauthorised access, not a confirmed public list of every affected record."],
+    ["I don't see a password or bank card on those flying cards. Have you left out the worst bits?"],
+    ["No. Sainsbury's said passwords, Nectar details and payment-card numbers were not accessed. Keep those three behind the closed divider while the four reported categories stay outside it. That separation is part of the evidence; we must not turn a limited statement into a bigger claim."],
+    ["But if someone got information out, isn't that the same as knocking the website offline?"],
+    ["Not necessarily. Think of confidentiality and availability as two different dials. Copying a customer card changes who can see the information; stopping the service changes whether customers can use it. In this incident, Sainsbury's said orders were not affected and the Food to Order site was secure and operating."],
+    ["Same orange sign above everything, though. Are these really separate computers, or is that just a tidy drawing?"],
+    ["The company said Food to Order was separate from its main groceries site and app. This drawer model is an original simplified reconstruction, not Sainsbury's actual network. It shows the reported boundary without inventing servers, cables or the route the attacker used, which has not been publicly verified."],
+    ["Then what is the point of separating services if one of them can still be breached?"],
+    ["Separation limits what one route can reach. The National Cyber Security Centre advises organisations to limit, control and monitor access and to segregate connected systems where appropriate. Close the red shutter in our model: the other drawers keep moving because they do not depend on that open path."],
+    ["If my card number wasn't in that drawer, why should I care about a name, address and phone number?"],
+    ["Because familiar details can make a later message sound convincing. The NCSC warns that criminals may exploit breach news with emails, texts or calls. Watch the fake message borrow the real address from the card, then add something the breach did not prove: an urgent link asking for payment."],
+    ["It knows where I live and mentions a Christmas order. How do I tell whether that message is genuine?"],
+    ["Do not use the link as your test. Open the official app or website yourself, or call a trusted number you found independently. In our demonstration, the suspicious link stays outside while the separate official route opens. Real personal details can decorate a lie; they do not authenticate the sender."],
+    ["And if the message still looks wrong, where does it go? I don't want to make the problem worse."],
+    ["Forward suspicious emails to report@phishing.gov.uk and suspicious texts to 7726, both routes given by the NCSC. If you already shared sensitive information, follow the official recovery guidance. The safe action belongs on screen with the suspicious message, not hidden in an end note."],
+    ["Take me back to the first picture. What should I be able to explain now without guessing at the attack?"],
+    ["One reported incident affected the separate Food to Order website, where four categories of contact data may have been accessed. Other named services were unaffected, three sensitive categories were reported untouched, and the practical follow-up risk is a convincing scam. Which would you check first: the familiar details, or the route asking you to act?" ]
+  ],
+  "opening_sound": "rustle",
+  "closing_question": "Which would you check first: the familiar details, or the route asking you to act?",
+  "narration": {"provider": "elevenlabs", "status": "receipt-bound continuous-turn takes saved"},
+  "sound_design": {
+    "version": 1,
+    "delivery": "conversational",
+    "cues": [
+      {"line": "One Sainsbury's website was hacked. Why didn't everything stop?", "effect": "rustle", "offset_seconds": 0.1, "action": "A personal-data card slides out of the red Food to Order drawer on frame one while the separate till receipt moves."},
+      {"line": "Separation limits what one route can reach. The National Cyber Security Centre advises organisations to limit, control and monitor access and to segregate connected systems where appropriate. Close the red shutter in our model: the other drawers keep moving because they do not depend on that open path.", "effect": "click", "offset_seconds": 5.2, "action": "The red isolation shutter closes while the other service drawers keep moving."},
+      {"line": "Do not use the link as your test. Open the official app or website yourself, or call a trusted number you found independently. In our demonstration, the suspicious link stays outside while the separate official route opens. Real personal details can decorate a lie; they do not authenticate the sender.", "effect": "click", "offset_seconds": 3.2, "action": "The suspicious link is covered and the official route opens separately."}
+    ]
+  },
+  "youtube_short": {
+    "pair_indices": [0, 1, 2, 4, 6, 9],
+    "title": "Why One Sainsbury's Data Breach Didn't Stop Everything",
+    "description": "A moving drawer model separates what Sainsbury's reported affected from the services and information it said were untouched. It also shows why familiar personal details do not prove a follow-up message is genuine.\n\nWhat10Things original editorial illustration · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things\n3D models by Kenney · mini market · Rendered by What10Things studio · CC0-1.0 · https://kenney.nl/assets/mini-shop · https://creativecommons.org/publicdomain/zero/1.0/",
+    "hashtags": ["CyberSecurity", "DataBreach", "Sainsburys"],
+    "cover": {"headline_lines": ["ONE BREACH", "SERVICES STILL WORK"]}
+  },
+  "sources": [
+    "https://www.reuters.com/legal/litigation/uks-sainsburys-says-customer-data-exposed-cyberattack-2026-12-15/",
+    "https://www.ncsc.gov.uk/collection/supply-chain-security/principles-supply-chain-security/ii-establish-control",
+    "https://www.ncsc.gov.uk/section/respond-recover/citizen-data-breaches",
+    "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email"
+  ],
+  "source_evidence": [
+    {"source": "https://www.reuters.com/legal/litigation/uks-sainsburys-says-customer-data-exposed-cyberattack-2026-12-15/", "turns": [0,1,2,3,4,5,6,7,8,9,18,19], "support": "Sainsbury's statement reported a data-security incident limited to Food to Order; possible access to contact information; passwords, Nectar and payment-card numbers not accessed; orders unaffected; site secure and operating. Main services were reported separately unaffected."},
+    {"source": "https://www.ncsc.gov.uk/collection/supply-chain-security/principles-supply-chain-security/ii-establish-control", "turns": [10,11], "support": "NCSC recommends limiting, controlling and monitoring supplier access and segregating connected systems where appropriate. The film labels its model as a general reconstruction, not Sainsbury's architecture."},
+    {"source": "https://www.ncsc.gov.uk/section/respond-recover/citizen-data-breaches", "turns": [12,13,14,15,18,19], "support": "NCSC warns that criminals may exploit a breach with suspicious messages and that real information can make messages more convincing. Verify through an independently trusted route."},
+    {"source": "https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email", "turns": [16,17], "support": "NCSC reporting routes include report@phishing.gov.uk for suspicious emails and 7726 for suspicious texts."}
+  ],
+  "trend": {
+    "url": "https://trends.google.co.uk/trending?geo=GB",
+    "scope": "United Kingdom, past 24 hours, Google Trends full table observed 2026-12-16 00:10 UTC",
+    "query": "sainsbury's cyber attack",
+    "observed_metric": "50,000+ searches; +1,000%; active; approximately six hours old at capture",
+    "metric_type": "Google Trends search-volume band and relative increase",
+    "limit": "The trend establishes current UK search interest, not the cause of interest or audience response to this film."
+  },
+  "role_assignments": {
+    "writer": "Promise: One Sainsbury's website was hacked. Why didn't everything stop? Name Food to Order, answer separate service by ten seconds, distinguish may-have-been-accessed from not-accessed, and end on verification rather than speculation.",
+    "director": "On frame one move a personal-data card out of the red Food to Order drawer while the separate shop till visibly keeps working. Keep each named category or service identifiable through its clause. Maintain the same drawer positions through hook, first answer and payoff.",
+    "sound": "Use the approved two-voice ElevenLabs cast in continuous multi-sentence turns. Direct a genuinely puzzled first question and a warm immediate answer. Place quiet rustle and clicks only on visible card and shutter actions. Listen to both exact encoded true-peak intervals independently.",
+    "edit": "Carry hook, separate-service answer, four accessed categories, three excluded categories, scam implication and closing verification into the Short as complete pairs. Repair if the answer or payoff disappears.",
+    "captions": "Keep Food to Order, payment-card numbers, report@phishing.gov.uk and 7726 intact on caption pages. Keep all critical action above the lower caption band.",
+    "performance": "A fresh reviewer must identify the moving data card and working till with the title hidden, hear curiosity in the question and a responsive answer, then hear continuity across the complete turns.",
+    "research": "Do not assert the attack method, system topology, culprit or count of affected people. Label the diagram as a simplified reconstruction and retain the company's uncertainty words.",
+    "packaging": "Include the commissioned artwork credit and the Kenney till CC0 source URL in both actual caption files."
+  },
+  "visible_bank_ids": {
+    "tiktok": ["commissioned-17cca983c8579130a29c785cdaa41f00a0adbc489c11c3eea0a382aacf7af73e", "model-mini-market-cash-register"],
+    "youtube_short": ["commissioned-17cca983c8579130a29c785cdaa41f00a0adbc489c11c3eea0a382aacf7af73e", "model-mini-market-cash-register"]
+  },
+  "bank_credits": {
+    "tiktok": "What10Things original editorial illustration · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things\n3D models by Kenney · mini market · Rendered by What10Things studio · CC0-1.0 · https://kenney.nl/assets/mini-shop · https://creativecommons.org/publicdomain/zero/1.0/",
+    "youtube_short": "What10Things original editorial illustration · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things\n3D models by Kenney · mini market · Rendered by What10Things studio · CC0-1.0 · https://kenney.nl/assets/mini-shop · https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "editing_trial": "Keep the opening contradiction visible: the affected drawer stays red while the till receipt continues moving. Test whether a title-hidden viewer can state both before the first answer."
+}

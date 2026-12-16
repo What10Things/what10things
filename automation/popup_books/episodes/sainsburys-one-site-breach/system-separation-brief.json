@@ -1,0 +1,18 @@
+{
+  "id": "separate-service-breach",
+  "kind": "scene",
+  "query": "supermarket separate website data breach checkout still working",
+  "action": "Show a red personal-data card escaping only from a small Food to Order service while a separate grocery website, app, shop till and Argos service continue on green paths.",
+  "mustShow": [
+    "Food to Order is the only red service",
+    "a moving personal-data card leaves that service",
+    "the other services remain visibly separate and active",
+    "a label states this is a simplified reconstruction, not Sainsbury's actual network"
+  ],
+  "directions": [
+    "Stack the services as separate paper drawers, with one red drawer open and the others green and closed.",
+    "Use a corridor of labelled fire doors, with one red door leaking cards and green doors still shut.",
+    "Use four separate transit lines from a shared brand sign, with only the Food to Order line interrupted."
+  ],
+  "dataClass": "public"
+}

@@ -1,0 +1,306 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "generation_id": "fa0smcP066jLT4k6PKhQ",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "cef4092eb59c101135edccf366a5695278212a50b5bf30f122db9b866310f933",
+      "request_key": "7dbb0ebaa98befd94271501d8c2dfabc8752fb362501cc29c587f3ba815d4b28",
+      "phrases": [
+        {
+          "text": "One Sainsbury's website was hacked. Why didn't everything stop?",
+          "start_s": 0,
+          "end_s": 4.492146
+        }
+      ],
+      "credits": 31.49685
+    },
+    {
+      "generation_id": "uWnDmG2yf2bsCVbRSttv",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "a5d9a78dc7400200243e9833c3d615f6a17e672262802720d66ed9c30a2bbf09",
+      "request_key": "74245b588a553d82f4ef2fb63ad3a66d51bb655f9e565ae92b048b84f736b47b",
+      "phrases": [
+        {
+          "text": "Because the incident was limited to Food to Order, a separate website. Sainsbury's said its main groceries site, app, Argos and other services were unaffected, so the working till beside it is the clue, not a contradiction.",
+          "start_s": 0,
+          "end_s": 15.52
+        }
+      ],
+      "credits": 111.48885
+    },
+    {
+      "generation_id": "qFBNRIg4jQmZfPYMl7xk",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "f62d380b4a57566430ad24f742df73d64ab96daf5bac67f07ba97798ac35d4db",
+      "request_key": "5d9d34f39ee44b98d769ca024fdfdb440a789537dd33cd6ff1dd39e4c2accf30",
+      "phrases": [
+        {
+          "text": "So what actually crossed that red line? Show me the information, not just a warning symbol.",
+          "start_s": 0,
+          "end_s": 6.242333
+        }
+      ],
+      "credits": 45.49545
+    },
+    {
+      "generation_id": "XUNs3nl6Gy4GeoDusbE1",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "74be840ae2dba9b673202c4f66eca03f6209123a16401d9544d31c73843cac36",
+      "request_key": "0d3dd4eeb72dc711bb1b705f4582c4885eaffbaa4413989e8bc8deedf3788d7e",
+      "phrases": [
+        {
+          "text": "Four kinds of personal detail may have been accessed: names, email addresses, home addresses and phone numbers. Watch those four cards leave the Food to Order drawer together. The word may matters, because the company described possible unauthorised access, not a confirmed public list of every affected record.",
+          "start_s": 0,
+          "end_s": 22.4905
+        }
+      ],
+      "credits": 155.48445
+    },
+    {
+      "generation_id": "9KeDfwpR793qxPznoO4E",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "e5797a5d21100fd19f634d60a2378ecacc1a2647501414a88b0ba901ef253874",
+      "request_key": "2fbdb87ff7a04f3b7266c127de22669c0094dfddc6ce7163c809366f291edb4f",
+      "phrases": [
+        {
+          "text": "I don't see a password or bank card on those flying cards. Have you left out the worst bits?",
+          "start_s": 0,
+          "end_s": 5.8505
+        }
+      ],
+      "credits": 45.9954
+    },
+    {
+      "generation_id": "rgPtauci6VkakV4udQnt",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "36cfc9f32ed5461e39c9c5ab67bb87da5f590b1f1ac41e4e464acc7837352e62",
+      "request_key": "4a63ca2a4f1e6243fed7668d75662f43a863e25ac14441e72a282fad6bf363d4",
+      "phrases": [
+        {
+          "text": "No. Sainsbury's said passwords, Nectar details and payment-card numbers were not accessed. Keep those three behind the closed divider while the four reported categories stay outside it. That separation is part of the evidence; we must not turn a limited statement into a bigger claim.",
+          "start_s": 0,
+          "end_s": 19.9305
+        }
+      ],
+      "credits": 141.9858
+    },
+    {
+      "generation_id": "br5nbcQBfPdN4eC8IJe6",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "123355905f93028e46d8344b0b6ee2b6877c2c128ac246236759270f058c55eb",
+      "request_key": "fdfb753782e78637b0e2e8b8d952327cbc478d6f7adff925c2731c52fe9658f9",
+      "phrases": [
+        {
+          "text": "But if someone got information out, isn't that the same as knocking the website offline?",
+          "start_s": 0,
+          "end_s": 5.693771
+        }
+      ],
+      "credits": 43.9956
+    },
+    {
+      "generation_id": "FrBjfY2V5NID32e4NVsG",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "07d8bf8eeb2af970db4044a5e5882a9e0ea2e39431514d81a5e22d1a47bda4b4",
+      "request_key": "6b4d4db5a997de11ae5dbce62dd5e8ae5b22ef1f4501a958e12d7a8c7fe02556",
+      "phrases": [
+        {
+          "text": "Not necessarily. Think of confidentiality and availability as two different dials. Copying a customer card changes who can see the information; stopping the service changes whether customers can use it. In this incident, Sainsbury's said orders were not affected and the Food to Order site was secure and operating.",
+          "start_s": 0,
+          "end_s": 23.457042
+        }
+      ],
+      "credits": 157.48425
+    },
+    {
+      "generation_id": "Matm5g3utXxHiiEZRkNa",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "8b2d0c2f7f159ee7ce42d4150788623e37157e6cb27d64d017d572f166c831ca",
+      "request_key": "38db2335bfeb5e9f95f4d9d4fd37fc2977e67fe90a9ff2a5c6d311907dfcd12f",
+      "phrases": [
+        {
+          "text": "Same orange sign above everything, though. Are these really separate computers, or is that just a tidy drawing?",
+          "start_s": 0,
+          "end_s": 7.208875
+        }
+      ],
+      "credits": 55.49445
+    },
+    {
+      "generation_id": "ziq8uf0pmmBDG4HNDk5L",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "e11fc1828b28070d0c7fa7842795f613088f00d3bf76cb1e00799000e41f5734",
+      "request_key": "60070f932db1645f8330bec538917bee0722d32b396b5153d3da52f451a7d04b",
+      "phrases": [
+        {
+          "text": "The company said Food to Order was separate from its main groceries site and app. This drawer model is an original simplified reconstruction, not Sainsbury's actual network. It shows the reported boundary without inventing servers, cables or the route the attacker used, which has not been publicly verified.",
+          "start_s": 0,
+          "end_s": 20.897042
+        }
+      ],
+      "credits": 153.9846
+    },
+    {
+      "generation_id": "1IXHbluJwErYehVWPPr4",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "bd13d343af5d5a35f16819d7416a2b6be33d4528b7999d4fb78ef89a2c9d63df",
+      "request_key": "997acb29009f0d2fa02c564ef687c77aa95f52f021d61254743ab25b7d398b65",
+      "phrases": [
+        {
+          "text": "Then what is the point of separating services if one of them can still be breached?",
+          "start_s": 0,
+          "end_s": 5.28
+        }
+      ],
+      "credits": 41.49585
+    },
+    {
+      "generation_id": "yXHMcsm7YeCFdgLjUUbH",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "8cc051c5fa345d44943f9fcfd2881fb2c42d6a94385dbae1188d574c12772f80",
+      "request_key": "6d8fccda88389d1257cbeceb046bceea028f2db7beb63f4ebedfc8ffff66ecbc",
+      "phrases": [
+        {
+          "text": "Separation limits what one route can reach. The National Cyber Security Centre advises organisations to limit, control and monitor access and to segregate connected systems where appropriate. Close the red shutter in our model: the other drawers keep moving because they do not depend on that open path.",
+          "start_s": 0,
+          "end_s": 21.680708
+        }
+      ],
+      "credits": 151.48485
+    },
+    {
+      "generation_id": "DluGtGjbTt64srReYaF6",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "9731491c6d2b2762ddd654b7dc1fb3cf4a4ac46d6f6b459eb9da2f28a6ca772e",
+      "request_key": "698ca085a05697448c5158d9a53b8c803c74c9ee7feb634f6635b5364688ac49",
+      "phrases": [
+        {
+          "text": "If my card number wasn't in that drawer, why should I care about a name, address and phone number?",
+          "start_s": 0,
+          "end_s": 6.007229
+        }
+      ],
+      "credits": 48.9951
+    },
+    {
+      "generation_id": "3a8bSGgq9WJYlorL1cUy",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "37c3c00086961265cb6790ad97dd2fb62d6dc2adc88509e572a7c14d5272e43f",
+      "request_key": "2de15e736d627269a0a372c2b1021a087a6cf3051dd0e7279663f58137d3523a",
+      "phrases": [
+        {
+          "text": "Because familiar details can make a later message sound convincing. The NCSC warns that criminals may exploit breach news with emails, texts or calls. Watch the fake message borrow the real address from the card, then add something the breach did not prove: an urgent link asking for payment.",
+          "start_s": 0,
+          "end_s": 21.680708
+        }
+      ],
+      "credits": 145.9854
+    },
+    {
+      "generation_id": "mgzbOn3u0lmGEwrvUIMs",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "aac5520e11eb9d95e521a87cbdd77b189ac633558a8979b3c94bdccfc3e44991",
+      "request_key": "9a2d3c79cec6161369cdba33e7f4fefbe9f38d95cfc5f055928f49b027c00bb8",
+      "phrases": [
+        {
+          "text": "It knows where I live and mentions a Christmas order. How do I tell whether that message is genuine?",
+          "start_s": 0,
+          "end_s": 6.163979
+        }
+      ],
+      "credits": 49.995
+    },
+    {
+      "generation_id": "bEkkkd2ODIXUqVGPSlUl",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "68fd6d4968d2401b41187722e5680945c47f09efc477a158fb194b54321ef4e8",
+      "request_key": "b36bb6102d999bc256a5e8f36c6ccfc87e96b7cdaade1369b58c06ec1dffa645",
+      "phrases": [
+        {
+          "text": "Do not use the link as your test. Open the official app or website yourself, or call a trusted number you found independently. In our demonstration, the suspicious link stays outside while the separate official route opens. Real personal details can decorate a lie; they do not authenticate the sender.",
+          "start_s": 0,
+          "end_s": 21.602333
+        }
+      ],
+      "credits": 150.9849
+    },
+    {
+      "generation_id": "bNghUcWbXyuovRdxPMBc",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "d32f98df6a62e81d31f2568935dab8a3521685faa331d0b0eb6f957912d95ad0",
+      "request_key": "0d8d2cc17208de1790a0862de156cef19423568e12651c5ab49cece71de824e3",
+      "phrases": [
+        {
+          "text": "And if the message still looks wrong, where does it go? I don't want to make the problem worse.",
+          "start_s": 0,
+          "end_s": 5.8505
+        }
+      ],
+      "credits": 47.49525
+    },
+    {
+      "generation_id": "2kek1ycmzfYfoPYZzWk6",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "f84e125316032643499d5a0407ca3f6ba60989805965ba6c42898aa4efadcb4c",
+      "request_key": "8c8091e78fc6f5344c1b3e7d4e734739efd6c31e3908df33dd155e6291be820f",
+      "phrases": [
+        {
+          "text": "Forward suspicious emails to report@phishing.gov.uk and suspicious texts to 7726, both routes given by the NCSC. If you already shared sensitive information, follow the official recovery guidance. The safe action belongs on screen with the suspicious message, not hidden in an end note.",
+          "start_s": 0,
+          "end_s": 23.039083
+        }
+      ],
+      "credits": 142.9857
+    },
+    {
+      "generation_id": "i065m2RUmkdMVwmfAWcN",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "audio_sha256": "bf8398e6b1aacde14b5ebee1d9cfef297b07a12b035857fa5d3c890c9f0ed26a",
+      "request_key": "89fe1a19d57b9060a2aeaf2c968f5c4b16dc95cfbfd4215b83bfdcc1c311fab7",
+      "phrases": [
+        {
+          "text": "Take me back to the first picture. What should I be able to explain now without guessing at the attack?",
+          "start_s": 0,
+          "end_s": 6.085604
+        }
+      ],
+      "credits": 51.49485
+    },
+    {
+      "generation_id": "c5ycO4dKmRno7xAlvdsl",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "audio_sha256": "e90f02ec9078ceb4038c5883e1f5f41027b78ee2a34e9ff0a9760a6f9d1361eb",
+      "request_key": "a34dabd7338099ff531d89e6b7b237097fffd916ca93090196867211b68bba65",
+      "phrases": [
+        {
+          "text": "One reported incident affected the separate Food to Order website, where four categories of contact data may have been accessed. Other named services were unaffected, three sensitive categories were reported untouched, and the practical follow-up risk is a convincing scam. Which would you check first: the familiar details, or the route asking you to act?",
+          "start_s": 0,
+          "end_s": 24.501938
+        }
+      ],
+      "credits": 177.9822
+    }
+  ]
+}
+

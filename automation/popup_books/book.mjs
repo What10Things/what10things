@@ -11,6 +11,10 @@ const episodeDir = (process.argv.includes('--excerpt') ? 'examples/' : 'episodes
 const episode=JSON.parse(fs.readFileSync(episodeDir + '/episode.json'));
 const {illustrate,camera,cutaway}=await import('./' + episodeDir + '/art.mjs');
 const meta=JSON.parse(fs.readFileSync('timing.json')),T=meta.turns.map(a=>a[0]);
+const narration=meta.sound_design||{};
+const voiceMetadata=narration.provider==='ElevenLabs'
+ ? `Voices: ElevenLabs ${narration.model}; voice IDs ${(narration.voices||[]).join(' and ')}.`
+ : 'Voices: Piper northern_english_male (OpenSLR 83, CC BY-SA 4.0) and Alba (University of Edinburgh CSTR, CC BY 4.0).';
 const director = await loadDirector(episodeDir, episode, meta);
 const archiveShot = episode.archive_shots?.length
   ? await (await import('./production/archive_media.mjs')).loadArchiveShots(episode, slug, meta)
@@ -121,4 +125,4 @@ if (!process.argv.includes('--check')) {
  if (!director && (typeof cutaway !== 'function' || !cutaway(g,0,T,cue))) throw Error('Missing first-frame visual hook');
 }
 if(process.argv.includes('--check')){for(let t of [0,.8,2.15,4.4, ...T.slice(1), meta.duration-2]){render(t);fs.writeFileSync('f'+t+'.jpg',C.toBuffer('image/jpeg',88))}}else{
-let f=spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-framerate','24','-vcodec','mjpeg','-i','-','-i','mix.wav','-c:v','libx264','-threads','3','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-af','loudnorm=I=-16:TP=-1.5:LRA=9','-ar','48000','-c:a','aac','-b:a','128k','-metadata','comment=Voices: Piper northern_english_male (OpenSLR 83, CC BY-SA 4.0) and Alba (University of Edinburgh CSTR, CC BY 4.0). Artwork: What10Things, with Anidoodle (Apache 2.0) and Papercraft (MIT).','-movflags','+faststart',process.env.BOOK_OUTPUT || 'episode.mp4'],{stdio:['pipe','inherit','inherit']});let end=once(f,'exit');for(let j=0;j<Math.ceil(meta.duration*24);j++){render(j/24);if(!f.stdin.write(C.toBuffer('image/jpeg',91)))await once(f.stdin,'drain')}f.stdin.end();let [status]=await end;process.exitCode=status}
+let f=spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-framerate','24','-vcodec','mjpeg','-i','-','-i','mix.wav','-c:v','libx264','-threads','3','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-af','loudnorm=I=-16:TP=-1.5:LRA=9','-ar','48000','-c:a','aac','-b:a','128k','-metadata',`comment=${voiceMetadata} Artwork: What10Things, with Anidoodle (Apache 2.0) and Papercraft (MIT).`,'-movflags','+faststart',process.env.BOOK_OUTPUT || 'episode.mp4'],{stdio:['pipe','inherit','inherit']});let end=once(f,'exit');for(let j=0;j<Math.ceil(meta.duration*24);j++){render(j/24);if(!f.stdin.write(C.toBuffer('image/jpeg',91)))await once(f.stdin,'drain')}f.stdin.end();let [status]=await end;process.exitCode=status}
