@@ -38,7 +38,7 @@
     ]
   },
   "youtube_short": {
-    "pair_indices": [0, 1, 2, 4, 6, 9],
+    "pair_indices": [0, 1, 2, 6, 7, 9],
     "title": "Why One Sainsbury's Data Breach Didn't Stop Everything",
     "description": "A moving drawer model separates what Sainsbury's reported affected from the services and information it said were untouched. It also shows why familiar personal details do not prove a follow-up message is genuine.\n\nWhat10Things original editorial illustration · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things\n3D models by Kenney · mini market · Rendered by What10Things studio · CC0-1.0 · https://kenney.nl/assets/mini-shop · https://creativecommons.org/publicdomain/zero/1.0/",
     "hashtags": ["CyberSecurity", "DataBreach", "Sainsburys"],

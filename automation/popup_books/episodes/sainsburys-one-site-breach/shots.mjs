@@ -29,7 +29,7 @@ function selectedModel(g,assetChoice,t,cardOut=1){
   g.save();g.beginPath();g.rect(36,92,408,374);g.clip();assetChoice.draw(g,55,92,370,478,'contain');g.restore();
   rect(g,272,220,78,51,C.navy,0);
   rect(g,272,204,78,27,'#f05b61',0);
-  const u=ease(cardOut);card(g,317+18*u,207+22*u,114,54,'NAME','EMAIL · PHONE',.20*u,C.white);
+  line(g,110,247,370,247,C.red,4,[10,8]);const u=ease(cardOut);card(g,317+18*u,207+18*u,114,54,'NAME','EMAIL · PHONE',.20*u,C.white);
   miniTill(g,326,402,.72);const receipt=cardOut;rect(g,356,422-24*receipt,22,7+24*receipt,C.cream,2);
   txt(g,'ONE SITE · OTHER SERVICES STILL WORK',240,496,15,C.cream);footer(g,'SIMPLIFIED RECONSTRUCTION');
 }
@@ -104,19 +104,32 @@ function message(g,{address=false,link=false,verified=false,report=false}={}){
     rect(g,109,360,262,61,link?C.red:C.muted,15);txt(g,link?'UNVERIFIED LINK':'LINK',240,391,16,C.white);
   }
 }
-function payoff(g,t,assetChoice,question=false){
-  if(assetChoice){
-    g.save();g.beginPath();g.rect(36,100,408,340);g.clip();
-    assetChoice.draw(g,55,100,370,432,'contain');g.restore();
-  }else drawerModel(g,{t,cardOut:1,labels:false});
-  rect(g,36,462,408,130,C.deep,16);rect(g,36,462,408,5,C.yellow,2);
-  txt(g,'4 POSSIBLY ACCESSED',240,488,21,C.yellow);
-  txt(g,'3 REPORTED NOT ACCESSED',240,516,21,C.cream);
-  txt(g,'OTHER SERVICES WORKING',240,543,18,C.mint);
-  if(question){txt(g,'EXPLAIN IT WITHOUT GUESSING',240,572,17,C.yellow);}
-  else{rect(g,120,557,240,28,C.green,9);txt(g,'USE THE OFFICIAL APP',240,571,16,C.ink);}
+function contactSource(g,t,asking){
+  rect(g,56,105,368,54,C.red,12);txt(g,'CONTACT DETAILS',240,132,21,C.ink);
+  card(g,145,219,158,70,'NAME','EXAMPLE',0,C.yellow);
+  card(g,335,219,158,70,'PHONE','EXAMPLE',0,C.mint);
+  const fly=ease((t-11)/2);
+  rect(g,64,362,352,144,C.deep,15);
+  txt(g,asking?'NO PAYMENT CARD':t<4?'A FAMILIAR DETAIL':'EMAIL  ·  TEXT  ·  CALL',240,393,19,C.cream);
+  if(t<11)txt(g,asking?'WHY DOES IT MATTER?':'DOES THAT PROVE WHO SENT IT?',240,451,17,C.yellow);
+  card(g,240,304+150*fly,290,71,'12 EXAMPLE STREET','HOME ADDRESS',0,C.green,true);
+  txt(g,'ILLUSTRATIVE DETAILS ONLY',240,556,16,C.muted);
 }
-
+function payoff(g,t,assetChoice,question=false){
+  selectedModel(g,assetChoice,t,question?ease(t/2):1);
+  rect(g,31,473,418,121,C.navy);
+  if(question){txt(g,'ONE BREACH · ONE WORKING TILL',240,530,18,C.yellow);return;}
+  if(t<4){frame(g,115,166,250,70,C.yellow,4);txt(g,'ONE SEPARATE WEBSITE',240,530,19,C.yellow);return;}
+  if(t<17){
+    rect(g,42,474,396,116,C.deep,16);
+    txt(g,'4 POSSIBLY ACCESSED',240,497,21,C.yellow);
+    if(t>=8)txt(g,'OTHER SERVICES WORKING',240,531,18,C.mint);
+    if(t>=10)txt(g,'3 REPORTED NOT ACCESSED',240,564,20,C.cream);
+    return;
+  }
+  card(g,138,530,180,76,'12 EXAMPLE ST','FAMILIAR DETAIL',0,C.cream);
+  card(g,342,530,180,76,'PAY NOW','UNVERIFIED LINK',0,C.red);
+}
 export function renderShot(g,id,p,{t,shot,assetChoice}){
   const state=shot.scene?.state||'hook',sec=t-(shot.start??0);base(g,state.includes('question')?C.yellow:C.green);
   if(state==='hook'){selectedModel(g,assetChoice,sec,clamp(sec/1.4));txt(g,'ONE BREACH · ONE WORKING TILL',240,548,18,C.yellow);}
@@ -130,15 +143,18 @@ export function renderShot(g,id,p,{t,shot,assetChoice}){
   else if(state==='excluded'){excluded(g,false);}
   else if(state==='dials'){dials(g,sec);}
   else if(state==='model-question'||state==='model'){
-    if(assetChoice){g.save();g.beginPath();g.rect(31,49,418,447);g.clip();assetChoice.draw(g,55,95,370,520,'contain');g.restore();rect(g,31,496,418,102,C.navy);}
+    if(assetChoice){selectedModel(g,assetChoice,sec,1);rect(g,31,475,418,117,C.navy);
+      if(state==='model'&&sec>2&&sec<9){frame(g,116,261,111,63,C.yellow);frame(g,245,261,111,63,C.yellow);}
+      if(state==='model'&&sec>=9)txt(g,'SIMPLIFIED RECONSTRUCTION',240,489,16,C.muted);
+    }
     else drawerModel(g,{t:sec,cardOut:1,labels:false});
     rect(g,82,95,316,58,C.orange,8);txt(g,"SAINSBURY’S",240,124,21,C.ink);rect(g,60,512,360,46,C.deep,10);txt(g,`NOT SAINSBURY'S ACTUAL NETWORK`,240,535,15,C.yellow);
   }
   else if(state==='shutter-question'){shutterModel(g,sec,0);txt(g,'WHY SEPARATE?',200,548,21,C.yellow);}
   else if(state==='shutter'){shutterModel(g,sec,clamp((sec-14.2)/2.2));}
-  else if(state==='phish-question'){message(g,{});txt(g,'WHY DO CONTACT DETAILS MATTER?',240,558,16,C.yellow);}
+  else if(state==='phish-question'){contactSource(g,0,true);}
   else if(state==='phish'){
-    message(g,{address:sec>=13.0,link:sec>=18.0});
+    if(sec<13){contactSource(g,sec,false);return true;}message(g,{address:sec>=13.0,link:sec>=18.0});
     txt(g,sec>=18.0?'REAL DETAIL ≠ REAL SENDER':(sec>=13.0?'AN ADDRESS ARRIVES FIRST':'EXAMPLE ONLY · NOTHING REAL'),240,558,17,C.yellow);
   }
   else if(state==='verify-question'){message(g,{address:true,link:true});}
