@@ -1,0 +1,44 @@
+name: What10Things Mainbuyer2 studio
+on:
+  push:
+    branches: [ops/what10things-studio]
+    paths: ['.github/workflows/w10-studio.yml','studio/job.json']
+permissions:
+  contents: read
+concurrency:
+  group: what10things-studio
+  cancel-in-progress: false
+jobs:
+  studio:
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 30
+    steps:
+      - name: Confirm host and capacity
+        shell: bash
+        run: |
+          set -euo pipefail
+          hostname
+          case "$(hostname)" in *mainbuyer-server2*|*mainbuyer2*) ;; *) exit 42;; esac
+          root=$(docker info --format '{{.DockerRootDir}}')
+          for target in "$GITHUB_WORKSPACE" "$root"; do
+            sudo -n df -B1 --output=avail,pcent "$target" | awk 'NR==2 {print $0;gsub(/%/,"",$2);if ($1<4294967296 || $2>=90) exit 1}'
+          done
+      - uses: actions/checkout@v4
+        with:
+          path: studio-${{ github.run_id }}-${{ github.run_attempt }}
+          persist-credentials: false
+          sparse-checkout: |
+            studio
+      - name: Check subscriptions and process authorised brief
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python3 "$GITHUB_WORKSPACE/studio-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/studio/worker.py"
+      - uses: actions/upload-artifact@v4
+        if: success() && hashFiles('studio-*/studio/job.json') != ''
+        with:
+          name: studio-${{ github.run_id }}
+          path: ${{ runner.temp }}/w10-${{ github.run_id }}/
+          if-no-files-found: error
+          retention-days: 3
