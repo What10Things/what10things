@@ -1,0 +1,181 @@
+{
+  "series": "what10things-books",
+  "episode": "sainsburys-one-site-breach",
+  "edition": "tiktok",
+  "sha256": "5491e4dc26308648e6874913739d18e3e0f87b0f2f70c5e880e5456f5e2dcbc6",
+  "review_method": "Matched the immutable preview manifest to the exact 279.000-second posting encode, inspected the complete contact sheet plus phone-sized decoded sequences around the opening, four-card proof, three excluded categories, shutter action, scam demonstration and payoff, and read the exact posting caption. Sound independently measured the exact encoded AAC, located and rechecked the edition's maximum true-peak interval, checked the opening interval and scanned for one-second silence. Provider phrase alignment and generation receipts were compared with the caption clock. This runtime could not play sound and had no staged offline ASR model, so it did not claim a perceptual or independent transcription review.",
+  "limitations": [
+    "No speaker or headphone playback was available for this exact encode. Hook energy, curiosity, warmth, pronunciation, intelligibility by ear, speaker distinction, emotional variation, continuity, pacing, foley audibility and perceived music masking remain unobserved.",
+    "No offline speech-recognition model was installed in this runtime. The words and timings are supported by the ElevenLabs provider alignment, generation receipts, renderer timing manifest and burned captions, not by an independent transcription.",
+    "Frame sequences and the contact sheet support the visual findings but cannot establish subjective audiovisual synchrony.",
+    "No comparable same-age TikTok retention, mean watch time or 48-hour reach was available for this unpublished cut. The Google Trends signal is search interest, not audience-response evidence."
+  ],
+  "decision": "revise",
+  "brief_decision": "Hold these exact bytes without changing the release pointer. Preserve the moving contradiction, four-card boundary proof and stable service layout. The sound lead owns the only release blocker: listen to both exact posting encodes, including the first question/reply, every turn join and the flagged peak interval, and record a real verdict. No new series instruction is justified until that check distinguishes a performance defect from an unavailable observation.",
+  "hook_review": {
+    "spoken_opening": "One Sainsbury's website was hacked. Why didn't everything stop?",
+    "first_frame": "With the title covered, the red Food to Order drawer, a personal-data card moving out of it, four separate service blocks and a still-working shop till are identifiable on frame one.",
+    "listening_evidence": "The opening words are present in the ElevenLabs receipt-bound take, provider phrase alignment and burned captions. The owner previously approved the Florence/Eldrin v4 cast, but nobody in this review heard this exact Sainsbury's performance, so curiosity and responsiveness are unverified.",
+    "first_answer": {
+      "at_s": 5.17,
+      "observed": "The same diagram labels Food to Order as a separate website while groceries, app, Argos and the till remain visibly active; the first answer is separation rather than a site-wide outage."
+    },
+    "reason_to_stay": {
+      "at_s": 20.56,
+      "observed": "The question changes from why services still work to what information crossed the red reported boundary, promising an item-by-item proof rather than repeating the answer."
+    },
+    "payoff": {
+      "at_s": 253.85,
+      "observed": "The opening layout returns with four may-have-been-accessed categories, three reported-not-accessed categories, other services still working and a separate verify-the-route action."
+    }
+  },
+  "findings": [
+    {
+      "id": "moving-breach-contradiction",
+      "role": "director",
+      "at_s": 0.5,
+      "observed": "The data card moves out of the red Food to Order drawer while the till receipt continues moving below; the caption asks why everything did not stop.",
+      "viewer_effect": "A first-time muted viewer can identify both the breach event and the apparent contradiction before the diagram explains it.",
+      "action": "Keep the affected component and the still-working comparison in one stable opening composition, with both moving before the first answer.",
+      "disposition": "keep"
+    },
+    {
+      "id": "four-cards-cross-on-cue",
+      "role": "animation",
+      "at_s": 35.0,
+      "observed": "Name, email, home address and phone cards begin inside Food to Order, cross the dashed reported boundary during 'Watch those four cards leave', then settle together below it. The final repair removed the earlier stationary-card mismatch.",
+      "viewer_effect": "The named evidence is countable and the cautious 'may have been accessed' wording is attached to the four specific categories rather than a generic warning symbol.",
+      "action": "Keep factual cards inside the source compartment until their spoken action and retain all four through the settled count.",
+      "disposition": "keep"
+    },
+    {
+      "id": "exact-performance-unheard",
+      "role": "sound",
+      "at_s": 0.04,
+      "observed": "Every spoken turn has an ElevenLabs v4 receipt and aligned timing, and the exact mix passes level and silence checks, but this reviewer could not hear the exact encoded question, reply or later joins. A private 24.083-second excerpt was saved for a real listening check.",
+      "viewer_effect": "Publishing without that check could repeat the dull or jolted delivery problem even though the waveform and transcript are technically correct.",
+      "action": "Listen to the exact first question/reply and the full encoded turn joins; confirm curiosity, warmth, pronunciation, speaker distinction, emotional variation, continuity, pacing and masking. Reuse the same bytes only if they pass.",
+      "disposition": "block"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "at_s": 0.5,
+      "evidence": "The red data card moves out while the separate till continues. The fixed drawer layout lets a muted viewer infer one affected service versus working neighbours."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "at_s": 37.0,
+      "evidence": "Each of the four may-accessed categories is individually labelled on a large card before the 61.37-second panel presents the three reported-not-accessed categories. The wide payoff preserves counts of four and three."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "at_s": 35.0,
+      "evidence": "During 'Watch those four cards leave the Food to Order drawer together', all four labelled cards visibly cross the dashed red boundary and remain identifiable."
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "at_s": 276.95,
+      "evidence": "The closing choice remains a complete two-option sentence in the final spoken turn and caption sequence: familiar details versus the route asking the viewer to act. No orphaned final word is left on its own."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "unverified",
+      "evidence": "The exact words are receipt-bound and captioned, and frame one clearly shows the moving card and working till, but the required fresh listening observation of the curious question was unavailable."
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "evidence": "This episode contains no fold between labelled views."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "not-applicable",
+      "evidence": "This episode contains no football rule or football caption phrase."
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "evidence": "No wrong item is visibly replaced while another item remains fixed. The shutter action is an isolation demonstration, not a correction."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "at_s": 278.46,
+      "evidence": "The exact master caption.txt contains the commissioned What10Things artwork URL and the Kenney mini-market CC0 source and licence URLs for the two visible bank IDs."
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "met",
+      "at_s": 254.85,
+      "evidence": "The payoff returns to the same service order and directions as frame one: Food to Order above groceries/app/till/Argos, with the data card leaving the same red drawer."
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "unverified",
+      "evidence": "The visual chain is present: moving breach contradiction, separate-service answer by 5.17 seconds, boundary question, four-card proof and recap payoff. The exact spoken delivery and combined audiovisual result could not be heard."
+    },
+    {
+      "id": "track-the-loose-object",
+      "result": "not-applicable",
+      "evidence": "No object leaves a hand for another person to recover. The data cards move on a diagrammed path without human contact."
+    }
+  ],
+  "sound_review": {
+    "provider": "ElevenLabs",
+    "model_id": "eleven_v4",
+    "questioner": {
+      "name": "Florence - Atmospheric Storyteller",
+      "voice_id": "22N9cF8z0o7y23njdyaY"
+    },
+    "explainer": {
+      "name": "Eldrin - Crisp British Baritone",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ"
+    },
+    "generation_receipts": 20,
+    "credits": 1951.8048,
+    "integrated_lufs": -16.5,
+    "true_peak_dbtp": -1.2,
+    "flagged_peak_interval": {
+      "start_s": 216.85,
+      "end_s": 217.95,
+      "remeasured_true_peak_dbtp": -1.2
+    },
+    "opening_interval": {
+      "start_s": 0.0,
+      "end_s": 1.2,
+      "true_peak_dbtp": -1.5
+    },
+    "silence_scan": "No interval below -48 dB lasting at least one second was detected.",
+    "listened": false,
+    "unavailable_listening": "This runtime had no audio playback. The exact encoded cadence, pronunciation, voice continuity, perceived level, foley balance and masking were not observed."
+  },
+  "warnings_reviewed": {
+    "code": "held_art",
+    "intervals_s": [[4.833, 20.667], [20.667, 27.167], [27.167, 33.167], [36.0, 49.833], [49.833, 55.833], [55.833, 76.0], [105.667, 113.167], [113.167, 134.333], [139.833, 154.0], [161.833, 168.0], [170.167, 190.0], [190.0, 196.333], [199.0, 218.167], [218.167, 224.333], [224.333, 247.5], [247.5, 253.833], [253.833, 278.958]],
+    "assessment": "Every flagged interval was sampled in the exact cut. They hold a stable evidence board while captions introduce or compare named categories; visible state changes occur at the card crossing, protected-category reveal, shutter, fake-link construction, route split, reporting routes and final recap. The long boards are dense rather than decorative, but the absence of real-time playback prevents a final pacing judgement."
+  },
+  "preview": {
+    "run_id": 49689157430,
+    "run_attempt": 1,
+    "head_sha": "8a5b205c86a47408f46858585a12165d05c2e59d",
+    "inputs_sha256": "83933437468a0925c1a439d4e3f76612aa218c3e0c68526ab164b1bf91704abd"
+  },
+  "streams": {
+    "duration_s": 279.0,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "audio_codec": "aac"
+  },
+  "visible_bank_ids": [
+    "commissioned-17cca983c8579130a29c785cdaa41f00a0adbc489c11c3eea0a382aacf7af73e",
+    "model-mini-market-cash-register"
+  ],
+  "publisher_caption_sha256": "765b42312ebde412ae8eb569035e108b891766a8b1e4a2838535fb89ec95a5c2"
+}
