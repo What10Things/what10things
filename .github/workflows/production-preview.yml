@@ -17,6 +17,10 @@ jobs:
     if: github.event.deleted == false && github.event.repository.private == false
     runs-on: ${{ fromJSON(contains(github.event.head_commit.message, '[public-cpu-retry]') && '["ubuntu-latest"]' || '["self-hosted","Linux","ARM64"]') }}
     timeout-minutes: 300
+    defaults:
+      run:
+        working-directory: master-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books
+        shell: bash
     outputs:
       slug: ${{ steps.scope.outputs.slug }}
       artifact_id: ${{ steps.checkpoint.outputs.artifact-id }}
@@ -24,8 +28,19 @@ jobs:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '2'
     steps:
+      - name: Check actual ARM host and both filesystems
+        if: runner.arch == 'ARM64'
+        working-directory: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          case "$(hostname)" in *mainbuyer-server2*|*mainbuyer2*) ;; *) exit 42;; esac
+          root=$(docker info --format '{{.DockerRootDir}}')
+          for target in "$GITHUB_WORKSPACE" "$root"; do
+            sudo -n df -B1 --output=avail,pcent "$target" | awk 'NR==2 {print $0;gsub(/%/,"",$2);if ($1<4294967296 || $2>=90) exit 1}'
+          done
       - uses: actions/checkout@v4
         with:
+          path: master-${{ github.run_id }}-${{ github.run_attempt }}
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
@@ -54,10 +69,10 @@ jobs:
         with:
           name: verified-master-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            automation/popup_books/episode.mp4
-            automation/popup_books/timing.json
-            automation/popup_books/probe.json
-            automation/popup_books/quality/master/
+            master-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books/episode.mp4
+            master-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books/timing.json
+            master-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books/probe.json
+            master-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books/quality/master/
           compression-level: 0
           if-no-files-found: error
           retention-days: 7
@@ -66,9 +81,22 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: held-master-${{ github.run_id }}-${{ github.run_attempt }}
-          path: automation/popup_books/quality/master/
+          path: master-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books/quality/master/
           if-no-files-found: ignore
           retention-days: 3
+      - name: Remove only this job's disposable ARM checkout
+        if: always() && runner.arch == 'ARM64'
+        working-directory: ${{ runner.temp }}
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, shutil
+          root = pathlib.Path(os.environ["GITHUB_WORKSPACE"]).resolve(strict=True)
+          run, attempt = os.environ["GITHUB_RUN_ID"], os.environ["GITHUB_RUN_ATTEMPT"]
+          assert run.isdecimal() and attempt.isdecimal()
+          checkout = root / f"master-{run}-{attempt}"
+          if checkout.exists() and checkout.resolve() == checkout and (checkout / ".git").is_dir():
+              shutil.rmtree(checkout)
+          PY
   preview:
     needs: master
     if: github.event.repository.private == false
