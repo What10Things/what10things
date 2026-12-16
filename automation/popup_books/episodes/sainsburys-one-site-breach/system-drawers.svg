@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#13233f"/>
+  <circle cx="90" cy="170" r="230" fill="#24506c" opacity=".55"/><circle cx="1030" cy="510" r="310" fill="#0a5661" opacity=".4"/>
+  <text x="70" y="115" fill="#f7e7bd" font-family="sans-serif" font-size="44" font-weight="700">ONE BRAND · SEPARATE SERVICES</text>
+  <text x="70" y="174" fill="#a9c4d6" font-family="sans-serif" font-size="26">SIMPLIFIED RECONSTRUCTION — NOT THE ACTUAL NETWORK</text>
+  <g font-family="sans-serif" font-weight="700">
+    <rect x="100" y="315" width="880" height="245" rx="42" fill="#f05b61" stroke="#ffd7c0" stroke-width="8"/>
+    <text x="155" y="405" fill="#fff" font-size="48">FOOD TO ORDER</text>
+    <text x="155" y="472" fill="#ffe8de" font-size="30">one separate website</text>
+    <path d="M690 455 C790 500 815 605 900 670" fill="none" stroke="#ffd452" stroke-width="18" stroke-linecap="round" stroke-dasharray="30 24"/>
+    <g transform="translate(755 515) rotate(27)"><rect width="240" height="135" rx="18" fill="#fff7df" stroke="#ffd452" stroke-width="8"/><text x="26" y="57" fill="#412233" font-size="31">NAME</text><text x="26" y="100" fill="#412233" font-size="25">EMAIL · PHONE</text></g>
+    <rect x="100" y="720" width="410" height="220" rx="38" fill="#39c69b"/><text x="148" y="808" fill="#092d36" font-size="40">GROCERIES</text><text x="148" y="867" fill="#174956" font-size="29">website stays separate</text>
+    <rect x="570" y="720" width="410" height="220" rx="38" fill="#4ad4c6"/><text x="618" y="808" fill="#092d36" font-size="40">APP</text><text x="618" y="867" fill="#174956" font-size="29">unaffected</text>
+    <rect x="100" y="1010" width="410" height="220" rx="38" fill="#65d27c"/><text x="148" y="1098" fill="#12351e" font-size="40">SHOP TILL</text><text x="148" y="1157" fill="#24562f" font-size="29">still working</text>
+    <rect x="570" y="1010" width="410" height="220" rx="38" fill="#62a8ff"/><text x="618" y="1098" fill="#102b4b" font-size="40">ARGOS</text><text x="618" y="1157" fill="#204d7c" font-size="29">unaffected</text>
+  </g>
+  <path d="M305 1250v190M775 1250v190M305 1440h470" stroke="#80d9d2" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="305" cy="1440" r="28" fill="#65d27c"/><circle cx="775" cy="1440" r="28" fill="#62a8ff"/>
+  <text x="100" y="1570" fill="#f7e7bd" font-family="sans-serif" font-size="42" font-weight="700">ONE RED DRAWER DOESN'T OPEN THE OTHERS</text>
+</svg>

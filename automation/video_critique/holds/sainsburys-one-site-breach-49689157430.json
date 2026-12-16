@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "status": "held",
+  "publication_date": "2026-12-16",
+  "reason": "Independent full listening completed. Revise both cuts for misleading or mistimed visual evidence. Original visual verdict superseded.",
+  "release_pointer_moved": false,
+  "buffer_submission_made": false,
+  "approval_created": false,
+  "preview": {
+    "run_id": 49689157430,
+    "run_attempt": 1,
+    "head_sha": "8a5b205c86a47408f46858585a12165d05c2e59d",
+    "inputs_sha256": "83933437468a0925c1a439d4e3f76612aa218c3e0c68526ab164b1bf91704abd",
+    "artifact_id": 16950461755
+  },
+  "encodes": {
+    "tiktok": {
+      "sha256": "5491e4dc26308648e6874913739d18e3e0f87b0f2f70c5e880e5456f5e2dcbc6",
+      "duration_s": 279,
+      "integrated_lufs": -16.5,
+      "true_peak_dbtp": -1.2,
+      "flagged_interval_s": [
+        216.85,
+        217.95
+      ],
+      "flagged_interval_true_peak_dbtp": -1.2,
+      "fresh_review": {
+        "verdict": "revise",
+        "listened_s": [
+          0,
+          279
+        ],
+        "evidence": [
+          "0–10s Distinct intelligible question and responsive answer naming the separate Food to Order site by 9s. Stop? isolated at 4.33–4.67.",
+          "35–40s Contact cards overlap then settle before the instruction to watch. 61s Four possible exposures and three reported exclusions identifiable.",
+          "85–133s Reconstruction caveat audible. 155–160s Yellow bar obscures red shutter and card. 175–190s Payment demand appears before story cue.",
+          "205–218s Cancellation mark crosses safe option too, reversing guidance. At 217.4s no audible dropout or distortion. 224–235s Reporting address tiny. 241–247s Production-like aside. 248–279s Recap preserves uncertainty."
+        ],
+        "action": "Director to restrict cancellation to suspicious link, separate labels and sync transitions. Editor to group caption tails."
+      }
+    },
+    "youtube_short": {
+      "sha256": "baff21c4e93eb4aff2a369104a111c724788bda2e51fca4526d24a437aa0ae83",
+      "duration_s": 164.274,
+      "integrated_lufs": -16.6,
+      "true_peak_dbtp": -1.2,
+      "flagged_interval_s": [
+        17.85,
+        18.95
+      ],
+      "flagged_interval_true_peak_dbtp": -1.2,
+      "fresh_review": {
+        "verdict": "revise",
+        "listened_s": [
+          0,
+          164.274
+        ],
+        "evidence": [
+          "0–10s Question and separate-site reply understood on first listen. Distinct, measured UK voices. 18.4s Clean emphasis on clue.",
+          "35s Phone overlaps home address, movement too early. 61s Small qualifiers. 76–104s Disclaimer covers drawer caption.",
+          "76.04, 104.63, 132.8s Clean joins with natural pauses. 115s Demand already present before 122s watch cue. 139–164s Recap answers opening. 163.2–163.6s Fragmented final caption."
+        ],
+        "action": "Director to stage example in spoken order, clear divider and disclaimer. Editor to keep final question readable."
+      }
+    }
+  },
+  "narration": {
+    "provider": "ElevenLabs",
+    "model_id": "eleven_v4",
+    "questioner_voice_id": "22N9cF8z0o7y23njdyaY",
+    "explainer_voice_id": "6WwXjDDEMyNmFG95zycZ",
+    "generation_receipts": 20,
+    "credits_used": 1951.8048,
+    "balance_before_generation": 111453,
+    "estimated_balance_after_this_episode_only": 109501.1952,
+    "overage": 0,
+    "listened_to_exact_encodes": true
+  },
+  "repairs": [
+    "Moved all four labelled personal-data cards from inside Food to Order across the reported boundary during the spoken action.",
+    "Delayed the isolation shutter movement to the spoken close instruction while the other service indicators continue.",
+    "Added the compatibility hook fields required by the versioned daily critique checker."
+  ],
+  "private_listening_excerpt": {
+    "file_name": "Sainsburys-Opening-Exact-Review.mp4",
+    "library_file_id": "libfile_fde3_f-8ac8f85d3aa48191b3e7a10f72dcac9a_6301fe838edc81918b94bed450cb562e",
+    "sha256": "f00d69a0382d7356269eda12c5a798f81bee9768e91b9bbc5cca7bd96fa7c863",
+    "duration_s": 24.083333,
+    "source": "Packet-copy excerpt from the exact reviewed YouTube Short."
+  },
+  "series_brief_decision": "Keep the moving question and response. Enforce existing show-the-named-evidence instruction by checking adjacent options during transitions. No new standing rule needed.",
+  "analytics_context": {
+    "platform": "TikTok",
+    "captured_at": "2026-12-16T01:18:33Z",
+    "comparison_post": "7718850670182305057",
+    "comparison_age": "approximately 55 hours 13 minutes",
+    "views": 187,
+    "reach": 187,
+    "average_time_watched_s": 4.19,
+    "retention_1s": 0.67,
+    "retention_3s": 0.22,
+    "retention_10s": 0.09,
+    "decision": "Keep a recognisable moving event on frame one and the first answer by 5.17 seconds. Do not attribute the Geminids result to one factor."
+  },
+  "resume_rule": "No release of these hashes. Any authorised same-day revision requires new independent screenings of both encodes. No catch-up.",
+  "previous_hold": "The exact TikTok and Short passed technical and visual screening, but this runtime could not perform the required real listening check on the new ElevenLabs performances and Short joins. The owner-approved cast is not a substitute for hearing this exact performance.",
+  "source_trial": {
+    "run": 49765248155,
+    "sha256": "d0256503121d2db102d0bcbb9d4d5d4dc4945770a7462d02d8b46ba9632ea879",
+    "scope": "Claude Sonnet 5.5 source only. Syntax and four static scene checks including separate green route. No new encode or approval."
+  }
+}

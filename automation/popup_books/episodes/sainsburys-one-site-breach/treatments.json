@@ -1,0 +1,102 @@
+{
+  "publication_date": "2026-12-16",
+  "topic": "Why one Sainsbury's website data breach did not stop its other services",
+  "treatments": [
+    {
+      "name": "Separate drawers",
+      "visual_grammar": "Layered paper mechanism",
+      "opening": "A red personal-data card moves out of a Food to Order drawer while a shop till keeps feeding a receipt.",
+      "proof": "Pull the shared brand cover away to reveal four separate service drawers; close one isolation shutter without stopping the other three.",
+      "payoff": "Reassemble the opening with the one affected drawer red, the other services active, and a real-looking scam message stopped outside the model.",
+      "chosen": true,
+      "reason": "The opening contains both the breach and the apparently contradictory working till. The drawer movement makes system separation legible without pretending to reproduce Sainsbury's actual network."
+    },
+    {
+      "name": "Digital fire doors",
+      "visual_grammar": "Blueprint corridor",
+      "opening": "One red service door leaks data cards while three green doors remain closed.",
+      "proof": "A fire-door analogy shows why a boundary can limit spread.",
+      "payoff": "The viewer shuts the affected door and keeps the others operating.",
+      "chosen": false,
+      "reason": "Clear, but it makes a static metaphor the opening event instead of showing the reported contrast between the affected service and working services."
+    },
+    {
+      "name": "Four service lines",
+      "visual_grammar": "Colour-coded mechanism",
+      "opening": "Four lines leave one brand sign; a data card falls only from the broken red line.",
+      "proof": "Trace each line to a different service endpoint.",
+      "payoff": "Reconnect the red line after containment while the other lines never stop.",
+      "chosen": false,
+      "reason": "The network relationship is neat, but the symbolic map needs more explanation than the paper drawers at phone size."
+    }
+  ],
+  "hooks": [
+    {
+      "name": "Breach beside a working till",
+      "first_frame": "A red personal-data card moves out of the Food to Order drawer while a separate till receipt moves on frame one.",
+      "picture": "A red personal-data card moves out of the Food to Order drawer while a separate till receipt moves on frame one.",
+      "spoken_line": "One Sainsbury's website was hacked. Why didn't everything stop?",
+      "line": "One Sainsbury's website was hacked. Why didn't everything stop?",
+      "audio_cue": "A quick paper rip on the escaping card, followed by a quiet till click.",
+      "visible_clue_by_2s": "The red Food to Order drawer and the green moving shop till are both identifiable.",
+      "change_by_5s": "The shared brand cover slides aside and exposes separate service drawers.",
+      "first_answer_by_10s": "Food to Order is isolated in red while the main groceries site, app, Argos and store till remain on separate green or blue drawers.",
+      "payoff": "The final drawer model shows exactly which reported data sat in the affected service, which information was not reported accessed, and why a convincing follow-up message is the practical risk.",
+      "scores": {"scroll_stop": 24, "curiosity": 19, "visual_clarity": 20, "audience_relevance": 15, "payoff": 15, "originality": 4, "total": 97},
+      "chosen": true,
+      "research_basis": {
+        "source": "Google Trends, United Kingdom, past 24 hours, captured 2026-12-16 00:10 UTC, https://trends.google.co.uk/trending?geo=GB ; InayaFlow @what10things public account sample captured 2026-12-16 00:10 UTC, https://inayaflow.ai/analyze?handle=what10things&from=plugin-scripts",
+        "observation": "Google Trends listed 'sainsbury's cyber attack' at 50,000+ searches and +1,000% in the GB 24-hour table. InayaFlow read 10 recent public @what10things captions and showed that the two above-median posts opened with a concrete number or a direct question; it does not provide watch time or spoken retention.",
+        "application": "Name the live subject in a short question, show the contradiction in motion before the title is needed, answer the separate-service point immediately, and make the rest of the film prove what was and was not in the affected drawer."
+      }
+    },
+    {
+      "name": "Four cards escape",
+      "first_frame": "Name, email, home address and phone cards fly from a red drawer.",
+      "spoken_line": "Four details may have escaped. Which four?",
+      "audio_cue": "Four soft card flicks.",
+      "visible_clue_by_2s": "Four labelled cards move.",
+      "change_by_5s": "A payment-card panel stays behind a closed divider.",
+      "first_answer_by_10s": "Names, email addresses, home addresses and phone numbers may have been accessed.",
+      "payoff": "Sort reported accessed and not reported accessed information without overstating certainty.",
+      "scores": {"scroll_stop": 21, "curiosity": 18, "visual_clarity": 19, "audience_relevance": 14, "payoff": 14, "originality": 4, "total": 90},
+      "chosen": false
+    },
+    {
+      "name": "The fake order message",
+      "first_frame": "A convincing fake Christmas order text appears beside a real order card.",
+      "spoken_line": "This message knows your order address. Is it real?",
+      "audio_cue": "Phone vibration.",
+      "visible_clue_by_2s": "The message contains a familiar address but an unfamiliar link.",
+      "change_by_5s": "The link is covered and the official app opens separately.",
+      "first_answer_by_10s": "Personal details can make a scam look convincing, but they do not authenticate the sender.",
+      "payoff": "Verify through an official route and report the suspicious message.",
+      "scores": {"scroll_stop": 23, "curiosity": 19, "visual_clarity": 18, "audience_relevance": 15, "payoff": 14, "originality": 4, "total": 93},
+      "chosen": false
+    },
+    {
+      "name": "One brand, four systems",
+      "first_frame": "One orange brand sign splits into four moving coloured service lines.",
+      "spoken_line": "Same supermarket. So is it all one computer system?",
+      "audio_cue": "Four light rail clicks.",
+      "visible_clue_by_2s": "The lines visibly separate.",
+      "change_by_5s": "Only the Food to Order line changes to red.",
+      "first_answer_by_10s": "The company said that service was separate from its main groceries site and other services.",
+      "payoff": "A simplified segregation model explains why impact can be limited.",
+      "scores": {"scroll_stop": 19, "curiosity": 18, "visual_clarity": 18, "audience_relevance": 14, "payoff": 14, "originality": 4, "total": 87},
+      "chosen": false
+    },
+    {
+      "name": "Breach or outage",
+      "first_frame": "A copy of data leaves a box while the service light remains on.",
+      "spoken_line": "If data was stolen, why didn't the website switch off?",
+      "audio_cue": "Copying chime followed by a steady low hum.",
+      "visible_clue_by_2s": "A copied card moves while the original service still runs.",
+      "change_by_5s": "A separate outage switch is shown but not pulled.",
+      "first_answer_by_10s": "A confidentiality breach and an availability outage are different effects.",
+      "payoff": "Compare copying information with stopping a service.",
+      "scores": {"scroll_stop": 22, "curiosity": 19, "visual_clarity": 17, "audience_relevance": 14, "payoff": 14, "originality": 5, "total": 91},
+      "chosen": false
+    }
+  ]
+}

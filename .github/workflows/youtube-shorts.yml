@@ -22,11 +22,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           ref: main
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
       - name: Install the free video and cover tools if needed
@@ -65,7 +65,7 @@ jobs:
           for source in (root / 'items').glob('*/*.edit.json'):
               shutil.copy2(source, output / (source.parent.name + '.edit.json'))
           PY
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: what10things-youtube-shorts-${{ github.run_id }}

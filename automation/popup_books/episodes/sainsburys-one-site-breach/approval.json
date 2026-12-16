@@ -1,0 +1,44 @@
+{
+  "head_sha": "8c119000ab92ae16b3350926ba250504a529b5df",
+  "run_id": 49852599598,
+  "run_attempt": 1,
+  "decision": "release",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 1,
+        "observed": "White name card tilts out of red Food to Order as a separate register prints a receipt. Muted, one service is affected while checkout continues."
+      },
+      "explanation": {
+        "at_s": 38,
+        "observed": "On “Watch those four cards leave” name, email, home address and phone cross in two distinct rows. By 41s they sit beyond the dashed line."
+      },
+      "payoff": {
+        "at_s": 259,
+        "observed": "The starting diagram returns with four possible exposures, three reported exclusions, other services working and a working register. A final comparison puts the familiar address next to an unverified payment demand."
+      },
+      "sound": "Fresh title-blind listen to all 272.7s. First question names Sainsbury’s, separate Food to Order reply clear by 9s. Curious female and measured male remain distinct through closing choice with no audible swaps or missing lines. Limited variation on the more formal explanatory clauses. Reporting and independent checks intelligible. Encoded audio matches previous listened pass. True peak -1.2 dBTP near 217.4s, rechecked 216.85–217.95.",
+      "captions": "Caption at 3s retains the complete question. Last choice “the familiar details, or the route asking you to act?” stays together for over three seconds. Description carries both credits.",
+      "warning_disposition": "Held-art intervals checked against the explanation. Stable reference points allow inspection of the four cards, excluded list, example and totals. The final return now stages counts, services and the two choices in order. Dial labels clear at 90s. Shutter closes separately at 154–156s. Red X at 217.4s leaves green app clear with negation intact. Reporting routes distinct at 229s."
+    },
+    "short": {
+      "hook": {
+        "at_s": 1,
+        "observed": "White name card tilts out of red Food to Order as a separate register prints a receipt. Muted, one service is affected while checkout continues."
+      },
+      "explanation": {
+        "at_s": 38,
+        "observed": "On “Watch those four cards leave” name, email, home address and phone cross in two distinct rows. By 41s they sit beyond the dashed line."
+      },
+      "payoff": {
+        "at_s": 151,
+        "observed": "The starting diagram returns with four possible exposures, three reported exclusions, other services working and a working register. A final comparison puts the familiar address next to an unverified payment demand."
+      },
+      "sound": "Fresh title-blind full listen 0–163.89s. Female question on the hack and responsive male answer at 4.8–9.2s clearly distinguish Food to Order. Curious and measured delivery, more formal on the lists. Stable voices and clean conversational joins at 76.04 and 132.46. App and trusted number both intelligible. True peak -1.2 dBTP at 72.4s rechecked 71.85–72.95.",
+      "captions": "Caption at 3s retains the complete question. Last choice “the familiar details, or the route asking you to act?” stays together for over three seconds. Description carries both credits.",
+      "warning_disposition": "Held-art intervals checked against the explanation. Stable reference points allow inspection of the four cards, excluded list, example and totals. The final return now stages counts, services and the two choices in order. Short retains the address, demand and independent app advice. Clean joins at 76.04 and 132.46s."
+    }
+  },
+  "master_sha256": "d84b9edd0a893c827395df53325c868e819da8e815877a370570f5ff01f31539",
+  "short_sha256": "e123f5bc202a4c798a2a8f087ad5ea7759fbc53f3e9dd6e2de4f3057309165b1"
+}

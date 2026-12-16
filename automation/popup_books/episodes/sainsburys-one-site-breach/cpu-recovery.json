@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "episode": "sainsburys-one-site-breach",
+  "date": "2026-12-16",
+  "reason": "Self-hosted ARM checkout could not remove stale held keeper-eight-second-corner files before episode resolution.",
+  "failed_run_id": 49686372011,
+  "failed_job_id": 153048642613,
+  "action": "Use the documented public CPU recovery path; do not alter the held episode or publishing pointer."
+}

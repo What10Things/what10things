@@ -1,0 +1,310 @@
+{
+  "series": "what10things-books",
+  "episode": "sainsburys-one-site-breach",
+  "edition": "shorts",
+  "sha256": "e123f5bc202a4c798a2a8f087ad5ea7759fbc53f3e9dd6e2de4f3057309165b1",
+  "decision": "release",
+  "preview": {
+    "head_sha": "8c119000ab92ae16b3350926ba250504a529b5df",
+    "run_id": 49852599598,
+    "run_attempt": 1,
+    "inputs_sha256": "13fce2f99382ebbc47e4660c9fae94baa6691303fc1944b7d462b52428946d95"
+  },
+  "streams": {
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "width": 1080,
+    "height": 1920,
+    "frame_rate": "24/1",
+    "duration_s": 163.892,
+    "video_duration_s": 163.875,
+    "audio_duration_s": 163.892
+  },
+  "review_method": "Fresh title-blind opening and complete sequential audio from this MP4, muted phone frames, contact sheet, caption file, independent peak analysis and timestamped reviewer comparison.",
+  "limitations": [
+    "No physical handset or platform recompression check. No post-release retention data."
+  ],
+  "brief_decision": "Retain the existing enlarge-the-evidence and complete-closing-choice tests. The restored whole closing option supports this existing direction. No new standing instruction needed.",
+  "findings": [
+    {
+      "id": "moving-receipt",
+      "role": "director",
+      "at_s": 1,
+      "observed": "White name card tilts out of red Food to Order as a separate register prints a receipt. Muted, one service is affected while checkout continues.",
+      "viewer_effect": "Sets up the contradiction without a title.",
+      "action": "Keep the fixed comparison and move only the evidence.",
+      "disposition": "keep"
+    },
+    {
+      "id": "counted-crossing",
+      "role": "animation",
+      "at_s": 38,
+      "observed": "On “Watch those four cards leave” name, email, home address and phone cross in two distinct rows. By 41s they sit beyond the dashed line.",
+      "viewer_effect": "Four details can be tracked even with the boundary label reserved for stationary states.",
+      "action": "Retain two rows. Keep the label clear of movement.",
+      "disposition": "keep"
+    },
+    {
+      "id": "message-proof",
+      "role": "script",
+      "at_s": 102,
+      "observed": "Address appears before the unverified demand.",
+      "viewer_effect": "Familiarity becomes a test of trust.",
+      "action": "Keep example labelling and the sequential reveal.",
+      "disposition": "keep"
+    },
+    {
+      "id": "full-choice",
+      "role": "captions",
+      "at_s": 160,
+      "observed": "Caption at 3s retains the complete question. Last choice “the familiar details, or the route asking you to act?” stays together for over three seconds. Description carries both credits.",
+      "viewer_effect": "No orphan words or competing credits.",
+      "action": "Retain the balanced page breaks and inspect negations in full.",
+      "disposition": "keep"
+    },
+    {
+      "id": "recap-dwell",
+      "role": "edit",
+      "at_s": 151,
+      "observed": "The restored receipt and progressive tally keep the comparison intact. The map still has smaller service labels than the totals and less change of scale than the leaf benchmark.",
+      "viewer_effect": "Numbers are clear but fine labels invite re-reading.",
+      "action": "On the next return, enlarge one detail on its spoken cue before revealing the complete map. Check at phone size.",
+      "disposition": "improve"
+    },
+    {
+      "id": "conversational-direction",
+      "role": "script",
+      "at_s": 63,
+      "observed": "The explainer says to keep the three behind a divider.",
+      "viewer_effect": "Clear instruction but the line can sound like a production direction.",
+      "action": "Have the questioner predict what stays behind and answer that prediction in plain speech. Check by listening without the picture.",
+      "disposition": "improve"
+    },
+    {
+      "id": "address-travel",
+      "role": "animation",
+      "at_s": 94,
+      "observed": "The address card briefly passes across the earlier email, text and call labels after their cue.",
+      "viewer_effect": "The address remains readable, but the earlier labels are briefly obscured.",
+      "action": "Clear the earlier row before card movement and sample the midpoint of each transition.",
+      "disposition": "improve"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "evidence": "White name card tilts out of red Food to Order as a separate register prints a receipt. Muted, one service is affected while checkout continues.",
+      "at_s": 1
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "evidence": "Four individually legible labels before the totals.",
+      "at_s": 35
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "evidence": "On “Watch those four cards leave” name, email, home address and phone cross in two distinct rows. By 41s they sit beyond the dashed line.",
+      "at_s": 38
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "evidence": "Caption at 3s retains the complete question. Last choice “the familiar details, or the route asking you to act?” stays together for over three seconds. Description carries both credits.",
+      "at_s": 160
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "evidence": "The card is visible and the reviewer identified the retailer from speech. One Sainsbury's website was hacked. Why didn't everything stop? Separate site clear by 9s.",
+      "at_s": 1
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "evidence": "No folded transition."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "not-applicable",
+      "evidence": "No football rule."
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "evidence": "No wrong item replaced."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "evidence": "Both project and Kenney credits from credits.mjs matched caption.txt.",
+      "at_s": 151
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "met",
+      "evidence": "Groceries and app remain above till and Argos on return.",
+      "at_s": 151
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "met",
+      "evidence": "Direct question answered by 9s. What crossed the boundary? Four possible exposures, three exclusions and the scam example follow.",
+      "at_s": 151
+    },
+    {
+      "id": "track-the-loose-object",
+      "result": "not-applicable",
+      "evidence": "No handoff or airborne recovery."
+    }
+  ],
+  "sound_review": {
+    "provider": "ElevenLabs",
+    "model_id": "eleven_v4",
+    "questioner": {
+      "name": "Florence - Atmospheric Storyteller",
+      "voice_id": "22N9cF8z0o7y23njdyaY"
+    },
+    "explainer": {
+      "name": "Eldrin - Crisp British Baritone",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ"
+    },
+    "generation_receipts": 20,
+    "credits": 1951.8048,
+    "integrated_lufs": -16.5,
+    "true_peak_dbtp": -1.2,
+    "listened": true,
+    "performance": "Fresh title-blind full listen 0–163.89s. Female question on the hack and responsive male answer at 4.8–9.2s clearly distinguish Food to Order. Curious and measured delivery, more formal on the lists. Stable voices and clean conversational joins at 76.04 and 132.46. App and trusted number both intelligible. True peak -1.2 dBTP at 72.4s rechecked 71.85–72.95.",
+    "flagged_peak_interval": [
+      71.85,
+      72.95,
+      -1.2
+    ],
+    "receipts": "narration/manifest.json (master, same retained turns in Short)"
+  },
+  "hook_review": {
+    "spoken_opening": "One Sainsbury's website was hacked. Why didn't everything stop?",
+    "first_frame": "White name card tilts out of red Food to Order as a separate register prints a receipt. Muted, one service is affected while checkout continues.",
+    "listening_evidence": "Fresh title-blind full listen 0–163.89s. Female question on the hack and responsive male answer at 4.8–9.2s clearly distinguish Food to Order. Curious and measured delivery, more formal on the lists. Stable voices and clean conversational joins at 76.04 and 132.46. App and trusted number both intelligible. True peak -1.2 dBTP at 72.4s rechecked 71.85–72.95.",
+    "first_answer": {
+      "at_s": 9,
+      "observed": "The reply names a separate Food to Order website. The white card is offset from the four other service blocks."
+    },
+    "reason_to_stay": {
+      "at_s": 21,
+      "observed": "Which information crossed the red line? Four cards and three exclusions follow."
+    },
+    "payoff": {
+      "at_s": 151,
+      "observed": "The starting diagram returns with four possible exposures, three reported exclusions, other services working and a working register. A final comparison puts the familiar address next to an unverified payment demand."
+    }
+  },
+  "warnings_reviewed": {
+    "findings": [
+      {
+        "level": "review",
+        "code": "held_art",
+        "message": "The upper picture is nearly still for six seconds or more. Check what the viewer is learning during this hold.",
+        "start_s": 4.833,
+        "end_s": 20.667
+      },
+      {
+        "level": "review",
+        "code": "held_art",
+        "message": "The upper picture is nearly still for six seconds or more. Check what the viewer is learning during this hold.",
+        "start_s": 20.667,
+        "end_s": 27.167
+      },
+      {
+        "level": "review",
+        "code": "held_art",
+        "message": "The upper picture is nearly still for six seconds or more. Check what the viewer is learning during this hold.",
+        "start_s": 27.167,
+        "end_s": 36.667
+      },
+      {
+        "level": "review",
+        "code": "held_art",
+        "message": "The upper picture is nearly still for six seconds or more. Check what the viewer is learning during this hold.",
+        "start_s": 39.5,
+        "end_s": 49.833
+      },
+      {
+        "level": "review",
+        "code": "held_art",
+        "message": "The upper picture is nearly still for six seconds or more. Check what the viewer is learning during this hold.",
+        "start_s": 49.833,
+        "end_s": 55.833
+      },
+      {
+        "level": "review",
+        "code": "held_art",
+        "message": "The upper picture is nearly still for six seconds or more. Check what the viewer is learning during this hold.",
+        "start_s": 55.833,
+        "end_s": 76.0
+      },
+      {
+        "level": "review",
+        "code": "held_art",
+        "message": "The upper picture is nearly still for six seconds or more. Check what the viewer is learning during this hold.",
+        "start_s": 76.0,
+        "end_s": 82.333
+      },
+      {
+        "level": "review",
+        "code": "held_art",
+        "message": "The upper picture is nearly still for six seconds or more. Check what the viewer is learning during this hold.",
+        "start_s": 86.333,
+        "end_s": 93.333
+      },
+      {
+        "level": "review",
+        "code": "held_art",
+        "message": "The upper picture is nearly still for six seconds or more. Check what the viewer is learning during this hold.",
+        "start_s": 104.167,
+        "end_s": 110.667
+      },
+      {
+        "level": "review",
+        "code": "held_art",
+        "message": "The upper picture is nearly still for six seconds or more. Check what the viewer is learning during this hold.",
+        "start_s": 113.333,
+        "end_s": 132.5
+      },
+      {
+        "level": "review",
+        "code": "held_art",
+        "message": "The upper picture is nearly still for six seconds or more. Check what the viewer is learning during this hold.",
+        "start_s": 142.833,
+        "end_s": 148.833
+      },
+      {
+        "level": "review",
+        "code": "held_art",
+        "message": "The upper picture is nearly still for six seconds or more. Check what the viewer is learning during this hold.",
+        "start_s": 148.833,
+        "end_s": 155.833
+      },
+      {
+        "level": "review",
+        "code": "held_art",
+        "message": "The upper picture is nearly still for six seconds or more. Check what the viewer is learning during this hold.",
+        "start_s": 155.833,
+        "end_s": 163.875
+      }
+    ],
+    "disposition": "Held-art intervals checked against the explanation. Stable reference points allow inspection of the four cards, excluded list, example and totals. The final return now stages counts, services and the two choices in order. Short retains the address, demand and independent app advice. Clean joins at 76.04 and 132.46s."
+  },
+  "visible_bank_ids": [
+    "commissioned-17cca983c8579130a29c785cdaa41f00a0adbc489c11c3eea0a382aacf7af73e",
+    "model-mini-market-cash-register"
+  ],
+  "publisher_caption_sha256": "51a0eeb950974314aefa77ef305e9b1f2ec990e62bc782ee7f046fae2558e1ff",
+  "analytics_context": {
+    "platform": "YouTube",
+    "gap": "No matching stayed-to-watch or dip report for this cut."
+  },
+  "baseline": "Geminids 96/100 script score did not establish visual comprehension. Will found its meteor unclear. This time the answer was understood without a separate title, although the retailer relies on speech or captions. No causal inference."
+}
