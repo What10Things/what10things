@@ -4762,7 +4762,7 @@
     "items/4d32edef9a10b2e538c0516c/buffer.json": {
       "attempted_at": "2026-12-16T17:06:29.407721+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-16T17:08:19.947889+00:00",
+      "checked_at": "2026-12-16T17:08:28.463640+00:00",
       "description": "A moving drawer model separates what Sainsbury's reported affected from the services and information it said were untouched. It also shows why familiar personal details do not prove a follow-up message is genuine.\n\nWhat10Things original editorial illustration · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things\n3D models by Kenney · mini market · Rendered by What10Things studio · CC0-1.0 · https://kenney.nl/assets/mini-shop · https://creativecommons.org/publicdomain/zero/1.0/\n\n#CyberSecurity #DataBreach #Sainsburys #What10Things #Shorts",
       "due_at": "2026-12-16T19:00:00.000Z",
       "external_link": null,
@@ -6069,9 +6069,9 @@
       ]
     }
   },
-  "generation": 494,
+  "generation": 495,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-16T17:08:24.175060+00:00",
+  "updated_at": "2026-12-16T17:08:28.827914+00:00",
   "writer_id": "83c2e9dd75ea4a1aaa70a28bc1bf2363"
 }
