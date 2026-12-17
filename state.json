@@ -4361,6 +4361,236 @@
           "run_url": "https://github.com/What10Things/what10things/actions/runs/50081183698",
           "slug": "darts-impossible-169",
           "source_key": "popup:2026-12-17:darts-impossible-169"
+        },
+        "popup:2026-12-17:how-leaves-breathe": {
+          "episode": {
+            "bank_credits": {
+              "tiktok": "What10Things original broad bean illustration · Commissioned editorial illustrations · Project artwork · https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/",
+              "youtube_short": "What10Things original broad bean illustration · Commissioned editorial illustrations · Project artwork · https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/"
+            },
+            "closing_question": "Which would you look at next, a thirsty leaf or a leaf at night?",
+            "dialogue": [
+              [
+                "Is that swaying bean leaf taking in air?"
+              ],
+              [
+                "Yes, through tiny openings in its skin.",
+                "Follow the dotted line to the ring beside that vein fork, and we'll dive straight through it to find one."
+              ],
+              [
+                "So if that little pore lets air in, I'd bet nothing comes back out the other way. Am I close?"
+              ],
+              [
+                "Not quite. Carbon dioxide can go in, but water vapour can slip out. Imagine two people passing in a doorway.",
+                "Look at that doorway from the side. The blue dots are heading into the leaf. The orange ones are leaving it."
+              ],
+              [
+                "Hang on, what controls that gap, then? Is it just a hole punched through the skin, or is something cleverer going on in there?"
+              ],
+              [
+                "A pair of kidney-shaped guard cells frames it. You'll often find them on the underside of a leaf. The opening between them is called a stoma.",
+                "As they fill with water, the two cells bow apart and the gap between them widens. Then it narrows again as they lose water."
+              ],
+              [
+                "I reckon a narrow pore is basically sealed shut. Can we measure a real one on a broad bean leaf and see how wide it is?"
+              ],
+              [
+                "Let's put two measurements from a broad bean study on the same scale. The narrow pore was two micrometres wide. The open one was twelve and a half micrometres.",
+                "Even the one the researchers called closed had a slit. That's one set of measurements, of course. Other leaves can be different."
+              ],
+              [
+                "So it went from two to twelve and a half. That's more than six times as wide. Why not just leave it wide open all day?"
+              ],
+              [
+                "Think back to that doorway. While carbon dioxide comes in for photosynthesis, water vapour is slipping out. Opening it wider makes both journeys easier.",
+                "Watch the space shrink again. The leaf can slow that loss of water, but there's a catch. What happens to the carbon dioxide?"
+              ],
+              [
+                "Now if the plant gets properly thirsty, I'd want to keep the water in. So do those two cells squeeze the gap shut?"
+              ],
+              [
+                "They can narrow it. When the plant is short of water, the guard cells can lose water themselves. See how the two sides draw closer together.",
+                "That holds back some water vapour, but it also limits how much carbon dioxide can come in. The very same gap controls both journeys."
+              ],
+              [
+                "And at night, with no sunlight at all, I'd expect every one of those openings to close completely. Do they?"
+              ],
+              [
+                "Many do close at night, but some stay partly open. Follow the row under the moon and look for the gap that's still there.",
+                "Plants respire day and night, releasing carbon dioxide. In enough light, photosynthesis can take in more carbon dioxide than respiration gives out."
+              ],
+              [
+                "So when the pore opens, does the whole thing stretch out much longer too, or is it mostly just the gap that changes?"
+              ],
+              [
+                "Look at the whole pair of cells. In that study, the length went from forty-five micrometres to forty-seven. Only two more.",
+                "The opening itself went from seventeen micrometres long to twenty-two. And the width of each guard cell? Fifteen micrometres in both cases."
+              ],
+              [
+                "So that vein fork was our landmark all along, wasn't it? Can we follow it back out to the leaf we started on?"
+              ],
+              [
+                "Yes, we'll pull back from the pore, past the paired cells, across the leaf surface, and out to the whole leaflet.",
+                "There's that fork again. It's right where we left it, even though we can barely make out the spot where the opening was."
+              ],
+              [
+                "So when I saw that bean leaf swaying, was that the leaf breathing? Would any of this still happen if it kept perfectly still?"
+              ],
+              [
+                "Yes. The sway isn't a breath. Even on a still leaf, carbon dioxide can pass in and water vapour can pass out through the same tiny opening.",
+                "Which would you look at next, a thirsty leaf or a leaf at night?"
+              ]
+            ],
+            "hashtags": [
+              "#Plants",
+              "#Biology"
+            ],
+            "narration": {
+              "provider": "elevenlabs",
+              "status": "recorded"
+            },
+            "opening_sound": "rustle",
+            "publication_date": "2026-12-17",
+            "search_phrase": "how do leaves breathe stomata",
+            "sound_design": {
+              "cues": [
+                {
+                  "action": "Yellow ring springs and locks beside the vein fork",
+                  "effect": "chime",
+                  "line": "Is that swaying bean leaf taking in air?",
+                  "offset_seconds": 1.51
+                },
+                {
+                  "action": "Dive passes through the ring to the pore",
+                  "effect": "click",
+                  "line": "Follow the dotted line to the ring beside that vein fork, and we'll dive straight through it to find one.",
+                  "offset_seconds": 2.64
+                },
+                {
+                  "action": "Guard cells label wipes in",
+                  "effect": "chime",
+                  "line": "A pair of kidney-shaped guard cells frames it. You'll often find them on the underside of a leaf. The opening between them is called a stoma.",
+                  "offset_seconds": 1.85
+                },
+                {
+                  "action": "Narrow width bar lands on the shared scale",
+                  "effect": "click",
+                  "line": "Let's put two measurements from a broad bean study on the same scale. The narrow pore was two micrometres wide. The open one was twelve and a half micrometres.",
+                  "offset_seconds": 6.25
+                },
+                {
+                  "action": "Pore narrows while the fork inset stays fixed",
+                  "effect": "click",
+                  "line": "They can narrow it. When the plant is short of water, the guard cells can lose water themselves. See how the two sides draw closer together.",
+                  "offset_seconds": 5.4
+                },
+                {
+                  "action": "Gold circle forms around a pore that stays partly open at night.",
+                  "effect": "chime",
+                  "line": "Many do close at night, but some stay partly open. Follow the row under the moon and look for the gap that's still there.",
+                  "offset_seconds": 5.45
+                },
+                {
+                  "action": "Leaflet settles back to its opening sway",
+                  "effect": "rustle",
+                  "line": "There's that fork again. It's right where we left it, even though we can barely make out the spot where the opening was.",
+                  "offset_seconds": 0.1
+                },
+                {
+                  "action": "Guide looks between the two options",
+                  "effect": "chime",
+                  "line": "Which would you look at next, a thirsty leaf or a leaf at night?",
+                  "offset_seconds": 1.88
+                }
+              ],
+              "delivery": "conversational",
+              "version": 1
+            },
+            "source_evidence": [
+              {
+                "source": "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html",
+                "support": "Paired kidney-shaped guard cells, often on the underside, bow apart when fuller and open; water stress narrows; many close at night",
+                "turns": [
+                  1,
+                  5,
+                  10,
+                  11,
+                  12,
+                  13
+                ]
+              },
+              {
+                "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/",
+                "support": "Vicia faba narrow/open readings: stoma length 45/47, pore length 17/22, pore width 2/12.5, cell width 15 each, in micrometres",
+                "turns": [
+                  6,
+                  7,
+                  14,
+                  15
+                ]
+              },
+              {
+                "source": "https://www.ucl.ac.uk/engage/case-studies/2023/feb/it-true-plants-release-co2-during-night-and-i-should-not-have-one-my-room",
+                "support": "Respiration continues day and night; net carbon uptake in sufficient light",
+                "turns": [
+                  13
+                ]
+              },
+              {
+                "source": "https://www.nottingham.ac.uk/news/wheat-night-research",
+                "support": "Used only to avoid claiming that every plant fully shuts its pores at night",
+                "turns": [
+                  12,
+                  13
+                ]
+              }
+            ],
+            "sources": [
+              "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/",
+              "https://www.ucl.ac.uk/engage/case-studies/2023/feb/it-true-plants-release-co2-during-night-and-i-should-not-have-one-my-room",
+              "https://www.nottingham.ac.uk/news/wheat-night-research"
+            ],
+            "title": [
+              "How leaves",
+              "breathe"
+            ],
+            "trend": {
+              "observed_metric": "Qualitative feedback on movement of the leaf film. No search rank claimed.",
+              "query": "How do leaves breathe?",
+              "scope": "UK evergreen chosen by owner on 17 December 2026",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/"
+            },
+            "youtube_short": {
+              "cover": {
+                "headline_lines": [
+                  "HOW LEAVES",
+                  "BREATHE"
+                ]
+              },
+              "description": "Follow a vein on a broad bean leaf to the tiny gap where carbon dioxide can enter and water vapour can escape. See how two measurements compare on the same scale.\n\nWhat10Things original broad bean illustration · Commissioned editorial illustrations · Project artwork · https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/",
+              "hashtags": [
+                "#Plants",
+                "#Biology",
+                "#Science"
+              ],
+              "pair_indices": [
+                0,
+                1,
+                2,
+                3,
+                6,
+                9
+              ],
+              "title": "How do leaves breathe? A bean leaf up close"
+            }
+          },
+          "head_sha": "0466eee56e5e21801b35398ec63ad5f0f7369676",
+          "publication_date": "2026-12-17",
+          "run_id": 50084862721,
+          "run_url": "https://github.com/What10Things/what10things/actions/runs/50084862721",
+          "slug": "how-leaves-breathe",
+          "source_key": "popup:2026-12-17:how-leaves-breathe"
         }
       },
       "runs": {
@@ -4377,7 +4607,8 @@
         "48693161755": "popup:2026-12-11:sunrise-on-the-reaping",
         "49046025129": "popup:2026-12-13:geminids-radiant",
         "49854347120": "popup:2026-12-16:sainsburys-one-site-breach",
-        "50081183698": "popup:2026-12-17:darts-impossible-169"
+        "50081183698": "popup:2026-12-17:darts-impossible-169",
+        "50084862721": "popup:2026-12-17:how-leaves-breathe"
       }
     },
     "items/0203db78af00ae13a2e2d2fd/buffer.json": {
@@ -6451,9 +6682,9 @@
       ]
     }
   },
-  "generation": 522,
+  "generation": 523,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-17T15:11:54.301662+00:00",
+  "updated_at": "2026-12-17T15:11:58.222060+00:00",
   "writer_id": "88aad9a1fe664c0195969e1f90811a80"
 }
