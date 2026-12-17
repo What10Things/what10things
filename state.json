@@ -6310,7 +6310,7 @@
         }
       ],
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-17T15:13:25.673934+00:00",
+      "checked_at": "2026-12-17T15:15:58.108136+00:00",
       "covers_applied_to_youtube": false,
       "covers_prepared": 28,
       "issues": [],
@@ -6345,7 +6345,7 @@
         {
           "attempted_at": "2026-12-17T14:54:54.936000+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-17T15:13:19.365404+00:00",
+          "checked_at": "2026-12-17T15:15:52.069243+00:00",
           "description": "Two identical hits leave a winning last dart on 170 and a puzzle on 169. Follow the missing point around the board to see why changing the first two scores can't rescue the finish.\n\nWhat10Things original scoring illustration · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things\n\n#Darts #Maths #WorldDartsChampionship #What10Things #Shorts",
           "due_at": "2026-12-17T19:00:00.000Z",
           "external_link": null,
@@ -6671,7 +6671,7 @@
         {
           "attempted_at": "2026-12-07T00:23:06.196950+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-17T15:13:22.367224+00:00",
+          "checked_at": "2026-12-17T15:15:55.060355+00:00",
           "description": "What did Leomie Anderson want to do before she stepped onto a catwalk? Explore the British model's earlier ambition in this short animated explainer.\n\n#LeomieAnderson #BritishFashion #Modelling #What10Things #Shorts",
           "due_at": "2026-12-12T13:00:00.000Z",
           "external_link": null,
@@ -6735,9 +6735,9 @@
       ]
     }
   },
-  "generation": 538,
+  "generation": 539,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-17T15:15:55.387633+00:00",
+  "updated_at": "2026-12-17T15:15:58.384665+00:00",
   "writer_id": "6f90f4ca3db640de9d26a5439e7fbc6e"
 }
