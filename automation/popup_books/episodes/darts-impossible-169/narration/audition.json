@@ -1,0 +1,63 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "generation_id": "h2cykjSGhWcxdHnznIme",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 43.495650000000005,
+      "request_key": "ec0ebf027091d9d5ae411e747548696dc87704805fcaf60391691e5f1b22fa0d",
+      "audio_sha256": "6aa9a46c49ce91824c97491c636931e45c292c77f7d1141e18808f62bc19dce0",
+      "phrases": [
+        {
+          "text": "Why can you finish on a hundred and seventy in darts, but not a hundred and sixty-nine?",
+          "start_s": 0,
+          "end_s": 5.3822129251700686
+        }
+      ]
+    },
+    {
+      "generation_id": "P9EdgIUvgMupfdS96C4a",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 128.48715,
+      "request_key": "458b16c6cbf68ec405794b646c4b4975bbc0f4aa4e03011033c09f03bfc4bcc9",
+      "audio_sha256": "2b84dbe5fb8af77371442f5225057dce43d8a9e909f9ba553d133310217f9024",
+      "phrases": [
+        {
+          "text": "Two sixties leave forty-nine. There's no double for that.",
+          "start_s": 0,
+          "end_s": 3.88
+        },
+        {
+          "text": "Start on a hundred and seventy instead and the same two hits leave fifty. That's the bull, right in the middle. It counts as double twenty-five. So that's a finish in one visit, with all three darts.",
+          "start_s": 4.16,
+          "end_s": 17.685886394557823
+        }
+      ]
+    }
+  ],
+  "verdict": "Pass. Heard full private audition with picture, 0–6, 6–15 and 14.8–24 seconds, replay 4.3–7.3. Curious rising comparison, stresses the smaller number. Clean handover at 5.66 to distinct lower warm reply, clear forty-nine, two marks and 49 left visible at 6.0. Heard emphasis on bull and all three darts. No read directions. Tighten visual on final hit. Keep takes.",
+  "sample_sha256": "767b7a159b53082d5ebc0f6c11a7117303ee6e0f07dc6cc6abbf5f0110fe974a",
+  "measured_timing": [
+    [
+      0.04,
+      5.3822129251700686,
+      0,
+      "Why can you finish on a hundred and seventy in darts, but not a hundred and sixty-nine?"
+    ],
+    [
+      5.662312925170068,
+      3.88,
+      1,
+      "Two sixties leave forty-nine. There's no double for that."
+    ],
+    [
+      9.822312925170067,
+      13.525886394557823,
+      1,
+      "Start on a hundred and seventy instead and the same two hits leave fifty. That's the bull, right in the middle. It counts as double twenty-five. So that's a finish in one visit, with all three darts."
+    ]
+  ],
+  "verification": "ElevenLabs Creator active. Official default voices replacement table (https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices) lists both Infinity IDs. Both British library voice IDs confirmed on workspace. One continuous performance per speaker, no additional settings. Only speech in generation prompts. Approved cast retained. This is an audition, not an encoded release review."
+}
