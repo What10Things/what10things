@@ -6016,7 +6016,7 @@
     "items/d13cf119792ea2791939bd29/buffer.json": {
       "attempted_at": "2026-12-17T14:54:54.936000+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-17T15:13:10.664436+00:00",
+      "checked_at": "2026-12-17T15:13:19.365404+00:00",
       "description": "Two identical hits leave a winning last dart on 170 and a puzzle on 169. Follow the missing point around the board to see why changing the first two scores can't rescue the finish.\n\nWhat10Things original scoring illustration · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things\n\n#Darts #Maths #WorldDartsChampionship #What10Things #Shorts",
       "due_at": "2026-12-17T19:00:00.000Z",
       "external_link": null,
@@ -6735,9 +6735,9 @@
       ]
     }
   },
-  "generation": 531,
+  "generation": 532,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-17T15:13:14.300756+00:00",
+  "updated_at": "2026-12-17T15:13:19.662781+00:00",
   "writer_id": "470b8be9bf2d4c5f86d501ee7f30eded"
 }
