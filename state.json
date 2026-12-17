@@ -6137,6 +6137,38 @@
       "title": "How an own goal ended the 2001 UEFA Cup final",
       "width": 720
     },
+    "items/e16590b1d0396fbbeef2b56c/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-49/how-leaves-breathe-499575c77fdf06bc.png",
+      "bytes": 761594,
+      "headline_lines": [
+        "HOW LEAVES",
+        "BREATHE"
+      ],
+      "height": 1920,
+      "input_hash": "191e4ef74b87e6423166306db1371dd0bb162b7347fb0a47ce57b608330f0b24",
+      "label": "",
+      "prepared_at": "2026-12-17T15:12:31.184970+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "499575c77fdf06bc4fe9f51a8696806aedbbb37ced5c4a0cc560dfa6e35bc035",
+      "slug": "how-leaves-breathe",
+      "source_key": "popup:2026-12-17:how-leaves-breathe",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/how-leaves-breathe/art.mjs",
+          "ref": "0466eee56e5e21801b35398ec63ad5f0f7369676",
+          "sha256": "5b8070537ea50fd46e64fcd8a4674ab0a350078558956a4c266b101bae442879"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "0466eee56e5e21801b35398ec63ad5f0f7369676",
+        "run_id": 50084862721,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/e16590b1d0396fbbeef2b56c/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-5e/how-leaves-breathe-youtube-short-5e5fa919605267fc.mp4"
     },
@@ -6703,9 +6735,9 @@
       ]
     }
   },
-  "generation": 527,
+  "generation": 528,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-17T15:12:23.192129+00:00",
+  "updated_at": "2026-12-17T15:12:31.556042+00:00",
   "writer_id": "88aad9a1fe664c0195969e1f90811a80"
 }
