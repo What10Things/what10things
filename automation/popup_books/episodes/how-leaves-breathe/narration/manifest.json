@@ -1,0 +1,40 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "generation_id": "lDK61PqoBWbwsMiE0BzU",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 19.998,
+      "request_key": "0d2fe6580d87e6b8d5d296b40da9dfd5a9f2df788cbe99a76b46df351328c129",
+      "audio_sha256": "e5b16eaed48700238c56daa9de496ae875f2f500628d910768634622dc20a62e",
+      "phrases": [
+        {
+          "text": "Is that swaying bean leaf taking in air?",
+          "start_s": 0,
+          "end_s": 3.13568231292517
+        }
+      ]
+    },
+    {
+      "generation_id": "C156laLcBmZX0n7aYv2u",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 72.49275,
+      "request_key": "1008b08e99f4abe85a58847a071ef807ad81d60dc0231f9cf1f1694aec93281e",
+      "audio_sha256": "fcdac90f43e90d66fd322bfc324dcdc0665170ef2a59b5504621716e7c7e4ed3",
+      "phrases": [
+        {
+          "text": "Yes, through tiny openings in its skin.",
+          "start_s": 0,
+          "end_s": 3.16
+        },
+        {
+          "text": "Follow the dotted line to the ring beside that vein fork, and we'll dive straight through it to find one.",
+          "start_s": 3.44,
+          "end_s": 9.614049659863946
+        }
+      ]
+    }
+  ]
+}

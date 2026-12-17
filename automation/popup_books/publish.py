@@ -54,10 +54,25 @@ def main():
             slot = folder.parent / (day + '.json')
             with (folder.parent / 'daily.lock').open('a') as daily_lock:
                 fcntl.flock(daily_lock, fcntl.LOCK_EX)
+                hour = 18
+                # One authorised second film. Keep the primary reservation intact.
+                if day == '2026-12-17' and slug == 'how-leaves-breathe':
+                    if not slot.exists() or json.loads(slot.read_text()) != {'slug': 'darts-impossible-169'}:
+                        raise ValueError('Missing primary TikTok slot')
+                    first = json.loads((folder.parent / 'darts-impossible-169' / 'buffer.json').read_text())
+                    if not (first.get('post_id') and first.get('channel') == channel
+                            and first.get('status') in {'queued', 'sent'}
+                            and first.get('remote_status') in {'scheduled', 'sending', 'sent'}
+                            and (first.get('due_at') or '').startswith(day + 'T18:00:')):
+                        raise ValueError('Reconcile the first TikTok before the second reservation')
+                    slot = folder.parent / (day + '.leaf.json')
+                    hour = 20
+                    if now.hour >= hour:
+                        raise ValueError('The one-time second slot has closed')
                 if slot.exists() and json.loads(slot.read_text())['slug'] != slug:
                     raise ValueError('Another episode already holds today’s TikTok slot')
                 save(slot, {'slug': slug})
-                due = datetime.combine(now.date(), time(18), london)
+                due = datetime.combine(now.date(), time(hour), london)
                 result = submit(folder, plan, channel, immediate=now >= due,
                                 due_at=due.isoformat() if now < due else None)
         print(json.dumps(result))
