@@ -6140,6 +6140,24 @@
     "items/e16590b1d0396fbbeef2b56c/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-5e/how-leaves-breathe-youtube-short-5e5fa919605267fc.mp4"
     },
+    "items/e16590b1d0396fbbeef2b56c/ready.json": {
+      "description": "Follow a vein on a broad bean leaf to the tiny gap where carbon dioxide can enter and water vapour can escape. See how two measurements compare on the same scale.\n\nWhat10Things original broad bean illustration · Commissioned editorial illustrations · Project artwork · https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/\n\n#Plants #Biology #Science #What10Things #Shorts",
+      "duration_seconds": 146.671,
+      "height": 1920,
+      "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-5e/how-leaves-breathe-youtube-short-5e5fa919605267fc.mp4",
+      "selected_pairs": [
+        0,
+        1,
+        2,
+        3,
+        6,
+        9
+      ],
+      "source_key": "popup:2026-12-17:how-leaves-breathe",
+      "source_run": 50084862721,
+      "title": "How do leaves breathe? A bean leaf up close",
+      "width": 1080
+    },
     "items/e95ab56f289b26e3fbf7fb65/buffer.json": {
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
       "checked_at": "2026-12-01T11:14:06.787576+00:00",
@@ -6685,9 +6703,9 @@
       ]
     }
   },
-  "generation": 524,
+  "generation": 525,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-17T15:12:12.698260+00:00",
+  "updated_at": "2026-12-17T15:12:15.595333+00:00",
   "writer_id": "88aad9a1fe664c0195969e1f90811a80"
 }
