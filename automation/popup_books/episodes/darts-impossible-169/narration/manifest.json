@@ -35,6 +35,296 @@
           "end_s": 17.685886394557823
         }
       ]
+    },
+    {
+      "generation_id": "OdmcEdTZIRb01T6z77eJ",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 57.994200000000006,
+      "request_key": "00e2f0ac2488c778d560d459bab28ec0cc06eddcf9eb8a7880ab45fa32d95265",
+      "audio_sha256": "d6e2c1e0f53958c15ae472763b98f74be83cf0a4bb992e9f43b8f67ebd05aeb1",
+      "phrases": [
+        {
+          "text": "Hang on. You've only shown me one way that fails. What if I change the first two darts and still finish on the bull?",
+          "start_s": 0,
+          "end_s": 7.367519047619048
+        }
+      ]
+    },
+    {
+      "generation_id": "itmW1j985BWpFgJI74Yy",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 178.48215,
+      "request_key": "170ac903907cb97951fb986199b3f8ae5ef95f326bd069c16cb77638813ff49e",
+      "audio_sha256": "bb9c54c4169d74f0a6d509a885c3d53e7e1f37568c8c8e4f34db15f529c5094d",
+      "phrases": [
+        {
+          "text": "Good thing to test. Take fifty off a hundred and sixty-nine. The first two darts would have to make a hundred and nineteen.",
+          "start_s": 0,
+          "end_s": 8.4
+        },
+        {
+          "text": "Two sixties make a hundred and twenty, one too many. Drop just one of those sixties to the next biggest score, treble nineteen. That's fifty-seven. Now we've got a hundred and seventeen. We've jumped straight over the number we need.",
+          "start_s": 8.52,
+          "end_s": 24.00751904761905
+        }
+      ]
+    },
+    {
+      "generation_id": "NDv36j8dcRxitzC43mSa",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 80.49195,
+      "request_key": "9fe1c98b9edcb83edc26e25f47ed6be6846e32a1a7078527dbb30a63d910241d",
+      "audio_sha256": "31121b3fa55e7e5e22113b3bb22c738db3c6d1142910efcc1afb4fd8a805b8e1",
+      "phrases": [
+        {
+          "text": "So a hundred and nineteen simply isn't there. What about ending on an ordinary numbered double instead of the bull? Surely that opens up more routes, doesn't it?",
+          "start_s": 0,
+          "end_s": 10.502212925170069
+        }
+      ]
+    },
+    {
+      "generation_id": "aV50XzqMbqf1vCd1s7pI",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 127.98720000000003,
+      "request_key": "a400b6e288bd933fcb7e6c135a2d6307621aba73e10b69f2440d8214edcea315",
+      "audio_sha256": "f543e03d2f25dc24c23ba432b3048f56e593983976eb13de25b3c9e3687f0e4e",
+      "phrases": [
+        {
+          "text": "A numbered double tops out at forty, which is double twenty. Add two sixties and the most you can reach is a hundred and sixty. That's nine short. So we've checked every possible last dart. There's no way to finish on a hundred and sixty-nine in one visit.",
+          "start_s": 0,
+          "end_s": 17.37241700680272
+        }
+      ]
+    },
+    {
+      "generation_id": "81e16V3ZQi44jrXq7P2J",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 64.49355,
+      "request_key": "ace058e941d13c96c7c3e015711a97c014c7507fa14e680417ee1d4e70ba08e6",
+      "audio_sha256": "d0ad6a6a12e24b5dbf61554ff58650577f5d6e389fb6261c81538f6c47f07ec5",
+      "phrases": [
+        {
+          "text": "Could you at least score a hundred and sixty-nine, even without finishing? Forget the double for a moment, and just count points.",
+          "start_s": 0,
+          "end_s": 7.84
+        }
+      ]
+    },
+    {
+      "generation_id": "ZeJwPLSuMdDIFFGd4Y4l",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 186.48135000000002,
+      "request_key": "2000c83b5d6f4c2a86d6c39dcb9274e6e42d73ae1f08ad9f6d44c7b8c1b73efb",
+      "audio_sha256": "01cf71d98419c72a0f2e0bff16d3e39a458f95ecedf856a27721a97a5e0e5d5b",
+      "phrases": [
+        {
+          "text": "Even then, no. Suppose one dart scores forty-eight or less. Even with two sixties, that's only a hundred and sixty-eight. There's no forty-nine on the board.",
+          "start_s": 0,
+          "end_s": 12.24
+        },
+        {
+          "text": "That leaves the bull or the big trebles. We've ruled out the bull. Three trebles would give a multiple of three. A hundred and sixty-eight is one. A hundred and seventy-one is the next. Our number sits between them.",
+          "start_s": 12.56,
+          "end_s": 27.142212925170067
+        }
+      ]
+    },
+    {
+      "generation_id": "anteHGwTyCC2iAosyrWX",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 55.49445000000001,
+      "request_key": "b1062c6ab3fe4e94288ab4dcd459084582a29a3045e39a430bb410f3d2758d7b",
+      "audio_sha256": "8aae4e06c9c6f19c9aced82ea45339c25253defd008bf65d8e093d0bc64c8d8c",
+      "phrases": [
+        {
+          "text": "What about order? Would the bull first work on a hundred and seventy, then two trebles, if I flip the sequence?",
+          "start_s": 0,
+          "end_s": 7.289151700680272
+        }
+      ]
+    },
+    {
+      "generation_id": "0CwTDLg0ztTWSueuEYF0",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 109.98900000000002,
+      "request_key": "de8f6cd9120e56a0cd207fa5d9e0ddec7e7910ad82c21ed357356fd1219fbb8e",
+      "audio_sha256": "f78dfc429473e26991766b352a4b336a652e5c7c784387978d4d5c68b317de9c",
+      "phrases": [
+        {
+          "text": "You'd still score the same total. Bull first leaves a hundred and twenty for two darts. But look at the last mark. It's in the treble ring. That's the wrong finish. Put the bull last and the same three marks win the leg.",
+          "start_s": 0,
+          "end_s": 15.047519047619048
+        }
+      ]
+    },
+    {
+      "generation_id": "3HpWy3ozfEJDRrWOBi1q",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 30.49695,
+      "request_key": "9a5f1b0c9ea7e96870c8b37a3ad754a4474397dd92390a4218a39ca7d65f298c",
+      "audio_sha256": "c224ee19ded5e8f52037fbb04ce224f1ee8a075b529c54a110c5e7ded7d02aee",
+      "phrases": [
+        {
+          "text": "Why does it have to end on a double at all? Why not any dart?",
+          "start_s": 0,
+          "end_s": 4.102212925170068
+        }
+      ]
+    },
+    {
+      "generation_id": "UKfbHV3YZ5OMCAQuHR7K",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 121.9878,
+      "request_key": "57700e1843a61a7214bed20a2df4a7937e5d3f22f4830ebc3154435cd71d5c8b",
+      "audio_sha256": "0660671ebfcd4a85c95a3753232ff953554dc2f47b3f6d4b6a07d29cd5cdc883",
+      "phrases": [
+        {
+          "text": "That's the rule in standard five-oh-one double-out. The last dart has to bring the score to exactly zero on a double. Look at those two circles in the middle. The outer one scores twenty-five. Only the inner one counts as a double, worth fifty.",
+          "start_s": 0,
+          "end_s": 17.05894761904762
+        }
+      ]
+    },
+    {
+      "generation_id": "zzdZhgqbxhOou5ZJ19wJ",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 47.995200000000004,
+      "request_key": "3b04454b997d87eae083816844b39b90856a5f3479e47780aff647d1fcecddd8",
+      "audio_sha256": "3e7322191978b8e640d1ed79adf9246c5d26dc318dfad1ae50ddbf9ad6bb9cfd",
+      "phrases": [
+        {
+          "text": "So is it the odd number that's the problem? A hundred and sixty-nine has that awkward extra one.",
+          "start_s": 0,
+          "end_s": 6.897314965986395
+        }
+      ]
+    },
+    {
+      "generation_id": "yx6RR1JK6IKAaCG6Idpg",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 117.9882,
+      "request_key": "9286e4d81f2077b45d85723eb11974d433afc708436247769d5f2150a771bb54",
+      "audio_sha256": "93702006cc012bcdf2f656888c3dab3a197f5660c4a19a47c3238eed4e3d2086",
+      "phrases": [
+        {
+          "text": "An odd score needs something odd before that even finish. Treble nineteen gives you fifty-seven. That leaves a hundred and twelve. With two darts left, the most you can finish on is sixty and the bull. A hundred and ten. Just two short.",
+          "start_s": 0,
+          "end_s": 17.842621088435376
+        }
+      ]
+    },
+    {
+      "generation_id": "f0UBhLTxufIGfrDejKab",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 38.49615,
+      "request_key": "3a295cd2911329ef62501cb8ac3062b37cbaf8ce7542b12fed2468f1aef04e1e",
+      "audio_sha256": "0f4c009b8753f68a722b0639861979f1fbbc94df45e7c746df0b9f404d179a84",
+      "phrases": [
+        {
+          "text": "What about a hundred and eighty? That's the biggest visit in darts, isn't it?",
+          "start_s": 0,
+          "end_s": 4.964253741496599
+        }
+      ]
+    },
+    {
+      "generation_id": "ydpYdDbaVxV8pxe0QqIn",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 118.9881,
+      "request_key": "f97c89a496b3af66ab96af8f4c4d5e9ed915b0c1f5a938caa99c3fb2510f74d2",
+      "audio_sha256": "f42272ab0dac3dbd80c0d27e56a2174339dc682374201d3d9a31052526e4d1c0",
+      "phrases": [
+        {
+          "text": "It's the biggest score. Three treble twenties. But it isn't a finish, because the last dart is a treble. That narrow ring further out is the double. Same wedge, smaller score. The biggest score and the biggest finish are different things.",
+          "start_s": 0,
+          "end_s": 17.685886394557823
+        }
+      ]
+    },
+    {
+      "generation_id": "JS2VAl8OSDA8vI8Gy5tW",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 50.9949,
+      "request_key": "e9b78628a836bc1dd0f7d884296aead217c10f8704cebb7a958fce59a79832cc",
+      "audio_sha256": "99b974c33509ed3e59fbc6b9ebad49807ff2c17b730c07a5ea781e0652ac9b9a",
+      "phrases": [
+        {
+          "text": "Show me a contrast then, something close by. Which nearby totals do finish, and how do they get there?",
+          "start_s": 0,
+          "end_s": 7.132417006802721
+        }
+      ]
+    },
+    {
+      "generation_id": "QwqZ5DcbH57qi12qHtOZ",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 169.48305000000002,
+      "request_key": "c9709a3605d00031cb3f62e11cf8b6301de55c7b7321c2a85108138c4c4688bd",
+      "audio_sha256": "b6863c765e888ffd2502e1b1fa89f86e5a087b47cd0a257a69219bff178e0626",
+      "phrases": [
+        {
+          "text": "A hundred and sixty is treble twenty, treble twenty, double twenty. That's the biggest finish that avoids the bull.",
+          "start_s": 0,
+          "end_s": 8.88
+        },
+        {
+          "text": "For a hundred and sixty-four, watch the second mark move two wedges clockwise to treble eighteen. That's fifty-four. The last one goes to the bull. Sixty, fifty-four and fifty. Four more points, with a smaller second score.",
+          "start_s": 8.96,
+          "end_s": 25.05241700680272
+        }
+      ]
+    },
+    {
+      "generation_id": "QUMY5vJG0UBlM4gMZxFF",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 49.99500000000001,
+      "request_key": "23206888f8068cae2197c27037b4e77aef9e4ef0b0bace05a17a9d821e6d7fff",
+      "audio_sha256": "04095b5a2c549ff9b2bd130bf6f364c01dc44fc72ecd870bae9cdabb2b0cda79",
+      "phrases": [
+        {
+          "text": "Back to those two sixties. What if I change one treble? Does a hundred and sixty-seven finish, then?",
+          "start_s": 0,
+          "end_s": 7.132417006802721
+        }
+      ]
+    },
+    {
+      "generation_id": "R7B6XKgC8fCzDIbeDTfL",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 127.48725000000003,
+      "request_key": "8070e6dd485886889a29566024d0503bfa2142bacb3e776d975bfff43c42bb92",
+      "audio_sha256": "91d30660ac2fc926a05e3ff65a3b988faf95fffa0abe66b68f61844fb98e779e",
+      "phrases": [
+        {
+          "text": "Yes. Treble twenty, treble nineteen, then the bull. Sixty plus fifty-seven plus fifty makes a hundred and sixty-seven. One treble changes, and a finish appears. A hundred and sixty-nine still never does in one visit.",
+          "start_s": 0,
+          "end_s": 16.88
+        },
+        {
+          "text": "Which would you want left, 170 or 167?",
+          "start_s": 16.96,
+          "end_s": 21.290784353741497
+        }
+      ]
     }
   ]
 }

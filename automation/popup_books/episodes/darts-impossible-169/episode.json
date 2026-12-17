@@ -81,7 +81,7 @@
   "closing_question": "Which would you want left, 170 or 167?",
   "narration": {
     "provider": "elevenlabs",
-    "status": "pending"
+    "status": "recorded"
   },
   "sound_design": {
     "version": 1,
