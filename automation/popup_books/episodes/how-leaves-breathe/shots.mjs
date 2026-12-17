@@ -66,19 +66,20 @@ const Z={'leaf-sways':(g,p)=>LV(g,p,cm(p,1,1.04,240,427,240,427),{sw:.1*Math.sin
 const d=mx(130,k+3,q);Ln(g,[[240-d,360],[240-d,494]],Y,5);Ln(g,[[240+d,360],[240+d,494]],Y,5);Ln(g,[[240-d,427],[240-d-24,427]],Y,3);Ln(g,[[240+d,427],[240+d+24,427]],Y,3)});Rb(g,.78)},
 'width-proof':(g,p,o)=>{const a=o&&o.assetChoice;g.fillStyle=N;g.fillRect(0,0,480,854);g.save();
 const s=1;g.translate(240,288);g.scale(s,s);g.translate(-240,-288);if(a&&a.draw)a.draw(g,0,0,480,854);else{Pr(g,127,288,4.8,0);Pr(g,353,288,4.8,1)}g.restore();
+g.save();g.fillStyle='#182147';g.fillRect(10,35,440,110);Tx(g,'PORE WIDTHS',240,100,38,W);g.restore();
 const q1=ph(p,.32,.53),q2=ph(p,.69,.81);const x=p<.69?127:353;
  Ar(g,x,288,107,Y,5);const edge=(p<.69?q1*2:q2*12.5)*9.4/4.5;
  for(const sign of [-1,1])Ln(g,[[x+sign*edge,277],[x+sign*edge,299]],Y,3);
  Ln(g,[[x-edge,288],[x+edge,288]],Y,4);Rb(g,1)},
 'slit-remains':(g,p)=>{const q=ph(p,.55,.95),k=mx(9,12,ph(p,.05,.5))*(1-.45*q);g.fillStyle=N;g.fillRect(0,0,480,854);Pr(g,240,427,k,1,1);Pr(g,240,427,k,0);Ln(g,[[240-k,427],[240+k,427]],Y,6);Ln(g,[[240-k,415],[240-k,439]],Y,4);Ln(g,[[240+k,415],[240+k,439]],Y,4);Tx(g,'2 µm',240,193,34,W);Rb(g,1)},
-'other-traffic':(g,p)=>{const q=ph(p,.06,.92);Rt(g,mx(.45,0,q),()=>PS(g,240,427,mx(7,6.2,q),1,p*8,1,ph(p,.55,.8)));Tx(g,'OVER 6× WIDER',240,251,32,Y,ph(p,.18,.35));Ins(g,70,122,42);Rb(g,.78)},
+'other-traffic':(g,p)=>{const q=ph(p,.06,.92);Rt(g,mx(.45,0,q),()=>PS(g,240,427,mx(7,6.2,q),1,p*8,1,ph(p,.55,.8)));Tx(g,'6.25× AS WIDE',240,251,32,Y,ph(p,.18,.35));Ins(g,70,122,42);Rb(g,.78)},
 'same-gap':(g,p)=>{const q=ph(p,.06,.92);Rt(g,-.15,()=>PS(g,240,mx(380,470,q),mx(6.8,5.4,q),.75,p*8,1,1));Ins(g,70,122,42);Rb(g,.78)},
 'fill-relax':(g,p)=>{const o=1-.9*ph(p,.08,.68);Rt(g,PI/2,()=>PS(g,240,427,5.5+1.45*p,o,p*6,o,o));Gd(g,70,566,1.3,240,427,1+.6*o,p*8);Rb(g,.8);key(g)},
 'thirsty-guess':(g,p)=>{const q=ph(p,.25,.85);LV(g,p,cm(p,1.1,1.4,240,500,265,430),{sw:-.55*q});Sm(g,390,140,34,Y,Y2);for(let i=0;i<4;i++)E(g,170+i*40,600+(p*70+i*23)%50,5,8,B)},
 'stress-narrows':(g,p)=>{const o=.9-.75*ph(p,.24,.72),k=mx(6.5,7.4,p);PS(g,240,427,k,o,p*8,o*.7,o*.7);Ins(g,70,122,42);g.fillStyle=R2;g.fillRect(40,150,14,350);
-const h=350*(.9-.65*ph(p,.26,.72));g.fillStyle=B;g.fillRect(40,500-h,14,h);Rb(g,.78)},
+const h=350*(.9-.65*ph(p,.26,.72));g.fillStyle=B;g.fillRect(40,500-h,14,h);Tx(g,'WATER',84,548,29,B);Rb(g,.78)},
 'trade-off':(g,p)=>{const x=mx(60,-60,ph(p,.06,.92)),k=2.86;g.fillStyle=N;g.fillRect(0,0,480,854);Rt(g,.1,()=>{Ms(g,240+x,427,k);for(let i=-3;i<=3;i++)if(i)Pr(g,240+x+(i*36+Math.sin(i*7)*4)*k,427,k,.15);Fl(g,240+x+(36+Math.sin(7)*4)*k,427,k,p*8,.5,.5)});[[40,B],[64,C]].forEach(a=>{g.fillStyle=R2;g.fillRect(a[0],200,14,260);
-const h=260*(.85-.4*ph(p,.2,.8));g.fillStyle=a[1];g.fillRect(a[0],460-h,14,h)});Rb(g,.78)},
+const h=260*(.85-.4*ph(p,.2,.8));g.fillStyle=a[1];g.fillRect(a[0],460-h,14,h)});key(g);Rb(g,.78)},
 'night-guess':(g,p)=>{LV(g,p,cm(p,1,1.3,240,427,300,420),{bg:K});
 const m=ph(p,.1,.5);Sm(g,mx(-40,370,ob(m)),mx(300,130,m),30,W,W2);for(let i=0;i<5;i++)Pr(g,95+i*72,585,1.3*ob(p*7-1-i*.8),0)},
 'night-many':(g,p)=>{const q=ph(p,0,.9),k=3.4,x=mx(361,110,q),O=[0,0,.1,0,.8,.05,0];g.fillStyle=K;g.fillRect(0,0,480,854);Ms(g,x,427,k);O.forEach((o,i)=>Pr(g,x+(i-3)*128,427,k,o));Tg(g,x+128,427,82,ph(p,.53,.68));Sm(g,390,120,28,W,W2);Tx(g,'PARTLY OPEN',240,221,34,W,ph(p,.42,.6));Rb(g,.78)},
@@ -87,8 +88,8 @@ const m=ph(p,.1,.5);Sm(g,mx(-40,370,ob(m)),mx(300,130,m),30,W,W2);for(let i=0;i<
  arrow(g,363,280,-1,B);if(w>.45)arrow(g,120,322,1,B);Tx(g,'RESPIRATION',240,109,29,W);Tx(g,'CO₂ OUT',240,155,29,B);
  if(w>.55){Tx(g,'PHOTOSYNTHESIS',240,553,30,Y);Tx(g,'MORE CO₂ IN',240,598,28,B)}Rb(g,.4)},
 'stoma-length-guess':(g,p)=>{const q=ph(p,.06,.92),o=ph(p,.3,.8),L=(45+2*o)*6.4,r=mx(PI/2*.6,PI/2,q);g.fillStyle=N;g.fillRect(0,0,480,854);Pr(g,240,400,6.4,o,0,r);g.save();g.translate(240,400);g.rotate(r);Ln(g,[[150,-L/2],[150,L/2]],Y,5);Ln(g,[[135,-L/2],[165,-L/2]],Y,5);Ln(g,[[135,L/2],[165,L/2]],Y,5);g.restore();Rb(g,.85)},
-'length-readings':(g,p)=>{const a=ph(p,.1,.35),b=ph(p,.5,.8);g.fillStyle=N;g.fillRect(0,0,480,854);Pr(g,240,170,5,0,0,PI/2);Pr(g,240,430,5,1,0,PI/2);Ln(g,[[240-112.5*a,270],[240+112.5*a,270]],Y,5);Ln(g,[[240-117.5*b,560],[240+117.5*b,560]],Y,5);if(a>.95)Tx(g,'45 µm',240,308,32,W);if(b>.95){Tx(g,'47 µm',240,600,32,W);g.setLineDash([6,8]);Ln(g,[[127.5,270],[127.5,560]],I,2);Ln(g,[[352.5,270],[352.5,560]],I,2);g.setLineDash([])}Rb(g,1)},
-'pore-cell-readings':(g,p)=>{const o=ph(p,.27,.39),k=7.4,w=2+10.5*o,pl=(17+5*o)*k,a=ph(p,.04,.14),b=ph(p,.29,.39),c=ph(p,.59,.68),lab=c>.9?'15 µm':b>.9?'22 µm':a>.9&&p<.5?'17 µm':'';g.fillStyle=N;g.fillRect(0,0,480,854);Pr(g,240,400,k,o,0,PI/2);Ln(g,[[240-pl/2,400],[240-pl/2+pl*a,400]],Y,6);Ln(g,[[240-pl/2,386],[240-pl/2,414]],Y,5);if(a>.9)Ln(g,[[240+pl/2,386],[240+pl/2,414]],Y,5);
+'length-readings':(g,p)=>{const a=ph(p,.19,.48),b=ph(p,.5,.70);g.fillStyle=N;g.fillRect(0,0,480,854);Pr(g,240,170,5,0,0,PI/2);Pr(g,240,430,5,1,0,PI/2);Ln(g,[[240-112.5*a,270],[240+112.5*a,270]],Y,5);Ln(g,[[240-117.5*b,560],[240+117.5*b,560]],Y,5);if(a>.95)Tx(g,'45 µm',240,308,32,W);if(b>.95){Tx(g,'47 µm',240,600,32,W);g.setLineDash([6,8]);Ln(g,[[127.5,270],[127.5,560]],I,2);Ln(g,[[352.5,270],[352.5,560]],I,2);g.setLineDash([])}Rb(g,1)},
+'pore-cell-readings':(g,p)=>{const o=ph(p,.33,.39),k=7.4,w=2+10.5*o,pl=(17+5*o)*k,a=ph(p,.04,.17),b=ph(p,.33,.39),c=ph(p,.59,.71),lab=c>.9?'15 µm':b>.9?'22 µm':a>.9&&p<.5?'17 µm':'';g.fillStyle=N;g.fillRect(0,0,480,854);Pr(g,240,400,k,o,0,PI/2);Ln(g,[[240-pl/2,400],[240-pl/2+pl*a,400]],Y,6);Ln(g,[[240-pl/2,386],[240-pl/2,414]],Y,5);if(a>.9)Ln(g,[[240+pl/2,386],[240+pl/2,414]],Y,5);
 const y0=400-w/2*k;if(c>.01)Ln(g,[[240,y0],[240,mx(y0,400-(w/2+15)*k,c)]],Y,6);if(lab)Tx(g,lab,240,180,36,W);Rb(g,1)},
 'fork-landmark':(g,p)=>{PS(g,240,427,7.5,.45,p*8,0,0);SL(g,240,427,70,122,ph(p,.2,.6),p*8);Ins(g,70,122,42*(1+.15*Math.sin(PI*ph(p,.55,.9))));Tg(g,70,122,70,ph(p,.5,.7));Rb(g,.75)},
 'reverse-zoom':(g,p)=>DV(g,1-ph(p,.05,.92),1.3),'sway-return':(g,p)=>LV(g,p,cm(p,1.3,1,299,371,240,427),{sw:.1*Math.sin(2*PI*p)*ph(p,.12,.4),rg:1-ph(p,.1,.4),gd:1-ph(p,.1,.5)}),'orchard-recap-q':(g,p)=>{const q=ph(p,.06,.68),cx=mx(200,280,q),z=1.1;Bg(g,z,cx,427,p*8);Ly(g,z,cx,427,.4,()=>Or(g,p*6));Ly(g,z,cx,427,1,()=>{[[-330,60,.45,4],[-190,40,.55,1],[360,50,.5,2],[190,-30,.65,3],[0,0,1,0]].forEach(n=>{g.save();g.translate(240+n[0],420+n[1]);g.scale(n[2],n[2]);g.translate(-240,-420);Lf(g,.16*Math.sin(2*PI*p+n[3])*(1-ph(p,.46,.64)),0);g.restore()})});Gd(g,84,548,1.5,240,420,1+.4*ph(p,.4,.7),p*8);Rb(g,0)},
