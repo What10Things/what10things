@@ -6026,9 +6026,9 @@
         }
       ],
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-17T13:26:23.549541+00:00",
+      "checked_at": "2026-12-17T14:55:12.343317+00:00",
       "covers_applied_to_youtube": false,
-      "covers_prepared": 26,
+      "covers_prepared": 27,
       "issues": [],
       "records": [
         {
@@ -6057,6 +6057,22 @@
           "sent_at": "2026-12-02T13:03:18.712Z",
           "source_key": "backfill:6b0b551c6deb644351e4504e",
           "status": "sent"
+        },
+        {
+          "attempted_at": "2026-12-17T14:54:54.936000+00:00",
+          "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+          "checked_at": "2026-12-17T14:55:01.013834+00:00",
+          "description": "Two identical hits leave a winning last dart on 170 and a puzzle on 169. Follow the missing point around the board to see why changing the first two scores can't rescue the finish.\n\nWhat10Things original scoring illustration · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things\n\n#Darts #Maths #WorldDartsChampionship #What10Things #Shorts",
+          "due_at": "2026-12-17T19:00:00.000Z",
+          "external_link": null,
+          "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-5f/darts-impossible-169-youtube-short-5f58ffa26627c4e9.mp4",
+          "post_id": "6b23f7c1df6b24cbe648d6f1",
+          "remote_status": "scheduled",
+          "sent_at": null,
+          "source_key": "popup:2026-12-17:darts-impossible-169",
+          "status": "queued",
+          "title": "Why can you finish on 170 in darts but not 169?",
+          "version": 1
         },
         {
           "attempted_at": "2026-12-01T11:14:47.564907+00:00",
@@ -6371,7 +6387,7 @@
         {
           "attempted_at": "2026-12-07T00:23:06.196950+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-17T13:26:20.697987+00:00",
+          "checked_at": "2026-12-17T14:55:03.692739+00:00",
           "description": "What did Leomie Anderson want to do before she stepped onto a catwalk? Explore the British model's earlier ambition in this short animated explainer.\n\n#LeomieAnderson #BritishFashion #Modelling #What10Things #Shorts",
           "due_at": "2026-12-12T13:00:00.000Z",
           "external_link": null,
@@ -6435,9 +6451,9 @@
       ]
     }
   },
-  "generation": 519,
+  "generation": 520,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-17T14:55:09.877650+00:00",
+  "updated_at": "2026-12-17T14:55:12.576152+00:00",
   "writer_id": "ac1e9c4e0bee4809b8e369b8240cb41c"
 }
