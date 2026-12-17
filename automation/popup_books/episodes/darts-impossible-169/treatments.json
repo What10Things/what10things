@@ -35,7 +35,7 @@
   ],
   "selected": "Blueprint Drafting Wire",
   "selection_rationale": "Blueprint wins because it is the supplied house style and its native moves fit the proof. Drafting order lets the board and the argument build in the same sequence. Live annotations let a counter track the points left from 170 to 50 and 49. A shallow exploded ring stack shows that numbered doubles top out at 40 and that the bull sits above them. The square-on lock gives readable totals (60+60+40=160, 60+57=117, 60+57+50=167). It also starts at the wire with a hit in motion, as the opening requires. Isometric Infographic is clear but fixed in angle and static at the open. The macro rig is lively but generic, and it is harder to keep the same orientation.",
-  "hook_research_link": "Supplied observation: InayaFlow public account examples pair a concrete number with a why-question and a line-call puzzle. The selected opening (hook 1) uses 170 versus 169 as the number and a why-question. Hook 3 carries the line-call idea. This is the supplied observation and has not been independently verified. The GB Trends signal (world darts championship tonight, 5K+, +900% at 00:11 on 17 December 2026) justifies timing only. No match, player or result is claimed.",
+  "hook_research_link": "Supplied observation: InayaFlow public account examples pair a concrete number with a why-question and a line-call puzzle. The selected opening (hook 1) uses 170 versus 169 as the number and a why-question. Hook 3 carries the line-call idea. This is the supplied observation and has not been independently verified. The GB Trends signal (world darts championship tonight, 5K+, +400% at 00:11 on 17 December 2026) justifies timing only. No match, player or result is claimed.",
   "hooks": [
     {
       "id": "H1",
@@ -60,7 +60,7 @@
       "chosen": true,
       "research_basis": {
         "source": "2026-12-17 Google GB https://trends.google.com/trending?geo=GB&hours=24 and InayaFlow @what10things public caption sample",
-        "observation": "world darts championship tonight 5K+ (+900%) in previous 24h. A number-first opening and a sports line-call question appeared in the sampled captions. No evidence of organic search rank on TikTok.",
+        "observation": "world darts championship tonight 5K+ (+400%) in previous 24h. A number-first opening and a sports line-call question appeared in the sampled captions. No evidence of organic search rank on TikTok.",
         "application": "Show two treble hits. Use the identical result against 170 and 169. Ask the question aloud before introducing a drawing."
       }
     },

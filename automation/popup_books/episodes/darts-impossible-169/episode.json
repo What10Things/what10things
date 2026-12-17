@@ -1,0 +1,260 @@
+{
+  "publication_date": "2026-12-17",
+  "title": [
+    "Darts",
+    "Why not 169?"
+  ],
+  "hashtags": [
+    "Darts",
+    "Maths",
+    "WorldDartsChampionship"
+  ],
+  "search_phrase": "darts 169 impossible checkout",
+  "dialogue": [
+    [
+      "Why can you finish on a hundred and seventy in darts, but not a hundred and sixty-nine?"
+    ],
+    [
+      "Two sixties leave forty-nine. There's no double for that.",
+      "Start on a hundred and seventy instead and the same two hits leave fifty. That's the bull, right in the middle. It counts as double twenty-five. So that's a finish in one visit, with all three darts."
+    ],
+    [
+      "Hang on. You've only shown me one way that fails. What if I change the first two darts and still finish on the bull?"
+    ],
+    [
+      "Good thing to test. Take fifty off a hundred and sixty-nine. The first two darts would have to make a hundred and nineteen.",
+      "Two sixties make a hundred and twenty, one too many. Drop just one of those sixties to the next biggest score, treble nineteen. That's fifty-seven. Now we've got a hundred and seventeen. We've jumped straight over the number we need."
+    ],
+    [
+      "So a hundred and nineteen simply isn't there. What about ending on an ordinary numbered double instead of the bull? Surely that opens up more routes, doesn't it?"
+    ],
+    [
+      "A numbered double tops out at forty, which is double twenty. Add two sixties and the most you can reach is a hundred and sixty. That's nine short. So we've checked every possible last dart. There's no way to finish on a hundred and sixty-nine in one visit."
+    ],
+    [
+      "Could you at least score a hundred and sixty-nine, even without finishing? Forget the double for a moment, and just count points."
+    ],
+    [
+      "Even then, no. Suppose one dart scores forty-eight or less. Even with two sixties, that's only a hundred and sixty-eight. There's no forty-nine on the board.",
+      "That leaves the bull or the big trebles. We've ruled out the bull. Three trebles would give a multiple of three. A hundred and sixty-eight is one. A hundred and seventy-one is the next. Our number sits between them."
+    ],
+    [
+      "What about order? Would the bull first work on a hundred and seventy, then two trebles, if I flip the sequence?"
+    ],
+    [
+      "You'd still score the same total. Bull first leaves a hundred and twenty for two darts. But look at the last mark. It's in the treble ring. That's the wrong finish. Put the bull last and the same three marks win the leg."
+    ],
+    [
+      "Why does it have to end on a double at all? Why not any dart?"
+    ],
+    [
+      "That's the rule in standard five-oh-one double-out. The last dart has to bring the score to exactly zero on a double. Look at those two circles in the middle. The outer one scores twenty-five. Only the inner one counts as a double, worth fifty."
+    ],
+    [
+      "So is it the odd number that's the problem? A hundred and sixty-nine has that awkward extra one."
+    ],
+    [
+      "An odd score needs something odd before that even finish. Treble nineteen gives you fifty-seven. That leaves a hundred and twelve. With two darts left, the most you can finish on is sixty and the bull. A hundred and ten. Just two short."
+    ],
+    [
+      "What about a hundred and eighty? That's the biggest visit in darts, isn't it?"
+    ],
+    [
+      "It's the biggest score. Three treble twenties. But it isn't a finish, because the last dart is a treble. That narrow ring further out is the double. Same wedge, smaller score. The biggest score and the biggest finish are different things."
+    ],
+    [
+      "Show me a contrast then, something close by. Which nearby totals do finish, and how do they get there?"
+    ],
+    [
+      "A hundred and sixty is treble twenty, treble twenty, double twenty. That's the biggest finish that avoids the bull.",
+      "For a hundred and sixty-four, watch the second mark move two wedges clockwise to treble eighteen. That's fifty-four. The last one goes to the bull. Sixty, fifty-four and fifty. Four more points, with a smaller second score."
+    ],
+    [
+      "Back to those two sixties. What if I change one treble? Does a hundred and sixty-seven finish, then?"
+    ],
+    [
+      "Yes. Treble twenty, treble nineteen, then the bull. Sixty plus fifty-seven plus fifty makes a hundred and sixty-seven. One treble changes, and a finish appears. A hundred and sixty-nine still never does in one visit.",
+      "Which would you want left, 170 or 167?"
+    ]
+  ],
+  "opening_sound": "thud",
+  "closing_question": "Which would you want left, 170 or 167?",
+  "narration": {
+    "provider": "elevenlabs",
+    "status": "pending"
+  },
+  "sound_design": {
+    "version": 1,
+    "delivery": "conversational",
+    "cues": [
+      {
+        "line": "Two sixties leave forty-nine. There's no double for that.",
+        "effect": "click",
+        "offset_seconds": 0.1,
+        "action": "49 remainder appears under two distinct hits"
+      },
+      {
+        "line": "Two sixties make a hundred and twenty, one too many. Drop just one of those sixties to the next biggest score, treble nineteen. That's fifty-seven. Now we've got a hundred and seventeen. We've jumped straight over the number we need.",
+        "effect": "click",
+        "offset_seconds": 0.12,
+        "action": "120 passes the 119 marker"
+      },
+      {
+        "line": "For a hundred and sixty-four, watch the second mark move two wedges clockwise to treble eighteen. That's fifty-four. The last one goes to the bull. Sixty, fifty-four and fifty. Four more points, with a smaller second score.",
+        "effect": "rustle",
+        "offset_seconds": 0.02,
+        "action": "The second mark shifts two wedges clockwise"
+      },
+      {
+        "line": "Yes. Treble twenty, treble nineteen, then the bull. Sixty plus fifty-seven plus fifty makes a hundred and sixty-seven. One treble changes, and a finish appears. A hundred and sixty-nine still never does in one visit.",
+        "effect": "thud",
+        "offset_seconds": 0.18,
+        "action": "First scoring mark lands in the 20 sector"
+      }
+    ]
+  },
+  "youtube_short": {
+    "pair_indices": [
+      0,
+      1,
+      2,
+      8,
+      9
+    ],
+    "title": "Why can you finish on 170 in darts but not 169?",
+    "description": "Two identical hits leave a winning last dart on 170 and a puzzle on 169. Follow the missing point around the board to see why changing the first two scores can't rescue the finish.\n\nWhat10Things original scoring illustration · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+    "hashtags": [
+      "Darts",
+      "Maths",
+      "WorldDartsChampionship"
+    ],
+    "cover": {
+      "headline_lines": [
+        "DARTS",
+        "WHY 169?"
+      ]
+    }
+  },
+  "trend": {
+    "query": "world darts championship tonight",
+    "url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+    "scope": "GB Trends 24h",
+    "observed_metric": "5K+ searches, +400% at 00:11 UTC on 17 December 2026"
+  },
+  "sources": [
+    "https://dartmaths.app/checkouts",
+    "https://dartsnet.com/answers/darts-checkout-chart/",
+    "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+    "https://file.hkdarts.org.hk/league/LeaguePlayingRules-ENG-20200515.pdf",
+    "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts"
+  ],
+  "source_evidence": [
+    {
+      "source": "https://dartmaths.app/checkouts",
+      "turns": [
+        1,
+        3,
+        5,
+        17,
+        19
+      ],
+      "support": "Checkout routes for 170, 167, 164 and 160; 169 has no checkout"
+    },
+    {
+      "source": "https://dartsnet.com/answers/darts-checkout-chart/",
+      "turns": [
+        1,
+        9,
+        17,
+        19
+      ],
+      "support": "Checkout chart routes ending on a double or the bull"
+    },
+    {
+      "source": "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+      "turns": [
+        1,
+        9,
+        11
+      ],
+      "support": "Double-out rule with up to three darts per visit"
+    },
+    {
+      "source": "https://file.hkdarts.org.hk/league/LeaguePlayingRules-ENG-20200515.pdf",
+      "turns": [
+        10,
+        11
+      ],
+      "support": "A leg must end on a double; the inner bull counts as a double"
+    },
+    {
+      "source": "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+      "turns": [
+        4,
+        10,
+        11,
+        14,
+        15
+      ],
+      "support": "Board scoring radii 170, 162, 107, 99, 15.9 and 6.35 mm for double, treble and bull bands"
+    },
+    {
+      "source": "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+      "turns": [
+        6,
+        7,
+        12,
+        13,
+        16,
+        17,
+        18,
+        19
+      ],
+      "support": "Derived from the scoring regions. A score above 48 must be the bull or a treble. Three trebles sum to a multiple of three. A bull would require 119 from two other darts."
+    }
+  ],
+  "bank_credits": {
+    "tiktok": "What10Things original scoring illustration · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+    "youtube_short": "What10Things original scoring illustration · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things"
+  },
+  "visible_bank_ids": {
+    "tiktok": [
+      "commissioned-4a3f4b253c9b5d6a7c8a95922f40a017a8e00167edb16bf9e7a7357b997ada40"
+    ],
+    "youtube_short": [
+      "commissioned-4a3f4b253c9b5d6a7c8a95922f40a017a8e00167edb16bf9e7a7357b997ada40"
+    ]
+  },
+  "editing_trial": "Hold both marks through the 170 to 169 switch. On each actual cut test the first answer at ten seconds, the resulting alternative-route question and the 167 callback without the title.",
+  "role_assignments": {
+    "animation": [
+      "match-diagram-across-cut",
+      "track-the-loose-object"
+    ],
+    "captions": [
+      "complete-closing-choice",
+      "keep-football-terms-together"
+    ],
+    "director": [
+      "visible-first-clue",
+      "show-the-named-evidence",
+      "single-heading-through-fold",
+      "time-the-correcting-action"
+    ],
+    "edit": [
+      "carry-hook-through-payoff"
+    ],
+    "packaging": [
+      "verify-credit-in-posting-cut"
+    ],
+    "script": [
+      "name-the-visible-clue-early"
+    ],
+    "set-design": [
+      "enlarge-the-evidence"
+    ],
+    "sound": [
+      "Record continuous turns. Check the question and reply against the moving marks. Listen independently at each encoded peak, every Short join and every captioned clause. Exclude production notes."
+    ]
+  }
+}
