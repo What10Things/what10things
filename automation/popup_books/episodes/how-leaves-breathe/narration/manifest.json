@@ -35,6 +35,321 @@
           "end_s": 9.614049659863946
         }
       ]
+    },
+    {
+      "generation_id": "HedM5BUvhJm5cId6yuH1",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 46.49535,
+      "request_key": "22ee8d4da331a3f27d8119e47053754cd13e78bab2ed40fc9b2f65e171330195",
+      "audio_sha256": "af34cda94b31ebada893a3fb3439ee892211b961cb18613b8a93ee5feec6968b",
+      "phrases": [
+        {
+          "text": "So if that little pore lets air in, I'd bet nothing comes back out the other way. Am I close?",
+          "start_s": 0,
+          "end_s": 6.7405802721088435
+        }
+      ]
+    },
+    {
+      "generation_id": "GRDVYtQSBOF8Vg8M2gFJ",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 108.48915000000001,
+      "request_key": "999bfa2e3ab0884a3f2abb257ce394bbd48a5f14d84dc6bcd3bcf7cc6d6d9112",
+      "audio_sha256": "ecf06168b85cc10092bca6f5b7f1e56e6a718116d2157db78e7f30001c9ca666",
+      "phrases": [
+        {
+          "text": "Not quite. Carbon dioxide can go in, but water vapour can slip out. Imagine two people passing in a doorway.",
+          "start_s": 0,
+          "end_s": 9.32
+        },
+        {
+          "text": "Look at that doorway from the side. The blue dots are heading into the leaf. The orange ones are leaving it.",
+          "start_s": 9.6,
+          "end_s": 16.40588639455782
+        }
+      ]
+    },
+    {
+      "generation_id": "qANrhsolgMB9PMm0axIF",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 62.99370000000001,
+      "request_key": "6743a4d8ec271a8530e84ffcd4a1d2d759f13e96289fdd88b1ce1c865fef45cf",
+      "audio_sha256": "2bb9bca9f47899ce047fd48a4bf71a6b5feff9bb119597a6a05849b766b2c36d",
+      "phrases": [
+        {
+          "text": "Hang on, what controls that gap, then? Is it just a hole punched through the skin, or is something cleverer going on in there?",
+          "start_s": 0,
+          "end_s": 7.84
+        }
+      ]
+    },
+    {
+      "generation_id": "lVSs3CepejMe4ChDzVRk",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 132.48675000000003,
+      "request_key": "fa7b78730a16d1c873b053ab20eee2dad01d8b08a849b1b674ffd83b6a23e6a0",
+      "audio_sha256": "0e8ad7e7c15d9ea1937a2d8ba9185e989ea37eeb22a917623d69d2717674efd7",
+      "phrases": [
+        {
+          "text": "A pair of kidney-shaped guard cells frames it. You'll often find them on the underside of a leaf. The opening between them is called a stoma.",
+          "start_s": 0,
+          "end_s": 9.84
+        },
+        {
+          "text": "As they fill with water, the two cells bow apart and the gap between them widens. Then it narrows again as they lose water.",
+          "start_s": 9.92,
+          "end_s": 18.96
+        }
+      ]
+    },
+    {
+      "generation_id": "f3q4AoNB7DYCw0sLbIoR",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 59.49405,
+      "request_key": "e6bef8151f97cfac8c6a5efcfcbcedcdbd71fa11e70c63599f45cc846aa96bac",
+      "audio_sha256": "3f1b746071b1fd9f109983cfe192f5d190acea67be1b1c7877148f0badec8ad2",
+      "phrases": [
+        {
+          "text": "I reckon a narrow pore is basically sealed shut. Can we measure a real one on a broad bean leaf and see how wide it is?",
+          "start_s": 0,
+          "end_s": 8.569151700680273
+        }
+      ]
+    },
+    {
+      "generation_id": "gT6C9uXaRUPuutdtw40d",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 143.9856,
+      "request_key": "4a5086685d16476511b2d5bc0489e3565b0300e2ad2863b9c6cd073bb76a9a2a",
+      "audio_sha256": "ead8d2dded197b0609607c0e6a5bc92c5f82b8bbc4a47530cd526f6741229b55",
+      "phrases": [
+        {
+          "text": "Let's put two measurements from a broad bean study on the same scale. The narrow pore was two micrometres wide. The open one was twelve and a half micrometres.",
+          "start_s": 0,
+          "end_s": 11.52
+        },
+        {
+          "text": "Even the one the researchers called closed had a slit. That's one set of measurements, of course. Other leaves can be different.",
+          "start_s": 11.84,
+          "end_s": 19.854049659863946
+        }
+      ]
+    },
+    {
+      "generation_id": "L3QZB8fbSsYBG3fFNrQL",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 58.9941,
+      "request_key": "fa66cc694ed83a3536efc72796e67e581770620077f27d5d3ccaac0fa58a7eb0",
+      "audio_sha256": "bd3853cfe26ec5ff02390be6bda8df895d1af35bfec4b7d94d4fec7f428559a3",
+      "phrases": [
+        {
+          "text": "So it went from two to twelve and a half. That's more than six times as wide. Why not just leave it wide open all day?",
+          "start_s": 0,
+          "end_s": 8.177314965986394
+        }
+      ]
+    },
+    {
+      "generation_id": "81mpSTnJuHbinKqZCXwB",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 138.48615000000004,
+      "request_key": "4f8231537f503a4bc50911dce2d40ffe996521a82a47c52d36b0c4561e855607",
+      "audio_sha256": "996cbb7ff3a608274f1cc1726aca8a123f80eb9138aee82b59293d9267c24c6d",
+      "phrases": [
+        {
+          "text": "Think back to that doorway. While carbon dioxide comes in for photosynthesis, water vapour is slipping out. Opening it wider makes both journeys easier.",
+          "start_s": 0,
+          "end_s": 11.8
+        },
+        {
+          "text": "Watch the space shrink again. The leaf can slow that loss of water, but there's a catch. What happens to the carbon dioxide?",
+          "start_s": 12.16,
+          "end_s": 20.977314965986395
+        }
+      ]
+    },
+    {
+      "generation_id": "TDwcXQAdEFbVLTown0Jw",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 56.9943,
+      "request_key": "a7dd543508b7fd4a46f0de731b5d2ae1fc90723c28caef66d345180c6ae8c59b",
+      "audio_sha256": "461b241829f070afadcdd77d6442034c1f75bb82c98166a8565acaa6b20cb4b8",
+      "phrases": [
+        {
+          "text": "Now if the plant gets properly thirsty, I'd want to keep the water in. So do those two cells squeeze the gap shut?",
+          "start_s": 0,
+          "end_s": 7.942212925170068
+        }
+      ]
+    },
+    {
+      "generation_id": "i7SlJZ56lOEbQFYnax8g",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 136.48635000000002,
+      "request_key": "50f05527816374d6e9a7c00b51c2bde7c0a36cfe5aa20e71f6b2fd7a2a48b6f9",
+      "audio_sha256": "4d0e3682dd02d270aec09277ef373051eb6e42e7251bea7a9bb4b3716a0f67cb",
+      "phrases": [
+        {
+          "text": "They can narrow it. When the plant is short of water, the guard cells can lose water themselves. See how the two sides draw closer together.",
+          "start_s": 0,
+          "end_s": 9.68
+        },
+        {
+          "text": "That holds back some water vapour, but it also limits how much carbon dioxide can come in. The very same gap controls both journeys.",
+          "start_s": 10,
+          "end_s": 19.61894761904762
+        }
+      ]
+    },
+    {
+      "generation_id": "2Acja71sI3GtwrIGOKky",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 53.49465000000001,
+      "request_key": "cea162d6937e484cd7362ae36b0c110953d46d982be3dc3bb4baa106737b7d84",
+      "audio_sha256": "74707b412d11e21243aa3b8aeef00217fb6b56ebcb3687064ab5970f7a647f0a",
+      "phrases": [
+        {
+          "text": "And at night, with no sunlight at all, I'd expect every one of those openings to close completely. Do they?",
+          "start_s": 0,
+          "end_s": 7.524253741496599
+        }
+      ]
+    },
+    {
+      "generation_id": "XeLoJd7NksZ2cGGSyuDg",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 134.48655000000002,
+      "request_key": "0be3e0627887b91d90edfc832156d136026b82540866e67e741aaf6ce3274b7f",
+      "audio_sha256": "25f729703a2183a5039a05c0b869c4c1b1a4856c4dc668db0a7bba1de8f7882e",
+      "phrases": [
+        {
+          "text": "Many do close at night, but some stay partly open. Follow the row under the moon and look for the gap that's still there.",
+          "start_s": 0,
+          "end_s": 8.96
+        },
+        {
+          "text": "Plants respire day and night, releasing carbon dioxide. In enough light, photosynthesis can take in more carbon dioxide than respiration gives out.",
+          "start_s": 9.44,
+          "end_s": 20.324253741496598
+        }
+      ]
+    },
+    {
+      "generation_id": "EYjrx6CazXdxSP9IRZ5G",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 57.994200000000006,
+      "request_key": "0bc0935372b4be3b798427e3b338929146a3293c4328c21ac9854d01a3287bd2",
+      "audio_sha256": "094a980da68cdd531836890253a1a32dad49af63b60d2f92e9a7e07b26902cad",
+      "phrases": [
+        {
+          "text": "So when the pore opens, does the whole thing stretch out much longer too, or is it mostly just the gap that changes?",
+          "start_s": 0,
+          "end_s": 7.84
+        }
+      ]
+    },
+    {
+      "generation_id": "8HNja3sm4lCkQ4xyRSbK",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 130.98690000000002,
+      "request_key": "e56d35866a4667bceeca4c8f92e4cd62fd11d422a626b918320497c933511c3c",
+      "audio_sha256": "fc71146f344ed050b0aa0009eff2a5a7093af9cd6e4688b09a65350b1dd53bf8",
+      "phrases": [
+        {
+          "text": "Look at the whole pair of cells. In that study, the length went from forty-five micrometres to forty-seven. Only two more.",
+          "start_s": 0,
+          "end_s": 9.24
+        },
+        {
+          "text": "The opening itself went from seventeen micrometres long to twenty-two. And the width of each guard cell? Fifteen micrometres in both cases.",
+          "start_s": 9.52,
+          "end_s": 19.540580272108844
+        }
+      ]
+    },
+    {
+      "generation_id": "Y2s4PcGnY8ndjELASsNI",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 54.494550000000004,
+      "request_key": "9e104e16bfe671133133472eb0d871e11d05ed8f231bad4e3ce7cb4e56f2e85d",
+      "audio_sha256": "3bbfbd3b02011c2507934b82b8338b2556e6fac8f513c8a5c3cf69319961bdb8",
+      "phrases": [
+        {
+          "text": "So that vein fork was our landmark all along, wasn't it? Can we follow it back out to the leaf we started on?",
+          "start_s": 0,
+          "end_s": 6.897314965986395
+        }
+      ]
+    },
+    {
+      "generation_id": "5iidDHGWZxqaCbzMokY0",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 116.98830000000002,
+      "request_key": "c64e229b55528c2e02a64c6341593061abff15ea69ec1998ae1b20a38ac2f36e",
+      "audio_sha256": "1bba286a28a2326ba91b5ad896027cd0e2ad1a4ba2c6c270b9ad3b2a1a45e4f1",
+      "phrases": [
+        {
+          "text": "Yes, we'll pull back from the pore, past the paired cells, across the leaf surface, and out to the whole leaflet.",
+          "start_s": 0,
+          "end_s": 8.16
+        },
+        {
+          "text": "There's that fork again. It's right where we left it, even though we can barely make out the spot where the opening was.",
+          "start_s": 8.24,
+          "end_s": 14.890784353741497
+        }
+      ]
+    },
+    {
+      "generation_id": "8qNIbUqE7FkTKeDqz0ht",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 62.493750000000006,
+      "request_key": "4b3cae0949d8352091dabd2ceea5a07a0a5bcb0d1242ebed686a0c8cd5765f08",
+      "audio_sha256": "4cba973894edd4705db4300cf3421ad37db4c5ad9b7dc209e1f8b4a652014af1",
+      "phrases": [
+        {
+          "text": "So when I saw that bean leaf swaying, was that the leaf breathing? Would any of this still happen if it kept perfectly still?",
+          "start_s": 0,
+          "end_s": 8.412417006802722
+        }
+      ]
+    },
+    {
+      "generation_id": "XuczZHiW6bLSJOk2mHJx",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 101.9898,
+      "request_key": "5f4b85a5aa871b12c84124a0cf2b03d1ba0eba95d8e4e73c3579193be9e56b5c",
+      "audio_sha256": "081f9311b10f766230c8782e42574cea55f40d274316376fd3919947c043e56d",
+      "phrases": [
+        {
+          "text": "Yes. The sway isn't a breath. Even on a still leaf, carbon dioxide can pass in and water vapour can pass out through the same tiny opening.",
+          "start_s": 0,
+          "end_s": 11
+        },
+        {
+          "text": "Which would you look at next, a thirsty leaf or a leaf at night?",
+          "start_s": 11.28,
+          "end_s": 15.93568231292517
+        }
+      ]
     }
   ]
 }

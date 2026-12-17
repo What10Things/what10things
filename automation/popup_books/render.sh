@@ -12,28 +12,6 @@ if episode.get('sound_design', {}).get('version') != 1 or not episode.get('youtu
     raise SystemExit('Author the sound cues and choose the complete Shorts pairs before preview')
 PYCODE
 fi
-# Branch-local two-turn verification. Never render or publish an incomplete episode.
-if [[ "${GITHUB_REF_NAME:-}" == "production-review/how-leaves-breathe" ]]; then
-  work=$(mktemp -d)
-  cp -r "episodes/$episode/narration" "$work/narration"
-  python3 - "episodes/$episode/episode.json" "$work/episode.json" <<'PYCODE'
-import json,sys
-e=json.load(open(sys.argv[1]))
-e['dialogue']=e['dialogue'][:2]
-e['sound_design']['cues']=[c for c in e['sound_design']['cues'] if any(c['line'] in turn for turn in e['dialogue'])]
-json.dump(e,open(sys.argv[2],'w'))
-PYCODE
-  state="${XDG_DATA_HOME:-$HOME/.local/share}/what10things-popups"
-  "$state/venv/bin/python" production/elevenlabs_takes.py "$work/episode.json" --out "$work"
-  python3 - "$work/timing.json" <<'PYCODE'
-import json,sys
-t=json.load(open(sys.argv[1]))
-assert len(t['turns'])==2 and t['sound_design']['provider']=='ElevenLabs'
-print('TWO TURN PASS',t['cues'],flush=True)
-PYCODE
-  echo 'AUDITION ONLY - intentionally holding before the full master, no checkpoint'
-  exit 78
-fi
 # Only a historical replay may enter the old synthesizer. Every production
 # preview and every new episode consumes the producer's verified ElevenLabs audio.
 case "$episode" in

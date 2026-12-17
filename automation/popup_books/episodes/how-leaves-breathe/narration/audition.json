@@ -59,5 +59,11 @@
       "Follow the dotted line to the ring beside that vein fork, and we'll dive straight through it to find one."
     ]
   ],
-  "verification": "ElevenLabs Creator active. Official default voices replacement table (https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices) lists both Infinity IDs. Both British library voice IDs confirmed on workspace. One continuous performance per speaker, no additional settings. Only speech in generation prompts. Approved cast retained. This is an audition, not an encoded release review."
+  "verification": "ElevenLabs Creator active. Official default voices replacement table (https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices) lists both Infinity IDs. Both British library voice IDs confirmed on workspace. One continuous performance per speaker, no additional settings. Only speech in generation prompts. Approved cast retained. This is an audition, not an encoded release review.",
+  "runner_check": {
+    "run_id": 50078233259,
+    "job": 154391582632,
+    "head": "f9b50aee2392b4f9278b5ef0c1b123a222df0ccc",
+    "evidence": "TWO TURN PASS on ARM. Three measured phrases at 0.040, 3.416 and 6.856. Deliberate exit 78 before checkpoint. Checkout and Docker file systems each 71 percent used with 46395252736 bytes free. Reused both receipts unchanged."
+  }
 }

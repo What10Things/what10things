@@ -85,7 +85,7 @@
   "closing_question": "Which would you look at next, a thirsty leaf or a leaf at night?",
   "narration": {
     "provider": "elevenlabs",
-    "status": "pending"
+    "status": "recorded"
   },
   "sound_design": {
     "version": 1,
@@ -106,26 +106,26 @@
       {
         "line": "A pair of kidney-shaped guard cells frames it. You'll often find them on the underside of a leaf. The opening between them is called a stoma.",
         "effect": "chime",
-        "offset_seconds": 0.5,
+        "offset_seconds": 1.85,
         "action": "Guard cells label wipes in"
       },
       {
         "line": "Let's put two measurements from a broad bean study on the same scale. The narrow pore was two micrometres wide. The open one was twelve and a half micrometres.",
         "effect": "click",
-        "offset_seconds": 4.4,
+        "offset_seconds": 6.25,
         "action": "Narrow width bar lands on the shared scale"
       },
       {
         "line": "They can narrow it. When the plant is short of water, the guard cells can lose water themselves. See how the two sides draw closer together.",
         "effect": "click",
-        "offset_seconds": 3.0,
+        "offset_seconds": 5.4,
         "action": "Pore narrows while the fork inset stays fixed"
       },
       {
         "line": "Many do close at night, but some stay partly open. Follow the row under the moon and look for the gap that's still there.",
         "effect": "chime",
-        "offset_seconds": 0.1,
-        "action": "Row of pores, one still partly open"
+        "offset_seconds": 5.45,
+        "action": "Gold circle forms around a pore that stays partly open at night."
       },
       {
         "line": "There's that fork again. It's right where we left it, even though we can barely make out the spot where the opening was.",
@@ -136,7 +136,7 @@
       {
         "line": "Which would you look at next, a thirsty leaf or a leaf at night?",
         "effect": "chime",
-        "offset_seconds": 0.1,
+        "offset_seconds": 1.88,
         "action": "Guide looks between the two options"
       }
     ]
@@ -145,6 +145,7 @@
     "pair_indices": [
       0,
       1,
+      2,
       3,
       6,
       9
