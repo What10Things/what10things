@@ -5782,6 +5782,17 @@
       "title": "How the economy evolved: from barter to digital markets",
       "width": 720
     },
+    "items/d13cf119792ea2791939bd29/buffer.json": {
+      "attempted_at": "2026-12-17T14:54:54.936000+00:00",
+      "channel_id": "6b0b5a6c8541f09ecbda7e3a",
+      "description": "Two identical hits leave a winning last dart on 170 and a puzzle on 169. Follow the missing point around the board to see why changing the first two scores can't rescue the finish.\n\nWhat10Things original scoring illustration · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things\n\n#Darts #Maths #WorldDartsChampionship #What10Things #Shorts",
+      "due_at": "2026-12-17T19:00:00+00:00",
+      "media_url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-5f/darts-impossible-169-youtube-short-5f58ffa26627c4e9.mp4",
+      "source_key": "popup:2026-12-17:darts-impossible-169",
+      "status": "confirm_remote",
+      "title": "Why can you finish on 170 in darts but not 169?",
+      "version": 1
+    },
     "items/d13cf119792ea2791939bd29/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-5f/darts-impossible-169-youtube-short-5f58ffa26627c4e9.mp4"
     },
@@ -6387,9 +6398,9 @@
       ]
     }
   },
-  "generation": 514,
+  "generation": 515,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-17T14:54:52.223202+00:00",
+  "updated_at": "2026-12-17T14:54:55.179762+00:00",
   "writer_id": "ac1e9c4e0bee4809b8e369b8240cb41c"
 }
