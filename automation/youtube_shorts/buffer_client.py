@@ -371,7 +371,11 @@ class BufferClient:
                 raise CapacityUnavailable("YouTube already has two posts allocated for that London day")
             limits = self.daily_limit(due_at)
             if limits.get("isAtLimit") or limits.get("scheduled", 0) + limits.get("sent", 0) >= DAILY_CAP:
-                raise CapacityUnavailable("Buffer reports no YouTube publishing capacity on this date")
+                raise CapacityUnavailable(
+                    f"Buffer reports no YouTube publishing capacity for {due_at}. "
+                    f"Limit {limits.get('limit')}, scheduled {limits.get('scheduled')}, "
+                    f"sent {limits.get('sent')}, at limit {limits.get('isAtLimit')}"
+                )
             record = {
                 "version": 1, "source_key": source_key, "channel_id": YOUTUBE_CHANNEL_ID,
                 "media_url": media_url, "title": title, "description": description,

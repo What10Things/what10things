@@ -94,7 +94,7 @@ class ReceiptTests(unittest.TestCase):
             self.client.schedule_short(self.receipt, **INPUT)
         self.client.rows.clear()
         self.client.at_limit = True
-        with self.assertRaises(CapacityUnavailable):
+        with self.assertRaisesRegex(CapacityUnavailable, "Limit 2, scheduled 0, sent 0, at limit True"):
             self.client.schedule_short(self.receipt, **INPUT)
         self.assertEqual(self.client.creates, 0)
         self.assertFalse(self.receipt.exists())

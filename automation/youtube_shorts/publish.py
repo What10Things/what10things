@@ -20,7 +20,7 @@ from urllib.parse import quote, urlsplit
 from urllib.request import Request, HTTPRedirectHandler, build_opener
 import zipfile
 
-from buffer_client import (BufferClient, CapacityUnavailable, YOUTUBE_CHANNEL_ID,
+from buffer_client import (BufferClient, CapacityUnavailable, YOUTUBE_CHANNEL_ID, LONDON,
                            QUEUE_STATUSES, choose_slot, queued_count, save_json)
 from shorts_edit import export_short, probe_media, sha256
 
@@ -32,6 +32,7 @@ API = "https://api.github.com/repos/" + REPOSITORY
 START_DATE = "2026-12-01"
 MAX_PENDING = 8
 BACKFILL_PENDING = 6
+EXTRA_SHORT = "popup:2026-12-17:how-leaves-breathe"
 
 
 class SafeRedirect(HTTPRedirectHandler):
@@ -373,8 +374,7 @@ def refresh_existing(client, state):
 def publish_item(client, state, ready, hour):
     path = record_folder(state, ready["source_key"]) / "buffer.json"
     posts = client.posts()
-    if ready["source_key"] == "popup:2026-12-17:how-leaves-breathe":
-        from buffer_client import LONDON
+    if ready["source_key"] == EXTRA_SHORT:
         first = "popup:2026-12-17:darts-impossible-169"
         previous = load_json(record_folder(state, first) / "buffer.json")
         if not (previous and previous.get("source_key") == first and previous.get("channel_id") == YOUTUBE_CHANNEL_ID
@@ -417,11 +417,19 @@ def run(state, client, github):
         receipt = load_json(record_folder(state, item["source_key"]) / "buffer.json")
         if receipt and receipt.get("post_id"):
             continue
+        # Never roll a missed one-off into the next day or let it block
+        # subsequent productions. Keep pending intents visible for reconciliation.
+        if item["source_key"] == EXTRA_SHORT and datetime.now(LONDON).date().isoformat() > "2026-12-17":
+            if receipt and receipt.get("status") == "confirm_remote":
+                issues.append({"source_key": EXTRA_SHORT, "error": "Check unresolved one-time booking"})
+            continue
         if queued_count(client.posts()) >= MAX_PENDING:
+            print("::warning::No Short booked. Pending queue target reached.", flush=True)
             break
         try:
             publish_item(client, state, prepare_production(github, state, item), 19)
-        except CapacityUnavailable:
+        except CapacityUnavailable as exc:
+            print(f"::warning::Short not booked for {item['source_key']}. {exc}", flush=True)
             break
         except Exception as exc:
             from github_state import RemoteStateError
