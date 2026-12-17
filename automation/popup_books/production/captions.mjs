@@ -24,7 +24,7 @@ export function prepareCaptions(g, cues) {
         const j=second?.j??first.j;
         const ragged=second?Math.abs(first.w-second.w)/max:0.3;
         const boundary=/[.!?;:]$/.test(words[j-1])?0:/,$/.test(words[j-1])?3:9;
-        const split=j<n&&/^(do|does|did|not|the|to|or|and|a|of|is|are|may|were|can|be|your|you|personal|what|been|why|nectar)$/i.test(words[j-1]);
+        const split=j<n&&/^(do|does|did|not|the|to|or|and|a|of|is|are|may|were|can|be|your|you|personal|what|been|why|nectar|double|there['’]s|zero)$/i.test(words[j-1]);
         const cost=best[j].cost+10+boundary*1.8+ragged*6+(split?60:0)+(j-i<3?60:0);
         if(!best[i]||cost<best[i].cost)best[i]={cost,j,page:second?[first.line,second.line]:[first.line]};
       }
