@@ -5798,6 +5798,38 @@
       "title": "Why can you finish on 170 in darts but not 169?",
       "version": 1
     },
+    "items/d13cf119792ea2791939bd29/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-96/darts-impossible-169-96a222f742fec403.png",
+      "bytes": 877305,
+      "headline_lines": [
+        "DARTS",
+        "WHY 169?"
+      ],
+      "height": 1920,
+      "input_hash": "26acb91812612d912fc76f5027f83d480d4bdd916cad98283750e8e17c1d40a0",
+      "label": "",
+      "prepared_at": "2026-12-17T14:55:09.609820+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "96a222f742fec4034098e8f6176c729e0c636e3a18dc1f7132f0e2d9ee15c0cb",
+      "slug": "darts-impossible-169",
+      "source_key": "popup:2026-12-17:darts-impossible-169",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/darts-impossible-169/art.mjs",
+          "ref": "4ee336efde9ebe7a600220861480f5963fc079b4",
+          "sha256": "fbfe961e9296c826a49a3cc0f384fa91bf956e2c825f5ecc480db67b6cc6af51"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "4ee336efde9ebe7a600220861480f5963fc079b4",
+        "run_id": 50081183698,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/d13cf119792ea2791939bd29/host.json": {
       "url": "https://github.com/What10Things/what10things/releases/download/paper-shorts-media-5f/darts-impossible-169-youtube-short-5f58ffa26627c4e9.mp4"
     },
@@ -6403,9 +6435,9 @@
       ]
     }
   },
-  "generation": 518,
+  "generation": 519,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-17T14:55:03.951185+00:00",
+  "updated_at": "2026-12-17T14:55:09.877650+00:00",
   "writer_id": "ac1e9c4e0bee4809b8e369b8240cb41c"
 }
