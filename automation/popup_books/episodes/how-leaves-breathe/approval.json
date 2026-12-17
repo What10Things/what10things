@@ -1,0 +1,44 @@
+{
+  "decision": "release",
+  "run_id": 50082615946,
+  "run_attempt": 1,
+  "head_sha": "31398b3bd88e80fc725b518e5e30534e499970f2",
+  "master_sha256": "25d9e2ad672ea1b69c257fceb5819af970d5789741a4a1a33d306a74335bd3cf",
+  "short_sha256": "5e5fa919605267fc88362bfd34abf88d0e72d86819ad8e1b42bc7af077827bf9",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 1.9,
+        "observed": "A broad bean leaflet sways against blue from frame one. A gold sightline and lens track the vein fork by 1.33 s. At 1.9 s green paired cells flank a dark slit in the lens. Muted, the landmark is clear before the dive."
+      },
+      "explanation": {
+        "at_s": 82.7,
+        "observed": "73.02–84.86 s. At phone width, two round views have a common scale. Gold ticks span the left slit on two micrometres at 79.2 s. The ring shifts and the ticks span the open right pore on twelve and a half at 82.7 s. The revised PORE WIDTHS heading states what is compared without asserting the same specimen. Both views remain separate and readable."
+      },
+      "payoff": {
+        "at_s": 245,
+        "observed": "The moving cluster settles by 235–238 s. At 242.41–247.17 s blue carbon dioxide enters and orange vapour leaves through a single aperture while the leaf is still. Sway and exchange are distinct."
+      },
+      "sound": "Fresh blind listening from 0 to 254.5 s. Florence asks whether the swaying bean leaf is taking in air and Eldrin replies that it is, through openings. The curious question and measured answer are distinct and intelligible. The pacing slows with the sequence of numbers from 179 to 207 s. No clipped words, broken joins or production notes. The delivery at 238–249 s distinguishes the motion from exchange. Master −16.5 LUFS and −1.2 dBTP. Rechecked 17.10–17.20 s on nothing comes back. No audible crackle or overload. The compressed AAC stream matches the original preview, SHA-256 c02aa1efd5abe850030d6f32abb00424b56a76dc614c11bb715c26056a171382.",
+      "captions": "The sway isn't a breath stays together around 238–240 s. No split prohibition or control notes. The complete thirsty leaf or leaf at night choice remains legible on one caption 249.20–253.86 s below the drawing. Source credit in the description.",
+      "warning_disposition": "47.83–55 s holds long enough to identify both guard cells and their opening before they bow. At 73–81.17 s the left ruler develops while both numbers stay legible, then attention moves right. At 200.67–207 s the 22 µm horizontal rule gives way to the 15 µm vertical reading. These are reading holds."
+    },
+    "short": {
+      "hook": {
+        "at_s": 1.9,
+        "observed": "A broad bean leaflet sways against blue from frame one. A gold sightline and lens track the vein fork by 1.33 s. At 1.9 s green paired cells flank a dark slit in the lens. Muted, the landmark is clear before the dive."
+      },
+      "explanation": {
+        "at_s": 82.7,
+        "observed": "73.02–84.86 s. At phone width, two round views have a common scale. Gold ticks span the left slit on two micrometres at 79.2 s. The ring shifts and the ticks span the open right pore on twelve and a half at 82.7 s. The revised PORE WIDTHS heading states what is compared without asserting the same specimen. Both views remain separate and readable."
+      },
+      "payoff": {
+        "at_s": 137.171,
+        "observed": "The canopy stops at 127–130 s. At 134.24–140.91 s the blue and orange streams go opposite ways through the same gap without wind. The sway is incidental."
+      },
+      "sound": "Fresh blind listening from 0 to 146.671 s. Florence's curious question about the swaying bean leaf meets Eldrin's clear yes, through tiny openings in its skin. Distinct conversational voices with comfortable space throughout. No direction notes or clipped joins at 93.11 and 121.44 s. The yes at 130 s responds to the question about a still leaf. Both options are clearly voiced in sequence from 141 s. Short −16.5 LUFS and −1.1 dBTP. Rechecked this export at 116.20–116.30 s on photosynthesis. The word is clear, without audible clipping. The compressed AAC stream matches the original preview, SHA-256 d6df6e785dad1fdd5022a5fde9e46b38b2e4736d8f9211db2c42d121f2643a41.",
+      "captions": "Phone-width captions leave the comparison unobstructed. The sway isn't a breath remains together from 130.42–132.42 s. No split prohibition or control notes. The whole final choice is readable 141.37–146.03 s. Source credit in the description.",
+      "warning_disposition": "47.83–55 s establishes the two guard cells and the opening before the bow. At 73–81.17 s the vertical slits remain side by side as the yellow width marks appear. Attention moves right by 81.57 s. The pause lets viewers compare two small numbers."
+    }
+  }
+}

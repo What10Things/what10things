@@ -1,0 +1,153 @@
+{
+  "series": "what10things-books",
+  "episode": "how-leaves-breathe",
+  "edition": "shorts",
+  "sha256": "5e5fa919605267fc88362bfd34abf88d0e72d86819ad8e1b42bc7af077827bf9",
+  "head_sha": "31398b3bd88e80fc725b518e5e30534e499970f2",
+  "run_id": 50082615946,
+  "decision": "release",
+  "findings": [
+    {
+      "id": "opening",
+      "role": "director",
+      "disposition": "keep",
+      "at_s": 1.9,
+      "observed": "A broad bean leaflet sways against blue from frame one. A gold sightline and lens track the vein fork by 1.33 s. At 1.9 s green paired cells flank a dark slit in the lens. Muted, the landmark is clear before the dive.",
+      "viewer_effect": "The viewer can follow the same vein into the leaf without a title.",
+      "action": "Keep the real movement visible before the explanation."
+    },
+    {
+      "id": "comparison",
+      "role": "animation",
+      "disposition": "keep",
+      "at_s": 82.7,
+      "observed": "73.02–84.86 s. At phone width, two round views have a common scale. Gold ticks span the left slit on two micrometres at 79.2 s. The ring shifts and the ticks span the open right pore on twelve and a half at 82.7 s. The revised PORE WIDTHS heading states what is compared without asserting the same specimen. Both views remain separate and readable.",
+      "viewer_effect": "The gap is directly comparable across both pictures.",
+      "action": "Keep the two views on one scale and reveal the readings in speech order."
+    },
+    {
+      "id": "performance",
+      "role": "sound",
+      "disposition": "keep",
+      "at_s": 116.25,
+      "observed": "Fresh blind listening from 0 to 146.671 s. Florence's curious question about the swaying bean leaf meets Eldrin's clear yes, through tiny openings in its skin. Distinct conversational voices with comfortable space throughout. No direction notes or clipped joins at 93.11 and 121.44 s. The yes at 130 s responds to the question about a still leaf. Both options are clearly voiced in sequence from 141 s. Short −16.5 LUFS and −1.1 dBTP. Rechecked this export at 116.20–116.30 s on photosynthesis. The word is clear, without audible clipping. The compressed AAC stream matches the original preview, SHA-256 d6df6e785dad1fdd5022a5fde9e46b38b2e4736d8f9211db2c42d121f2643a41.",
+      "viewer_effect": "The two voices distinguish prediction from the explanation.",
+      "action": "Keep whole-turn performances and check both sides of every edit."
+    },
+    {
+      "id": "edge",
+      "role": "set-design",
+      "disposition": "improve",
+      "at_s": 82,
+      "observed": "A thin progress rail sits at the right edge.",
+      "viewer_effect": "Platform buttons may cover the rail, though the evidence is clear of it.",
+      "action": "Move the decorative rail inward on the next composition if space allows."
+    },
+    {
+      "id": "moon",
+      "role": "director",
+      "disposition": "improve",
+      "at_s": 107,
+      "observed": "One pore is ringed under the moon. Neighbours retain very fine slits.",
+      "viewer_effect": "A viewer may miss the difference between shut and partly open at phone size. The larger gap is clearly singled out.",
+      "action": "Give the night comparison greater contrast while preserving any residual slit supported by measurements."
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "evidence": "A broad bean leaflet sways against blue from frame one. A gold sightline and lens track the vein fork by 1.33 s. At 1.9 s green paired cells flank a dark slit in the lens. Muted, the landmark is clear before the dive.",
+      "at_s": 1.9
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "evidence": "73.02–84.86 s. At phone width, two round views have a common scale. Gold ticks span the left slit on two micrometres at 79.2 s. The ring shifts and the ticks span the open right pore on twelve and a half at 82.7 s. The revised PORE WIDTHS heading states what is compared without asserting the same specimen. Both views remain separate and readable.",
+      "at_s": 82.7
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "evidence": "The guide names twelve and a half micrometres as the right opening and 12.5 µm are highlighted together. The 2 µm example stays beside it for comparison.",
+      "at_s": 82.7
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "evidence": "Phone-width captions leave the comparison unobstructed. The sway isn't a breath remains together from 130.42–132.42 s. No split prohibition or control notes. The whole final choice is readable 141.37–146.03 s. Source credit in the description.",
+      "at_s": 142.171
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "evidence": "Is that swaying bean leaf taking in air? A broad bean leaflet sways against blue from frame one. A gold sightline and lens track the vein fork by 1.33 s. At 1.9 s green paired cells flank a dark slit in the lens. Muted, the landmark is clear before the dive. At 3.42–6.58 s the guide answers yes, through tiny openings in its skin. The dark gap enlarges in the gold lens by 5.33 s, ahead of the full descent at 9–12 s.",
+      "at_s": 1.9
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "evidence": "Full screen. No page turn or fold."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "not-applicable",
+      "evidence": "No football vocabulary in this film."
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "met",
+      "evidence": "At 55.75 s a narrow slit. The cells begin separating by 56.75 s and visibly bend on bow apart at 57.5 s. The gap is wide at 59.75 s and narrows again by 63.75 s.",
+      "at_s": 57.5
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "evidence": "commissioned-da0bcf0dbecdc036ad8c71028520fd4aab8b3efc905eecf597f38b76ceef0c3a appears at 73.02–84.86 s. The final caption.txt includes What10Things original broad bean illustration · Commissioned editorial illustrations · Project artwork · https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/ in the description.",
+      "at_s": 80
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "met",
+      "evidence": "At 84.65 s the thin left slit remains visible alongside the highlighted right comparison. At 86.19 s the 2 µm slit fills the frame. Both its upright orientation and the yellow transverse ruler match the left example.",
+      "at_s": 84.86
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "met",
+      "evidence": "Fresh blind listening from 0 to 146.671 s. Florence's curious question about the swaying bean leaf meets Eldrin's clear yes, through tiny openings in its skin. Distinct conversational voices with comfortable space throughout. No direction notes or clipped joins at 93.11 and 121.44 s. The yes at 130 s responds to the question about a still leaf. Both options are clearly voiced in sequence from 141 s. The canopy stops at 127–130 s. At 134.24–140.91 s the blue and orange streams go opposite ways through the same gap without wind. The sway is incidental.",
+      "at_s": 137.171
+    },
+    {
+      "id": "track-the-loose-object",
+      "result": "not-applicable",
+      "evidence": "No dropped article or recovery. The moving dots stand for exchange through the leaf."
+    }
+  ],
+  "review_method": "Exact file, fresh reviewer heard opening without title or script then complete soundtrack in order with sampled phone frames. Muted frame inspection, cue and provider manifest check, actual captions and FFmpeg true peak measured per encode.",
+  "limitations": [
+    "Sampled frames, no public playback or age-matched retention for these files."
+  ],
+  "brief_decision": "Keep the existing named-evidence and correction tests. The proposed check on timing fits existing instructions. No wider change justified. Geminids 96/100 concerned script only. Will found the meteor hard to recognise. The original is preserved. Here the leaflet sways in the opening shot.",
+  "hook_review": {
+    "spoken_opening": "Is that swaying bean leaf taking in air?",
+    "first_frame": "A broad bean leaflet sways against blue from frame one. A gold sightline and lens track the vein fork by 1.33 s. At 1.9 s green paired cells flank a dark slit in the lens. Muted, the landmark is clear before the dive.",
+    "listening_evidence": "Fresh blind listening from 0 to 146.671 s. Florence's curious question about the swaying bean leaf meets Eldrin's clear yes, through tiny openings in its skin. Distinct conversational voices with comfortable space throughout. No direction notes or clipped joins at 93.11 and 121.44 s. The yes at 130 s responds to the question about a still leaf. Both options are clearly voiced in sequence from 141 s.",
+    "first_answer": {
+      "at_s": 5.33,
+      "observed": "At 3.42–6.58 s the guide answers yes, through tiny openings in its skin. The dark gap enlarges in the gold lens by 5.33 s, ahead of the full descent at 9–12 s."
+    },
+    "reason_to_stay": {
+      "at_s": 13.3,
+      "observed": "If carbon dioxide can enter, what gets out?"
+    },
+    "payoff": {
+      "at_s": 137.171,
+      "observed": "The canopy stops at 127–130 s. At 134.24–140.91 s the blue and orange streams go opposite ways through the same gap without wind. The sway is incidental."
+    }
+  },
+  "asset_ids": [
+    "commissioned-da0bcf0dbecdc036ad8c71028520fd4aab8b3efc905eecf597f38b76ceef0c3a"
+  ],
+  "style_comparison": "Follow the Fork, styles/flat-space-explainer/STYLE.md. Unlike the benchmark pullout at 1–4 s the camera dives into a moving leaflet at 1–12 s. The cells bow apart at 57.75 s. The earlier slit returns with a measurement at 86 s. The night tracking shot at 104–110 s reveals the exception. The benchmark backs out to the whole plant at 65–69 s. Here the edit returns to a still canopy at 127 s and shows the exchange at 137 s. The magnified cell view recurs but gains a new state or measure."
+}

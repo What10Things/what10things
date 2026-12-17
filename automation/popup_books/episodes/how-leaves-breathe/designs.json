@@ -1,0 +1,28 @@
+{
+  "designs": [
+    {
+      "label": "Twin lenses",
+      "file": "view0.png",
+      "view": "Two pores in one field seen side by side",
+      "source": "What10Things original broad bean illustration",
+      "license": "Project artwork",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/"
+    },
+    {
+      "label": "Two strips of skin",
+      "file": "view1.png",
+      "view": "Stacked skin samples with width callouts",
+      "source": "What10Things original broad bean illustration",
+      "license": "Project artwork",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/"
+    },
+    {
+      "label": "Measure the gap",
+      "file": "view2.png",
+      "view": "End-on ruler through horizontal pores",
+      "source": "What10Things original broad bean illustration",
+      "license": "Project artwork",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/"
+    }
+  ]
+}

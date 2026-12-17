@@ -1,0 +1,362 @@
+{
+  "stage": "treatment",
+  "brief": {
+    "slug": "how-leaves-breathe",
+    "market": "UK",
+    "date": "2026-12-17",
+    "type": "new daily episode, evergreen, no trend claim",
+    "format": "Scale Zoom Explainer",
+    "canvas": "full-bleed portrait, 480x853 logical px, captions below y640",
+    "editions": {
+      "tiktok": "240-300s, target 270s",
+      "short": "61-175s, target about 140s, built only from complete ordered question/answer pairs lifted from the same TikTok speech"
+    },
+    "voices": "two UK conversational voices: an Asker and the lens-eyed Guide. ElevenLabs casting direction was not supplied, so ask the producer for it before casting. The brief records only that the original delivery was found jolted, so the plan paces the speech to one continuous camera move and leaves delivery notes to that direction."
+  },
+  "treatments": [
+    {
+      "title": "Follow the Fork",
+      "style_path": "styles/flat-space-explainer/STYLE.md",
+      "style_revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "narrative_path": "One broad bean leaflet sways in a breeze. The Asker asks whether it is taking in air. The Guide fires a dotted sightline to a yellow ring beside a fixed vein fork. We dive through the ring to a breathing pore. The puzzle follows: letting CO2 in also lets water vapour out. Two real readings show the pore narrow and open. Water stress and night come next. A reverse zoom along the same fork returns to the swaying leaflet.",
+      "subject_fit": "Best fit. The vein fork is a real landmark the viewer can follow from leaf to gas exchange and back, which the brief asks for. It carries the hook, the proof and the return.",
+      "shot_plan": [
+        "Full-frame leaflet sway",
+        "Guide enters and fires the sightline",
+        "Ring locks beside the fork",
+        "Log-space dive to one pore",
+        "Guard-cell close-up",
+        "Narrow and open readings side by side on one ruler",
+        "Two-way gas marks",
+        "Water-stress narrowing",
+        "Reverse zoom to the matching sway"
+      ],
+      "camera": "One continuous log-space zoom with the parallax fractions from the style: field ribbon, subject and guide on separate layers. Every push starts on a breath or phrase end and settles before the next clause, so the speech never lands mid-move. The camera follows the cause: it moves to the cells as they fill, not before.",
+      "action": "The leaflet tips in the breeze and shows its paler underside. The guide's lens widens. Sightline dots pop out one by one and stream to the ring. The ring springs and locks. The paired cells bow apart as they fill, hold, then relax.",
+      "sound": "Quiet foley for visible events only: lens servo, dot blips, a ring-lock click with a short bell, a soft leaf rustle, a low swell as the cells fill. A held half-beat of near-silence before the pore opens. Marimba lead on the leaf, bells at the smallest scale.",
+      "payoff": "A viewer sees the same paired cells open wider and relax around a pore that stays visible even in the narrow reading, then returns to the original swaying leaflet with the fork where it started."
+    },
+    {
+      "title": "Day Shift, Night Shift",
+      "style_path": "styles/flat-space-explainer/STYLE.md",
+      "style_revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "narrative_path": "Open on the leaflet at dusk-to-day light. The question is whether leaves keep working at night. The story runs through respiration day and night against net carbon uptake in enough light, and many pores closing at night.",
+      "subject_fit": "Strong curiosity, but it needs a ground-colour change and several carefully hedged claims, because not all plants fully shut at night. The core puzzle of CO2 in and water out arrives late, and the pore data feels like an add-on.",
+      "shot_plan": [
+        "Leaflet under a day ground",
+        "Ground changes once to night and returns",
+        "Pore seen at two lighting states",
+        "Respiration versus uptake diagram on the leaf",
+        "Return to the leaflet"
+      ],
+      "camera": "A slow push with a 2-5% creep through the ring, then a pull-back along the fork. The one ground change is the only dramatic move.",
+      "action": "A sun-yellow ring sits on the leaflet. The pore narrows as the ground darkens. Symbolic marks move out and in.",
+      "sound": "Warm nylon guitar by day, bowed pad by night, a clock-like tick only for the visible ground change.",
+      "payoff": "A narrowing pore at night with a hedge. Strong, but the evidence is less concrete than the measured open/narrow pair."
+    },
+    {
+      "title": "Two Readings, One Ruler",
+      "style_path": "styles/flat-space-explainer/STYLE.md",
+      "style_revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "narrative_path": "Open on the leaflet, dive quickly to one pore, then spend most of the film on the two Vicia faba readings: 45 and 47 µm stoma length, 17 and 22 µm pore length, 2 and 12.5 µm pore width, 15 µm cell width each. Finish by returning to the leaf.",
+      "subject_fit": "Accurate and tidy, but the film becomes a measurement lecture. It has a weaker leaf-to-gas story and a thin return to the sway.",
+      "shot_plan": [
+        "Dive",
+        "Ruler laid across the narrow reading",
+        "Ruler across the open reading",
+        "Side-by-side on one scale",
+        "Return"
+      ],
+      "camera": "Mostly slow pushes with a magnifier inset to read each number.",
+      "action": "The ruler draws, the pore opens, and the numbers roll and land.",
+      "sound": "Soft ticks as numbers land, glockenspiel accents, minimal foley.",
+      "payoff": "Both readings compared on one ruler. Clear, but the viewer gets little cause-and-effect or reason to keep watching."
+    }
+  ],
+  "selected": "Follow the Fork",
+  "rationale": "Follow the Fork is the only path that meets the brief's whole arc in one continuous move: ordinary leaf in motion, tiny openings in the skin by 10s, the CO2-in/water-out puzzle, and one real landmark followed from plant to gas exchange and back. It also keeps the zoom continuous, which suits the feedback that the original motion worked but the narration jolted. The two readings sit in the middle as proof rather than the whole film, and the night and water-stress facts get one hedged beat instead of carrying the story.",
+  "hooks": [
+    {
+      "id": "H1",
+      "first_picture": "A broad bean leaflet fills the frame, swaying in a breeze. At about 1.4s the tip lifts and shows the paler underside.",
+      "opening_question": "Is that swaying bean leaf taking in air?",
+      "audio_cue": "Soft leaf rustle, then a single plucked marimba note on the underside reveal.",
+      "clue_by_2s": "The guide's lens widens and a dotted sightline fires to a yellow ring beside the vein fork on the underside. A muted viewer can infer that something is marked on the leaf and that we are about to enter it.",
+      "proof_by_5s": "In the same picture, the ring locks and we dive through it. The fork stays in the corner inset as our landmark, and a pore appears at the centre.",
+      "answer_by_10s": "Yes, through tiny openings in its skin.",
+      "promised_visible_payoff": "The same paired cells bow apart, fill, and relax around the pore, with CO2 marks in and water-vapour marks out.",
+      "scores": {
+        "scroll_stop": 22,
+        "curiosity": 17,
+        "visual_clarity": 18,
+        "uk_relevance": 13,
+        "payoff": 13,
+        "originality": 4,
+        "total": 87
+      },
+      "research_basis": {
+        "date": "2026-12-17",
+        "source": "17 Dec 2026 InayaFlow @what10things public caption sample and owner-reviewed leaf-extended.mp4, SHA256 57b1b9f0dffbe59ecb4e7198565cd01409f018a29cf4a55f1931b5d501211178",
+        "observation": "The sample suggests questions that carry concrete details. No inference is made about speech performance.",
+        "application": "The opening question names a specific leaf (broad bean), a motion (swaying) and an action (taking in air) in the first spoken line."
+      },
+      "line": "Is that swaying bean leaf taking in air?",
+      "picture": "A broad bean leaflet fills the frame, swaying in a breeze. At about 1.4s the tip lifts and shows the paler underside.",
+      "payoff": "The same paired cells bow apart, fill, and relax around the pore, with CO2 marks in and water-vapour marks out.",
+      "chosen": true
+    },
+    {
+      "id": "H2",
+      "first_picture": "A broad bean leaflet sways in the wind. The guide peeks from behind the vein fork.",
+      "opening_question": "This bean leaf is just swaying in the breeze, so how does it get its CO2?",
+      "audio_cue": "Gentle wind bed with a vibraphone swell as the guide appears.",
+      "clue_by_2s": "The sightline fires from the guide to a yellow ring on the underside.",
+      "proof_by_5s": "The dive passes through the ring to a pore, with the fork kept in the inset.",
+      "answer_by_10s": "Through tiny openings in the skin.",
+      "promised_visible_payoff": "A narrow reading and an open reading of the same kind of pore on one ruler.",
+      "scores": {
+        "scroll_stop": 20,
+        "curiosity": 18,
+        "visual_clarity": 17,
+        "uk_relevance": 13,
+        "payoff": 14,
+        "originality": 4,
+        "total": 86
+      },
+      "line": "This bean leaf is just swaying in the breeze, so how does it get its CO2?",
+      "picture": "A broad bean leaflet sways in the wind. The guide peeks from behind the vein fork.",
+      "payoff": "A narrow reading and an open reading of the same kind of pore on one ruler.",
+      "chosen": false
+    },
+    {
+      "id": "H3",
+      "first_picture": "A broad bean leaflet sways in warm light with a faint heat shimmer drawn as flat ring shapes.",
+      "opening_question": "Why does a swaying bean leaf lose water on a warm day?",
+      "audio_cue": "Dry leaf rustle with a single triangle ping on the ring lock.",
+      "clue_by_2s": "The ring appears on the underside and the guide's eye narrows to focus.",
+      "proof_by_5s": "The dive reaches the pore with a coral vapour mark leaving it.",
+      "answer_by_10s": "It leaks through tiny openings in the skin.",
+      "promised_visible_payoff": "The trade-off, CO2 in and water vapour out, shown through one opening.",
+      "scores": {
+        "scroll_stop": 19,
+        "curiosity": 18,
+        "visual_clarity": 16,
+        "uk_relevance": 14,
+        "payoff": 13,
+        "originality": 4,
+        "total": 84
+      },
+      "line": "Why does a swaying bean leaf lose water on a warm day?",
+      "picture": "A broad bean leaflet sways in warm light with a faint heat shimmer drawn as flat ring shapes.",
+      "payoff": "The trade-off, CO2 in and water vapour out, shown through one opening.",
+      "chosen": false
+    },
+    {
+      "id": "H4",
+      "first_picture": "A bean leaflet sways. The ground slowly shifts toward a darker navy.",
+      "opening_question": "Does that swaying leaf keep breathing at night?",
+      "audio_cue": "A low bowed pad that swells with the darkening ground.",
+      "clue_by_2s": "The ring locks on the underside.",
+      "proof_by_5s": "The dive reaches a pore that narrows as the ground darkens.",
+      "answer_by_10s": "Tiny openings in its skin narrow, with a hedge that many close but not all plants fully shut.",
+      "promised_visible_payoff": "A narrowing pore, with the hedge stated.",
+      "scores": {
+        "scroll_stop": 18,
+        "curiosity": 17,
+        "visual_clarity": 15,
+        "uk_relevance": 11,
+        "payoff": 11,
+        "originality": 4,
+        "total": 76
+      },
+      "line": "Does that swaying leaf keep breathing at night?",
+      "picture": "A bean leaflet sways. The ground slowly shifts toward a darker navy.",
+      "payoff": "A narrowing pore, with the hedge stated.",
+      "chosen": false
+    },
+    {
+      "id": "H5",
+      "first_picture": "A close view of a bean leaflet's vein fork, swaying in the wind.",
+      "opening_question": "What is hiding on the underside of this swaying leaf?",
+      "audio_cue": "Quick servo whirr as the guide's lens focuses on the fork.",
+      "clue_by_2s": "The ring locks next to the fork.",
+      "proof_by_5s": "The dive begins and the pore appears.",
+      "answer_by_10s": "Tiny openings in its skin.",
+      "promised_visible_payoff": "The paired cells bowing apart.",
+      "scores": {
+        "scroll_stop": 20,
+        "curiosity": 15,
+        "visual_clarity": 19,
+        "uk_relevance": 11,
+        "payoff": 13,
+        "originality": 3,
+        "total": 81
+      },
+      "line": "What is hiding on the underside of this swaying leaf?",
+      "picture": "A close view of a bean leaflet's vein fork, swaying in the wind.",
+      "payoff": "The paired cells bowing apart.",
+      "chosen": false
+    }
+  ],
+  "selected_hook": {
+    "id": "H1",
+    "title": "Is that swaying bean leaf taking in air?",
+    "original_spoken_question": "Is that swaying bean leaf taking in air?",
+    "first_visible_action": "The leaflet sways, the underside shows at about 1.4s, the guide fires the sightline and the ring locks by 2s, and the dive passes through the ring by 5s.",
+    "first_answer": "Yes, through tiny openings in its skin (by 10s).",
+    "question_left_open": "If the leaf lets air in, what else gets out?",
+    "promised_payoff": "The paired cells bow apart as they fill, revealing two-way exchange of CO2 in and water vapour out, before they relax.",
+    "research_basis": {
+      "date": "2026-12-17",
+      "source": "17 Dec 2026 InayaFlow @what10things public caption sample and owner-reviewed leaf-extended.mp4, SHA256 57b1b9f0dffbe59ecb4e7198565cd01409f018a29cf4a55f1931b5d501211178",
+      "observation": "The sample suggests questions that carry concrete details. No inference is made about speech performance.",
+      "application": "The opening question names a specific leaf (broad bean), a motion (swaying) and an action (taking in air) in the first spoken line."
+    }
+  },
+  "storyboard": [
+    {
+      "time": "0-10s (TikTok), included in Short",
+      "action": "The bean leaflet sways. The underside shows at about 1.4s. The guide enters with its lens widening. Dots pop out one by one to the yellow ring beside the vein fork, which locks with a spring. The dive passes through the ring to one breathing pore.",
+      "camera": "Full-frame sway, a small push, then the log-space dive through the ring. The fork is held in a fixed corner inset from here on.",
+      "voice_cue": "Asker, from 0.2s: 'Is that swaying bean leaf taking in air?' Guide, by about 8-9s: 'Yes, through tiny openings in its skin.'",
+      "sound": "Leaf rustle, a servo whirr, rising dot blips, a ring-lock click and short bell. No music bed under the question.",
+      "avoid": "No title card. No labels or named terms before the spoken cue. Do not start the dive mid-clause."
+    },
+    {
+      "time": "10-32s (TikTok), first half in Short",
+      "action": "The pore is shown relaxed. The puzzle: to get CO2 in, the leaf must also let water vapour out. A coral mark drifts out beside a blue mark coming in.",
+      "camera": "A slow push with a 2-5% creep, holding as the clause lands.",
+      "voice_cue": "Asker: what else gets out? Guide answers with the trade-off.",
+      "sound": "Near-silence, then marimba on each mark. Foley only for visible events.",
+      "avoid": "No invented count or timescale for the marks. Say they are symbolic and sped up."
+    },
+    {
+      "time": "32-70s (TikTok), included in Short",
+      "action": "The paired kidney-shaped guard cells are named on cue. The camera shifts to show them often on the underside, with the fork inset still visible.",
+      "camera": "Frame within frame: a magnifier inset ties the cells back to the fork landmark.",
+      "voice_cue": "The label 'guard cells' appears only as the phrase is spoken, stays through the clause, and is legible at phone width.",
+      "sound": "Soft bell on the label wipe, a low swell as the cells begin to fill.",
+      "avoid": "Keep the label on screen through the whole clause, then cut to the resulting state."
+    },
+    {
+      "time": "70-118s (TikTok), included in Short",
+      "action": "Two real Vicia faba readings are shown on one ruler. Close-up of the narrow pore: width 2 µm. Close-up of the open pore: width 12.5 µm. Then a wide shot with both side by side: stoma length 45 and 47 µm, pore length 17 and 22 µm, cell width 15 each.",
+      "camera": "Push in to read each number on the close-up, then pull back to the wide shot so totals can be checked against the shared ruler. One label or number per screen.",
+      "voice_cue": "The Guide gives the narrow reading before the open reading, matching the order of the frames. The narrow reading keeps a visible slit: no absolute seal.",
+      "sound": "Soft ticks as numbers roll and land, glockenspiel accent on the open reading.",
+      "avoid": "Do not generalise these numbers to all leaves. State they are one study's observed readings from broad bean."
+    },
+    {
+      "time": "118-158s (TikTok), included in Short",
+      "action": "The same paired cells bow apart as they fill, and the pore opens wider. Blue CO2 marks stream in and cream-coral water-vapour marks stream out, then the cells relax.",
+      "camera": "Tracking with the flow while pulling out slightly. The camera follows the cause: it moves as the cells fill, not before.",
+      "voice_cue": "Asker and Guide trade one question and answer on the two-way flow.",
+      "sound": "A low swell as the cells fill, soft puffs as marks pass, a held half-beat before they relax.",
+      "avoid": "No breathing lungs and no suction. The marks are symbolic, sped up, and there is no count."
+    },
+    {
+      "time": "158-205s (TikTok), one pair in Short",
+      "action": "Water stress narrows the pore, while the cells stay paired. Then a night beat: many pores close at night, not all plants fully shut. Respiration happens by day and night, but in enough light the net effect is carbon uptake.",
+      "camera": "A slow push through the ring to a single pore. One ground change at most, returning at once.",
+      "voice_cue": "Guide uses hedged wording: 'many' close, not 'all'.",
+      "sound": "Quiet pad at night, nylon guitar on return to day.",
+      "avoid": "No claim that all plants fully shut at night. Stay with the UF, UCL and Nottingham wording."
+    },
+    {
+      "time": "205-240s (TikTok), included in Short",
+      "action": "Reverse zoom along the same fork: pore, cells, leaf surface, leaflet, orchard row. The field ribbon runs with the camera.",
+      "camera": "Pull back through the rings, logarithmically.",
+      "voice_cue": "Asker: 'So that fork was our way back?'",
+      "sound": "Whoosh through rings, marimba returning on the leaf.",
+      "avoid": "Do not cut hard inside the zoom."
+    },
+    {
+      "time": "240-262s (TikTok), included in Short",
+      "action": "The leaflet is back in the same sway phase as at 0s, with the fork in the same place.",
+      "camera": "Match back to the original frame, then settle.",
+      "voice_cue": "Guide recaps: tiny openings in the skin, CO2 in, water vapour out.",
+      "sound": "The opening rustle returns.",
+      "avoid": "No new facts in the recap."
+    },
+    {
+      "time": "262-270s (TikTok), ending in Short",
+      "action": "Closing choice with credits shown. The credit card names the four sources with their URLs.",
+      "camera": "Locked, with the instrument in the bottom right.",
+      "voice_cue": "One viewer choice, each option a complete phrase on one caption card.",
+      "sound": "A single soft bell.",
+      "avoid": "No orphaned one or two words finishing the choice. The art is original, so no bank-asset credits are needed, but all four source URLs go in the posting caption."
+    }
+  ],
+  "instruction_checks": [
+    {
+      "id": "visible-first-clue",
+      "plan": "The visible change (the underside reveal) lands at about 1.4s and the ring locks by 2s. A muted viewer can infer a marked spot on a moving leaf and a dive into it."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "plan": "The 2 and 12.5 µm widths are read on close-ups, then the wide shot confirms both readings and the shared 45/47 µm lengths on one scale."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "plan": "The 'guard cells' label and the named pore appear on their spoken cue and stay through the clause. Match one caption clause to a frame in each edition."
+    },
+    {
+      "id": "complete-closing-choice",
+      "plan": "Each closing option is a complete phrase on its own caption card, checked at phone size with credits showing."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "plan": "Cover the title, play the first two seconds: the leaflet sways, the question names it, and the first visible answer is the ring locking."
+    },
+    {
+      "id": "single-heading-through-fold",
+      "plan": "Only one heading is on screen through the zoom transitions, with the shared caption legible before, during and after."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "plan": "Not applicable to this topic. The same rule is applied to the decisive phrase ('guard cells', 'water vapour') so it is never split over caption cards."
+    },
+    {
+      "id": "time-the-correcting-action",
+      "plan": "Not applicable: no wrong item is replaced."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "plan": "No bank assets are used. Source URLs go into caption.txt and onto the end card, and will be checked on a decoded phone-size frame."
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "plan": "The two pore readings keep the same cell order and bow direction around the fixed fork reference on each side of the close-up cut."
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "plan": "The selected hook (H1) feeds the writer, director and sound lead: the original question, the first visible action and the promised payoff. The leftover question after the first answer is 'what else gets out?', and the paired-cell payoff appears in both cuts."
+    },
+    {
+      "id": "track-the-loose-object",
+      "plan": "Not applicable: no object leaves a hand."
+    }
+  ],
+  "source_notes": [
+    {
+      "source": "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html",
+      "use": "Paired kidney-shaped guard cells, often on the underside, fuller when open, water stress narrows, many close at night."
+    },
+    {
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/",
+      "use": "Table 1, Vicia faba observed narrow/open readings: stoma length 45/47 µm, pore length 17/22 µm, pore width 2/12.5 µm, cell width 15 µm each. Both readings are drawn on the same scale with no absolute seal."
+    },
+    {
+      "source": "https://www.ucl.ac.uk/engage/case-studies/2023/feb/it-true-plants-release-co2-during-night-and-i-should-not-have-one-my-room",
+      "use": "Respiration occurs day and night, while net carbon uptake happens in sufficient light."
+    },
+    {
+      "source": "https://www.nottingham.ac.uk/news/wheat-night-research",
+      "use": "Basis for avoiding the claim that all plants fully shut at night."
+    }
+  ],
+  "interpretation_notes": [
+    "'Keep both titles hidden for first viewing' is read as: no title card, and neither named proof label (guard cells, pore) appears before its spoken cue. If the brief meant the two edition titles, the same rule holds.",
+    "Animated gas marks are symbolic and sped up, with no invented time or count."
+  ]
+}

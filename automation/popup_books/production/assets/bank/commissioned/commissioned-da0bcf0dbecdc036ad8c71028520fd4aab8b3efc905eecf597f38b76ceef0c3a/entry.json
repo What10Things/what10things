@@ -1,0 +1,24 @@
+{
+  "title": "Twin lenses",
+  "view": "Two pores in one field seen side by side",
+  "kind": "scene",
+  "width": 1080,
+  "height": 1920,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "stomata broad bean guard cells pore opens",
+    "Two pores in one field seen side by side",
+    "Compare the same pore from a 2 micrometre slit to 12.5 micrometres as the two guard cells bow apart, on a common scale.",
+    "two guard cells",
+    "both widths on one scale",
+    "visible pore space"
+  ],
+  "source": "What10Things original broad bean illustration",
+  "license": "Project artwork",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/",
+  "id": "commissioned-da0bcf0dbecdc036ad8c71028520fd4aab8b3efc905eecf597f38b76ceef0c3a",
+  "sha256": "da0bcf0dbecdc036ad8c71028520fd4aab8b3efc905eecf597f38b76ceef0c3a",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-da0bcf0dbecdc036ad8c71028520fd4aab8b3efc905eecf597f38b76ceef0c3a/art.png"
+}

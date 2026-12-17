@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "leaf-sways",
+      "at": [
+        0,
+        0
+      ],
+      "line": "Is that swaying bean leaf taking in air?",
+      "kind": "illustration",
+      "action": "The leaflet tilts, the yellow guide sights along the vein and a magnifier shows a pore before two seconds.",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "hook"
+    },
+    {
+      "id": "ring-locks",
+      "at": [
+        1,
+        0
+      ],
+      "line": "Yes, through tiny openings in its skin.",
+      "kind": "illustration",
+      "action": "The magnifier stays anchored on the vein branch through the answering voice as the camera follows it.",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "clue"
+    },
+    {
+      "id": "dive-ring",
+      "at": [
+        1,
+        1
+      ],
+      "line": "Follow the dotted line to the ring beside that vein fork, and we'll dive straight through it to find one.",
+      "kind": "illustration",
+      "action": "Log-space dive through the ring to one pore; fork inset settles in the corner",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "clue"
+    },
+    {
+      "id": "one-way-guess",
+      "at": [
+        2,
+        0
+      ],
+      "line": "So if that little pore lets air in, I'd bet nothing comes back out the other way. Am I close?",
+      "kind": "illustration",
+      "action": "Blue marks stream into the pore; a coral mark begins to poke out at the end",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "doorway-swap",
+      "at": [
+        3,
+        0
+      ],
+      "line": "Not quite. Carbon dioxide can go in, but water vapour can slip out. Imagine two people passing in a doorway.",
+      "kind": "illustration",
+      "action": "Blue marks go in while coral marks slip out; camera tracks the flow and pulls out",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "water-cost",
+      "at": [
+        3,
+        1
+      ],
+      "line": "Look at that doorway from the side. The blue dots are heading into the leaf. The orange ones are leaving it.",
+      "kind": "illustration",
+      "action": "Tilting section view: marks cross the gap while a water bar drops",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "plain-hole",
+      "at": [
+        4,
+        0
+      ],
+      "line": "Hang on, what controls that gap, then? Is it just a hole punched through the skin, or is something cleverer going on in there?",
+      "kind": "illustration",
+      "action": "Camera pans across skin cells to a plain hole; the rim turns mint at the end",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "guard-cells",
+      "at": [
+        5,
+        0
+      ],
+      "line": "A pair of kidney-shaped guard cells frames it. You'll often find them on the underside of a leaf. The opening between them is called a stoma.",
+      "kind": "illustration",
+      "action": "Label wipes in on the words guard cells and stays through the clause; fork inset in the corner",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "cells-bow",
+      "at": [
+        5,
+        1
+      ],
+      "line": "As they fill with water, the two cells bow apart and the gap between them widens. Then it narrows again as they lose water.",
+      "kind": "illustration",
+      "action": "Paired cells bow apart as they fill, hold, then relax; camera pushes with the fill",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "measure-guess",
+      "at": [
+        6,
+        0
+      ],
+      "line": "I reckon a narrow pore is basically sealed shut. Can we measure a real one on a broad bean leaf and see how wide it is?",
+      "kind": "illustration",
+      "action": "Yellow callipers close on the narrow slit and leave a visible gap",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "width-proof",
+      "at": [
+        7,
+        0
+      ],
+      "line": "Let's put two measurements from a broad bean study on the same scale. The narrow pore was two micrometres wide. The open one was twelve and a half micrometres.",
+      "kind": "illustration",
+      "assetChoice": "bean-pore",
+      "action": "Commissioned twin views; width bars trace narrow two then open twelve and a half on one scale",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "slit-remains",
+      "at": [
+        7,
+        1
+      ],
+      "line": "Even the one the researchers called closed had a slit. That's one set of measurements, of course. Other leaves can be different.",
+      "kind": "illustration",
+      "action": "Close-up of the narrow slit over a dim open outline, then pull back",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "other-traffic",
+      "at": [
+        8,
+        0
+      ],
+      "line": "So it went from two to twelve and a half. That's more than six times as wide. Why not just leave it wide open all day?",
+      "kind": "illustration",
+      "action": "Opening wider than six narrow slits. Blue and orange marks reveal the trade-off.",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "same-gap",
+      "at": [
+        9,
+        0
+      ],
+      "line": "Think back to that doorway. While carbon dioxide comes in for photosynthesis, water vapour is slipping out. Opening it wider makes both journeys easier.",
+      "kind": "illustration",
+      "action": "Both mark streams share the gap while the camera tracks along and pulls out",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "fill-relax",
+      "at": [
+        9,
+        1
+      ],
+      "line": "Watch the space shrink again. The leaf can slow that loss of water, but there's a catch. What happens to the carbon dioxide?",
+      "kind": "illustration",
+      "action": "The gap turns sideways, narrows and slows both streams.",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "thirsty-guess",
+      "at": [
+        10,
+        0
+      ],
+      "line": "Now if the plant gets properly thirsty, I'd want to keep the water in. So do those two cells squeeze the gap shut?",
+      "kind": "illustration",
+      "action": "Low angle: leaflet droops under a hot sun while water drops thin out",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "stress-narrows",
+      "at": [
+        11,
+        0
+      ],
+      "line": "They can narrow it. When the plant is short of water, the guard cells can lose water themselves. See how the two sides draw closer together.",
+      "kind": "illustration",
+      "action": "Pore holds open through the prediction, then narrows on the word narrows; fork inset fixed",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "trade-off",
+      "at": [
+        11,
+        1
+      ],
+      "line": "That holds back some water vapour, but it also limits how much carbon dioxide can come in. The very same gap controls both journeys.",
+      "kind": "illustration",
+      "action": "Camera tracks a row of narrowed pores with sparse marks while both gas bars fall",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "night-guess",
+      "at": [
+        12,
+        0
+      ],
+      "line": "And at night, with no sunlight at all, I'd expect every one of those openings to close completely. Do they?",
+      "kind": "illustration",
+      "action": "Ground darkens, moon rises, a row of narrow slits appears one by one as the guess",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "night-many",
+      "at": [
+        13,
+        0
+      ],
+      "line": "Many do close at night, but some stay partly open. Follow the row under the moon and look for the gap that's still there.",
+      "kind": "illustration",
+      "action": "Camera sweeps a night row of pores; most narrow, one stays partly open and is ringed",
+      "sources": [
+        "https://www.nottingham.ac.uk/news/wheat-night-research"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "net-uptake",
+      "at": [
+        13,
+        1
+      ],
+      "line": "Plants respire day and night, releasing carbon dioxide. In enough light, photosynthesis can take in more carbon dioxide than respiration gives out.",
+      "kind": "illustration",
+      "action": "Moon gives way to sun. Blue marks continue to leave. The inward stream grows larger in daylight.",
+      "sources": [
+        "https://www.ucl.ac.uk/engage/case-studies/2023/feb/it-true-plants-release-co2-during-night-and-i-should-not-have-one-my-room"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "stoma-length-guess",
+      "at": [
+        14,
+        0
+      ],
+      "line": "So when the pore opens, does the whole thing stretch out much longer too, or is it mostly just the gap that changes?",
+      "kind": "illustration",
+      "action": "Stoma swings horizontal with a length bracket while the pore opens and the bracket barely moves",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "length-readings",
+      "at": [
+        15,
+        0
+      ],
+      "line": "Look at the whole pair of cells. In that study, the length went from forty-five micrometres to forty-seven. Only two more.",
+      "kind": "illustration",
+      "action": "Narrow and open stomata stacked on one scale; brackets trace forty-five then forty-seven with dashed ends compared",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "pore-cell-readings",
+      "at": [
+        15,
+        1
+      ],
+      "line": "The opening itself went from seventeen micrometres long to twenty-two. And the width of each guard cell? Fifteen micrometres in both cases.",
+      "kind": "illustration",
+      "action": "Push in on the pore; bracket reads seventeen, stretches to twenty-two, then a cell-width bracket reads fifteen",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "fork-landmark",
+      "at": [
+        16,
+        0
+      ],
+      "line": "So that vein fork was our landmark all along, wasn't it? Can we follow it back out to the leaf we started on?",
+      "kind": "illustration",
+      "action": "Dotted sightline runs from the pore to the fork inset, which pulses and rings",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5637902/"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "reverse-zoom",
+      "at": [
+        17,
+        0
+      ],
+      "line": "Yes, we'll pull back from the pore, past the paired cells, across the leaf surface, and out to the whole leaflet.",
+      "kind": "illustration",
+      "action": "Reverse log-space zoom: pore, cells, skin mosaic, then the whole leaflet through the ring",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "sway-return",
+      "at": [
+        17,
+        1
+      ],
+      "line": "There's that fork again. It's right where we left it, even though we can barely make out the spot where the opening was.",
+      "kind": "illustration",
+      "action": "Ring and guide leave; the leaflet settles into the opening frame and sway",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "orchard-recap-q",
+      "at": [
+        18,
+        0
+      ],
+      "line": "So when I saw that bean leaf swaying, was that the leaf breathing? Would any of this still happen if it kept perfectly still?",
+      "kind": "illustration",
+      "action": "Wide orchard dolly with several leaflets swaying out of phase and the guide watching",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "recap-exchange",
+      "at": [
+        19,
+        0
+      ],
+      "line": "Yes. The sway isn't a breath. Even on a still leaf, carbon dioxide can pass in and water vapour can pass out through the same tiny opening.",
+      "kind": "illustration",
+      "action": "Push into the still leaf. Both gas paths appear through one aperture.",
+      "sources": [
+        "https://propg.ifas.ufl.edu/01-biology/02-cell-types/10-celltypes-stomate.html"
+      ],
+      "beat": "payoff"
+    },
+    {
+      "id": "viewer-choice",
+      "at": [
+        19,
+        1
+      ],
+      "line": "Which would you look at next, a thirsty leaf or a leaf at night?",
+      "kind": "illustration",
+      "action": "A thirsty drooping leaf under the sun and a leaf under the moon; the guide's lens looks between them",
+      "sources": [
+        "https://www.ucl.ac.uk/engage/case-studies/2023/feb/it-true-plants-release-co2-during-night-and-i-should-not-have-one-my-room"
+      ],
+      "beat": "payoff"
+    }
+  ]
+}

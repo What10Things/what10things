@@ -1,0 +1,69 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "generation_id": "lDK61PqoBWbwsMiE0BzU",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 19.998,
+      "request_key": "0d2fe6580d87e6b8d5d296b40da9dfd5a9f2df788cbe99a76b46df351328c129",
+      "audio_sha256": "e5b16eaed48700238c56daa9de496ae875f2f500628d910768634622dc20a62e",
+      "phrases": [
+        {
+          "text": "Is that swaying bean leaf taking in air?",
+          "start_s": 0,
+          "end_s": 3.13568231292517
+        }
+      ]
+    },
+    {
+      "generation_id": "C156laLcBmZX0n7aYv2u",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 72.49275,
+      "request_key": "1008b08e99f4abe85a58847a071ef807ad81d60dc0231f9cf1f1694aec93281e",
+      "audio_sha256": "fcdac90f43e90d66fd322bfc324dcdc0665170ef2a59b5504621716e7c7e4ed3",
+      "phrases": [
+        {
+          "text": "Yes, through tiny openings in its skin.",
+          "start_s": 0,
+          "end_s": 3.16
+        },
+        {
+          "text": "Follow the dotted line to the ring beside that vein fork, and we'll dive straight through it to find one.",
+          "start_s": 3.44,
+          "end_s": 9.614049659863946
+        }
+      ]
+    }
+  ],
+  "verdict": "Pass after listening to the full 13.62s AAC audio and inspecting matching frames. Florence lifts on air while the leaf tilts and the gold lens opens before 2s. Eldrin comes in clearly at 3.42 with Yes and stresses tiny openings as the pore stays visible. Slight pause after vein fork before dive straight through it accompanies the push into the pore. Distinct British voices with no clipped words. Preserve both takes.",
+  "sample_sha256": "adc4202657bee52d840a58a7c77a926f4949e0116b5ec32de5915dc9eb75d6d8",
+  "measured_timing": [
+    [
+      0.04,
+      3.13568231292517,
+      0,
+      "Is that swaying bean leaf taking in air?"
+    ],
+    [
+      3.41578231292517,
+      3.16,
+      1,
+      "Yes, through tiny openings in its skin."
+    ],
+    [
+      6.85578231292517,
+      6.174049659863947,
+      1,
+      "Follow the dotted line to the ring beside that vein fork, and we'll dive straight through it to find one."
+    ]
+  ],
+  "verification": "ElevenLabs Creator active. Official default voices replacement table (https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices) lists both Infinity IDs. Both British library voice IDs confirmed on workspace. One continuous performance per speaker, no additional settings. Only speech in generation prompts. Approved cast retained. This is an audition, not an encoded release review.",
+  "runner_check": {
+    "run_id": 50078233259,
+    "job": 154391582632,
+    "head": "f9b50aee2392b4f9278b5ef0c1b123a222df0ccc",
+    "evidence": "TWO TURN PASS on ARM. Three measured phrases at 0.040, 3.416 and 6.856. Deliberate exit 78 before checkpoint. Checkout and Docker file systems each 71 percent used with 46395252736 bytes free. Reused both receipts unchanged."
+  }
+}

@@ -373,7 +373,22 @@ def refresh_existing(client, state):
 def publish_item(client, state, ready, hour):
     path = record_folder(state, ready["source_key"]) / "buffer.json"
     posts = client.posts()
-    due_at = choose_slot(posts, hour=hour)
+    if ready["source_key"] == "popup:2026-12-17:how-leaves-breathe":
+        from buffer_client import LONDON
+        first = "popup:2026-12-17:darts-impossible-169"
+        previous = load_json(record_folder(state, first) / "buffer.json")
+        if not (previous and previous.get("source_key") == first and previous.get("channel_id") == YOUTUBE_CHANNEL_ID
+                    and previous.get("status") in {"queued", "sent"} and previous.get("post_id")
+                    and (previous.get("due_at") or "").startswith("2026-12-17T19:00:")
+                    and any(p.get("id") == previous["post_id"] and p.get("status") in {"scheduled", "sending", "sent"}
+                            and (p.get("dueAt") or "").startswith("2026-12-17T19:00:")
+                            for p in posts)):
+            raise ValueError("Reconcile the first Short before the second reservation")
+        due_at = choose_slot(posts, hour=21, horizon_days=1)
+        if datetime.fromisoformat(due_at).astimezone(LONDON).date().isoformat() != "2026-12-17":
+            raise CapacityUnavailable("One-time slot has closed")
+    else:
+        due_at = choose_slot(posts, hour=hour)
     args = {key: ready[key] for key in ("source_key", "media_url", "title", "description", "duration_seconds", "width", "height")}
     result = client.schedule_short(path, due_at=due_at, queue_target=MAX_PENDING, **args)
     print(json.dumps({"source_key": ready["source_key"], "status": result["status"],
