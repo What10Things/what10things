@@ -1,0 +1,92 @@
+{
+  "episode": "darts-impossible-169",
+  "date": "2026-12-17",
+  "timezone": "Europe/London",
+  "decision": "hold_before_narration",
+  "branch": "production-review/darts-impossible-169",
+  "base": "be0b4fd0e0accdf314f26c882de3e7fad34ff8f0",
+  "snapshot_commit": "3ca6e28db959f72f52eb28bdb7a6296f7754e727",
+  "studio": {
+    "repository": "What10Things/mainbuyer",
+    "branch": "ops/what10things-studio",
+    "workflow": "w10-studio.yml",
+    "template": "styles/blueprint/STYLE.md",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "choice": "Blueprint Drafting Wire",
+    "stages": [
+      {
+        "run": 49939338876,
+        "mode": "treatment",
+        "result": "Receipt verified and three treatments reviewed."
+      },
+      {
+        "run": 49939760415,
+        "mode": "production",
+        "result": "JSONDecodeError parsing the model result. No files delivered."
+      },
+      {
+        "run": 49942783141,
+        "mode": "repair",
+        "result": "Receipt verified against date, commit, mode, winning title, style and pinned revision. Claude authored the four source files. Inspected before local execution.",
+        "production_json_sha256": "61db443b1e7e28ca2bfb27eb56f4101a4240c9dc42c51bd00cbd8e64d89764e9"
+      }
+    ],
+    "preflight": "Claude Pro with extra usage disabled and active ElevenLabs with zero overage and reserve confirmed. Both disk checks passed on the studio worker. Recheck on the renderer before preview."
+  },
+  "edits": [
+    "Rechecked the 00:11 Google GB table. Darts showed 5K+ and 400% growth. Corrected the original transcription error in research and episode metadata.",
+    "Brought the 49 answer forward. Added proof for the separate scoring question, split five visual beats at actual phrase boundaries in the script and matched literal direction and sound-design text. Continuous takes still required per turn.",
+    "Replaced empty opening with a numbered coloured board, isolated both scoring enlargements from the captions, separated 117 and 120, fixed the 169 edge label and rebuilt the native cover marks.",
+    "Retained a complete spoken closing choice. Put the selected bank credit into both descriptions and checked the two credits command results against source metadata."
+  ],
+  "preflight_checks": [
+    "Checked all 85184 ordered triples of single-dart point values including a miss. No score of 169. Checked double-out results including 160, 164, 167 and 170.",
+    "5 director, 9 audio and 7 critique unit tests passed. Audio fixtures exercise no synthesis or listening. Script reviewed separately from direction and sound notes. No production notes identified in the spoken text.",
+    "Validated JS syntax, director cue matching, chosen asset use, version 1 sound plan and local cover generation (1080x1920). Evaluated 25 shots at five relative positions using placeholder timing for layout only. No subtitle timing, action timing or performance result inferred.",
+    "All four workflow files match 3dd7db0, including v6 checkout and the preview disk guard. Main contains the ElevenLabs offline consumer with subsequent changes. No workflow or cast change needed."
+  ],
+  "bank": {
+    "miss": "needs-artwork",
+    "manual_options": 3,
+    "reviewed": 3,
+    "choice": "two-sixties",
+    "asset": "commissioned-4a3f4b253c9b5d6a7c8a95922f40a017a8e00167edb16bf9e7a7357b997ada40",
+    "scope": "Planned in the shared opening. Visibility in final exports unverified."
+  },
+  "narration": {
+    "model_configured": "eleven_v4",
+    "voices_configured": [
+      "22N9cF8z0o7y23njdyaY",
+      "6WwXjDDEMyNmFG95zycZ"
+    ],
+    "generation_receipts": [],
+    "credits_used": 0,
+    "listening": "Neither video_understanding_get_metadata nor video_understanding_video_view was available to the producer or the two independent reviewers. No audition or full generation. No cadence, continuity, performance or mix verdict.",
+    "resume": "Only on the same eligible date after duplicate and receipt checks, require audio-enabled review, a live included-credit check and a verified timed two-turn audition before full generation. Do not duplicate any studio stage. Refit the action, foley and captions to actual timing."
+  },
+  "editions": {
+    "tiktok": {
+      "status": "No encode or approval",
+      "sha256": null,
+      "duration_s": null,
+      "true_peak_dbtp": null,
+      "flagged_intervals": null,
+      "screening": "No MP4. Opening, spoken evidence, phone readability, word timing, motion versus leaf, ending, caption.txt, credits, audio, joins and independent review all unverified."
+    },
+    "shorts": {
+      "status": "No encode or approval",
+      "sha256": null,
+      "duration_s": null,
+      "true_peak_dbtp": null,
+      "flagged_intervals": null,
+      "screening": "No MP4. Opening, spoken evidence, phone readability, word timing, motion versus leaf, ending, caption.txt, credits, audio, joins and independent review all unverified."
+    }
+  },
+  "release": "No review bundle. critique.py daily and release checks require both final encodes and the original preview. No approval, request change, booking or sent receipt for this episode.",
+  "brief": "No new film evidence to justify changing the series brief. The Geminids 96/100 script score did not establish a recognisable event on frame one. Keep the event-first test and retain the original separately.",
+  "next_review": [
+    "Director to hold both marks through the switch. On each title-hidden encode check for recognisable movement by two seconds, change at about five seconds and the 49 explanation by ten. Name the alternative-route question and check 60 + 57 + 50 at the payoff. Inspect the Short independently including the jump from pair 2 to 8.",
+    "Caption editor to keep every prohibition and its action together, and ensure the final choice stays legible. Sound reviewer to compare clean spoken copy with the receipt-bound manifest and hear the full encoded audio for production notes in both editions. Measure each true peak and replay its own flagged interval.",
+    "Require separate Buffer and native platform send evidence for each cut. Reconcile only the missing channel. No late replacement."
+  ]
+}

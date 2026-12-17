@@ -1,0 +1,153 @@
+{
+  "series": "what10things-books",
+  "episode": "darts-impossible-169",
+  "edition": "shorts",
+  "sha256": "05bcb8696decf368d4d927b1280470d5060678f2fe525e8fb9c5ff6a98ef61b0",
+  "head_sha": "1cd7f758db3048b7d2a1addb3f74f8904e4534e8",
+  "run_id": 50075108217,
+  "decision": "revise",
+  "findings": [
+    {
+      "id": "opening",
+      "role": "director",
+      "disposition": "keep",
+      "at_s": 0.6,
+      "observed": "A gold dart descends on treble twenty. At 0.6 the remainder is 110, then two separate marks leave 50 by 1.8. A change to 169 leaves 49 at 4.38. The subject is clear without a title.",
+      "viewer_effect": "Viewers can test the one-point difference immediately.",
+      "action": "Keep the board orientation fixed across the score change."
+    },
+    {
+      "id": "performance",
+      "role": "sound",
+      "disposition": "keep",
+      "at_s": 64.45,
+      "observed": "A fresh reviewer heard the woman ask “Why can you finish on a hundred and seventy in darts, but not a hundred and sixty-nine?” and the man reply “Two sixties leave forty-nine. There’s no double for that.” Bright challenge and a warm response. The quick “Hang on” at 23.59 sounds sceptical. Stable voices and clear figures. Slightly scripted “Show me a contrast” at 83.8s. American-style omission of “and” in the final 170 is audible but intelligible. No production notes or missing speech. At 83.798 the complete 160 ceiling argument gives way to a new comparison. No cut word or lost premise. Short −1.2 dBTP, “opens up” at 64.4–64.5 clean.",
+      "viewer_effect": "The two voices make prediction and correction distinct.",
+      "action": "Retain continuous speaker takes and listen across each splice."
+    },
+    {
+      "id": "measured-comparison",
+      "role": "edit",
+      "disposition": "improve",
+      "at_s": 91.20500000000001,
+      "observed": "39.83–55.5 held scale for the two-dart jump. At 91.21–116.54 the board is fixed for comparison. The moving ring traces the second mark two wedges clockwise, then follows the last mark to the bull. The sum stays up for reading. The final 167 vs 169 hold before the question gives time to check the shortfall.",
+      "viewer_effect": "The repeated 160 explanation may lose people after the proof.",
+      "action": "In the next contrast lead with the changed mark and give the familiar total less time."
+    },
+    {
+      "id": "visual-proof",
+      "role": "animation",
+      "disposition": "keep",
+      "at_s": 131.705,
+      "observed": "60 + 57 + 50 reaches 167, visibly two short of 169. The earlier ceiling of 160 for a numbered double and the skipped 119 rule out both alternatives.",
+      "viewer_effect": "The gap is countable at phone width.",
+      "action": "Preserve the fixed reference and scale."
+    },
+    {
+      "id": "split-negative",
+      "role": "captions",
+      "disposition": "block",
+      "at_s": 79.8,
+      "observed": "The twin hits and finishing total now read correctly. “There’s no” is left behind on the preceding page before “way to finish”.",
+      "viewer_effect": "A muted viewer could read the reverse.",
+      "action": "Join the negative and verb. Preserve the now-correct zero score and the jump."
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "evidence": "A gold dart descends on treble twenty. At 0.6 the remainder is 110, then two separate marks leave 50 by 1.8. A change to 169 leaves 49 at 4.38. The subject is clear without a title.",
+      "at_s": 0.6
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "evidence": "D20 = 40 fills the close-up between neighbours 5 and 1. The wider view at 74 shows the 60 + 60 + 40 ceiling.",
+      "at_s": 63.5
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "evidence": "“Finish in one visit” accompanies a hit on the bull and 60 + 60 + 50. The remainder now reads 0 LEFT.",
+      "at_s": 20.5
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "evidence": "White and pale blue on navy stay clear of the board at phone size. Split after “no” around 79.8. No literal safety prohibition but the isolated caption could invert the meaning. Last question “Which would you want left, 170 or 167?” fits one page for roughly 4.5s. Original artwork credit lives in the posting description.",
+      "at_s": 140.8
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "evidence": "A gold dart descends on treble twenty. At 0.6 the remainder is 110, then two separate marks leave 50 by 1.8. A change to 169 leaves 49 at 4.38. The subject is clear without a title. Why can you finish on a hundred and seventy in darts, but not a hundred and sixty-nine? First answer by 9.5.",
+      "at_s": 1.8
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "evidence": "Full bleed with no page fold."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "not-applicable",
+      "evidence": "No football terms. Darts proof and final choice inspected separately."
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "met",
+      "evidence": "“Move two wedges clockwise” at this point. At 102.06s two marks share T20, movement starts around 102.21 and settles on T18 by 106.31.",
+      "at_s": 103.375
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "evidence": "Commissioned scoring illustration visible from 5.8 in the magnifiers. Bank command credit matches caption.txt. No on-screen credit card.",
+      "at_s": 0
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "met",
+      "evidence": "At 5.3 paired hits sit at the top above the red centre. At 5.8 the left loupe shows the same pair and the right one shows the centre.",
+      "at_s": 5.8
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "met",
+      "evidence": "A fresh reviewer heard the woman ask “Why can you finish on a hundred and seventy in darts, but not a hundred and sixty-nine?” and the man reply “Two sixties leave forty-nine. There’s no double for that.” Bright challenge and a warm response. The quick “Hang on” at 23.59 sounds sceptical. Stable voices and clear figures. Slightly scripted “Show me a contrast” at 83.8s. American-style omission of “and” in the final 170 is audible but intelligible. No production notes or missing speech. At 83.798 the complete 160 ceiling argument gives way to a new comparison. No cut word or lost premise. Could another opening pair work? 60 + 57 + 50 reaches 167, visibly two short of 169. The earlier ceiling of 160 for a numbered double and the skipped 119 rule out both alternatives.",
+      "at_s": 9.5
+    },
+    {
+      "id": "track-the-loose-object",
+      "result": "not-applicable",
+      "evidence": "No loose object is dropped then recovered. Darts are thrown and stick."
+    }
+  ],
+  "review_method": "Exact file, fresh reviewer heard opening without title or script then complete soundtrack in order with sampled phone frames. Muted frame inspection, cue and provider manifest check, actual captions and FFmpeg true peak measured per encode.",
+  "limitations": [
+    "Sampled frames, no public playback or age-matched retention for these files."
+  ],
+  "brief_decision": "Keep the existing named-evidence and correction tests. This is a local timing issue already covered. No wider change justified. Geminids 96/100 concerned script only. Will found the meteor hard to recognise. The original is preserved. Here the dart moves on frame one.",
+  "hook_review": {
+    "spoken_opening": "Why can you finish on a hundred and seventy in darts, but not a hundred and sixty-nine?",
+    "first_frame": "A gold dart descends on treble twenty. At 0.6 the remainder is 110, then two separate marks leave 50 by 1.8. A change to 169 leaves 49 at 4.38. The subject is clear without a title.",
+    "listening_evidence": "A fresh reviewer heard the woman ask “Why can you finish on a hundred and seventy in darts, but not a hundred and sixty-nine?” and the man reply “Two sixties leave forty-nine. There’s no double for that.” Bright challenge and a warm response. The quick “Hang on” at 23.59 sounds sceptical. Stable voices and clear figures. Slightly scripted “Show me a contrast” at 83.8s. American-style omission of “and” in the final 170 is audible but intelligible. No production notes or missing speech. ",
+    "first_answer": {
+      "at_s": 9.5,
+      "observed": "No double for 49 under the pair of sixty hits."
+    },
+    "reason_to_stay": {
+      "at_s": 23.59,
+      "observed": "Could changing either of the first two darts make 119?"
+    },
+    "payoff": {
+      "at_s": 131.705,
+      "observed": "60 + 57 + 50 reaches 167, visibly two short of 169. The earlier ceiling of 160 for a numbered double and the skipped 119 rule out both alternatives."
+    }
+  },
+  "asset_ids": [
+    "commissioned-4a3f4b253c9b5d6a7c8a95922f40a017a8e00167edb16bf9e7a7357b997ada40"
+  ],
+  "style_comparison": "Drafting Wire blueprint. As the reference leaf pulls back from its guards at 3s, this pulls from the dart to the entire board at 1.8. At 63.5 the double wire fills the view. The measured stack at 131.71 builds to 167 like the leaf layers at 31–35. Less continuous movement during arithmetic holds, with stable registration for the two wedge correction."
+}

@@ -1,0 +1,287 @@
+{
+  "stage": "treatment",
+  "slug": "darts-impossible-169",
+  "date": "2026-12-17",
+  "market": "UK",
+  "brand": "What10Things",
+  "treatments": [
+    {
+      "title": "Blueprint Drafting Wire",
+      "style": "Blueprint",
+      "style_path": "styles/blueprint/STYLE.md",
+      "style_revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "camera": "Macro on the wire at the moment of a scored hit, then a compass arc draws the whole board in construction order (hairline construction, heavy white contour). Projection swings into a shallow exploded ring stack, then locks square-on for exact totals. Parallax runs in three layers: paper grain, drawing, amber annotations. Scale changes follow the remaining score.",
+      "strengths": "Starts in play. Construction order matches the proof order. Amber annotations can anchor to moving darts. Square-on lock suits the arithmetic.",
+      "risks": "Heavy linework can crowd the phone frame. Keep the label count low and the type large."
+    },
+    {
+      "title": "Isometric Infographic Checkout Tower",
+      "style": "Isometric Infographic",
+      "style_path": "not supplied in this brief",
+      "style_revision": "not supplied in this brief",
+      "camera": "Fixed 30-degree isometric board. Each dart builds a block on a tower and the remaining score is a height. A crane-style move follows the stack up and down.",
+      "strengths": "Clear for comparing 160, 167, 169 and 170 as heights.",
+      "risks": "Weak start in play. A fixed angle limits scale variety. The board orientation is harder to keep recognisable."
+    },
+    {
+      "title": "Lost-Point Chase Macro Rig",
+      "style": "Neutral dark board with a macro camera",
+      "style_path": "not supplied in this brief",
+      "style_revision": "not supplied in this brief",
+      "camera": "Handheld-feel macro that tracks the leftover points as a glowing marker. It dollies from the wire to the doubles ring, then pulls to top-down for totals.",
+      "strengths": "Energetic and tactile. Follows the lost point literally.",
+      "risks": "Looks close to generic darts content. Weaker originality. Needs more effort to keep the same board orientation across fast moves."
+    }
+  ],
+  "selected": "Blueprint Drafting Wire",
+  "selection_rationale": "Blueprint wins because it is the supplied house style and its native moves fit the proof. Drafting order lets the board and the argument build in the same sequence. Live annotations let a counter track the points left from 170 to 50 and 49. A shallow exploded ring stack shows that numbered doubles top out at 40 and that the bull sits above them. The square-on lock gives readable totals (60+60+40=160, 60+57=117, 60+57+50=167). It also starts at the wire with a hit in motion, as the opening requires. Isometric Infographic is clear but fixed in angle and static at the open. The macro rig is lively but generic, and it is harder to keep the same orientation.",
+  "hook_research_link": "Supplied observation: InayaFlow public account examples pair a concrete number with a why-question and a line-call puzzle. The selected opening (hook 1) uses 170 versus 169 as the number and a why-question. Hook 3 carries the line-call idea. This is the supplied observation and has not been independently verified. The GB Trends signal (world darts championship tonight, 5K+, +400% at 00:11 on 17 December 2026) justifies timing only. No match, player or result is claimed.",
+  "hooks": [
+    {
+      "id": "H1",
+      "spoken_line": "Why can you finish on a hundred and seventy in darts, but not a hundred and sixty-nine?",
+      "image_in_motion": "Macro on the treble 20 wire. An abstract dart tip lands and a second follows. Amber counter ticks 170 to 110 to 50.",
+      "sound": "Soft thud synced to each contact frame, a small ink tick per counter change, then a continuous paper-bed hum with no silent gaps.",
+      "clue_by_2s": "Counter reads 50 and the bull ring lights amber after two hits.",
+      "change_by_5s": "The same two hits are replayed on 169 and the counter reads 49. The bull ring dims.",
+      "answer_by_10s": "Warm reply: two sixties leave forty-nine, and there is no double for forty-nine. The doubles ladder by tens (10, 20, 30, 40, bull 50) shows a gap at 49.",
+      "payoff": "Swap one treble 20 for treble 19 and 167 finishes with the bull. 60+57+50=167.",
+      "score_components": {
+        "scroll_stop": 22,
+        "curiosity": 18,
+        "clarity": 19,
+        "relevance": 13,
+        "payoff": 14,
+        "originality": 4
+      },
+      "score_total": 90,
+      "line": "Why can you finish on a hundred and seventy in darts, but not a hundred and sixty-nine?",
+      "picture": "Macro on the treble 20 wire. An abstract dart tip lands and a second follows. Amber counter ticks 170 to 110 to 50.",
+      "chosen": true,
+      "research_basis": {
+        "source": "2026-12-17 Google GB https://trends.google.com/trending?geo=GB&hours=24 and InayaFlow @what10things public caption sample",
+        "observation": "world darts championship tonight 5K+ (+400%) in previous 24h. A number-first opening and a sports line-call question appeared in the sampled captions. No evidence of organic search rank on TikTok.",
+        "application": "Show two treble hits. Use the identical result against 170 and 169. Ask the question aloud before introducing a drawing."
+      }
+    },
+    {
+      "id": "H2",
+      "spoken_line": "Two sixties in a row. Why is that a win at one-seventy but a dead end at one-sixty-nine?",
+      "image_in_motion": "Two dart hits land on the wire in quick succession. A split counter shows 170 on the left and 169 on the right.",
+      "sound": "Soft thud per hit, a rising ink tick on the split, no extra gaps.",
+      "clue_by_2s": "The two counters sit side by side, each marked with its first hit.",
+      "change_by_5s": "The left counter resolves to 50 with the bull lit. The right resolves to 49 with nothing lit.",
+      "answer_by_10s": "One point is the whole difference: 50 is the bull, which counts as a double. 49 is not a double.",
+      "payoff": "The same swap proves 167 with the bull.",
+      "score_components": {
+        "scroll_stop": 21,
+        "curiosity": 17,
+        "clarity": 18,
+        "relevance": 13,
+        "payoff": 14,
+        "originality": 3
+      },
+      "score_total": 86,
+      "line": "Two sixties in a row. Why is that a win at one-seventy but a dead end at one-sixty-nine?",
+      "picture": "Two dart hits land on the wire in quick succession. A split counter shows 170 on the left and 169 on the right.",
+      "chosen": false,
+      "rejected": true,
+      "rejection": "Two 60s do not win from 170. The bull is still needed."
+    },
+    {
+      "id": "H3",
+      "spoken_line": "Line call: fifty left or forty-nine left. Which one can you finish?",
+      "image_in_motion": "Two counters hang over the board while an abstract dart travels toward the bull.",
+      "sound": "Soft thud as the dart lands, a short tick as each counter locks.",
+      "clue_by_2s": "Both numbers are visible and the bull is highlighted only under 50.",
+      "change_by_5s": "The dart lands on the bull and 50 clears to zero. The 49 counter cannot clear because no ring matches it.",
+      "answer_by_10s": "Bull counts as a double 25, so 50 finishes. 49 is not a double and no single dart scores it.",
+      "payoff": "Works backwards to why 169 fails, then fixes it with a treble 19 swap for 167.",
+      "score_components": {
+        "scroll_stop": 19,
+        "curiosity": 16,
+        "clarity": 18,
+        "relevance": 12,
+        "payoff": 13,
+        "originality": 4
+      },
+      "score_total": 82,
+      "line": "Line call: fifty left or forty-nine left. Which one can you finish?",
+      "picture": "Two counters hang over the board while an abstract dart travels toward the bull.",
+      "chosen": false,
+      "rejected": true
+    },
+    {
+      "id": "H4",
+      "spoken_line": "The highest numbered double is forty. So how can anyone finish above a hundred and sixty?",
+      "image_in_motion": "Camera rises through the exploded ring stack past the doubles ring, which tops out at 40, to the bull above it.",
+      "sound": "Soft rising tone per ring layer, a thud when the bull lands.",
+      "clue_by_2s": "The doubles ring marker reads 40 and the bull sits visibly higher at 50.",
+      "change_by_5s": "A running total shows 60+60+40=160 against 60+60+50=170.",
+      "answer_by_10s": "The bull counts as a double 25 for 50, which is why 170 works and a numbered double alone caps out at 160.",
+      "payoff": "Shows why 169 has no route and why 167 does.",
+      "score_components": {
+        "scroll_stop": 16,
+        "curiosity": 16,
+        "clarity": 17,
+        "relevance": 12,
+        "payoff": 13,
+        "originality": 4
+      },
+      "score_total": 78,
+      "line": "The highest numbered double is forty. So how can anyone finish above a hundred and sixty?",
+      "picture": "Camera rises through the exploded ring stack past the doubles ring, which tops out at 40, to the bull above it.",
+      "chosen": false,
+      "rejected": true
+    },
+    {
+      "id": "H5",
+      "spoken_line": "One hundred and sixty-seven or one hundred and sixty-nine: only one of them can be finished. Which?",
+      "image_in_motion": "Two boards slide into frame, each with a counter. Hits land and the counters tick.",
+      "sound": "Soft thud, ink ticks, short lift on the reveal.",
+      "clue_by_2s": "Both counters visible, with a T20 hit on each board.",
+      "change_by_5s": "A second hit lands. The 167 board gets T19 and the 169 board gets T20.",
+      "answer_by_10s": "167 leaves 50 for the bull. 169 leaves 49 and no double.",
+      "payoff": "The proof of no alternate route follows, then the swap lands as a closing check.",
+      "score_components": {
+        "scroll_stop": 17,
+        "curiosity": 15,
+        "clarity": 16,
+        "relevance": 11,
+        "payoff": 14,
+        "originality": 3
+      },
+      "score_total": 76,
+      "line": "One hundred and sixty-seven or one hundred and sixty-nine: only one of them can be finished. Which?",
+      "picture": "Two boards slide into frame, each with a counter. Hits land and the counters tick.",
+      "chosen": false,
+      "rejected": true,
+      "rejection": "Must specify a single visit."
+    }
+  ],
+  "selected_hook": "H1",
+  "handoff": {
+    "original_spoken_question": "Why can you finish on a hundred and seventy in darts, but not a hundred and sixty-nine?",
+    "first_visible_action": "An abstract dart lands on the treble 20 wire, 0.0s, counter 170 to 110.",
+    "promised_payoff": "Change one treble 20 to treble 19 and prove 167 finishes with the bull.",
+    "writer": "Responsive curious question with a warm reply. No stage directions in the dialogue.",
+    "sound_lead": "Soft hit synced to the contact frame. Continuous paper bed, no extra gaps between beats."
+  },
+  "storyboard": [
+    {
+      "beat": 1,
+      "time": "0.0-2.0",
+      "spoken_cue": "Opening question begins at 0.3s.",
+      "action": "Abstract dart tip hits the treble 20 wire. A second hit follows at about 1.4s. Amber annotation −60 is anchored to each moving dart.",
+      "camera": "Macro on the wire. Background grain drifts slowly, the middle drawing layer drifts slightly faster, amber annotations move with the darts.",
+      "annotation": "Counter 170 to 110 to 50 with precise ink ticks. Bull ring lights amber.",
+      "sound": "Soft thud on each contact frame.",
+      "check": "Cover the title and play 2 seconds at phone size: state what happened (two treble 20 hits), quote the question and name the subject (finishing on 170)."
+    },
+    {
+      "beat": 2,
+      "time": "2.0-5.0",
+      "spoken_cue": "Question finishes at about 4.4s.",
+      "action": "A compass arc extends from the wire to the whole board, drawn in construction order: hairlines first, then heavy white contours. Sector order clockwise from the top is 20,1,18,4,13,6,10,15,2,17,3,19,7,16,8,11,14,9,12,5.",
+      "camera": "Pull-back along the arc. The 20 stays at 12 o'clock for the whole piece. The bull centre is the fixed reference point.",
+      "annotation": "Amber counter holds at 50.",
+      "sound": "Ink-line scratch under the pull-back.",
+      "check": "Board orientation identical at every later view."
+    },
+    {
+      "beat": 3,
+      "time": "5.0-10.0",
+      "spoken_cue": "Warm reply: two sixties leave fifty, and fifty is the bull. Then: from a hundred and sixty-nine they leave forty-nine.",
+      "action": "The same two hits are replayed on a 169 ghost board. The counter changes to 49. The bull ring dims.",
+      "camera": "Quick push on the counter, then a settle. The first answer arrives by 10s.",
+      "annotation": "170 struck through and rewritten as 169, 50 struck through and rewritten as 49.",
+      "sound": "Soft tick when the counter changes.",
+      "check": "Time the visible change at about 5.0s. A muted viewer can infer that two trebles leave 50 on one board and 49 on the other, and that only 50 lights the bull."
+    },
+    {
+      "beat": 4,
+      "time": "10.0-17.0",
+      "spoken_cue": "There is no double for forty-nine.",
+      "action": "Doubles ring lifts into a shallow exploded stack. A ladder by tens shows 10, 20, 30, 40, then the bull at 50. The 49 marker sits in the gap with no ring.",
+      "camera": "Projection swings into the ring stack. FIG. 1 PLAN is struck through and rewritten FIG. 2 EXPLODED RING STACK. One heading at a time.",
+      "annotation": "Amber 49 follows the lost point down the ladder.",
+      "sound": "Soft lift tone per ring.",
+      "check": "Decode phone-sized frames just before the fold, at its midpoint and just after it. Read each heading and name what changes at each point. Shared caption stays legible."
+    },
+    {
+      "beat": 5,
+      "time": "17.0-24.0",
+      "spoken_cue": "Numbered doubles stop at forty, so two sixties plus the highest double make at most a hundred and sixty.",
+      "action": "Total bar builds 60+60+40=160 against the ring stack, then the camera locks square-on.",
+      "camera": "Parallax between the ring stack and the bar. Lock square-on for the total.",
+      "annotation": "Heavy white 160 total. The 169 target is held as a dashed line above it.",
+      "sound": "Tick on each addend.",
+      "check": "Evidence (the D20 ring marked 40 and the 160 total) remains visible through the whole clause. Cut to the resulting state after the proof."
+    },
+    {
+      "beat": 6,
+      "time": "24.0-32.0",
+      "spoken_cue": "The bull needs the first two darts to total a hundred and nineteen. Without two sixties the best is sixty plus fifty-seven, a hundred and seventeen.",
+      "action": "A line-call strip shows 169−50=119. T20+T19 is drawn as 60+57=117. T20+T20 as 60+60=120. The gap between 117 and 120 stays empty and no 59 wedge is ever drawn.",
+      "camera": "Two close-ups, each keeping the same reference order: T20 at 12 o'clock, T19 at about 198 degrees clockwise, bull centre fixed. Then a wide board view for the full count.",
+      "annotation": "Amber 117, 120 and a boxed empty 119.",
+      "sound": "Soft ticks, no extra gaps.",
+      "check": "Compare phone-sized frames either side of the cut: identify the same marks in order and compare their directions from the bull. Record the values readable on the close-up (60, 57, 117, 120, 119) and the total checkable on the wide shot (169)."
+    },
+    {
+      "beat": 7,
+      "time": "32.0-35.0",
+      "spoken_cue": "So two sixties make a hundred and twenty, and a hundred and nineteen cannot be made.",
+      "action": "The 119 box stays empty while 120 pulses. Scoring is separated from finishing: 49 is not a score a single dart can make, and it is not a double.",
+      "camera": "Square-on, small push on the empty box.",
+      "annotation": "Amber labels read CAN SCORE and CAN FINISH on separate rows.",
+      "sound": "Single soft tick.",
+      "check": "Muted viewer can infer that 119 never appears."
+    },
+    {
+      "beat": 8,
+      "time": "35.0-43.0",
+      "spoken_cue": "Swap one treble twenty for treble nineteen.",
+      "action": "Second T20 held through the prediction. The replacement starts on the word swap: T20 slides out and T19 slides in. The first T20 stays fixed as the reference. Total reads 60+57+50=167 and the bull lights.",
+      "camera": "Square-on lock. Slight parallax between layers settles on the final total.",
+      "annotation": "Amber T19 anchored to the moving dart. Heavy white 167.",
+      "sound": "Soft thud when the bull lands.",
+      "check": "Record the spoken verb time against the frame before it, the first frame of movement and the settled result. The wrong T20 must remain visible until the verb."
+    },
+    {
+      "beat": 9,
+      "time": "43.0-47.0",
+      "spoken_cue": "A short warm closing line. Final wording to be set at script stage.",
+      "action": "Title block redraws as an end card with the result and credits sharing the frame.",
+      "camera": "Static, square-on.",
+      "annotation": "The viewer's choice fits one caption card, or is split into phrases that each express a complete option.",
+      "sound": "Bed resolves, no extra gap.",
+      "check": "Inspect the first and last pages of the question at phone size with the credits displayed. Record the last page's wording and duration. Rephrase if one or two orphaned words finish the choice."
+    }
+  ],
+  "facts_used": [
+    "Standard 501 double-out allows up to three darts in one visit.",
+    "170 = 60+60+50. Inner bull counts as double 25. Outer 25 does not finish.",
+    "From 169, two 60s leave 49.",
+    "Numbered doubles top out at 40, so two 60s plus a numbered double give at most 160.",
+    "The bull route needs the first two darts to total 119. Two 60s give 120. Without two 60s the best is 60+57=117, so 119 is impossible.",
+    "167 = 60+57+50 (T20, T19, bull)."
+  ],
+  "fact_sources": [
+    "https://dartmaths.app/checkouts",
+    "https://dartsnet.com/answers/darts-checkout-chart/",
+    "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+    "https://file.hkdarts.org.hk/league/LeaguePlayingRules-ENG-20200515.pdf"
+  ],
+  "constraints_honoured": [
+    "Numbers and scoring only, no technique.",
+    "Abstract hits, no real player likeness.",
+    "No claim about a specific match.",
+    "Same board orientation throughout, with 20 at the top.",
+    "No slides and no tiny labels: large type only.",
+    "No scripts at this stage."
+  ],
+  "packaging_note": "No bank assets are planned: all visuals are drawn from scratch. If any bank asset is added later, its full generated credit including source URL must go into the final caption.txt or a legible end card, checked against the credits command output and read on a decoded phone-size frame with the time recorded.",
+  "verification_status": "Not yet performed. All per-cut checks above are planned for the encoded editions. No code was run and nothing was published.",
+  "correction": "Use the scoring band inside the wire. Opening 169 and 170 both mean a single visit. Storyboard timing is a concept only."
+}

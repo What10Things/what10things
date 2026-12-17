@@ -1,0 +1,44 @@
+{
+  "decision": "release",
+  "run_id": 50077473565,
+  "run_attempt": 1,
+  "head_sha": "52feb62d6259f43e0d155b697ad7678f64620397",
+  "master_sha256": "ef79a611c780548b8588cd35595ecde8af733418ae0c4c481a2fbaf820a1a1df",
+  "short_sha256": "5f58ffa26627c4e9285b3dbbfc295a90b820709c6fcf1c6a4fdcd24686b4f7ae",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 0.6,
+        "observed": "A gold dart descends on treble twenty. At 0.6 the remainder is 110, then two separate marks leave 50 by 1.8. A change to 169 leaves 49 at 4.38. The subject is clear without a title."
+      },
+      "explanation": {
+        "at_s": 49,
+        "observed": "The 119 needed before a bull lies between the two largest totals. The gold point jumps from 120 to 117 over two crossed values."
+      },
+      "payoff": {
+        "at_s": 260,
+        "observed": "60 + 57 + 50 reaches 167, visibly two short of 169. The earlier ceiling of 160 for a numbered double and the skipped 119 rule out both alternatives."
+      },
+      "sound": "A fresh reviewer heard the woman ask “Why can you finish on a hundred and seventy in darts, but not a hundred and sixty-nine?” and the man reply “Two sixties leave forty-nine. There’s no double for that.” Bright challenge and a warm response. The quick “Hang on” at 23.59 sounds sceptical. Stable voices and clear figures. Slightly scripted “Show me a contrast” at 212.1s. American-style omission of “and” in the final 170 is audible but intelligible. No production notes or missing speech. No audible gaps or broken joins through the extra 168, order and parity tests. Master −1.1 dBTP, “Even with” at 97.7–97.8 clean.",
+      "captions": "White and pale blue on navy stay clear of the board at phone size. “No way to finish” stays with the action at 79.75. The qualification “in one visit” follows on the next page. No detached prohibition. Last question “Which would you want left, 170 or 167?” fits one page for roughly 4.5s. Original artwork credit lives in the posting description.",
+      "warning_disposition": "39.83–55.5 held scale for the two-dart jump. 92–99.17, 104.5–111 and 111–119.33 have small marks and long holds on the 168 calculation and skipped score. At 219.5–244.83 the board is fixed for comparison. The moving ring traces the second mark two wedges clockwise, then follows the last mark to the bull. The sum stays up for reading. The final 167 vs 169 hold before the question gives time to check the shortfall."
+    },
+    "short": {
+      "hook": {
+        "at_s": 0.6,
+        "observed": "A gold dart descends on treble twenty. At 0.6 the remainder is 110, then two separate marks leave 50 by 1.8. A change to 169 leaves 49 at 4.38. The subject is clear without a title."
+      },
+      "explanation": {
+        "at_s": 49,
+        "observed": "The 119 needed before a bull lies between the two largest totals. The gold point jumps from 120 to 117 over two crossed values."
+      },
+      "payoff": {
+        "at_s": 131.705,
+        "observed": "60 + 57 + 50 reaches 167, visibly two short of 169. The earlier ceiling of 160 for a numbered double and the skipped 119 rule out both alternatives."
+      },
+      "sound": "A fresh reviewer heard the woman ask “Why can you finish on a hundred and seventy in darts, but not a hundred and sixty-nine?” and the man reply “Two sixties leave forty-nine. There’s no double for that.” Bright challenge and a warm response. The quick “Hang on” at 23.59 sounds sceptical. Stable voices and clear figures. Slightly scripted “Show me a contrast” at 83.8s. American-style omission of “and” in the final 170 is audible but intelligible. No production notes or missing speech. At 83.798 the complete 160 ceiling argument gives way to a new comparison. No cut word or lost premise. Short −1.2 dBTP, “opens up” at 64.4–64.5 clean.",
+      "captions": "White and pale blue on navy stay clear of the board at phone size. “No way to finish” stays with the action at 79.75. The qualification “in one visit” follows on the next page. No detached prohibition. Last question “Which would you want left, 170 or 167?” fits one page for roughly 4.5s. Original artwork credit lives in the posting description.",
+      "warning_disposition": "39.83–55.5 held scale for the two-dart jump. At 91.21–116.54 the board is fixed for comparison. The moving ring traces the second mark two wedges clockwise, then follows the last mark to the bull. The sum stays up for reading. The final 167 vs 169 hold before the question gives time to check the shortfall."
+    }
+  }
+}

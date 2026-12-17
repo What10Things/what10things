@@ -1,0 +1,402 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "t00-hook-hit",
+      "at": [
+        0,
+        0
+      ],
+      "line": "Why can you finish on a hundred and seventy in darts, but not a hundred and sixty-nine?",
+      "kind": "illustration",
+      "action": "Open on a scoring mark in flight. Two T20 hits leave 50, then 49 as the start switches from 170 to 169.",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "hook"
+    },
+    {
+      "id": "t01-two-sixties",
+      "at": [
+        1,
+        0
+      ],
+      "line": "Two sixties leave forty-nine. There's no double for that.",
+      "kind": "illustration",
+      "action": "Keep the pair visible. Compare 49 with a highlighted bull for 50.",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "clue",
+      "assetChoice": "two-sixties"
+    },
+    {
+      "id": "t01-two-sixties-bull",
+      "at": [
+        1,
+        1
+      ],
+      "line": "Start on a hundred and seventy instead and the same two hits leave fifty. That's the bull, right in the middle. It counts as double twenty-five. So that's a finish in one visit, with all three darts.",
+      "kind": "illustration",
+      "action": "Restore 170 on the same artwork and illuminate the inner bull.",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "clue",
+      "assetChoice": "two-sixties"
+    },
+    {
+      "id": "t02-start-ladder",
+      "at": [
+        2,
+        0
+      ],
+      "line": "Hang on. You've only shown me one way that fails. What if I change the first two darts and still finish on the bull?",
+      "kind": "illustration",
+      "action": "Fixed 60 bar stays while a hit hops to T19, T18, T17 and shorter bars grow with live sums",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t03-bull-gauge",
+      "at": [
+        3,
+        0
+      ],
+      "line": "Good thing to test. Take fifty off a hundred and sixty-nine. The first two darts would have to make a hundred and nineteen.",
+      "kind": "illustration",
+      "action": "Board swings into an exploded ring stack; two T20 hits fill a gauge to 120 against the 119 line while 117 falls short",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t03-bull-gauge-gap",
+      "at": [
+        3,
+        1
+      ],
+      "line": "Two sixties make a hundred and twenty, one too many. Drop just one of those sixties to the next biggest score, treble nineteen. That's fifty-seven. Now we've got a hundred and seventeen. We've jumped straight over the number we need.",
+      "kind": "illustration",
+      "action": "Compare 120 with 117 across a line at 119.",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t04-double-zoom",
+      "at": [
+        4,
+        0
+      ],
+      "line": "So a hundred and nineteen simply isn't there. What about ending on an ordinary numbered double instead of the bull? Surely that opens up more routes, doesn't it?",
+      "kind": "illustration",
+      "action": "Double ring sweeps amber, camera dives to the top double and a dart lands on D20 worth 40",
+      "sources": [
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t05-ceiling-rail",
+      "at": [
+        5,
+        0
+      ],
+      "line": "A numbered double tops out at forty, which is double twenty. Add two sixties and the most you can reach is a hundred and sixty. That's nine short. So we've checked every possible last dart. There's no way to finish on a hundred and sixty-nine in one visit.",
+      "kind": "illustration",
+      "action": "Rail builds 60, 60, 40 to 160 then pans and zooms to the 169 wall, 9 short",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t06-gap-ruler",
+      "at": [
+        6,
+        0
+      ],
+      "line": "Could you at least score a hundred and sixty-nine, even without finishing? Forget the double for a moment, and just count points.",
+      "kind": "illustration",
+      "action": "Third dart slides from T16 to bull over a ruler: 48 and 50 exist, 49 is a dashed hole",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t07-score-strip",
+      "at": [
+        7,
+        0
+      ],
+      "line": "Even then, no. Suppose one dart scores forty-eight or less. Even with two sixties, that's only a hundred and sixty-eight. There's no forty-nine on the board.",
+      "kind": "illustration",
+      "action": "Carry 168 forward. Show why the remaining three treble totals step from 168 to 171.",
+      "sources": [
+        "https://dartsnet.com/answers/darts-checkout-chart/",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t07-score-strip-multiples",
+      "at": [
+        7,
+        1
+      ],
+      "line": "That leaves the bull or the big trebles. We've ruled out the bull. Three trebles would give a multiple of three. A hundred and sixty-eight is one. A hundred and seventy-one is the next. Our number sits between them.",
+      "kind": "illustration",
+      "action": "Advance in threes past 169.",
+      "sources": [
+        "https://dartsnet.com/answers/darts-checkout-chart/",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t08-order-cards",
+      "at": [
+        8,
+        0
+      ],
+      "line": "What about order? Would the bull first work on a hundred and seventy, then two trebles, if I flip the sequence?",
+      "kind": "illustration",
+      "action": "Track the bull moving from last to first along two scoring paths.",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t09-order-fail",
+      "at": [
+        9,
+        0
+      ],
+      "line": "You'd still score the same total. Bull first leaves a hundred and twenty for two darts. But look at the last mark. It's in the treble ring. That's the wrong finish. Put the bull last and the same three marks win the leg.",
+      "kind": "illustration",
+      "action": "Cross out the last treble, then show the bull last.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t10-ring-profile",
+      "at": [
+        10,
+        0
+      ],
+      "line": "Why does it have to end on a double at all? Why not any dart?",
+      "kind": "illustration",
+      "action": "Board unrolls into a radius strip; three darts land on single, treble and double bands",
+      "sources": [
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t11-bull-macro",
+      "at": [
+        11,
+        0
+      ],
+      "line": "That's the rule in standard five-oh-one double-out. The last dart has to bring the score to exactly zero on a double. Look at those two circles in the middle. The outer one scores twenty-five. Only the inner one counts as a double, worth fifty.",
+      "kind": "illustration",
+      "action": "Macro push-in on the bull: outer 25 crossed out, dart lands in the inner bull for D25 = 50",
+      "sources": [
+        "https://file.hkdarts.org.hk/league/LeaguePlayingRules-ENG-20200515.pdf",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t12-odd-dots",
+      "at": [
+        12,
+        0
+      ],
+      "line": "So is it the odd number that's the problem? A hundred and sixty-nine has that awkward extra one.",
+      "kind": "illustration",
+      "action": "Split 169 into 84 pairs and one unpaired point.",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t13-reach-bars",
+      "at": [
+        13,
+        0
+      ],
+      "line": "An odd score needs something odd before that even finish. Treble nineteen gives you fifty-seven. That leaves a hundred and twelve. With two darts left, the most you can finish on is sixty and the bull. A hundred and ten. Just two short.",
+      "kind": "illustration",
+      "action": "Keep the right edge fixed as 57 leaves 112. The maximum finish with two darts falls two short.",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t14-treble-macro",
+      "at": [
+        14,
+        0
+      ],
+      "line": "What about a hundred and eighty? That's the biggest visit in darts, isn't it?",
+      "kind": "illustration",
+      "action": "Macro of the treble band as three distinct hits tally 60, 120, 180",
+      "sources": [
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t15-stack-lock",
+      "at": [
+        15,
+        0
+      ],
+      "line": "It's the biggest score. Three treble twenties. But it isn't a finish, because the last dart is a treble. That narrow ring further out is the double. Same wedge, smaller score. The biggest score and the biggest finish are different things.",
+      "kind": "illustration",
+      "action": "Exploded stack: the treble-layer hit is crossed, an amber path drops to the double layer, stack locks flat",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t16-twin-boards",
+      "at": [
+        16,
+        0
+      ],
+      "line": "Show me a contrast then, something close by. Which nearby totals do finish, and how do they get there?",
+      "kind": "illustration",
+      "action": "Two small boards build side by side and the 160 and 164 routes land with their sums",
+      "sources": [
+        "https://dartsnet.com/answers/darts-checkout-chart/",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t17-route-trace",
+      "at": [
+        17,
+        0
+      ],
+      "line": "A hundred and sixty is treble twenty, treble twenty, double twenty. That's the biggest finish that avoids the bull.",
+      "kind": "illustration",
+      "action": "Follow the second mark two sectors clockwise and move the third to the bull.",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t17-route-trace-clockwise",
+      "at": [
+        17,
+        1
+      ],
+      "line": "For a hundred and sixty-four, watch the second mark move two wedges clockwise to treble eighteen. That's fifty-four. The last one goes to the bull. Sixty, fifty-four and fifty. Four more points, with a smaller second score.",
+      "kind": "illustration",
+      "action": "Move T20 to T18 and D20 to bull.",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t18-treble-swap",
+      "at": [
+        18,
+        0
+      ],
+      "line": "Back to those two sixties. What if I change one treble? Does a hundred and sixty-seven finish, then?",
+      "kind": "illustration",
+      "action": "First T20 hit stays as reference; the second T20 hit pulses, then slides to T19 on the word change",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "t19-final-167",
+      "at": [
+        19,
+        0
+      ],
+      "line": "Yes. Treble twenty, treble nineteen, then the bull. Sixty plus fifty-seven plus fifty makes a hundred and sixty-seven. One treble changes, and a finish appears. A hundred and sixty-nine still never does in one visit.",
+      "kind": "illustration",
+      "action": "Board locks square-on; T20, T19 and bull hits feed a 60+57+50 bar to 167 beside a dashed 169 line",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "payoff"
+    },
+    {
+      "id": "t19-final-167-choice",
+      "at": [
+        19,
+        1
+      ],
+      "line": "Which would you want left, 170 or 167?",
+      "kind": "illustration",
+      "action": "Hold both complete finishing routes while the viewer chooses.",
+      "sources": [
+        "https://dartmaths.app/checkouts",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "beat": "payoff"
+    }
+  ]
+}
