@@ -1,0 +1,30 @@
+{
+  "slug": "cricket-bails-stay",
+  "review_commit": "3a631ef92f770d2eeae689a7ee38245f2f097c6e",
+  "preview_run": 50312709950,
+  "scope": "One-time owner exception for these exact reviewed versions and the occupied day. Booked via Buffer. Do not submit again. Review findings retained, no automatic release or standing cadence change.",
+  "bookings": [
+    {
+      "edition": "TikTok",
+      "sha256": "4169b1376e8290a072686cba4c7ca5457a9e2e29f6bdbec3386484119282dcb6",
+      "post_id": "6b25436102443b01c3e7eecc",
+      "asset_id": "6b25434507445f939e75e7bb",
+      "status": "scheduled",
+      "due": "2026-12-18T18:00:00.000Z",
+      "checked_at": "2026-12-18T14:29:53.547Z",
+      "format": "post",
+      "sent_at": null
+    },
+    {
+      "edition": "Short",
+      "sha256": "30f9123c20217922fa87b237c6c233b6b635b378ab869bf584eb7bf75244af79",
+      "post_id": "6b25436815249c6a807a50a6",
+      "asset_id": "6b25433363e0d9489034eb1a",
+      "status": "scheduled",
+      "due": "2026-12-18T19:00:00.000Z",
+      "checked_at": "2026-12-18T14:30:00.967Z",
+      "format": "short",
+      "sent_at": null
+    }
+  ]
+}
