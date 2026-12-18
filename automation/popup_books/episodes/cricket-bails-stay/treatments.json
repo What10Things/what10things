@@ -21,7 +21,9 @@
         "source": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume 2026-12-18 00:08 GMT and MCC Laws 8,29,32 https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf",
         "observation": "england vs south africa 100k+ (+1,000%), also why are england cricketers wearing black armbands today 500+ (+200%). Topic interest only. InayaFlow education sample used hidden details in familiar objects as caption hooks.",
         "application": "Illustrative delivery, no match attribution. Start on contact and reveal a still-supported bail before the legal exception."
-      }
+      },
+      "chosen": true,
+      "picture": "Ball clips off stump"
     },
     {
       "line": "Does that bail have to hit the ground?",
@@ -39,7 +41,9 @@
         15,
         5
       ],
-      "total": 91
+      "total": 91,
+      "chosen": false,
+      "picture": "Bail tipping"
     },
     {
       "line": "How many bails have to come off?",
@@ -57,7 +61,9 @@
         13,
         3
       ],
-      "total": 85
+      "total": 85,
+      "chosen": false,
+      "picture": "One flying, one seated"
     },
     {
       "line": "Can you bowl someone off their own bat?",
@@ -75,7 +81,9 @@
         14,
         3
       ],
-      "total": 86
+      "total": 86,
+      "chosen": false,
+      "picture": "bat inside edge"
     },
     {
       "line": "Why’s that batter still walking back after a no-ball call?",
@@ -94,7 +102,9 @@
         3
       ],
       "total": 72,
-      "reject": "unmotivated behaviour, avoid"
+      "reject": "unmotivated behaviour, avoid",
+      "chosen": false,
+      "picture": "foot crosses, bail flies"
     }
   ],
   "chosen": {

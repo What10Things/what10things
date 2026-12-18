@@ -1,18 +1,16 @@
 {
   "publication_date": "2026-12-18",
   "title": [
-    "Hit the stumps",
-    "Still in?"
+    "Hit the stumps,",
+    "still in?"
   ],
   "hashtags": [
-    "#Cricket",
-    "#Bowled"
+    "#Cricket"
   ],
   "search_phrase": "cricket ball hits stumps bails stay on",
   "dialogue": [
     [
-      "How can a cricket ball hit the stumps",
-      "and you’re still in?"
+      "How can a cricket ball hit the stumps and you’re still in?"
     ],
     [
       "Look at the two little sticks on top.",
@@ -165,7 +163,7 @@
   "closing_question": "which would fool you?",
   "narration": {
     "provider": "elevenlabs",
-    "status": "pending"
+    "status": "recorded"
   },
   "sound_design": {
     "version": 1,

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "id": "wicket-top",
+  "brief": {
+    "id": "wicket-top",
+    "query": "cricket wicket stumps bail groove",
+    "action": "Show the difference between a bail resting across two grooves on top of the wicket and one lodged below them.",
+    "kind": "scene",
+    "queries": [],
+    "mustShow": [
+      "three stumps",
+      "one bail retained",
+      "another wedged below the top"
+    ],
+    "dataClass": "local",
+    "directions": [
+      "Bowler view down pitch",
+      "Oblique close view across the notches",
+      "Matched before and after view of both bail ends"
+    ]
+  },
+  "directions": [
+    "Bowler view down pitch",
+    "Oblique close view across the notches",
+    "Matched before and after view of both bail ends"
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Along the pitch",
+      "view": "From the delivery end",
+      "ext": "png",
+      "source": "What10Things original wicket study",
+      "license": "Project artwork",
+      "source_url": "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf",
+      "sha256": "f547509b82f59080f537ed1469c84fd279e500439ded67304908eb3534f34222",
+      "id": "option-1",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/f547509b82f59080f537ed1469c84fd279e500439ded67304908eb3534f34222.png"
+    },
+    {
+      "label": "Across the tops",
+      "view": "Oblique near the centre groove",
+      "ext": "png",
+      "source": "What10Things original wicket study",
+      "license": "Project artwork",
+      "source_url": "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf",
+      "sha256": "4ef73199ba3e32bd22e6310939e590d22eee0814f4e2c9d939601cc9d04ff154",
+      "id": "option-2",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/4ef73199ba3e32bd22e6310939e590d22eee0814f4e2c9d939601cc9d04ff154.png"
+    },
+    {
+      "label": "Where it lands",
+      "view": "Same scale from above the crease before and after impact",
+      "ext": "png",
+      "source": "What10Things original wicket study",
+      "license": "Project artwork",
+      "source_url": "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf",
+      "sha256": "d344640c948c2067fea4cf686caa7b633c7b759b4c3bf4f35b46aaef30e6bbcd",
+      "id": "option-3",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/d344640c948c2067fea4cf686caa7b633c7b759b4c3bf4f35b46aaef30e6bbcd.png"
+    }
+  ],
+  "sheet": "files/528315cf6f047ec2f8774c0c22e389afffd6574e21c5f69be3de2e9eb96a53da.png",
+  "rejection": "The lower tip reads detached in the diagonal view. Show both ends touching timber with consistent bail length.",
+  "selection": {
+    "candidateId": "option-2",
+    "assetId": "commissioned-4ef73199ba3e32bd22e6310939e590d22eee0814f4e2c9d939601cc9d04ff154",
+    "reason": "The diagonal amber bail touches both posts below the exposed notch. At phone width the full pitch loses both contacts and stacked views reduce the space for the gap.",
+    "from": "generated",
+    "reviewRevision": "00c75ac8229233e37ddac49a457bc25b43ca59ba460a7c284769eba03401f09a",
+    "sha256": "4ef73199ba3e32bd22e6310939e590d22eee0814f4e2c9d939601cc9d04ff154"
+  },
+  "batch": 2,
+  "previousSets": [
+    [
+      "e39b9319fd1ca7d29a11da83c3e0f9519278912ee793f882ecbf8dd0c0f99e23",
+      "fc6df58e544f70ff168fcf84400b960aec38eb4bcae418d0a8e2ae13d2657cc4",
+      "ccf1bf5838554590dde0ea60a5bc9e49d2e5dd4c9a205fb1797f5888a0e4b772"
+    ]
+  ],
+  "bankReview": null,
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "47a75b207f72dac5b73200d72ff926cfd36e11ec3b85612900d01df0ff555175"
+}

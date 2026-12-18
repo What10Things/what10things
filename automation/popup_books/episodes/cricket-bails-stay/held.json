@@ -1,0 +1,69 @@
+{
+  "publication_date": "2026-12-18",
+  "status": "held-before-encoded-preview",
+  "reason": "London day occupied by another verified TikTok send during the studio job. No additional daily release. No carryover or catch-up. No change to either publisher.",
+  "eligible": false,
+  "tiktok": {
+    "status": "not submitted",
+    "media_sha256": null
+  },
+  "shorts": {
+    "status": "not submitted",
+    "media_sha256": null
+  },
+  "studio": {
+    "treatment": 50189910298,
+    "production": 50191666701,
+    "preflight": 50191127769,
+    "preflight_observation": "ARM TWO TURN PASS with six measured phrase spans. Controlled stop before rendering. Restored original render.sh.",
+    "uses": "Claude Pro on Mainbuyer2, recorded ElevenLabs timing",
+    "hardest_scene": "d1c24600be92b62323c6b48882d2395be306fc4ded977cd48faba13abdd2ed32",
+    "production_status": "timeout",
+    "production_commit": "7fa373599c969d396f16c3f650bde245637b094f",
+    "renderer": "No preview. ARM verified timing only.",
+    "treatment_status": "verified",
+    "style_decision_sha256": "a8a2f0e1f782c93331a91e13ff7887baea4b34a6cd2674390a8a0133e94e480c"
+  },
+  "audio": {
+    "model": "eleven_v4",
+    "cast": {
+      "questioner": "22N9cF8z0o7y23njdyaY",
+      "explainer": "6WwXjDDEMyNmFG95zycZ"
+    },
+    "manifest_sha256": "cff882fca053fd349bec092eca7e6a2c1a899ca554d9e3686e9e541e8edb5179",
+    "turns": 20,
+    "mix_sha256": "7ecb1221b318dca506b0e6fc5b7b0ef3424fc845773fb73e3af8d9b84daddf0f",
+    "duration": 250.86725623582765,
+    "cost_included": 1727.3272500000003,
+    "fixture_sha256": "f00d69a0382d7356269eda12c5a798f81bee9768e91b9bbc5cca7bd96fa7c863",
+    "playback": "Actual decoded WAV playback. Dedicated video tools unavailable.",
+    "producer": "Heard hacked then Why didn’t everything stop? Reply began ~4.8s.",
+    "review_t": "Female to male handoff ~4.8s and female returns ~20.6, full 24s heard.",
+    "review_y": "Heard One Sainsbury’s website was hacked 0.1–2.3 and separate website answer 4.8–9.1. First 12s heard. No transcript.",
+    "audition": "See narration/audition.json. Production word spans and receipt hashes verified. No final encoded listening."
+  },
+  "proposed_pair_indices": [
+    0,
+    1,
+    2,
+    3,
+    9
+  ],
+  "proposed_bank_ids": [
+    "commissioned-4ef73199ba3e32bd22e6310939e590d22eee0814f4e2c9d939601cc9d04ff154"
+  ],
+  "trial": "Keep the first clue. Director to prove support and then clearance from connected moving viewpoints. Follow-the-changing-evidence remains unproven on posting media. No new trial justified until exact cuts are screened. Will’s Geminids correction about recognisable action stands independently of its 96/100 script score.",
+  "limitations": [
+    "No approved posting MP4s. No claim of exact screening, sound peak, credits, cover, critique.py daily or release approval. No new request or scheduling.",
+    "Source plan uses two timed opening phrases. Caption and publication question combined from identical words after audition with unchanged waveform."
+  ],
+  "source_check": "Claude Pro authenticated with extra usage off. Both guarded filesystems 71% used and 45999075328 bytes available. 00:47:19 UTC studio worker reached 1500s, no animation artifact or production receipt. No automatic retry. No shot code, export or screening. A focused final-scene plan was extracted with studio/scene.py. The director should preview one difficult movement first on the next eligible story and then commission connected scenes individually on the recorded clock. Never issue this hold as a catch-up.",
+  "source_preflight": {
+    "selected_style": "styles/precise-mechanism/STYLE.md",
+    "proof": "At 7.89 s both bails should be supported as the answer begins. No visual evidence available.",
+    "short_planned_seconds": 129.07678004535146,
+    "caption": "Joined both halves of the question without changing the audio hash. Three tags in publisher dry caption check.",
+    "final_checks": "No exports. Do not infer an encoded review from the verified sound mix or commissioned artwork."
+  },
+  "reconciliation": "Another TikTok appeared after the initial duplicate check. Confirmed through Buffer and the native account. The separate YouTube submission reported a channel capacity error. Neither belongs to this episode."
+}

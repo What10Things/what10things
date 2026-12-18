@@ -1,0 +1,1023 @@
+{
+  "treatments": [
+    {
+      "title": "Precise Mechanism: The Amber Bail in Section",
+      "style_path": "styles/precise-mechanism/STYLE.md",
+      "cutout": false,
+      "opening": "Frame 0 is moving contact: a ball clips the off stump on pale turf at crease level while the camera is already drifting in a slow orbit. One quiet wood tick lands on the impact. By 0.8 s both bails, one amber and one neutral, are visibly still bridging the tops. First spoken line: How can a cricket ball hit the stumps and you’re still in?",
+      "mechanism": "A true-proportion 3D wicket (28 in high, 9 in overall, three equal evenly spaced stumps) is rebuilt with identical start state for every test: three stumps, two bails. The camera orbits, pushes to a macro of the amber bail’s end, and slices a hatched section through the stump top to show the groove with the far end still resting in it. Later tests change what the bail physically does: rocks and settles, lifts one end, leaves both grooves, drops with one already off, tilts a stump, then tumbles clear of the tops and wedges between two stumps.",
+      "proof": "At 5-10 s a macro of the amber bail’s end rocks in its groove and stays seated while the neutral bail still bridges the next pair. The section cut shows the notch with the end resting. The payoff frame shows the same camera on the wedged amber bail beside the seated-bail reference, so the viewer sees the gap on the tops without any caption.",
+      "risk": "The wedge has to be physically credible in a 9 in wicket, and occlusion between stumps and bail must stay consistent through the orbit. Mitigation: build the wedge from Appendix D proportions and hold the cut if the bail cannot lodge diagonally between two stumps at true scale.",
+      "motion": "Continuous rotating 3D camera: crease-level orbit, macro push into the groove, hatched section plane sweeping through the stump top, a follow-track on the amber bail’s end from rocking contact to lodging. The camera reveals groove depth, which end is still supported, and the gap left on the tops. Slow motion is stated on screen.",
+      "rejection": ""
+    },
+    {
+      "title": "Isometric Diorama: Wicket Cutaway on a Plinth",
+      "style_path": "styles/iso-infographic/STYLE.md",
+      "cutout": false,
+      "opening": "A floating turf plinth with three stumps and two bails, true isometric. A ball slides in and clips the off stump; the tick lands on contact. Both bails are visible on the tops. Same first line.",
+      "mechanism": "Three-tone block faces with hatched section faces and leader lines. Tests are shown by changing which layer is cut open and by building each outcome from repeated identical icons (bail ends seated or free). The projection stays fixed.",
+      "proof": "A cut face on the plinth edge shows the groove with the end seated; a dashed route traces the amber bail. Payoff is an Isotype-style row of three outcomes.",
+      "risk": "The fixed 30-degree projection cannot rotate or tilt, so the bail’s end is hidden behind a stump in the very frames where seated versus clear must be judged. Painter’s-order depth sorting of three near-identical stumps and a wedged bail will cause ambiguous occlusion. A row of outcome icons is also close to a repeated layout.",
+      "motion": "The ball slides in and bails animate on a fixed diorama, with the camera panning and zooming only. It reveals the cut face and routes, but not the groove from crease level.",
+      "rejection": "Isometric axes never rotate, so the story’s key proof, which end is still resting in the groove and whether a bail is wedged between two stumps, cannot be seen from crease level or in macro. A zoom or highlight on a fixed layout would repeat the layout, which the brief rejects. It is also too tidy for a fast, rocking contact of a few millimetres."
+    },
+    {
+      "title": "Scale Zoom: Dive Into the Groove",
+      "style_path": "styles/flat-space-explainer/STYLE.md",
+      "cutout": false,
+      "opening": "A deep night-blue field with a flat shape wicket, a ball skimming in and a lens-eyed guide zooming toward the contact. Same first line.",
+      "mechanism": "A continuous change of scale carries the viewer from the wicket down to the bail end and groove, with a corner scale ribbon reading field of view. Everything is solid fills with hard-edged ring glows and no outlines.",
+      "proof": "A next-stop ring marks the groove; the scale ribbon shows the zoom depth; the bail end is drawn as a solid shape in its notch.",
+      "risk": "The story is a single 9 in object and one rule, not a range of magnitudes, so the scale ribbon would be decoration. The style forbids outlines, transparency and shading, which makes overlapping wood, a section cut and occlusion between stumps hard to read. The required pale turf conflicts with the night-blue ground, and the style depends on a guide character, which this brief excludes as an avatar.",
+      "motion": "A smooth zoom from wicket to groove, then back out. It reveals only size and nearness, not how the bail actually moves.",
+      "rejection": "Scale zoom shows how small things are. This story needs how a bail moves and what supports it, in three dimensions, so a flat zoom cannot show a wedge or a lifted end. Its night-blue ground, no-outline rule and guide character conflict with the pale turf, occlusion needs and no-avatar constraint."
+    }
+  ],
+  "selected": "Precise Mechanism: The Amber Bail in Section",
+  "rationale": "Compared on the opening, the hardest explanation and the payoff. Opening: only a rotating 3D view starts on moving contact and shows both bails still bridging the tops within two seconds. Hardest explanation: the cut into the notch while the end still rests there needs a sectional 3D object, which precise-mechanism does with hatched cut faces; the isometric look cannot show the far end because its projection is fixed, and the flat scale look cannot draw the occlusion. Payoff: following one amber bail from rocking contact to wedging between two stumps needs a tracking path through true geometry. Precise-mechanism is the header style and also the best fit, so it is kept on merit. None of the three is a cutout, so no fallback was needed. Hook research basis: the supplied observation is that familiar objects hiding a detail work as caption hooks, and the trend data is topic interest only. The selected hook turns that into a stump hit with both bails still on, no match attributed.",
+  "source": "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf MCC Laws 8, 29, 32 and Appendix D. Illustrative delivery.",
+  "reference": "Colour coded mechanism on pale ground, Leaf depth and Short 07 legibility",
+  "formats": [
+    "9:16"
+  ],
+  "files": [
+    "shots.mjs",
+    "art.mjs"
+  ],
+  "clock": "recorded",
+  "media_sha256": "7ecb1221b318dca506b0e6fc5b7b0ef3424fc845773fb73e3af8d9b84daddf0f",
+  "assets": {
+    "commissioned-4ef73199ba3e32bd22e6310939e590d22eee0814f4e2c9d939601cc9d04ff154": {
+      "title": "Across the tops",
+      "view": "Oblique near the centre groove",
+      "kind": "scene",
+      "width": 1080,
+      "height": 1920,
+      "category": "commissioned-art",
+      "family": "Director-approved artwork",
+      "tags": [
+        "cricket wicket stumps bail groove",
+        "Oblique near the centre groove",
+        "Show the difference between a bail resting across two grooves on top of the wicket and one lodged below them.",
+        "three stumps",
+        "one bail retained",
+        "another wedged below the top"
+      ],
+      "source": "What10Things original wicket study",
+      "license": "Project artwork",
+      "source_url": "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf",
+      "id": "commissioned-4ef73199ba3e32bd22e6310939e590d22eee0814f4e2c9d939601cc9d04ff154",
+      "sha256": "4ef73199ba3e32bd22e6310939e590d22eee0814f4e2c9d939601cc9d04ff154",
+      "origin": "director-commission",
+      "path": "commissioned/commissioned-4ef73199ba3e32bd22e6310939e590d22eee0814f4e2c9d939601cc9d04ff154/art.png"
+    }
+  },
+  "drawing_reason": "The cricket bank has no animated wicket with two independently supported ends.",
+  "cues": [
+    {
+      "speaker": "Florence",
+      "start": 0.04,
+      "end": 2.36,
+      "text": "How can a cricket ball hit the stumps"
+    },
+    {
+      "speaker": "Florence",
+      "start": 2.44,
+      "end": 3.64589,
+      "text": "and you’re still in?"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 3.88599,
+      "end": 6.04599,
+      "text": "Look at the two little sticks on top."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 6.44599,
+      "end": 7.68599,
+      "text": "They're the bails."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 7.88599,
+      "end": 10.92599,
+      "text": "Both stayed on, and no stump came out."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 11.00599,
+      "end": 12.84697,
+      "text": "So you're not bowled."
+    },
+    {
+      "speaker": "Florence",
+      "start": 13.08707,
+      "end": 15.08707,
+      "text": "But I saw the bails jump."
+    },
+    {
+      "speaker": "Florence",
+      "start": 15.24707,
+      "end": 16.68707,
+      "text": "They clearly moved,"
+    },
+    {
+      "speaker": "Florence",
+      "start": 16.72707,
+      "end": 18.36707,
+      "text": "and the ball hit the wood."
+    },
+    {
+      "speaker": "Florence",
+      "start": 18.52707,
+      "end": 20.14112,
+      "text": "So why isn’t that enough?"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 20.38122,
+      "end": 22.62122,
+      "text": "Seeing them move isn't enough."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 22.86122,
+      "end": 25.42122,
+      "text": "The law wants a bail completely removed"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 25.50122,
+      "end": 27.10122,
+      "text": "from the tops of the stumps,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 27.26122,
+      "end": 29.78122,
+      "text": "or a stump struck out of the ground."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 30.14122,
+      "end": 31.74122,
+      "text": "Watch the amber bail:"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 31.82122,
+      "end": 33.50122,
+      "text": "it rocks, rattles,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 33.58122,
+      "end": 35.82122,
+      "text": "and settles back in its groove."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 35.94122,
+      "end": 38.30122,
+      "text": "So the wicket is still standing."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 38.54122,
+      "end": 41.75038,
+      "text": "That ball hit the stump but didn’t break the wicket."
+    },
+    {
+      "speaker": "Florence",
+      "start": 41.99048,
+      "end": 43.91048,
+      "text": "I’d say that bail’s off,"
+    },
+    {
+      "speaker": "Florence",
+      "start": 44.07048,
+      "end": 45.43048,
+      "text": "because one end has lifted"
+    },
+    {
+      "speaker": "Florence",
+      "start": 45.51048,
+      "end": 47.11048,
+      "text": "right out of its groove."
+    },
+    {
+      "speaker": "Florence",
+      "start": 47.19048,
+      "end": 48.49595,
+      "text": "Isn’t that the same thing?"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 48.73605,
+      "end": 50.41605,
+      "text": "Slice through the stump top"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 50.57605,
+      "end": 52.01605,
+      "text": "and the far end is still"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 52.09605,
+      "end": 53.77605,
+      "text": "resting in its groove."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 53.85605,
+      "end": 55.05605,
+      "text": "One end is up,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 55.13605,
+      "end": 56.33605,
+      "text": "but the bail is still"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 56.41605,
+      "end": 58.09605,
+      "text": "supported by the wicket."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 58.17605,
+      "end": 60.13605,
+      "text": "It hasn’t left the tops yet."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 60.57605,
+      "end": 62.97605,
+      "text": "Removed means completely clear"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 63.05605,
+      "end": 64.37605,
+      "text": "of both stumps."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 64.65605,
+      "end": 67.05605,
+      "text": "A lifted end is only half the job,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 67.13605,
+      "end": 68.90357,
+      "text": "so the wicket stands."
+    },
+    {
+      "speaker": "Florence",
+      "start": 69.14367,
+      "end": 70.74367,
+      "text": "So what does a properly"
+    },
+    {
+      "speaker": "Florence",
+      "start": 70.82367,
+      "end": 72.59283,
+      "text": "removed bail look like?"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 72.83293,
+      "end": 74.47293,
+      "text": "Follow the amber one."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 74.75293,
+      "end": 76.79293,
+      "text": "Both ends leave their grooves."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 76.99293,
+      "end": 78.75293,
+      "text": "It lifts clear of the tops"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 78.83293,
+      "end": 80.63293,
+      "text": "and drops onto the turf."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 80.99293,
+      "end": 83.23293,
+      "text": "Look back up at the middle stump."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 83.31293,
+      "end": 85.95293,
+      "text": "One end of the pale bail is still there."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 86.03293,
+      "end": 88.59293,
+      "text": "The other half of the groove is empty."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 88.67293,
+      "end": 90.91293,
+      "text": "That’s a bail completely removed,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 90.99293,
+      "end": 93.07293,
+      "text": "so the wicket is broken."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 93.23293,
+      "end": 95.23293,
+      "text": "Another ball, same stumps,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 95.43293,
+      "end": 97.33677,
+      "text": "different result from the first test."
+    },
+    {
+      "speaker": "Florence",
+      "start": 97.57687,
+      "end": 100.29687,
+      "text": "Say one bail has already gone."
+    },
+    {
+      "speaker": "Florence",
+      "start": 100.53687,
+      "end": 102.46276,
+      "text": "What does the ball need to do then?"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 102.70286,
+      "end": 104.70286,
+      "text": "Imagine another throw coming in."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 105.18286,
+      "end": 107.10286,
+      "text": "The ball can remove the last bail"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 107.26286,
+      "end": 108.94286,
+      "text": "completely from the tops,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 109.10286,
+      "end": 111.58286,
+      "text": "or strike a stump out of the ground."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 111.90286,
+      "end": 114.50286,
+      "text": "Rocking that last bail isn’t enough."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 114.78286,
+      "end": 117.34286,
+      "text": "Watch what happens when the throw comes in low."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 117.82286,
+      "end": 120.46286,
+      "text": "This time the whole stump comes out,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 120.54286,
+      "end": 122.3218,
+      "text": "right down to the pointed end."
+    },
+    {
+      "speaker": "Florence",
+      "start": 122.5619,
+      "end": 124.5619,
+      "text": "And if the stump itself leans"
+    },
+    {
+      "speaker": "Florence",
+      "start": 124.7219,
+      "end": 126.40289,
+      "text": "but the bails stay put?"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 126.64299,
+      "end": 129.40299,
+      "text": "A leaning stump is still in the ground."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 129.60299,
+      "end": 132.40299,
+      "text": "It has to be struck right out of the ground to count."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 132.96299,
+      "end": 135.04299,
+      "text": "Here the off stump tilts,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 135.16299,
+      "end": 136.96299,
+      "text": "while both bails stay on top."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 137.36299,
+      "end": 139.12299,
+      "text": "Then it settles back upright."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 139.68299,
+      "end": 140.88299,
+      "text": "Check the base:"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 141.00299,
+      "end": 143.12299,
+      "text": "that stump never leaves the turf."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 143.44299,
+      "end": 146.65378,
+      "text": "A tilt is disturbance, not a stump out."
+    },
+    {
+      "speaker": "Florence",
+      "start": 146.89388,
+      "end": 149.37388,
+      "text": "I’ve seen a fielder pop a bail back on."
+    },
+    {
+      "speaker": "Florence",
+      "start": 149.69388,
+      "end": 150.73487,
+      "text": "Is that allowed?"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 150.97497,
+      "end": 154.09497,
+      "text": "Yes, while the ball is still in play."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 154.17497,
+      "end": 155.93497,
+      "text": "A fielder may replace a bail"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 156.01497,
+      "end": 157.77497,
+      "text": "that’s come off the stumps."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 158.01497,
+      "end": 161.61497,
+      "text": "Here the amber bail goes back into both grooves."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 161.69497,
+      "end": 164.57497,
+      "text": "Now both bails bridge the tops again."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 164.69497,
+      "end": 167.37497,
+      "text": "That matters if the batters try another run."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 167.45497,
+      "end": 169.78412,
+      "text": "There’s a fresh chance to break the wicket."
+    },
+    {
+      "speaker": "Florence",
+      "start": 170.02422,
+      "end": 172.78422,
+      "text": "What if the umpires dispense with bails?"
+    },
+    {
+      "speaker": "Florence",
+      "start": 172.98422,
+      "end": 174.66422,
+      "text": "Then nothing can fall off,"
+    },
+    {
+      "speaker": "Florence",
+      "start": 174.74422,
+      "end": 176.7648,
+      "text": "so how do they judge a hit?"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 177.0049,
+      "end": 179.8049,
+      "text": "Imagine the wind keeps blowing them off."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 180.1249,
+      "end": 183.0049,
+      "text": "If the umpires agree to play without bails,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 183.0849,
+      "end": 185.8049,
+      "text": "they judge whether the wicket was struck."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 185.9249,
+      "end": 188.2049,
+      "text": "Watch the ball brush the wood."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 188.2849,
+      "end": 191.6449,
+      "text": "This time the umpire can count the hit itself."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 191.7249,
+      "end": 194.0449,
+      "text": "That’s different from a bail being knocked off"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 194.1249,
+      "end": 195.42221,
+      "text": "in the middle of play."
+    },
+    {
+      "speaker": "Florence",
+      "start": 195.66231,
+      "end": 197.90231,
+      "text": "So once the wicket’s broken,"
+    },
+    {
+      "speaker": "Florence",
+      "start": 197.98231,
+      "end": 199.84289,
+      "text": "is the batter always bowled?"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 200.08299,
+      "end": 201.88299,
+      "text": "Here’s a legal delivery."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 202.16299,
+      "end": 205.44299,
+      "text": "The ball clips the bat, then takes off a bail."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 205.68299,
+      "end": 207.60299,
+      "text": "That can still be bowled."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 207.72299,
+      "end": 210.32299,
+      "text": "Now move the contact to the keeper’s glove."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 210.40299,
+      "end": 213.20299,
+      "text": "If the ball touches the keeper before the wicket,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 213.28299,
+      "end": 215.28299,
+      "text": "that rules out bowled."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 215.36299,
+      "end": 217.68299,
+      "text": "And a no ball can’t bowl you either."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 217.76299,
+      "end": 219.12725,
+      "text": "You might be out another way."
+    },
+    {
+      "speaker": "Florence",
+      "start": 219.36735,
+      "end": 220.48735,
+      "text": "Does a bail have to"
+    },
+    {
+      "speaker": "Florence",
+      "start": 220.56735,
+      "end": 222.00735,
+      "text": "reach the grass to count?"
+    },
+    {
+      "speaker": "Florence",
+      "start": 222.48735,
+      "end": 224.0965,
+      "text": "What if it sticks somewhere?"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 224.3366,
+      "end": 227.1366,
+      "text": "The test is the tops, not the turf."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 227.6166,
+      "end": 230.4566,
+      "text": "It counts once it’s completely off the tops."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 230.8166,
+      "end": 233.5366,
+      "text": "Here the amber bail tumbles clear,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 233.6566,
+      "end": 235.4566,
+      "text": "then wedges between two stumps"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 235.5366,
+      "end": 236.9766,
+      "text": "without touching the ground."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 237.4566,
+      "end": 239.3766,
+      "text": "That still counts as removed,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 239.4566,
+      "end": 241.4566,
+      "text": "so the wicket is broken."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 241.8566,
+      "end": 244.4966,
+      "text": "Two bails bridged the stumps at the start,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 244.5766,
+      "end": 246.3366,
+      "text": "now one hangs in the gap."
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 246.8166,
+      "end": 249.0566,
+      "text": "Lifted end or wedged bail,"
+    },
+    {
+      "speaker": "Eldrin",
+      "start": 249.1366,
+      "end": 250.27718,
+      "text": "which would fool you?"
+    }
+  ],
+  "shots": [
+    {
+      "first": 0,
+      "last": 1,
+      "subject": "Ball, off stump, amber bail and neutral bail on a 3D wicket",
+      "action": "Seamed red ball grazes right stump at 0, changing spin as it glances away. See two seated bails and three upright stumps.",
+      "camera": "Seamed red ball grazes right stump at 0, changing spin as it glances away",
+      "payoff": "See two seated bails and three upright stumps.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 0.45,
+      "hold": 2.0
+    },
+    {
+      "first": 2,
+      "last": 5,
+      "subject": "Ball, off stump, amber bail and neutral bail on a 3D wicket",
+      "action": "Ride up the grain to BOTH small turned pieces. Amber outer end shudders at 5, seats by 7.9. Hold both bridges and show planted bases by 10.",
+      "camera": "Ride up the grain to BOTH small turned pieces",
+      "payoff": "Hold both bridges and show planted bases by 10.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 7.89,
+      "hold": 2.0
+    },
+    {
+      "first": 6,
+      "last": 9,
+      "subject": "Reset wicket, same ball, amber bail",
+      "action": "Reverse replay from the crease behind the wicket. Show the instant of wood contact again on hit.",
+      "camera": "Reverse replay from the crease behind the wicket",
+      "payoff": "Show the instant of wood contact again on hit.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 17,
+      "hold": 2.0
+    },
+    {
+      "first": 10,
+      "last": 18,
+      "subject": "Reset wicket, same ball, amber bail",
+      "action": "Open the assembly to demonstrate complete clearance, then lift a stump showing point at 27.3. Match back to real wobble at 31.8 and settle at 33.6. No dismissal.",
+      "camera": "Open the assembly to demonstrate complete clearance, then lift a stump showing point at 27",
+      "payoff": "No dismissal.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 34,
+      "hold": 2.0
+    },
+    {
+      "first": 19,
+      "last": 22,
+      "subject": "Amber bail, one end up",
+      "action": "Oblique from end across the tops. Raise outer tip ONLY about centre seat, keep it suspended.",
+      "camera": "Oblique from end across the tops",
+      "payoff": "Raise outer tip ONLY about centre seat, keep it suspended.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 45.6,
+      "hold": 2.0
+    },
+    {
+      "first": 23,
+      "last": 33,
+      "subject": "Amber bail, one end up",
+      "action": "Hatched slice through centre groove on Slice. Peer along the support then arc across the lifted end. Show daylight under one only. Brief ghost of complete separation on Removed, return to pivot.",
+      "camera": "Hatched slice through centre groove on Slice",
+      "payoff": "Brief ghost of complete separation on Removed, return to pivot.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 52.2,
+      "hold": 2.0
+    },
+    {
+      "first": 34,
+      "last": 35,
+      "subject": "Amber bail leaving both grooves",
+      "action": "Reset at crease. Approach the harder strike along flight of spinning ball.",
+      "camera": "Reset at crease",
+      "payoff": "Approach the harder strike along flight of spinning ball.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 70,
+      "hold": 2.0
+    },
+    {
+      "first": 36,
+      "last": 46,
+      "subject": "Amber bail leaving both grooves",
+      "action": "Track amber free at 74.8, down to ground at 79, rack back up from 81 to show half-empty centre groove with pale end in place. Keep absence readable.",
+      "camera": "Track amber free at 74",
+      "payoff": "Keep absence readable.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 86.2,
+      "hold": 2.0
+    },
+    {
+      "first": 47,
+      "last": 48,
+      "subject": "Remaining bail",
+      "action": "Along stump line beyond gap only pale bail remains. Another ball approaches.",
+      "camera": "Along stump line beyond gap only pale bail remains",
+      "payoff": "Another ball approaches.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 98,
+      "hold": 2.0
+    },
+    {
+      "first": 49,
+      "last": 56,
+      "subject": "Remaining bail",
+      "action": "Show last bail knocked off then separate alternative of stump out. Cut to pale wobble. At 115 follow new low throw, point entirely clear at 118, show hole and point.",
+      "camera": "Show last bail knocked off then separate alternative of stump out",
+      "payoff": "At 115 follow new low throw, point entirely clear at 118, show hole and point.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 118.1,
+      "hold": 2.0
+    },
+    {
+      "first": 57,
+      "last": 58,
+      "subject": "Tilting off stump",
+      "action": "Cant one post slightly about planted base. Both bridges retained.",
+      "camera": "Cant one post slightly about planted base",
+      "payoff": "Both bridges retained.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 124,
+      "hold": 2.0
+    },
+    {
+      "first": 59,
+      "last": 66,
+      "subject": "Tilting off stump",
+      "action": "Underground cross section. Contrast a clear tip with planted. At 133 follow flex at top, tiny lean, stay supported, return 137.4. Drop beneath turf at Check to show buried point.",
+      "camera": "Underground cross section",
+      "payoff": "Drop beneath turf at Check to show buried point.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 141,
+      "hold": 2.0
+    },
+    {
+      "first": 67,
+      "last": 68,
+      "subject": "Amber bail replaced",
+      "action": "Follow hand pinching a loose amber bail above turf.",
+      "camera": "Follow hand pinching a loose amber bail above turf",
+      "payoff": "Follow hand pinching a loose amber bail above turf.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 148,
+      "hold": 2.0
+    },
+    {
+      "first": 69,
+      "last": 75,
+      "subject": "Amber bail replaced",
+      "action": "Rise with articulated fingers, lower to paired grooves on goes back, release, fingers withdraw. Look down pitch as runners cross and throw returns.",
+      "camera": "Rise with articulated fingers, lower to paired grooves on goes back, release, fingers withdraw",
+      "payoff": "Look down pitch as runners cross and throw returns.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 161.7,
+      "hold": 2.0
+    },
+    {
+      "first": 76,
+      "last": 78,
+      "subject": "Stumps without bails",
+      "action": "Blown loose bails, wider ground. Two bare grooves. Umpire deciding.",
+      "camera": "Blown loose bails, wider ground",
+      "payoff": "Umpire deciding.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 173,
+      "hold": 2.0
+    },
+    {
+      "first": 79,
+      "last": 85,
+      "subject": "Stumps without bails",
+      "action": "Wind sweeps bails away. Show agreed no-bail case from umpire eye, ball visibly kisses post at 186. Brief compare last single remaining bail in ordinary play.",
+      "camera": "Wind sweeps bails away",
+      "payoff": "Brief compare last single remaining bail in ordinary play.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 186.3,
+      "hold": 2.0
+    },
+    {
+      "first": 86,
+      "last": 87,
+      "subject": "Bat and keeper glove, distinct deliveries",
+      "action": "Catch loose bail trailing away. Pan back along ball path to striker.",
+      "camera": "Catch loose bail trailing away",
+      "payoff": "Pan back along ball path to striker.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 197,
+      "hold": 2.0
+    },
+    {
+      "first": 88,
+      "last": 95,
+      "subject": "Bat and keeper glove, distinct deliveries",
+      "action": "Follow legal ball off blade then into bail at 202–205. Reverse to glove deflection BEFORE contact at 209-212. No bowled. Umpire horizontal arm for no ball 215.4.",
+      "camera": "Follow legal ball off blade then into bail at 202–205",
+      "payoff": "Umpire horizontal arm for no ball 215.4.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 211.5,
+      "hold": 2.0
+    },
+    {
+      "first": 96,
+      "last": 98,
+      "subject": "Amber bail, tumble and wedge",
+      "action": "Fly low over turf to look up through stumps. Fresh two bails. Suspense before contact.",
+      "camera": "Fly low over turf to look up through stumps",
+      "payoff": "Suspense before contact.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [],
+      "reveal": 221,
+      "hold": 2.0
+    },
+    {
+      "first": 99,
+      "last": 109,
+      "subject": "Amber bail, tumble and wedge",
+      "action": "Look down at tops. Lift amber fully free, spin off-axis at 230.82, wedge at 233.66 diagonally between shafts with both ends against wood. Track below to prove air over grass. One bridge remains. Brief commissioned detail at 237.46–241.8. Match back from initial seated pair at 241.86 to lodged at 244.58. Final compare pivot versus wedge.",
+      "camera": "Look down at tops",
+      "payoff": "Final compare pivot versus wedge.",
+      "framing": {
+        "9:16": "Centre motion in x42–438, y140–595 with foreground occlusion only outside evidence"
+      },
+      "assets": [
+        "commissioned-4ef73199ba3e32bd22e6310939e590d22eee0814f4e2c9d939601cc9d04ff154"
+      ],
+      "reveal": 234,
+      "hold": 2.0
+    }
+  ]
+}

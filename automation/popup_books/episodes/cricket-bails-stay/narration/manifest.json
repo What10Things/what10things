@@ -10,13 +10,8 @@
       "audio_sha256": "96ed2563789afc0bd9da8fccf458a24d8146950e1993d2b60b742d41938793df",
       "phrases": [
         {
-          "text": "How can a cricket ball hit the stumps",
+          "text": "How can a cricket ball hit the stumps and you’re still in?",
           "start_s": 0,
-          "end_s": 2.32
-        },
-        {
-          "text": "and you’re still in?",
-          "start_s": 2.4,
           "end_s": 3.605886394557823
         }
       ]
@@ -48,6 +43,706 @@
           "text": "So you're not bowled.",
           "start_s": 7.12,
           "end_s": 8.96098843537415
+        }
+      ]
+    },
+    {
+      "generation_id": "89ssKSHKYpTfoVj4WFLQ",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 48.99510000000001,
+      "request_key": "a59d9ee4735513cbd5a10735a4c1578960bed2cec9dcd0763a70d9db26b8d7d2",
+      "audio_sha256": "2c6ee2946cad1ed0bb0d7ca70e35c2b7cbcbc7d3a02b043893fff82dbbb31923",
+      "phrases": [
+        {
+          "text": "But I saw the bails jump.",
+          "start_s": 0,
+          "end_s": 2
+        },
+        {
+          "text": "They clearly moved,",
+          "start_s": 2.16,
+          "end_s": 3.6
+        },
+        {
+          "text": "and the ball hit the wood.",
+          "start_s": 3.64,
+          "end_s": 5.28
+        },
+        {
+          "text": "So why isn’t that enough?",
+          "start_s": 5.44,
+          "end_s": 7.054049659863946
+        }
+      ]
+    },
+    {
+      "generation_id": "kXHCwKp9QZ5CPQg0wgQ9",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 147.48525,
+      "request_key": "f5365a5e3828cff12dacf491ef617344e3049e555e686c8ab59d1eebdfbfbbc6",
+      "audio_sha256": "4bde33666b015b30d935c5d7707e1adee3b5018212c949010fff73036723732e",
+      "phrases": [
+        {
+          "text": "Seeing them move isn't enough.",
+          "start_s": 0,
+          "end_s": 2.24
+        },
+        {
+          "text": "The law wants a bail completely removed",
+          "start_s": 2.48,
+          "end_s": 5.04
+        },
+        {
+          "text": "from the tops of the stumps,",
+          "start_s": 5.12,
+          "end_s": 6.72
+        },
+        {
+          "text": "or a stump struck out of the ground.",
+          "start_s": 6.88,
+          "end_s": 9.4
+        },
+        {
+          "text": "Watch the amber bail:",
+          "start_s": 9.76,
+          "end_s": 11.36
+        },
+        {
+          "text": "it rocks, rattles,",
+          "start_s": 11.44,
+          "end_s": 13.12
+        },
+        {
+          "text": "and settles back in its groove.",
+          "start_s": 13.2,
+          "end_s": 15.44
+        },
+        {
+          "text": "So the wicket is still standing.",
+          "start_s": 15.56,
+          "end_s": 17.92
+        },
+        {
+          "text": "That ball hit the stump but didn’t break the wicket.",
+          "start_s": 18.16,
+          "end_s": 21.369151700680273
+        }
+      ]
+    },
+    {
+      "generation_id": "QCZLmd9YHuOBF7vzULUR",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 51.49485,
+      "request_key": "d5258a2e305f5d68b297c06c91b79e42dc6946e113e02f7f61118f1821860a96",
+      "audio_sha256": "fb8d7d54562c178f2da9a69a426265c5923449affcf8c330413b6e101b3333d6",
+      "phrases": [
+        {
+          "text": "I’d say that bail’s off,",
+          "start_s": 0,
+          "end_s": 1.92
+        },
+        {
+          "text": "because one end has lifted",
+          "start_s": 2.08,
+          "end_s": 3.44
+        },
+        {
+          "text": "right out of its groove.",
+          "start_s": 3.52,
+          "end_s": 5.12
+        },
+        {
+          "text": "Isn’t that the same thing?",
+          "start_s": 5.2,
+          "end_s": 6.505478231292518
+        }
+      ]
+    },
+    {
+      "generation_id": "JuKAyGpFjQaiqY3rhZnF",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 134.9865,
+      "request_key": "fa1fd8e1bd6fb4c8ca54b89c3687667c2127925349948825831c81ec19563287",
+      "audio_sha256": "b9a1531888ad1d7008f272f8c7222166ba50bcd1e1829da45de74cd7ce8c8fee",
+      "phrases": [
+        {
+          "text": "Slice through the stump top",
+          "start_s": 0,
+          "end_s": 1.68
+        },
+        {
+          "text": "and the far end is still",
+          "start_s": 1.84,
+          "end_s": 3.28
+        },
+        {
+          "text": "resting in its groove.",
+          "start_s": 3.36,
+          "end_s": 5.04
+        },
+        {
+          "text": "One end is up,",
+          "start_s": 5.12,
+          "end_s": 6.32
+        },
+        {
+          "text": "but the bail is still",
+          "start_s": 6.4,
+          "end_s": 7.6
+        },
+        {
+          "text": "supported by the wicket.",
+          "start_s": 7.68,
+          "end_s": 9.36
+        },
+        {
+          "text": "It hasn’t left the tops yet.",
+          "start_s": 9.44,
+          "end_s": 11.4
+        },
+        {
+          "text": "Removed means completely clear",
+          "start_s": 11.84,
+          "end_s": 14.24
+        },
+        {
+          "text": "of both stumps.",
+          "start_s": 14.32,
+          "end_s": 15.64
+        },
+        {
+          "text": "A lifted end is only half the job,",
+          "start_s": 15.92,
+          "end_s": 18.32
+        },
+        {
+          "text": "so the wicket stands.",
+          "start_s": 18.4,
+          "end_s": 20.16751904761905
+        }
+      ]
+    },
+    {
+      "generation_id": "4WdyjX4C4E2J3YkN6qcT",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 23.497650000000004,
+      "request_key": "5a0e1fcd30a366a76d88a6fc733a3d591ff05da0607a407a88af0b019cd95873",
+      "audio_sha256": "9c8c76167c47fdacf543eb0654391702effa72f8a5129f0b72b0e31d4a29073d",
+      "phrases": [
+        {
+          "text": "So what does a properly",
+          "start_s": 0,
+          "end_s": 1.6
+        },
+        {
+          "text": "removed bail look like?",
+          "start_s": 1.68,
+          "end_s": 3.449151700680272
+        }
+      ]
+    },
+    {
+      "generation_id": "rPNe9TbKQvvS8nBN8Ol0",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 170.98290000000003,
+      "request_key": "77a3e650766703e7761421b57d7241ee0e37dd18ee47f3d05983c2ffbafe6572",
+      "audio_sha256": "6e29e00986844d34c5604b014debeabeef5b50932c867c1696b5bfb1586d9b08",
+      "phrases": [
+        {
+          "text": "Follow the amber one.",
+          "start_s": 0,
+          "end_s": 1.64
+        },
+        {
+          "text": "Both ends leave their grooves.",
+          "start_s": 1.92,
+          "end_s": 3.96
+        },
+        {
+          "text": "It lifts clear of the tops",
+          "start_s": 4.16,
+          "end_s": 5.92
+        },
+        {
+          "text": "and drops onto the turf.",
+          "start_s": 6,
+          "end_s": 7.8
+        },
+        {
+          "text": "Look back up at the middle stump.",
+          "start_s": 8.16,
+          "end_s": 10.4
+        },
+        {
+          "text": "One end of the pale bail is still there.",
+          "start_s": 10.48,
+          "end_s": 13.12
+        },
+        {
+          "text": "The other half of the groove is empty.",
+          "start_s": 13.2,
+          "end_s": 15.76
+        },
+        {
+          "text": "That’s a bail completely removed,",
+          "start_s": 15.84,
+          "end_s": 18.08
+        },
+        {
+          "text": "so the wicket is broken.",
+          "start_s": 18.16,
+          "end_s": 20.24
+        },
+        {
+          "text": "Another ball, same stumps,",
+          "start_s": 20.4,
+          "end_s": 22.4
+        },
+        {
+          "text": "different result from the first test.",
+          "start_s": 22.6,
+          "end_s": 24.503845578231292
+        }
+      ]
+    },
+    {
+      "generation_id": "ayKOuhnwZjKkKahZWpSp",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 32.996700000000004,
+      "request_key": "f6de4677f6e8a1c49af2768f1bbcd7186d71b615fd43e7888019e8187dabee6e",
+      "audio_sha256": "6b127d2a63c8921122192fad22630cd43ee464a916e94f6e2f4a172bd6952f3f",
+      "phrases": [
+        {
+          "text": "Say one bail has already gone.",
+          "start_s": 0,
+          "end_s": 2.72
+        },
+        {
+          "text": "What does the ball need to do then?",
+          "start_s": 2.96,
+          "end_s": 4.885886394557823
+        }
+      ]
+    },
+    {
+      "generation_id": "spd2XA0JnS9IUOvM0PBb",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 140.9859,
+      "request_key": "f53995190d9c0ab9adac974044e5fb5bcc686dcada158df6caf405802c300c11",
+      "audio_sha256": "7126369afd0938e0874842d7e6464b0e71cd0d1a58146ddcd3e7895ba4610b0d",
+      "phrases": [
+        {
+          "text": "Imagine another throw coming in.",
+          "start_s": 0,
+          "end_s": 2
+        },
+        {
+          "text": "The ball can remove the last bail",
+          "start_s": 2.48,
+          "end_s": 4.4
+        },
+        {
+          "text": "completely from the tops,",
+          "start_s": 4.56,
+          "end_s": 6.24
+        },
+        {
+          "text": "or strike a stump out of the ground.",
+          "start_s": 6.4,
+          "end_s": 8.88
+        },
+        {
+          "text": "Rocking that last bail isn’t enough.",
+          "start_s": 9.2,
+          "end_s": 11.8
+        },
+        {
+          "text": "Watch what happens when the throw comes in low.",
+          "start_s": 12.08,
+          "end_s": 14.64
+        },
+        {
+          "text": "This time the whole stump comes out,",
+          "start_s": 15.12,
+          "end_s": 17.76
+        },
+        {
+          "text": "right down to the pointed end.",
+          "start_s": 17.84,
+          "end_s": 19.61894761904762
+        }
+      ]
+    },
+    {
+      "generation_id": "RMTmnCFPjZZhiuBz0Dlj",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 26.49735,
+      "request_key": "d7daeeace14e9daace9e93665dfb85b4e226f800390df34c61bbe6d62ca6c71a",
+      "audio_sha256": "2a0a2e5798f096757d08adac006588a1684013e950567f63d27ab6a72925c159",
+      "phrases": [
+        {
+          "text": "And if the stump itself leans",
+          "start_s": 0,
+          "end_s": 2
+        },
+        {
+          "text": "but the bails stay put?",
+          "start_s": 2.16,
+          "end_s": 3.8409884353741495
+        }
+      ]
+    },
+    {
+      "generation_id": "j6WoxsCwAaf8bmONk4dC",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 134.48655000000002,
+      "request_key": "416688fc845fee9d134a271412fc7252a7803163eaa775a3d9a595358213a6fc",
+      "audio_sha256": "405c4bba8180e85514269a6529dcfaf024411ca900d095b4353db6fe6ec6e908",
+      "phrases": [
+        {
+          "text": "A leaning stump is still in the ground.",
+          "start_s": 0,
+          "end_s": 2.76
+        },
+        {
+          "text": "It has to be struck right out of the ground to count.",
+          "start_s": 2.96,
+          "end_s": 5.76
+        },
+        {
+          "text": "Here the off stump tilts,",
+          "start_s": 6.32,
+          "end_s": 8.4
+        },
+        {
+          "text": "while both bails stay on top.",
+          "start_s": 8.52,
+          "end_s": 10.32
+        },
+        {
+          "text": "Then it settles back upright.",
+          "start_s": 10.72,
+          "end_s": 12.48
+        },
+        {
+          "text": "Check the base:",
+          "start_s": 13.04,
+          "end_s": 14.24
+        },
+        {
+          "text": "that stump never leaves the turf.",
+          "start_s": 14.36,
+          "end_s": 16.48
+        },
+        {
+          "text": "A tilt is disturbance, not a stump out.",
+          "start_s": 16.8,
+          "end_s": 20.010784353741496
+        }
+      ]
+    },
+    {
+      "generation_id": "Gm5PSHMzSBnfr2Szb9bs",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 27.997200000000007,
+      "request_key": "dde89397901f057a761646a75b81c3be5a44fa20ec6c159e47d9ce8b2a3d5062",
+      "audio_sha256": "4ebb733327cf2bdf3f4c4e6f600cc68d668f468ebf67fef26023144d80d45f0a",
+      "phrases": [
+        {
+          "text": "I’ve seen a fielder pop a bail back on.",
+          "start_s": 0,
+          "end_s": 2.48
+        },
+        {
+          "text": "Is that allowed?",
+          "start_s": 2.8,
+          "end_s": 3.8409884353741495
+        }
+      ]
+    },
+    {
+      "generation_id": "jhGZN92cMo8o35TQd8Lq",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 134.9865,
+      "request_key": "2679c50386f6d0c513dc8a5e023a466421c79d476b0c46c1f09788b380c8e50a",
+      "audio_sha256": "5fc3b0d196155ab339c5d51959d767b2c7f598e8d4cd7374cc555d07d3e6a612",
+      "phrases": [
+        {
+          "text": "Yes, while the ball is still in play.",
+          "start_s": 0,
+          "end_s": 3.12
+        },
+        {
+          "text": "A fielder may replace a bail",
+          "start_s": 3.2,
+          "end_s": 4.96
+        },
+        {
+          "text": "that’s come off the stumps.",
+          "start_s": 5.04,
+          "end_s": 6.8
+        },
+        {
+          "text": "Here the amber bail goes back into both grooves.",
+          "start_s": 7.04,
+          "end_s": 10.64
+        },
+        {
+          "text": "Now both bails bridge the tops again.",
+          "start_s": 10.72,
+          "end_s": 13.6
+        },
+        {
+          "text": "That matters if the batters try another run.",
+          "start_s": 13.72,
+          "end_s": 16.4
+        },
+        {
+          "text": "There’s a fresh chance to break the wicket.",
+          "start_s": 16.48,
+          "end_s": 18.80915170068027
+        }
+      ]
+    },
+    {
+      "generation_id": "IQ6dVfGssOVePKcWYXj4",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 47.495250000000006,
+      "request_key": "971c0b9217425d201ef10dc33a801765042d5928d9aea5aed60fefc5dbb6fcf5",
+      "audio_sha256": "e012f9be547f63e0c5cc29330033dd395bf253317cff80e3e2a1b4efe8b999c5",
+      "phrases": [
+        {
+          "text": "What if the umpires dispense with bails?",
+          "start_s": 0,
+          "end_s": 2.76
+        },
+        {
+          "text": "Then nothing can fall off,",
+          "start_s": 2.96,
+          "end_s": 4.64
+        },
+        {
+          "text": "so how do they judge a hit?",
+          "start_s": 4.72,
+          "end_s": 6.7405802721088435
+        }
+      ]
+    },
+    {
+      "generation_id": "z87yLSssapyEwXnVUMdT",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 136.98630000000003,
+      "request_key": "0b75141205285bd440c5427a154cad0b0a856f5aa12655c9280e7d3f3d010671",
+      "audio_sha256": "85a872307f89420c9eaa8e58562574a06f102f0ae071ce3b113c95458bd59bd5",
+      "phrases": [
+        {
+          "text": "Imagine the wind keeps blowing them off.",
+          "start_s": 0,
+          "end_s": 2.8
+        },
+        {
+          "text": "If the umpires agree to play without bails,",
+          "start_s": 3.12,
+          "end_s": 6
+        },
+        {
+          "text": "they judge whether the wicket was struck.",
+          "start_s": 6.08,
+          "end_s": 8.8
+        },
+        {
+          "text": "Watch the ball brush the wood.",
+          "start_s": 8.92,
+          "end_s": 11.2
+        },
+        {
+          "text": "This time the umpire can count the hit itself.",
+          "start_s": 11.28,
+          "end_s": 14.64
+        },
+        {
+          "text": "That’s different from a bail being knocked off",
+          "start_s": 14.72,
+          "end_s": 17.04
+        },
+        {
+          "text": "in the middle of play.",
+          "start_s": 17.12,
+          "end_s": 18.417314965986396
+        }
+      ]
+    },
+    {
+      "generation_id": "yanqAUnDSOOHRALl1yBF",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 28.49715,
+      "request_key": "d3c10d8e844b4541365136e9ab622dbea8f849a80e67bd6911f59e0b8423ab10",
+      "audio_sha256": "f294d7977598f70f6fb0ff652526fac845fdb6096bfb94409fb70216ab319bd8",
+      "phrases": [
+        {
+          "text": "So once the wicket’s broken,",
+          "start_s": 0,
+          "end_s": 2.24
+        },
+        {
+          "text": "is the batter always bowled?",
+          "start_s": 2.32,
+          "end_s": 4.180580272108844
+        }
+      ]
+    },
+    {
+      "generation_id": "lMe43tuw3AQUyKwVG4S2",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 140.48595000000003,
+      "request_key": "9a2eefcf30ae5a4683597dec654a5a3aed96b3857b20a3b604570a1a1f715c67",
+      "audio_sha256": "512554962b9fdfd3dce9e2c51ec9fd8fefe0c9579cbac317bd8896aa457d57a8",
+      "phrases": [
+        {
+          "text": "Here’s a legal delivery.",
+          "start_s": 0,
+          "end_s": 1.8
+        },
+        {
+          "text": "The ball clips the bat, then takes off a bail.",
+          "start_s": 2.08,
+          "end_s": 5.36
+        },
+        {
+          "text": "That can still be bowled.",
+          "start_s": 5.6,
+          "end_s": 7.52
+        },
+        {
+          "text": "Now move the contact to the keeper’s glove.",
+          "start_s": 7.64,
+          "end_s": 10.24
+        },
+        {
+          "text": "If the ball touches the keeper before the wicket,",
+          "start_s": 10.32,
+          "end_s": 13.12
+        },
+        {
+          "text": "that rules out bowled.",
+          "start_s": 13.2,
+          "end_s": 15.2
+        },
+        {
+          "text": "And a no ball can’t bowl you either.",
+          "start_s": 15.28,
+          "end_s": 17.6
+        },
+        {
+          "text": "You might be out another way.",
+          "start_s": 17.68,
+          "end_s": 19.0442537414966
+        }
+      ]
+    },
+    {
+      "generation_id": "65qZ14Br2FjcfayOfaDP",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 36.9963,
+      "request_key": "4a60840314596bbbf302d8479b4acd489054d1939b6ac43de384ba3ee9fbc6ab",
+      "audio_sha256": "eb23f0282215a98fe10f393447bb98a05423596dac1d64cb9509ee60808d8f3d",
+      "phrases": [
+        {
+          "text": "Does a bail have to",
+          "start_s": 0,
+          "end_s": 1.12
+        },
+        {
+          "text": "reach the grass to count?",
+          "start_s": 1.2,
+          "end_s": 2.64
+        },
+        {
+          "text": "What if it sticks somewhere?",
+          "start_s": 3.12,
+          "end_s": 4.729151700680272
+        }
+      ]
+    },
+    {
+      "generation_id": "ryEX0iRp2l364NZJBnVY",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 173.98260000000002,
+      "request_key": "f3a79e60c2d719c50265306c93a780d1459c1010156028ea162c35e17a39ec87",
+      "audio_sha256": "06a8e9ec01e2bb4a1f7b8ae54e2d8c24c9a8d9753069db1f600a1cd214332d1f",
+      "phrases": [
+        {
+          "text": "The test is the tops, not the turf.",
+          "start_s": 0,
+          "end_s": 2.8
+        },
+        {
+          "text": "It counts once it’s completely off the tops.",
+          "start_s": 3.28,
+          "end_s": 6.12
+        },
+        {
+          "text": "Here the amber bail tumbles clear,",
+          "start_s": 6.48,
+          "end_s": 9.2
+        },
+        {
+          "text": "then wedges between two stumps",
+          "start_s": 9.32,
+          "end_s": 11.12
+        },
+        {
+          "text": "without touching the ground.",
+          "start_s": 11.2,
+          "end_s": 12.64
+        },
+        {
+          "text": "That still counts as removed,",
+          "start_s": 13.12,
+          "end_s": 15.04
+        },
+        {
+          "text": "so the wicket is broken.",
+          "start_s": 15.12,
+          "end_s": 17.12
+        },
+        {
+          "text": "Two bails bridged the stumps at the start,",
+          "start_s": 17.52,
+          "end_s": 20.16
+        },
+        {
+          "text": "now one hangs in the gap.",
+          "start_s": 20.24,
+          "end_s": 22
+        },
+        {
+          "text": "Lifted end or wedged bail,",
+          "start_s": 22.48,
+          "end_s": 24.72
+        },
+        {
+          "text": "which would fool you?",
+          "start_s": 24.8,
+          "end_s": 25.940580272108843
         }
       ]
     }
