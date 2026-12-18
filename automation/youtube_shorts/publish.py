@@ -414,6 +414,11 @@ def run(state, client, github):
         return summary
     # Existing receipts are never silently replaced, even if a user deletes a post.
     for item in discover_productions(github, state):
+        # Reviewed pairs from this release date have exactly one owner on Mainbuyer2.
+        # Never turn a missing ARM receipt into a second submission here.
+        if item.get("publication_date", "") >= "2026-12-19":
+            print("Mainbuyer2 delivery owns", item["source_key"], flush=True)
+            continue
         receipt = load_json(record_folder(state, item["source_key"]) / "buffer.json")
         if receipt and receipt.get("post_id"):
             continue

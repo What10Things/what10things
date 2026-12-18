@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: github.event.repository.private == false && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository))
+    if: github.event.repository.private == false && !contains(github.event.head_commit.message, '[delivery-check]') && (github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository))
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -72,3 +72,26 @@ jobs:
           path: ${{ runner.temp }}/youtube-shorts-receipts/
           if-no-files-found: warn
           retention-days: 7
+
+  delivery-reconciliation:
+    if: github.repository == 'What10Things/what10things' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'push')
+    permissions:
+      contents: read
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+          path: delivery-checkout
+          sparse-checkout: |
+            automation/youtube_shorts/buffer_client.py
+          sparse-checkout-cone-mode: false
+      - name: Reconcile approved deliveries on Mainbuyer2
+        working-directory: delivery-checkout
+        env:
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+        run: |
+          test "$(hostname)" = mainbuyer-server2
+          python3 /opt/mainbuyer-automation/brain/w10_delivery/runner.py

@@ -73,6 +73,11 @@ def main():
                     raise ValueError('Another episode already holds today’s TikTok slot')
                 save(slot, {'slug': slug})
                 due = datetime.combine(now.date(), time(hour), london)
+                if day >= '2026-12-19':
+                    sys.path.insert(0, '/opt/mainbuyer-automation/brain/w10_delivery')
+                    from runner import release as deliver_reviewed_pair
+                    deliver_reviewed_pair(Path(__file__).resolve().parents[2], source.parent, episode, slug, plan)
+                    return
                 result = submit(folder, plan, channel, immediate=now >= due,
                                 due_at=due.isoformat() if now < due else None)
         print(json.dumps(result))
