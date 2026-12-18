@@ -1,0 +1,16 @@
+{
+  "queries": {
+    "cricket": [
+      "props-cricket-ball"
+    ],
+    "wicket": [],
+    "stumps": [],
+    "bail": [],
+    "bowled": [],
+    "pitch": [
+      "place-stadium"
+    ]
+  },
+  "reason": "A ball alone and a stadium background cannot show which end still rests on the wood. Draw the stumps and cut grooves to MCC dimensions.",
+  "proof": "A bail tilts into the gap. The other remains in place."
+}

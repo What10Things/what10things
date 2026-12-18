@@ -1,0 +1,128 @@
+{
+  "hooks": [
+    {
+      "line": "How can a cricket ball hit the stumps and you’re still in?",
+      "frame": "Ball clips off stump",
+      "audio": "wood tick",
+      "clue2": "both bails still bridge the tops",
+      "proof5": "macro rocking end stays seated",
+      "answer10": "No bail off and no stump out, so not bowled",
+      "payoff": "one bail hangs between stumps and counts as removed",
+      "scores": [
+        24,
+        20,
+        20,
+        14,
+        15,
+        4
+      ],
+      "total": 97,
+      "research_basis": {
+        "source": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume 2026-12-18 00:08 GMT and MCC Laws 8,29,32 https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf",
+        "observation": "england vs south africa 100k+ (+1,000%), also why are england cricketers wearing black armbands today 500+ (+200%). Topic interest only. InayaFlow education sample used hidden details in familiar objects as caption hooks.",
+        "application": "Illustrative delivery, no match attribution. Start on contact and reveal a still-supported bail before the legal exception."
+      }
+    },
+    {
+      "line": "Does that bail have to hit the ground?",
+      "frame": "Bail tipping",
+      "audio": "tick",
+      "clue2": "grass below",
+      "proof5": "caught between poles",
+      "answer10": "Off the tops is enough here",
+      "payoff": "repeat without touching turf",
+      "scores": [
+        22,
+        18,
+        18,
+        13,
+        15,
+        5
+      ],
+      "total": 91
+    },
+    {
+      "line": "How many bails have to come off?",
+      "frame": "One flying, one seated",
+      "audio": "knock",
+      "clue2": "split result",
+      "proof5": "track first falling",
+      "answer10": "One suffices",
+      "payoff": "second stays seated",
+      "scores": [
+        20,
+        16,
+        19,
+        14,
+        13,
+        3
+      ],
+      "total": 85
+    },
+    {
+      "line": "Can you bowl someone off their own bat?",
+      "frame": "bat inside edge",
+      "audio": "snick",
+      "clue2": "deflected ball",
+      "proof5": "trails onto stumps",
+      "answer10": "Yes on this legal ball",
+      "payoff": "replay path from behind",
+      "scores": [
+        21,
+        16,
+        18,
+        14,
+        14,
+        3
+      ],
+      "total": 86
+    },
+    {
+      "line": "Why’s that batter still walking back after a no-ball call?",
+      "frame": "foot crosses, bail flies",
+      "audio": "call",
+      "clue2": "line crossed",
+      "proof5": "umpire signal",
+      "answer10": "no ball cannot be bowled",
+      "payoff": "batter returns",
+      "scores": [
+        17,
+        14,
+        15,
+        12,
+        11,
+        3
+      ],
+      "total": 72,
+      "reject": "unmotivated behaviour, avoid"
+    }
+  ],
+  "chosen": {
+    "line": "How can a cricket ball hit the stumps and you’re still in?",
+    "frame": "Ball clips off stump",
+    "audio": "wood tick",
+    "clue2": "both bails still bridge the tops",
+    "proof5": "macro rocking end stays seated",
+    "answer10": "No bail off and no stump out, so not bowled",
+    "payoff": "one bail hangs between stumps and counts as removed",
+    "scores": [
+      24,
+      20,
+      20,
+      14,
+      15,
+      4
+    ],
+    "total": 97,
+    "research_basis": {
+      "source": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume 2026-12-18 00:08 GMT and MCC Laws 8,29,32 https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf",
+      "observation": "england vs south africa 100k+ (+1,000%), also why are england cricketers wearing black armbands today 500+ (+200%). Topic interest only. InayaFlow education sample used hidden details in familiar objects as caption hooks.",
+      "application": "Illustrative delivery, no match attribution. Start on contact and reveal a still-supported bail before the legal exception."
+    }
+  },
+  "research_basis": {
+    "source": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume 2026-12-18 00:08 GMT and MCC Laws 8,29,32 https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf",
+    "observation": "england vs south africa 100k+ (+1,000%), also why are england cricketers wearing black armbands today 500+ (+200%). Topic interest only. InayaFlow education sample used hidden details in familiar objects as caption hooks.",
+    "application": "Illustrative delivery, no match attribution. Start on contact and reveal a still-supported bail before the legal exception."
+  }
+}

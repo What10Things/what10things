@@ -157,6 +157,19 @@
         "sha256": "fe5e92c9e31488accb5a768efa2b5d5f272ac7f2d4fe3c0ad7eeda50fcace262",
         "finding": "loose-ball-returns"
       }
+    },
+    {
+      "id": "follow-the-changing-evidence",
+      "role": "director",
+      "mode": "trial",
+      "instruction": "Keep a legible first clue. Follow the moving subject into a connected view that reveals the mechanism and a further view showing the consequence. Use a fixed reference only while comparing. Will identified the recurring frontal darts board at 2, 110, 140 and 250 seconds on 17 December.",
+      "test": "Mute each edition at phone width with captions hidden. Time the clue, a visible proof at 5–10 seconds, hardest change and payoff. Identify what each viewpoint reveals and what changes physically. Reject repeated layouts sustained by labels, highlights or zoom alone.",
+      "source": {
+        "episode": "darts-impossible-169",
+        "edition": "tiktok",
+        "sha256": "ef79a611c780548b8588cd35595ecde8af733418ae0c4c481a2fbaf820a1a1df",
+        "finding": "measured-comparison"
+      }
     }
   ]
 }

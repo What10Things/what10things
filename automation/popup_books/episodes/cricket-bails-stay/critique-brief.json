@@ -1,0 +1,175 @@
+{
+  "series": "what10things-books",
+  "instructions": [
+    {
+      "id": "visible-first-clue",
+      "role": "director",
+      "mode": "keep",
+      "instruction": "For a visual puzzle, show a clue that changes the viewer’s answer in the opening exchange. Preserve a recognisable reference between question and reveal.",
+      "test": "Time the visible change in each final cut and state what a muted viewer could infer.",
+      "source": {
+        "episode": "ensemble-freeze-forecast",
+        "edition": "tiktok",
+        "sha256": "7c49b696b66ad0fde0a13f84e98e60af4f7edd7792f26b92d98c4acf91dd9b43",
+        "finding": "early-reveal"
+      }
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "role": "set-design",
+      "mode": "keep",
+      "instruction": "When a payoff compares several small items, show representative details large enough to read before returning to the complete count. Preserve the underlying values and totals.",
+      "test": "In each applicable cut, inspect the captioned payoff at phone size and record which values or details can be read on the close-up and which total can be checked in the wide shot.",
+      "source": {
+        "episode": "premier-league-table-tiebreak",
+        "edition": "shorts",
+        "sha256": "7bbea7fbe0b7c29f5156d789e7c5bd49dd8537f5f2dcb13fad088b45e73eda96",
+        "finding": "comparison-before-full-table"
+      }
+    },
+    {
+      "id": "show-the-named-evidence",
+      "role": "director",
+      "mode": "standard",
+      "instruction": "For an explanatory clause that names an object, location or comparison as proof, keep that evidence visibly identifiable through the clause. Cut to the resulting state after the proof is seen.",
+      "test": "Match one exact caption or spoken clause to a frame in each edition and name the visible evidence. Reframe any mismatch.",
+      "source": {
+        "episode": "spurs-sliding-pitch",
+        "edition": "shorts",
+        "sha256": "7af6b78adc3fbf603ce801fa18f95ee5112d1ecf6f358c59085d865bb8f8e290",
+        "finding": "absent-columns"
+      }
+    },
+    {
+      "id": "complete-closing-choice",
+      "role": "captions",
+      "mode": "keep",
+      "instruction": "When the result and credits share the final frame, write the viewer’s choice to fit one caption card or split it into phrases that each express a complete option.",
+      "test": "In each final encoded edition, inspect the first and last pages of the question at phone size with the credits displayed. Record the last page’s wording and duration, and rephrase if one or two orphaned words finish the choice.",
+      "source": {
+        "episode": "north-london-derby-goal-line",
+        "edition": "shorts",
+        "sha256": "5959e2f4eab7fdbaad9c6a7a55d145c3769348b267c6105467715d67064ccbc8",
+        "finding": "two-complete-options"
+      }
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "role": "script",
+      "mode": "trial",
+      "instruction": "Open on the event a first-time viewer recognises. Have the questioner name it in everyday words and ask the question the sight naturally raises. Show the event moving before the diagram explains it. Give the director the exact action and spoken cue.",
+      "test": "On each exact cut, cover the title and play the first two seconds at phone size. State what happened, quote the opening question and identify its subject. Then time the first visible answer. If the viewer needs the title or later dialogue to identify the subject, rewrite or restage the opening.",
+      "source": {
+        "episode": "geminids-radiant",
+        "edition": "tiktok",
+        "sha256": "b354e2056764f6d159f9d784627a5df0413734f8981f497c836742a42baf3b7c",
+        "finding": "guide-on-trace"
+      },
+      "owner_feedback": "13 December 2026. Both cuts open with drawn strokes already in place. At 0.04 s the question calls them 'Three streaks'; at 3.03 s the reply already asks us to trace them. Will wanted to see shooting stars travel and hear where they come from before the explanation. He also found the delivery dull. For casting and the listening check use the producer’s ElevenLabs direction."
+    },
+    {
+      "id": "single-heading-through-fold",
+      "role": "director",
+      "mode": "keep",
+      "instruction": "When two labelled views fold into one another, give the transition one heading at a time. Keep the evidence and shared caption legible throughout the change of viewpoint.",
+      "test": "Decode phone-sized frames just before the fold, at its midpoint and immediately after it in each edition. Read the heading and name what changes in the picture at each point.",
+      "source": {
+        "episode": "rain-radar-virga",
+        "edition": "shorts",
+        "sha256": "434bae428e53c48a03468441f914af56fd6ba936ef0b67aa720a82f1185b3d2d",
+        "finding": "overlapping-map-headings"
+      }
+    },
+    {
+      "id": "keep-football-terms-together",
+      "role": "captions",
+      "mode": "trial",
+      "instruction": "For a rule or action explained over two caption cards, keep its decisive noun or verb phrase together. Break the preceding clause at a natural pause if the last card would contain a single word.",
+      "test": "Inspect the last two caption pages of the proof in each encoded edition at phone size. Read them consecutively and record whether the decisive phrase stays intact.",
+      "source": {
+        "episode": "offside-from-a-throw-in",
+        "edition": "tiktok",
+        "sha256": "91a72431484f64eccaffe47495afe52b536549aa59de1dcc9501bc9739ad4e43",
+        "finding": "avoid-single-word-carryovers"
+      }
+    },
+    {
+      "id": "time-the-correcting-action",
+      "role": "director",
+      "mode": "trial",
+      "instruction": "When the narrator asks for a wrong item to be replaced, hold the wrong item through the prediction and start the visible replacement on the action word. Keep the other item fixed as a reference.",
+      "test": "On each encoded edition record the spoken verb time and compare the frame immediately before it, the first frame of movement and the settled result. Check the viewer can still see what needed correcting.",
+      "source": {
+        "episode": "champions-league-eight-opponents",
+        "edition": "shorts",
+        "sha256": "fe0dbae56379aaafbde603495000f580ba1702ead75366f9633d45257931da4b",
+        "finding": "early-final-replacement"
+      }
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "role": "packaging",
+      "mode": "trial",
+      "instruction": "Carry each visible bank asset’s complete generated credit into the posting caption or a legible end card, including its source URL.",
+      "test": "Compare the credits command output with each final caption.txt. Read any credit supplied on a card, including its URL, on a decoded phone-size frame and record the time.",
+      "source": {
+        "episode": "sunrise-on-the-reaping",
+        "edition": "tiktok",
+        "sha256": "31cd65244794f7299ec1089950af9f82f6e12bd7734bfe9467044a3aa004740f",
+        "finding": "source-url-missing"
+      }
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "role": "animation",
+      "mode": "trial",
+      "instruction": "When a close-up shows the same diagram, keep each mark in the same order and direction around the fixed reference point.",
+      "test": "Decode a phone-sized frame on each side of the cut. Identify the same marks in order and compare their directions from the reference point.",
+      "source": {
+        "episode": "geminids-radiant",
+        "edition": "shorts",
+        "sha256": "6a16a7efc34444e3347b1e1aa52b3fa40d4330655d6ba6480d6ffef93d642dbe",
+        "finding": "bearings-change-on-plate"
+      }
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "role": "edit",
+      "mode": "trial",
+      "instruction": "Before scripting, connect the selected opening to one specific hook-research observation. Give the writer, director and sound lead the original spoken question, first visible action and promised payoff. After the first answer, build the next beat around something the viewer now has a reason to ask. Show the promised payoff in each cut.",
+      "test": "Screen each cut with its title covered. Quote the first spoken line, time its first clear answer, name the question that answer leaves open, and identify the visible payoff. Check the relevant splice in the Short. Record what was heard and any listening gap. Use the encoded evidence and the hook application fields in the critique guide.",
+      "source": {
+        "episode": "geminids-radiant",
+        "edition": "shorts",
+        "sha256": "260bf23e9fd311c7a28918498a666794a79608004dbd769d6920987f5468a33c",
+        "finding": "guide-on-trace"
+      }
+    },
+    {
+      "id": "track-the-loose-object",
+      "role": "animation",
+      "mode": "trial",
+      "instruction": "When an object leaves a hand, show what changes its direction and who moves to recover it. Keep the object and the person in the same view through the next contact.",
+      "test": "On each applicable posting encode, mute the sequence and identify the last contact, the free path, the approach to recovery and the first new contact. Check the route also clears stationary people and scenery. Record the four frames and times.",
+      "source": {
+        "episode": "keeper-eight-second-corner",
+        "edition": "shorts",
+        "sha256": "fe5e92c9e31488accb5a768efa2b5d5f272ac7f2d4fe3c0ad7eeda50fcace262",
+        "finding": "loose-ball-returns"
+      }
+    },
+    {
+      "id": "follow-the-changing-evidence",
+      "role": "director",
+      "mode": "trial",
+      "instruction": "Keep a legible first clue. Follow the moving subject into a connected view that reveals the mechanism and a further view showing the consequence. Use a fixed reference only while comparing. Will identified the recurring frontal darts board at 2, 110, 140 and 250 seconds on 17 December.",
+      "test": "Mute each edition at phone width with captions hidden. Time the clue, a visible proof at 5–10 seconds, hardest change and payoff. Identify what each viewpoint reveals and what changes physically. Reject repeated layouts sustained by labels, highlights or zoom alone.",
+      "source": {
+        "episode": "darts-impossible-169",
+        "edition": "tiktok",
+        "sha256": "ef79a611c780548b8588cd35595ecde8af733418ae0c4c481a2fbaf820a1a1df",
+        "finding": "measured-comparison"
+      }
+    }
+  ]
+}
