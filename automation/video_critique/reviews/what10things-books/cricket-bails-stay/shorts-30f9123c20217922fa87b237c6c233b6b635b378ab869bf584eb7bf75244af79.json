@@ -1,0 +1,207 @@
+{
+  "series": "what10things-books",
+  "episode": "cricket-bails-stay",
+  "edition": "shorts",
+  "sha256": "30f9123c20217922fa87b237c6c233b6b635b378ab869bf584eb7bf75244af79",
+  "decision": "revise",
+  "run": 50312709950,
+  "attempt": 1,
+  "head": "41a613967f043e47f76fdf256ca2fa1aa9e68568",
+  "review_method": "Independent blind opening, muted phone-width sequence and full sequential listening. Producer sampled frames, mix and delivery. Private only.",
+  "brief_decision": "Keep existing director trial from darts-impossible-169 measured-comparison. Will identified the recurring board at 2, 110, 140 and 250. Get consistent blind impact recognition before expanding this trial.",
+  "limitations": [
+    "Private. Daily posting already occupied. No platform playback for these files.",
+    "No age-matched audience outcome for these cuts. Geminids script score 96/100 was separate from Will\u2019s recognition concern."
+  ],
+  "findings": [
+    {
+      "id": "contact",
+      "role": "director",
+      "disposition": "improve",
+      "at_s": 0,
+      "observed": "Red ball moving away could look like a miss on the small screen.",
+      "viewer_effect": "Impact can escape attention before the question finishes.",
+      "action": "Follow the ball into sustained visible contact, preserve seated clue at 8.2."
+    },
+    {
+      "id": "support",
+      "role": "animation",
+      "disposition": "keep",
+      "at_s": 126.21,
+      "observed": "Lifted tip and wedged bail shown side by side.",
+      "viewer_effect": "The two possible results can be distinguished without a score graphic.",
+      "action": "Keep the final comparison."
+    },
+    {
+      "id": "continuity",
+      "role": "edit",
+      "disposition": "block",
+      "at_s": 97.58,
+      "observed": "The ball arrives with the bail down before both are restored at 97.58.",
+      "viewer_effect": "The earlier ball and the new delivery can be confused.",
+      "action": "End on the settled first example before introducing a new delivery. Show the reset."
+    },
+    {
+      "id": "legibility",
+      "role": "captions",
+      "disposition": "improve",
+      "at_s": 51,
+      "observed": "Far end and groove have little contrast.",
+      "viewer_effect": "Thin labels are harder to follow than the closing boxes.",
+      "action": "Increase contact scale and outline the seat."
+    },
+    {
+      "id": "voices",
+      "role": "sound",
+      "disposition": "keep",
+      "at_s": 97.58,
+      "observed": "The two speakers are distinct, with slight shifts in male delivery. Clean question after the join at 97.58. No audible clipped words, intrusive joins or production notes.",
+      "viewer_effect": "The question and response remain intelligible.",
+      "action": "Keep the recordings and check cadence at every changed join."
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "at_s": 1,
+      "evidence": "Both bails still bridge after rebound. Contact itself is fleeting."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "at_s": 126.21,
+      "evidence": "Close comparison shows the tip resting versus the gap below the tops. Two bails on three stumps in starting wide."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "at_s": 8.2,
+      "evidence": "Both stayed on matches white and amber bails spanning both gaps."
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "met",
+      "at_s": 126.21,
+      "evidence": "Lifted end or wedged bail, followed by which would fool you? at 127.35 for 1.14s. Credit in description."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "missed",
+      "at_s": 0,
+      "evidence": "Red ball moving away could look like a miss on the small screen. Both remain at 8.2, verbal verdict starts at 11.01."
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "at_s": 0,
+      "evidence": "Full frame wicket, no fold."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "not-applicable",
+      "at_s": 0,
+      "evidence": "No football terms."
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "unverified",
+      "at_s": 0,
+      "evidence": "No frame-accurate onset check for a correcting hand in this edition."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "at_s": 126.21,
+      "evidence": "Commissioned wicket study credit and MCC URL in caption.txt, no end card required."
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "missed",
+      "at_s": 97.58,
+      "evidence": "The ball arrives with the bail down before both are restored at 97.58."
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "met",
+      "at_s": 112.21,
+      "evidence": "Seated at 8.2, then wedged clear of both tops, resolving why ground contact is irrelevant."
+    },
+    {
+      "id": "track-the-loose-object",
+      "result": "unverified",
+      "at_s": 0,
+      "evidence": "Fall visible at 76, exact four-frame tracking test not logged."
+    },
+    {
+      "id": "follow-the-changing-evidence",
+      "result": "met",
+      "at_s": 5.3,
+      "evidence": "Contact to orbit above stumps at 5.3, seated at 8.2, groove section at 51 and lodged between uprights at 112.21. Repeated frontal setup but support changes."
+    }
+  ],
+  "hook_review": {
+    "spoken_opening": "How can a cricket ball hit the stumps and you\u2019re still in?",
+    "first_frame": "Red ball moving away could look like a miss on the small screen.",
+    "listening_evidence": "The two speakers are distinct, with slight shifts in male delivery. Clean question after the join at 97.58.",
+    "first_answer": {
+      "at_s": 8.2,
+      "observed": "Both still seated. Explicit verdict after 11s."
+    },
+    "reason_to_stay": {
+      "at_s": 13.1,
+      "observed": "What if the bails jumped?"
+    },
+    "payoff": {
+      "at_s": 112.21,
+      "observed": "The bail lodges below the tops above the ground."
+    }
+  },
+  "peak_dbtp": -1.0,
+  "peak_s": 43.5,
+  "bank": [
+    "commissioned-4ef73199ba3e32bd22e6310939e590d22eee0814f4e2c9d939601cc9d04ff154"
+  ],
+  "style_decision_sha256": "a8a2f0e1f782c93331a91e13ff7887baea4b34a6cd2674390a8a0133e94e480c",
+  "treatments": [
+    {
+      "title": "Precise Mechanism: The Amber Bail in Section",
+      "style_path": "styles/precise-mechanism/STYLE.md",
+      "cutout": false,
+      "opening": "Frame 0 is moving contact: a ball clips the off stump on pale turf at crease level while the camera is already drifting in a slow orbit. One quiet wood tick lands on the impact. By 0.8 s both bails, one amber and one neutral, are visibly still bridging the tops. First spoken line: How can a cricket ball hit the stumps and you\u2019re still in?",
+      "mechanism": "A true-proportion 3D wicket (28 in high, 9 in overall, three equal evenly spaced stumps) is rebuilt with identical start state for every test: three stumps, two bails. The camera orbits, pushes to a macro of the amber bail\u2019s end, and slices a hatched section through the stump top to show the groove with the far end still resting in it. Later tests change what the bail physically does: rocks and settles, lifts one end, leaves both grooves, drops with one already off, tilts a stump, then tumbles clear of the tops and wedges between two stumps.",
+      "proof": "At 5-10 s a macro of the amber bail\u2019s end rocks in its groove and stays seated while the neutral bail still bridges the next pair. The section cut shows the notch with the end resting. The payoff frame shows the same camera on the wedged amber bail beside the seated-bail reference, so the viewer sees the gap on the tops without any caption.",
+      "risk": "The wedge has to be physically credible in a 9 in wicket, and occlusion between stumps and bail must stay consistent through the orbit. Mitigation: build the wedge from Appendix D proportions and hold the cut if the bail cannot lodge diagonally between two stumps at true scale.",
+      "motion": "Continuous rotating 3D camera: crease-level orbit, macro push into the groove, hatched section plane sweeping through the stump top, a follow-track on the amber bail\u2019s end from rocking contact to lodging. The camera reveals groove depth, which end is still supported, and the gap left on the tops. Slow motion is stated on screen.",
+      "rejection": ""
+    },
+    {
+      "title": "Isometric Diorama: Wicket Cutaway on a Plinth",
+      "style_path": "styles/iso-infographic/STYLE.md",
+      "cutout": false,
+      "opening": "A floating turf plinth with three stumps and two bails, true isometric. A ball slides in and clips the off stump; the tick lands on contact. Both bails are visible on the tops. Same first line.",
+      "mechanism": "Three-tone block faces with hatched section faces and leader lines. Tests are shown by changing which layer is cut open and by building each outcome from repeated identical icons (bail ends seated or free). The projection stays fixed.",
+      "proof": "A cut face on the plinth edge shows the groove with the end seated; a dashed route traces the amber bail. Payoff is an Isotype-style row of three outcomes.",
+      "risk": "The fixed 30-degree projection cannot rotate or tilt, so the bail\u2019s end is hidden behind a stump in the very frames where seated versus clear must be judged. Painter\u2019s-order depth sorting of three near-identical stumps and a wedged bail will cause ambiguous occlusion. A row of outcome icons is also close to a repeated layout.",
+      "motion": "The ball slides in and bails animate on a fixed diorama, with the camera panning and zooming only. It reveals the cut face and routes, but not the groove from crease level.",
+      "rejection": "Isometric axes never rotate, so the story\u2019s key proof, which end is still resting in the groove and whether a bail is wedged between two stumps, cannot be seen from crease level or in macro. A zoom or highlight on a fixed layout would repeat the layout, which the brief rejects. It is also too tidy for a fast, rocking contact of a few millimetres."
+    },
+    {
+      "title": "Scale Zoom: Dive Into the Groove",
+      "style_path": "styles/flat-space-explainer/STYLE.md",
+      "cutout": false,
+      "opening": "A deep night-blue field with a flat shape wicket, a ball skimming in and a lens-eyed guide zooming toward the contact. Same first line.",
+      "mechanism": "A continuous change of scale carries the viewer from the wicket down to the bail end and groove, with a corner scale ribbon reading field of view. Everything is solid fills with hard-edged ring glows and no outlines.",
+      "proof": "A next-stop ring marks the groove; the scale ribbon shows the zoom depth; the bail end is drawn as a solid shape in its notch.",
+      "risk": "The story is a single 9 in object and one rule, not a range of magnitudes, so the scale ribbon would be decoration. The style forbids outlines, transparency and shading, which makes overlapping wood, a section cut and occlusion between stumps hard to read. The required pale turf conflicts with the night-blue ground, and the style depends on a guide character, which this brief excludes as an avatar.",
+      "motion": "A smooth zoom from wicket to groove, then back out. It reveals only size and nearness, not how the bail actually moves.",
+      "rejection": "Scale zoom shows how small things are. This story needs how a bail moves and what supports it, in three dimensions, so a flat zoom cannot show a wedge or a lifted end. Its night-blue ground, no-outline rule and guide character conflict with the pale turf, occlusion needs and no-avatar constraint."
+    }
+  ],
+  "leaf": "Leaf moves from mouth to plant at 0\u20135, swelling cells at 31\u201338, whole plant at 62\u201371. Wicket goes from contact to support, section at 51 and comparison at 126.21. Less variety and shallower depth on the repeated upright views.",
+  "screen": [
+    "65f2036701a7375fa71fff443d5703cfbb5276c42fbd437be56ef1f99743b77f",
+    "8b3018d157390a443c1d936deb4fca686818d58c221d16b5dfdceefad0907b69"
+  ],
+  "final_scene_source_offset_s": 121.790476
+}
