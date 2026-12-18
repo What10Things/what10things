@@ -1,0 +1,286 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "play-0",
+      "at": [
+        0,
+        0
+      ],
+      "line": "How can a cricket ball hit the stumps",
+      "kind": "illustration",
+      "action": "Ball clips the off stump on the first frame; one wood tick at impact; both bails jolt but stay on the tops",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "hook"
+    },
+    {
+      "id": "play-1",
+      "at": [
+        1,
+        0
+      ],
+      "line": "Look at the two little sticks on top.",
+      "kind": "illustration",
+      "action": "Ball clips the off stump on the first frame; one wood tick at impact; both bails jolt but stay on the tops",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "clue"
+    },
+    {
+      "id": "play-2",
+      "at": [
+        2,
+        0
+      ],
+      "line": "But I saw the bails jump.",
+      "kind": "illustration",
+      "action": "Replay at real speed then slow; amber bail’s end lifts a few millimetres, rattles, drops back",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-3",
+      "at": [
+        3,
+        0
+      ],
+      "line": "Seeing them move isn't enough.",
+      "kind": "illustration",
+      "action": "Replay at real speed then slow; amber bail’s end lifts a few millimetres, rattles, drops back",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-4",
+      "at": [
+        4,
+        0
+      ],
+      "line": "I’d say that bail’s off,",
+      "kind": "illustration",
+      "action": "One end lifts clear of its groove while the far end stays on its stump; a hatched section plane slices the stump top at ‘Slice through’",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-5",
+      "at": [
+        5,
+        0
+      ],
+      "line": "Slice through the stump top",
+      "kind": "illustration",
+      "action": "One end lifts clear of its groove while the far end stays on its stump; a hatched section plane slices the stump top at ‘Slice through’",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-6",
+      "at": [
+        6,
+        0
+      ],
+      "line": "So what does a properly",
+      "kind": "illustration",
+      "action": "Harder strike; amber bail lifts clear of both stumps and falls between them to the turf",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-7",
+      "at": [
+        7,
+        0
+      ],
+      "line": "Follow the amber one.",
+      "kind": "illustration",
+      "action": "Harder strike; amber bail lifts clear of both stumps and falls between them to the turf",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-8",
+      "at": [
+        8,
+        0
+      ],
+      "line": "Say one bail has already gone.",
+      "kind": "illustration",
+      "action": "Second ball removes the remaining bail from its two tops",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-9",
+      "at": [
+        9,
+        0
+      ],
+      "line": "Imagine another throw coming in.",
+      "kind": "illustration",
+      "action": "Second ball removes the remaining bail from its two tops",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-10",
+      "at": [
+        10,
+        0
+      ],
+      "line": "And if the stump itself leans",
+      "kind": "illustration",
+      "action": "Ball tilts the off stump while both bails stay; the stump returns upright",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-11",
+      "at": [
+        11,
+        0
+      ],
+      "line": "A leaning stump is still in the ground.",
+      "kind": "illustration",
+      "action": "Ball tilts the off stump while both bails stay; the stump returns upright",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-12",
+      "at": [
+        12,
+        0
+      ],
+      "line": "I’ve seen a fielder pop a bail back on.",
+      "kind": "illustration",
+      "action": "A single hand enters and sets the bail back into both grooves (hand only, no figure)",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-13",
+      "at": [
+        13,
+        0
+      ],
+      "line": "Yes, while the ball is still in play.",
+      "kind": "illustration",
+      "action": "A single hand enters and sets the bail back into both grooves (hand only, no figure)",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-14",
+      "at": [
+        14,
+        0
+      ],
+      "line": "What if the umpires dispense with bails?",
+      "kind": "illustration",
+      "action": "Ball strikes the stump; a thin sightline from the umpire’s end marks the judgement",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-15",
+      "at": [
+        15,
+        0
+      ],
+      "line": "Imagine the wind keeps blowing them off.",
+      "kind": "illustration",
+      "action": "Ball strikes the stump; a thin sightline from the umpire’s end marks the judgement",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-16",
+      "at": [
+        16,
+        0
+      ],
+      "line": "So once the wicket’s broken,",
+      "kind": "illustration",
+      "action": "Direct hit, hit via bat, and a deflection off a neutral post, each as a separate run on the same stumps",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-17",
+      "at": [
+        17,
+        0
+      ],
+      "line": "Here’s a legal delivery.",
+      "kind": "illustration",
+      "action": "Direct hit, hit via bat, and a deflection off a neutral post, each as a separate run on the same stumps",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-18",
+      "at": [
+        18,
+        0
+      ],
+      "line": "Does a bail have to",
+      "kind": "illustration",
+      "action": "Amber bail leaves the tops, tumbles, and wedges diagonally between two stumps without reaching the turf",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "development"
+    },
+    {
+      "id": "play-19",
+      "at": [
+        19,
+        0
+      ],
+      "line": "The test is the tops, not the turf.",
+      "kind": "illustration",
+      "action": "Amber bail leaves the tops, tumbles, and wedges diagonally between two stumps without reaching the turf",
+      "sources": [
+        "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+      ],
+      "beat": "payoff",
+      "assetChoice": "wicket-top"
+    }
+  ]
+}

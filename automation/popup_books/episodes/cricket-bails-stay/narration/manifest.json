@@ -1,0 +1,55 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "generation_id": "YgoWCq91icAy0ryTjOOu",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 28.997100000000003,
+      "request_key": "c3712e9b1ded39b336d61e0a9a76da815584ae6240968843102e50325ef5b569",
+      "audio_sha256": "96ed2563789afc0bd9da8fccf458a24d8146950e1993d2b60b742d41938793df",
+      "phrases": [
+        {
+          "text": "How can a cricket ball hit the stumps",
+          "start_s": 0,
+          "end_s": 2.32
+        },
+        {
+          "text": "and you’re still in?",
+          "start_s": 2.4,
+          "end_s": 3.605886394557823
+        }
+      ]
+    },
+    {
+      "generation_id": "7YggqWhas7E0hHjgpoyM",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 58.49415000000001,
+      "request_key": "70acdd3806ce3cde7cc83e1c9a0fd928c23c84582b9b3ebc497cc698227c3bfc",
+      "audio_sha256": "588b49266733136393668962c682afdb59b903af29b84a466266d379d3d9ffde",
+      "phrases": [
+        {
+          "text": "Look at the two little sticks on top.",
+          "start_s": 0,
+          "end_s": 2.16
+        },
+        {
+          "text": "They're the bails.",
+          "start_s": 2.56,
+          "end_s": 3.8
+        },
+        {
+          "text": "Both stayed on, and no stump came out.",
+          "start_s": 4,
+          "end_s": 7.04
+        },
+        {
+          "text": "So you're not bowled.",
+          "start_s": 7.12,
+          "end_s": 8.96098843537415
+        }
+      ]
+    }
+  ]
+}

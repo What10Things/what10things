@@ -1,0 +1,96 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "generation_id": "YgoWCq91icAy0ryTjOOu",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "credits": 28.997100000000003,
+      "request_key": "c3712e9b1ded39b336d61e0a9a76da815584ae6240968843102e50325ef5b569",
+      "audio_sha256": "96ed2563789afc0bd9da8fccf458a24d8146950e1993d2b60b742d41938793df",
+      "phrases": [
+        {
+          "text": "How can a cricket ball hit the stumps",
+          "start_s": 0,
+          "end_s": 2.32
+        },
+        {
+          "text": "and you’re still in?",
+          "start_s": 2.4,
+          "end_s": 3.605886394557823
+        }
+      ]
+    },
+    {
+      "generation_id": "7YggqWhas7E0hHjgpoyM",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "credits": 58.49415000000001,
+      "request_key": "70acdd3806ce3cde7cc83e1c9a0fd928c23c84582b9b3ebc497cc698227c3bfc",
+      "audio_sha256": "588b49266733136393668962c682afdb59b903af29b84a466266d379d3d9ffde",
+      "phrases": [
+        {
+          "text": "Look at the two little sticks on top.",
+          "start_s": 0,
+          "end_s": 2.16
+        },
+        {
+          "text": "They're the bails.",
+          "start_s": 2.56,
+          "end_s": 3.8
+        },
+        {
+          "text": "Both stayed on, and no stump came out.",
+          "start_s": 4,
+          "end_s": 7.04
+        },
+        {
+          "text": "So you're not bowled.",
+          "start_s": 7.12,
+          "end_s": 8.96098843537415
+        }
+      ]
+    }
+  ],
+  "verdict": "Producer listened to full 13.44s private AAC audio audition, decoded WAV windows. Florence stresses stumps then rises on still in at 2.44s. Distinct lower British Eldrin responds warmly at 3.89 and places weight on bails at 6.45, both at 7.89 and not bowled at 11.01. Clear and continuous. Reuse. No picture assessed. Opening tick needs synchronised contact.",
+  "sample_sha256": "ae2761938bb8bbe67144b5f5dcdf513f2e55aa4c8a327e92970bf6354a39fbe8",
+  "measured_timing": [
+    [
+      0.04,
+      2.32,
+      0,
+      "How can a cricket ball hit the stumps"
+    ],
+    [
+      2.44,
+      1.2058863945578229,
+      0,
+      "and you’re still in?"
+    ],
+    [
+      3.8859863945578232,
+      2.16,
+      1,
+      "Look at the two little sticks on top."
+    ],
+    [
+      6.445986394557823,
+      1.2399999999999998,
+      1,
+      "They're the bails."
+    ],
+    [
+      7.885986394557824,
+      3.04,
+      1,
+      "Both stayed on, and no stump came out."
+    ],
+    [
+      11.005986394557823,
+      1.8409884353741495,
+      1,
+      "So you're not bowled."
+    ]
+  ],
+  "verification": "ElevenLabs Creator active. Official default voices replacement table (https://elevenlabs.io/docs/help-center/product/voices/my-voices/what-are-default-voices) lists both Infinity IDs. Both British library voice IDs confirmed on workspace. One continuous performance per speaker, no additional settings. Only speech in generation prompts. Approved cast retained. This is an audition, not an encoded release review."
+}

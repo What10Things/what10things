@@ -1,0 +1,237 @@
+{
+  "publication_date": "2026-12-18",
+  "title": [
+    "Hit the stumps",
+    "Still in?"
+  ],
+  "hashtags": [
+    "#Cricket",
+    "#Bowled"
+  ],
+  "search_phrase": "cricket ball hits stumps bails stay on",
+  "dialogue": [
+    [
+      "How can a cricket ball hit the stumps",
+      "and you’re still in?"
+    ],
+    [
+      "Look at the two little sticks on top.",
+      "They're the bails.",
+      "Both stayed on, and no stump came out.",
+      "So you're not bowled."
+    ],
+    [
+      "But I saw the bails jump.",
+      "They clearly moved,",
+      "and the ball hit the wood.",
+      "So why isn’t that enough?"
+    ],
+    [
+      "Seeing them move isn't enough.",
+      "The law wants a bail completely removed",
+      "from the tops of the stumps,",
+      "or a stump struck out of the ground.",
+      "Watch the amber bail:",
+      "it rocks, rattles,",
+      "and settles back in its groove.",
+      "So the wicket is still standing.",
+      "That ball hit the stump but didn’t break the wicket."
+    ],
+    [
+      "I’d say that bail’s off,",
+      "because one end has lifted",
+      "right out of its groove.",
+      "Isn’t that the same thing?"
+    ],
+    [
+      "Slice through the stump top",
+      "and the far end is still",
+      "resting in its groove.",
+      "One end is up,",
+      "but the bail is still",
+      "supported by the wicket.",
+      "It hasn’t left the tops yet.",
+      "Removed means completely clear",
+      "of both stumps.",
+      "A lifted end is only half the job,",
+      "so the wicket stands."
+    ],
+    [
+      "So what does a properly",
+      "removed bail look like?"
+    ],
+    [
+      "Follow the amber one.",
+      "Both ends leave their grooves.",
+      "It lifts clear of the tops",
+      "and drops onto the turf.",
+      "Look back up at the middle stump.",
+      "One end of the pale bail is still there.",
+      "The other half of the groove is empty.",
+      "That’s a bail completely removed,",
+      "so the wicket is broken.",
+      "Another ball, same stumps,",
+      "different result from the first test."
+    ],
+    [
+      "Say one bail has already gone.",
+      "What does the ball need to do then?"
+    ],
+    [
+      "Imagine another throw coming in.",
+      "The ball can remove the last bail",
+      "completely from the tops,",
+      "or strike a stump out of the ground.",
+      "Rocking that last bail isn’t enough.",
+      "Watch what happens when the throw comes in low.",
+      "This time the whole stump comes out,",
+      "right down to the pointed end."
+    ],
+    [
+      "And if the stump itself leans",
+      "but the bails stay put?"
+    ],
+    [
+      "A leaning stump is still in the ground.",
+      "It has to be struck right out of the ground to count.",
+      "Here the off stump tilts,",
+      "while both bails stay on top.",
+      "Then it settles back upright.",
+      "Check the base:",
+      "that stump never leaves the turf.",
+      "A tilt is disturbance, not a stump out."
+    ],
+    [
+      "I’ve seen a fielder pop a bail back on.",
+      "Is that allowed?"
+    ],
+    [
+      "Yes, while the ball is still in play.",
+      "A fielder may replace a bail",
+      "that’s come off the stumps.",
+      "Here the amber bail goes back into both grooves.",
+      "Now both bails bridge the tops again.",
+      "That matters if the batters try another run.",
+      "There’s a fresh chance to break the wicket."
+    ],
+    [
+      "What if the umpires dispense with bails?",
+      "Then nothing can fall off,",
+      "so how do they judge a hit?"
+    ],
+    [
+      "Imagine the wind keeps blowing them off.",
+      "If the umpires agree to play without bails,",
+      "they judge whether the wicket was struck.",
+      "Watch the ball brush the wood.",
+      "This time the umpire can count the hit itself.",
+      "That’s different from a bail being knocked off",
+      "in the middle of play."
+    ],
+    [
+      "So once the wicket’s broken,",
+      "is the batter always bowled?"
+    ],
+    [
+      "Here’s a legal delivery.",
+      "The ball clips the bat, then takes off a bail.",
+      "That can still be bowled.",
+      "Now move the contact to the keeper’s glove.",
+      "If the ball touches the keeper before the wicket,",
+      "that rules out bowled.",
+      "And a no ball can’t bowl you either.",
+      "You might be out another way."
+    ],
+    [
+      "Does a bail have to",
+      "reach the grass to count?",
+      "What if it sticks somewhere?"
+    ],
+    [
+      "The test is the tops, not the turf.",
+      "It counts once it’s completely off the tops.",
+      "Here the amber bail tumbles clear,",
+      "then wedges between two stumps",
+      "without touching the ground.",
+      "That still counts as removed,",
+      "so the wicket is broken.",
+      "Two bails bridged the stumps at the start,",
+      "now one hangs in the gap.",
+      "Lifted end or wedged bail,",
+      "which would fool you?"
+    ]
+  ],
+  "opening_sound": "click",
+  "closing_question": "which would fool you?",
+  "narration": {
+    "provider": "elevenlabs",
+    "status": "pending"
+  },
+  "sound_design": {
+    "version": 1,
+    "delivery": "conversational",
+    "cues": []
+  },
+  "youtube_short": {
+    "pair_indices": [
+      0,
+      1,
+      2,
+      3,
+      9
+    ],
+    "title": "How can a cricket ball hit the stumps without bowling you out?",
+    "description": "Follow the amber bail from the groove to the gap between two stumps. Can you spot the moment the wicket breaks?\n\nWhat10Things original wicket study · Commissioned editorial illustrations · Project artwork · https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf",
+    "hashtags": [
+      "#Cricket",
+      "#Bowled"
+    ],
+    "cover": {
+      "headline_lines": [
+        "HIT THE STUMPS",
+        "STILL IN?"
+      ]
+    }
+  },
+  "trend": {
+    "query": "england vs south africa",
+    "url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume",
+    "scope": "GB 24h at 00:08 UTC 18 December 2026",
+    "observed_metric": "100k+ searches, +1000%. Related cricket question about black armbands at 500+. Illustrative example only."
+  },
+  "sources": [
+    "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+  ],
+  "source_evidence": [
+    {
+      "source": "https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf",
+      "turns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "support": "Laws 8, 29 and 32 and appendix D. Senior wickets, complete removal, one bail already off, remaking, dispensation and bowled."
+    }
+  ],
+  "bank_credits": {
+    "tiktok": "What10Things original wicket study · Commissioned editorial illustrations · Project artwork · https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf",
+    "youtube_short": "What10Things original wicket study · Commissioned editorial illustrations · Project artwork · https://www.lords.org/getmedia/a4ef9f77-2a25-4f5b-a286-4601f08e6334/Laws-of-Cricket-2017-Code-4th-Edition-%282026%29_5.pdf"
+  }
+}
