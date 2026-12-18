@@ -6310,7 +6310,7 @@
         }
       ],
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-18T12:59:53.764321+00:00",
+      "checked_at": "2026-12-18T22:10:40.675868+00:00",
       "covers_applied_to_youtube": false,
       "covers_prepared": 28,
       "issues": [],
@@ -6463,7 +6463,7 @@
         {
           "attempted_at": "2026-12-07T00:23:06.196950+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-18T12:59:51.367543+00:00",
+          "checked_at": "2026-12-18T22:10:37.516360+00:00",
           "description": "What did Leomie Anderson want to do before she stepped onto a catwalk? Explore the British model's earlier ambition in this short animated explainer.\n\n#LeomieAnderson #BritishFashion #Modelling #What10Things #Shorts",
           "due_at": "2026-12-12T13:00:00.000Z",
           "external_link": null,
@@ -6735,9 +6735,9 @@
       ]
     }
   },
-  "generation": 551,
+  "generation": 552,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-18T22:10:37.861129+00:00",
+  "updated_at": "2026-12-18T22:10:41.045808+00:00",
   "writer_id": "3752d4d7043a49e5bf30984516e06d5b"
 }
