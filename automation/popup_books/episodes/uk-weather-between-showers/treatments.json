@@ -1,0 +1,124 @@
+{
+  "hooks": [
+    {
+      "line": "Why’s it raining on my washing when the sun’s still out?",
+      "picture": "Sunlit sheet dimples with drops",
+      "audio": "pat",
+      "clue2": "spots on cloth",
+      "proof5": "edge of shower crosses fence",
+      "answer10": "small footprint",
+      "payoff": "sun returns but next tower approaches",
+      "scores": [
+        24,
+        19,
+        20,
+        15,
+        15,
+        5
+      ],
+      "total": 98,
+      "chosen": true,
+      "research_basis": {
+        "source": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume 19 Dec 2026 00:14 UTC",
+        "observation": "GB weather 100k+ +50%, broad topic only. Owner specifically requested changing UK weather. Met Office rain and showers distinguishes local convection from fronts.",
+        "application": "Use laundry to make the small shower footprint legible."
+      }
+    },
+    {
+      "line": "Which end of the street gets soaked first?",
+      "picture": "Neighbour roof darkens",
+      "audio": "drip",
+      "clue2": "wet slates",
+      "proof5": "cross fence",
+      "answer10": "narrow moving shower",
+      "payoff": "other end stays dry",
+      "scores": [
+        20,
+        17,
+        18,
+        13,
+        13,
+        4
+      ],
+      "total": 85,
+      "chosen": false,
+      "research_basis": {
+        "source": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume 19 Dec 2026 00:14 UTC",
+        "observation": "GB weather 100k+ +50%, broad topic only. Owner specifically requested changing UK weather. Met Office rain and showers distinguishes local convection from fronts.",
+        "application": "Use laundry to make the small shower footprint legible."
+      }
+    },
+    {
+      "line": "Why did it turn colder just as the sky cleared?",
+      "picture": "Clearing wet window",
+      "audio": "gust",
+      "clue2": "cloud gap",
+      "proof5": "front moves east",
+      "answer10": "cooler air behind",
+      "payoff": "cold air feeds showers",
+      "scores": [
+        19,
+        17,
+        17,
+        14,
+        13,
+        4
+      ],
+      "total": 84,
+      "chosen": false,
+      "research_basis": {
+        "source": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume 19 Dec 2026 00:14 UTC",
+        "observation": "GB weather 100k+ +50%, broad topic only. Owner specifically requested changing UK weather. Met Office rain and showers distinguishes local convection from fronts.",
+        "application": "Use laundry to make the small shower footprint legible."
+      }
+    },
+    {
+      "line": "Why does this rain last all afternoon?",
+      "picture": "Water rolls off tiles",
+      "audio": "gutter",
+      "clue2": "broad grey sky",
+      "proof5": "sloped cloud develops",
+      "answer10": "wide rain band",
+      "payoff": "front stalls",
+      "scores": [
+        17,
+        15,
+        16,
+        14,
+        13,
+        3
+      ],
+      "total": 78,
+      "chosen": false,
+      "research_basis": {
+        "source": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume 19 Dec 2026 00:14 UTC",
+        "observation": "GB weather 100k+ +50%, broad topic only. Owner specifically requested changing UK weather. Met Office rain and showers distinguishes local convection from fronts.",
+        "application": "Use laundry to make the small shower footprint legible."
+      }
+    },
+    {
+      "line": "How can the Atlantic give us sunshine and hail?",
+      "picture": "Hail bounces in sun",
+      "audio": "tick",
+      "clue2": "ice pellets",
+      "proof5": "pull up to tower",
+      "answer10": "cold air over warmer sea",
+      "payoff": "gap between clouds",
+      "scores": [
+        21,
+        17,
+        17,
+        13,
+        13,
+        4
+      ],
+      "total": 85,
+      "chosen": false,
+      "research_basis": {
+        "source": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume 19 Dec 2026 00:14 UTC",
+        "observation": "GB weather 100k+ +50%, broad topic only. Owner specifically requested changing UK weather. Met Office rain and showers distinguishes local convection from fronts.",
+        "application": "Use laundry to make the small shower footprint legible."
+      }
+    }
+  ]
+}
