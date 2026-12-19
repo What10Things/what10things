@@ -45,7 +45,6 @@ def main():
                     raise ValueError(f'Missing 240–300 second {codec} stream')
             episode = json.loads((tmp / 'popup-subject.json').read_text())
             plan = episode_plan(episode, slug)
-            shutil.copyfile(source, folder / 'episode.mp4')
             london = ZoneInfo('Europe/London')
             now = datetime.now(london)
             day = now.date().isoformat()
@@ -54,6 +53,32 @@ def main():
             slot = folder.parent / (day + '.json')
             with (folder.parent / 'daily.lock').open('a') as daily_lock:
                 fcntl.flock(daily_lock, fcntl.LOCK_EX)
+                if 'release_slot' in episode or 'series_id' in episode:
+                    # Slot-specific releases never enter legacy date handling.
+                    import hashlib
+                    from release_slots import reserve
+                    sys.path.insert(0, '/opt/mainbuyer-automation/brain/w10_delivery')
+                    from runner import release as deliver_reviewed_pair
+                    import inspect
+                    if 'due_epoch' not in inspect.signature(deliver_reviewed_pair).parameters:
+                        raise ValueError('Installed delivery does not support explicit slots')
+                    root = Path(__file__).resolve().parents[2]
+                    directory = root / 'automation' / 'popup_books' / 'episodes' / slug
+                    approval = json.loads((directory / 'approval.json').read_text())
+                    if approval.get('decision') != 'release' or json.loads((directory / 'episode.json').read_text()) != episode:
+                        raise ValueError('Release inputs do not match reviewed episode')
+                    hashes = {}
+                    for service, name, key in [('tiktok','episode.mp4','master_sha256'),('youtube','short.mp4','short_sha256')]:
+                        hashes[service] = hashlib.sha256((source.parent / name).read_bytes()).hexdigest()
+                        if hashes[service] != approval[key]:
+                            raise ValueError('Wrong reviewed edition')
+                    reservation = reserve(folder.parent, episode, slug, now, hashes)
+                    shutil.copyfile(source, folder / 'episode.mp4')
+                    deliver_reviewed_pair(root, source.parent, episode, slug, plan, due_epoch=reservation['due'])
+                    return
+                if any(folder.parent.glob(day + '.[0-9][0-9][0-9][0-9].json')):
+                    raise ValueError('Reconcile explicit reservations before legacy release')
+                shutil.copyfile(source, folder / 'episode.mp4')
                 hour = 18
                 # One authorised second film. Keep the primary reservation intact.
                 if day == '2026-12-17' and slug == 'how-leaves-breathe':
