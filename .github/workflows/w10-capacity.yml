@@ -1,33 +1,35 @@
-name: Inspect reviewed pair routing
+name: Read What10Things capacity
 on:
   push:
     branches: [ops/w10-capacity-20261219]
     paths: ['.github/workflows/w10-capacity.yml']
-permissions: {}
+permissions:
+  actions: read
+  contents: read
 jobs:
   inspect:
-    if: github.repository == 'What10Things/what10things'
-    runs-on: [self-hosted, Linux, ARM64]
+    if: github.repository == 'What10Things/what10things' && github.event.repository.private == false
+    runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Read installed contract without executing delivery
-        working-directory: ${{ runner.temp }}
+      - name: Read channel limits and recent run identifiers only
+        env:
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          test "$(hostname)" = mainbuyer-server2
           python3 - <<'PY'
-          from pathlib import Path
-          import ast, hashlib
-          root=Path('/opt/mainbuyer-automation/brain/w10_delivery')
-          print('Native configuration present', (Path.home()/'.config/urbansky/what10things-youtube.json').is_file())
-          for name in ('delivery','runner'):
-              tree=ast.parse((root/(name+'.py')).read_text())
-              for fn in tree.body:
-                  if isinstance(fn,ast.FunctionDef):
-                      print('API',fn.name)
-                      if fn.name=='release':
-                          for node in ast.walk(fn):
-                              if isinstance(node,ast.Call) and isinstance(node.func,ast.Name) and node.func.id=='enqueue':
-                                  print('Due expression',ast.unparse(node.args[-1])[:90])
-                              if isinstance(node,ast.Assign) and any(isinstance(t,ast.Name) and t.id in ('due','start','now','hour','when') for t in node.targets):
-                                  print('Timing',ast.unparse(node)[:100])
+          import json,os,urllib.request as u
+          for wf in ['youtube-shorts','publish-popup-book','paper-search','production-preview']:
+              url='https://api.github.com/repos/What10Things/what10things/actions/workflows/'+wf+'.yml/runs?per_page=4'
+              try:
+                  runs=json.load(u.urlopen(u.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']}),timeout=20))['workflow_runs']
+                  print('Recent',wf,[(r['id'],r['created_at'],r['conclusion']) for r in runs])
+              except Exception as exc: print(wf,type(exc).__name__)
+          ids=['6b0b52da8541f09ecbda429f','6b0b5a6c8541f09ecbda7e3a']
+          for day in [19,20]:
+              payload={'query':'query($input:DailyPostingLimitsInput!){dailyPostingLimits(input:$input){channelId isAtLimit limit scheduled sent}}','variables':{'input':{'channelIds':ids,'date':f'2026-12-{day}T12:30:00Z'}}}
+              req=u.Request('https://api.buffer.com',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json','Authorization':'Bearer '+os.environ['BUFFER_ACCESS_TOKEN']})
+              rows=json.load(u.urlopen(req,timeout=30))['data']['dailyPostingLimits']
+              for row in rows:
+                  print('Capacity',day,['TikTok','YouTube'][ids.index(row['channelId'])],*[row[k] for k in ('limit','scheduled','sent','isAtLimit')])
           PY
