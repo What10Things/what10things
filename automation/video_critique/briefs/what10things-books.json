@@ -157,6 +157,45 @@
         "sha256": "fe5e92c9e31488accb5a768efa2b5d5f272ac7f2d4fe3c0ad7eeda50fcace262",
         "finding": "loose-ball-returns"
       }
+    },
+    {
+      "id": "follow-the-changing-evidence",
+      "role": "director",
+      "mode": "trial",
+      "instruction": "Keep a legible first clue. Follow the moving subject into a connected view that reveals the mechanism and a further view showing the consequence. Use a fixed reference only while comparing. Will identified the recurring frontal darts board at 2, 110, 140 and 250 seconds on 17 December.",
+      "test": "Mute each edition at phone width with captions hidden. Time the clue, a visible proof at 5–10 seconds, hardest change and payoff. Identify what each viewpoint reveals and what changes physically. Reject repeated layouts sustained by labels, highlights or zoom alone.",
+      "source": {
+        "episode": "darts-impossible-169",
+        "edition": "tiktok",
+        "sha256": "ef79a611c780548b8588cd35595ecde8af733418ae0c4c481a2fbaf820a1a1df",
+        "finding": "measured-comparison"
+      }
+    },
+    {
+      "id": "make-contact-unmistakable",
+      "role": "director",
+      "mode": "trial",
+      "instruction": "Keep the cricket film’s matched comparison of two outcomes. At the opening, let viewers see the approach, contact and consequence before cutting away. Clearly reset the starting state before a new example, including across a Short splice.",
+      "test": "A fresh viewer for each cut watches muted at phone width without title or captions. Record what touched what by 2s and the visible proof at 5–10s. Freeze both sides of every example change and check no object silently resets. If the impact reads as a miss, repair the motion.",
+      "source": {
+        "episode": "cricket-bails-stay",
+        "edition": "shorts",
+        "sha256": "30f9123c20217922fa87b237c6c233b6b635b378ab869bf584eb7bf75244af79",
+        "finding": "contact"
+      }
+    },
+    {
+      "id": "question-and-standalone-ending",
+      "role": "script",
+      "mode": "standard",
+      "instruction": "Leave the hook first. At the first decision, ideally 10–15s, ask for comments once in a brief question specific to this story. Rotate prediction, fact to check or topic choice. Allow a beat and resolve the puzzle in sound and picture. After the payoff end every standalone export once with “Follow What10Things for more things you've always wondered about.” Say What Ten Things and display What10Things. Budget within runtime and reuse verified matching speech. No extra ending per chapter.",
+      "test": "Check the script and retained turns for one invitation and one closing line. In each encoded edit listen and read through “about.” Record question time, answer, final speech and caption times, checking the wordmark, full last word and continuity. No production notes in dialogue, manifest or sound. Keep each prohibition with its action.",
+      "source": {
+        "episode": "north-london-derby-goal-line",
+        "edition": "shorts",
+        "sha256": "5959e2f4eab7fdbaad9c6a7a55d145c3769348b267c6105467715d67064ccbc8",
+        "finding": "two-complete-options"
+      }
     }
   ]
 }
