@@ -9,32 +9,24 @@ permissions:
 jobs:
   inspect:
     if: github.repository == 'What10Things/what10things' && github.event.repository.private == false
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Linux, ARM64]
     timeout-minutes: 5
     steps:
-      - name: Read channel limits and recent run identifiers only
-        env:
-          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
-          GH_TOKEN: ${{ github.token }}
+      - name: Inspect installed delivery safeguards read only
+        working-directory: ${{ runner.temp }}
         run: |
+          test "$(hostname)" = mainbuyer-server2
           python3 - <<'PY'
-          import json,os,urllib.request as u
-          for wf in ['youtube-shorts','publish-popup-book','paper-search','production-preview']:
-              url='https://api.github.com/repos/What10Things/what10things/actions/workflows/'+wf+'.yml/runs?per_page=4'
-              try:
-                  runs=json.load(u.urlopen(u.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']}),timeout=20))['workflow_runs']
-                  print('Recent',wf,[(r['id'],r['created_at'],r['conclusion']) for r in runs])
-              except Exception as exc: print(wf,type(exc).__name__)
-          ids=['6b0b52da8541f09ecbda429f','6b0b5a6c8541f09ecbda7e3a']
-          for day in [19,20,21,22]:
-              payload={'query':'query($input:DailyPostingLimitsInput!){dailyPostingLimits(input:$input){channelId isAtLimit limit scheduled sent}}','variables':{'input':{'channelIds':ids,'date':f'2026-12-{day}T12:30:00Z'}}}
-              req=u.Request('https://api.buffer.com',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json','Authorization':'Bearer '+os.environ['BUFFER_ACCESS_TOKEN']})
-              rows=json.load(u.urlopen(req,timeout=30))['data']['dailyPostingLimits']
-              for row in rows:
-                  print('Capacity',day,['TikTok','YouTube'][ids.index(row['channelId'])],*[row[k] for k in ('limit','scheduled','sent','isAtLimit')])
-          import xml.etree.ElementTree as ET
-          try:
-              feed=ET.fromstring(u.urlopen('https://www.youtube.com/feeds/videos.xml?channel_id=UCjHkHSi07huYEnSWxRItVaQ',timeout=15).read())
-              for e in feed.findall('{*}entry')[:8]:print('Public',e.findtext('{*}videoId'),e.findtext('{*}title')[:80])
-          except Exception as exc: print('Feed',type(exc).__name__)
+          from pathlib import Path
+          import ast
+          root=Path('/opt/mainbuyer-automation/brain/w10_delivery')
+          print('Native', (Path.home()/'.config/urbansky/what10things-youtube.json').is_file())
+          for name in ('delivery','runner'):
+              tree=ast.parse((root/(name+'.py')).read_text())
+              for fn in tree.body:
+                  if isinstance(fn,ast.FunctionDef):
+                      print('API',fn.name)
+                      for line in ast.unparse(fn).splitlines():
+                          if any(word in line for word in ('daily_limit','isAtLimit','86400','DAILY_CAP','limit[','limits.get','day_count','external','choose_slot')) and len(line)<220:
+                              print('Guard',line)
           PY
