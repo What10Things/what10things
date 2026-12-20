@@ -13,8 +13,9 @@ Shorts on 1 December 2026. The connected destination is the What10Things channel
   one per day while the finite backlog remains. The improved London Christmas
   Lights edition was published on 1 December and its Buffer receipt is seeded.
   Its superseded earlier edit is excluded.
-- The worker observes Buffer's free limits: no more than two YouTube posts per
-  local day or eight pending posts. At most six backfill posts occupy the queue,
+- The shared client protects one Buffer Short per rolling 24 hours with a
+  15-minute margin on both sides of sends and bookings. Midnight does not
+  reset capacity. The legacy worker targets at most eight pending posts. At most six backfill posts occupy the queue,
   leaving room for new episodes. The regular reconciliation job replenishes it.
 - YouTube posts use automatic publishing, public visibility, Education category,
   AI disclosure and the general-audience setting. No paid APIs or extra hosting

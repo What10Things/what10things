@@ -24,7 +24,8 @@ YOUTUBE_CHANNEL_ID = "6b0b5a6c8541f09ecbda7e3a"
 YOUTUBE_CHANNEL_URL = "https://www.youtube.com/channel/UCjHkHSi07huYEnSWxRItVaQ"
 LONDON = ZoneInfo("Europe/London")
 QUEUE_TARGET = 8  # Free plan allows ten; leave space for the daily new episode.
-DAILY_CAP = 2
+DAILY_CAP = 1
+SHORT_GAP = timedelta(hours=24, minutes=15)
 QUEUE_STATUSES = {"scheduled", "sending", "needs_approval"}
 _SAVE_HOOK: Callable[[Path, Any], None] | None = None
 
@@ -107,7 +108,7 @@ def queued_count(posts: Iterable[dict]) -> int:
 
 
 def day_count(posts: Iterable[dict], due_at: str | datetime) -> int:
-    """YouTube daily limits use the channel's local calendar day, not UTC."""
+    """Count London allocations separately from the rolling provider window."""
     wanted = parse_datetime(due_at).astimezone(LONDON).date()
     count = 0
     for post in posts:
@@ -119,6 +120,21 @@ def day_count(posts: Iterable[dict], due_at: str | datetime) -> int:
         if stamp and parse_datetime(stamp).astimezone(LONDON).date() == wanted:
             count += 1
     return count
+
+
+def rolling_conflict(posts: Iterable[dict], due_at: str | datetime) -> bool:
+    """Protect both past sends and later reservations across midnight and DST."""
+    due = parse_datetime(due_at).astimezone(timezone.utc)
+    for post in posts:
+        if post.get("channelId", YOUTUBE_CHANNEL_ID) != YOUTUBE_CHANNEL_ID:
+            continue
+        status = post.get("status")
+        if status not in QUEUE_STATUSES | {"sent"}:
+            continue
+        stamp = post.get("sentAt" if status == "sent" else "dueAt")
+        if not stamp or abs(parse_datetime(stamp).astimezone(timezone.utc) - due) < SHORT_GAP:
+            return True
+    return False
 
 
 def choose_slot(
@@ -143,7 +159,7 @@ def choose_slot(
         candidate = datetime.combine(lower.date() + timedelta(days=offset), clock, LONDON)
         if candidate < lower or candidate.astimezone(timezone.utc) in occupied:
             continue
-        if day_count(posts, candidate) < max_per_day:
+        if day_count(posts, candidate) < min(max_per_day, DAILY_CAP) and not rolling_conflict(posts, candidate):
             return candidate.isoformat()
     raise CapacityUnavailable("No free YouTube slot within the scheduling horizon")
 
@@ -209,7 +225,19 @@ class BufferClient:
             raise BufferError("Buffer GraphQL: " + errors[:800])
         if not isinstance(payload.get("data"), dict):
             raise BufferError("Buffer response has no data")
-        return payload["data"]
+        data = payload["data"]
+        # The Brain adapter queries this endpoint directly. Apply the local
+        # veto to capacity reads only, retaining the provider value for audit.
+        inputs = variables.get("input") or {}
+        if ("dailyPostingLimits" in data and inputs.get("channelIds") == [YOUTUBE_CHANNEL_ID]
+                and inputs.get("date") and data["dailyPostingLimits"]):
+            if rolling_conflict(self.posts(YOUTUBE_CHANNEL_ID), inputs["date"]):
+                rows = [dict(row, providerIsAtLimit=row.get("isAtLimit"),
+                             rollingConflict=True, isAtLimit=True)
+                        if row.get("channelId") == YOUTUBE_CHANNEL_ID else row
+                        for row in data["dailyPostingLimits"]]
+                return dict(data, dailyPostingLimits=rows)
+        return data
 
     def channel(self) -> dict:
         query = """query($input:ChannelInput!){channel(input:$input){
@@ -367,10 +395,12 @@ class BufferClient:
                 raise ValueError("Choose a future slot for automatic scheduling")
             if queued_count(posts) >= queue_target:
                 raise CapacityUnavailable("YouTube queue has reached the configured buffer target")
-            if day_count(posts, due) >= DAILY_CAP:
-                raise CapacityUnavailable("YouTube already has two posts allocated for that London day")
+            if rolling_conflict(posts, due) or day_count(posts, due) >= DAILY_CAP:
+                raise CapacityUnavailable("YouTube slot conflicts with a send or reservation")
             limits = self.daily_limit(due_at)
-            if limits.get("isAtLimit") or limits.get("scheduled", 0) + limits.get("sent", 0) >= DAILY_CAP:
+            if (limits.get("isAtLimit") is not False
+                    or any(type(limits.get(k)) is not int or limits[k] < 0 for k in ("scheduled", "sent", "limit"))
+                    or limits["scheduled"] + limits["sent"] >= min(DAILY_CAP, limits["limit"])):
                 raise CapacityUnavailable(
                     f"Buffer reports no YouTube publishing capacity for {due_at}. "
                     f"Limit {limits.get('limit')}, scheduled {limits.get('scheduled')}, "

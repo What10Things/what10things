@@ -9,7 +9,7 @@ from urllib.parse import quote
 from buffer_client import (
     AmbiguousSubmission, BufferClient, BufferError, CapacityUnavailable,
     ORGANIZATION_ID, YOUTUBE_CHANNEL_ID, YOUTUBE_CHANNEL_URL, SubmissionDeclined,
-    choose_slot, day_count, matching_posts, save_json,
+    choose_slot, day_count, rolling_conflict, matching_posts, save_json,
 )
 
 
@@ -57,6 +57,29 @@ class ReceiptTests(unittest.TestCase):
         self.addCleanup(self.temp.cleanup)
         self.receipt = Path(self.temp.name) / "book.json"
         self.client = FakeClient(self.receipt)
+
+    def test_no_intent_or_create_inside_rolling_window(self):
+        self.client.rows = [{"status": "sent", "sentAt": "2030-11-30T20:13:16Z"}]
+        with self.assertRaises(CapacityUnavailable):
+            self.client.schedule_short(self.receipt, **INPUT)
+        self.assertEqual(self.client.creates, 0)
+        self.assertFalse(self.receipt.exists())
+
+    def test_brain_capacity_read_preserves_provider_evidence(self):
+        row = dict(channelId=YOUTUBE_CHANNEL_ID, isAtLimit=False, limit=1, scheduled=0, sent=0)
+        self.client.transport = lambda *_: {"data": {"dailyPostingLimits": [row]}}
+        self.client.rows = [{"status": "sent", "sentAt": "2026-12-19T20:13:16Z"}]
+        blocked = BufferClient.daily_limit(self.client, "2026-12-20T00:01:00Z")
+        self.assertTrue(blocked["isAtLimit"])
+        self.assertFalse(blocked["providerIsAtLimit"])
+        self.assertEqual(BufferClient.daily_limit(self.client, "2026-12-20T20:30:00Z"), row)
+
+    def test_future_booking_and_spring_clock_change(self):
+        future = [{"status": "scheduled", "dueAt": "2026-03-29T19:00:00+01:00"}]
+        self.assertTrue(rolling_conflict(future, "2026-03-28T19:00:00Z"))
+        self.assertFalse(rolling_conflict(future, "2026-03-28T17:45:00Z"))
+        self.assertTrue(rolling_conflict([{"status": "sending"}], INPUT["due_at"]))
+        self.assertFalse(rolling_conflict([{"status": "sending", "channelId": "tiktok"}], INPUT["due_at"]))
 
     def test_repeated_job_never_creates_a_second_post(self):
         first = self.client.schedule_short(self.receipt, **INPUT)
