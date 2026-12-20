@@ -23,11 +23,13 @@ jobs:
           print('Native', (Path.home()/'.config/urbansky/what10things-youtube.json').is_file())
           for file in root.glob('*.py'):
               tree=ast.parse(file.read_text())
+              for node in tree.body:
+                  if isinstance(node,(ast.Import,ast.ImportFrom)) and 'buffer_client' in ast.unparse(node):print('Guard',file.name,ast.unparse(node))
               for fn in ast.walk(tree):
-                  if isinstance(fn,ast.FunctionDef) and fn.name in ('available','limited'):
+                  if isinstance(fn,ast.FunctionDef) and fn.name in ('posts','__init__'):
                       for line in ast.unparse(fn).splitlines():
                           if fn.name=='dispatch' and not any(w in line for w in ('planner','capacity','limit','slot','events','available','api.','defer')):continue
-                          print('Guard',file.name,line[:230])
+                          if file.name=='providers.py' and ('self.c' in line or 'posts(' in line or 'BufferClient' in line):print('Guard',file.name,line[:230])
           import sqlite3
           db=sqlite3.connect((Path.home()/'.local/share/urbansky/w10-delivery/outbox.db').as_uri()+'?mode=ro',uri=True)
           print('Bull',db.execute("select state,provider,due,tries from jobs where service='youtube' and remote='6b2587ec6fd6c774bcc430e5'").fetchall())
