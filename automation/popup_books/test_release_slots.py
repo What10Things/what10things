@@ -27,3 +27,30 @@ class Slots(unittest.TestCase):
     p.write_text('{"slug":"old"}')
     with self.assertRaises(ValueError):self.book()
     self.assertEqual(p.read_text(),'{"slug":"old"}')
+
+ def test_london_slate_from_twentieth(self):
+    now=datetime.fromisoformat('2026-12-20T01:05:00+00:00')
+    def allocate(slot,slug,pair):
+        return reserve(self.root,dict(series_id=slug,release_slot=slot,publication_date='2026-12-20'),
+                       slug,now,dict(tiktok=pair[0]*64,youtube=pair[1]*64))
+    with self.assertRaises(ValueError):
+        allocate('05:59','early','ab')
+    self.assertEqual(list(self.root.iterdir()),[])
+    editions=set()
+    for slot,slug,pair in [('06:00','darts','ab'),('12:30','science','cd'),
+                           ('16:00','history','ef'),('19:30','technology','12')]:
+        row=allocate(slot,slug,pair)
+        self.assertEqual(row['due'],int(datetime.fromisoformat('2026-12-20T'+slot+':00+00:00').timestamp()))
+        editions.update(row['editions'].values())
+    self.assertEqual(len(editions),8)
+    before={p.name:p.read_bytes() for p in self.root.iterdir()}
+    with self.assertRaises(ValueError):
+        allocate('06:00','different','34')
+    self.assertEqual(before,{p.name:p.read_bytes() for p in self.root.iterdir()})
+
+ def test_previous_handoff_and_previous_day_digest_are_protected(self):
+    (self.root/'a').mkdir()
+    (self.root/'a'/'handoff.json').write_text('{}')
+    with self.assertRaises(ValueError):self.book()
+    (self.root/'2026-12-18.1800.json').write_text('{"slug":"old","hashes":{"youtube":"'+'a'*64+'"}}')
+    with self.assertRaises(ValueError):self.book(slug='new',pair='ca')
