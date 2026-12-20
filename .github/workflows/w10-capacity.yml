@@ -23,10 +23,13 @@ jobs:
           print('Native', (Path.home()/'.config/urbansky/what10things-youtube.json').is_file())
           for name in ('delivery','runner'):
               tree=ast.parse((root/(name+'.py')).read_text())
-              for fn in tree.body:
-                  if isinstance(fn,ast.FunctionDef):
-                      print('API',fn.name)
+              for fn in ast.walk(tree):
+                  if isinstance(fn,ast.FunctionDef) and fn.name in ('planner','capacity','available','limited','dispatch'):
                       for line in ast.unparse(fn).splitlines():
-                          if any(word in line for word in ('daily_limit','isAtLimit','86400','DAILY_CAP','limit[','limits.get','day_count','external','choose_slot')) and len(line)<220:
-                              print('Guard',line)
+                          if fn.name=='dispatch' and not any(w in line for w in ('planner','capacity','limit','slot','events','available','api.','defer')):continue
+                          print('Guard',line[:230])
+          import sqlite3
+          db=sqlite3.connect((Path.home()/'.local/share/urbansky/w10-delivery/outbox.db').as_uri()+'?mode=ro',uri=True)
+          print('Bull',db.execute("select state,provider,due,tries from jobs where service='youtube' and remote='6b2587ec6fd6c774bcc430e5'").fetchall())
+          print('Other',db.execute("select state,due from jobs where service='youtube' and state not in ('held','sent','external')").fetchall())
           PY
