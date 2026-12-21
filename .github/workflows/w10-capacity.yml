@@ -12,6 +12,35 @@ jobs:
     runs-on: [self-hosted, Linux, ARM64]
     timeout-minutes: 5
     steps:
+      - name: Read live limits and workflow state
+        env:
+          BUFFER_ACCESS_TOKEN: ${{ secrets.BUFFER_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        working-directory: ${{ runner.temp }}
+        run: |
+          test "$(hostname)" = mainbuyer-server2
+          python3 - <<'PY'
+          import os, urllib.request as u, json, sqlite3
+          from pathlib import Path
+          for wf in ['youtube-shorts','publish-popup-book','popup-books','production-preview','paper-search']:
+              try:
+                  url='https://api.github.com/repos/What10Things/what10things/actions/workflows/'+wf+'.yml/runs?per_page=3'
+                  runs=json.load(u.urlopen(u.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']}),timeout=20))['workflow_runs']
+                  print('Recent',wf,[(r['id'],r['created_at'],r['status'],r['conclusion']) for r in runs])
+              except Exception as e: print(wf,type(e).__name__)
+          for slot in ('06:00','12:30','16:00','19:30','20:30'):
+              payload={'query':'query($input:DailyPostingLimitsInput!){dailyPostingLimits(input:$input){channelId isAtLimit limit scheduled sent}}','variables':{'input':{'channelIds':['6b0b52da8541f09ecbda429f','6b0b5a6c8541f09ecbda7e3a'],'date':__import__('datetime').date.today().isoformat()+'T'+slot+':00Z'}}}
+              req=u.Request('https://api.buffer.com',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json','Authorization':'Bearer '+os.environ['BUFFER_ACCESS_TOKEN']})
+              rows=json.load(u.urlopen(req,timeout=30))['data']['dailyPostingLimits']
+              for row in rows:print('Capacity',slot,'YT' if row['channelId'].endswith('e3a') else 'TT',*[row[k] for k in ('limit','scheduled','sent','isAtLimit')])
+          print('Native config present', (Path.home()/'.config/urbansky/what10things-youtube.json').is_file())
+          db=sqlite3.connect('file:'+str(Path.home()/'.local/share/urbansky/w10-delivery/outbox.db')+'?mode=ro',uri=True)
+          for table in ('jobs','events','history'):
+              columns=[r[1] for r in db.execute('pragma table_info('+table+')')]
+              print('Schema',table,columns)
+              if 'state' in columns:print('Outbox',table,db.execute('select state,count(*) from '+table+' group by state').fetchall())
+          print('Reserved', db.execute("select service,state,count(*) from jobs where state!='external' group by service,state").fetchall())
+          PY
       - name: Verify installed slot interface without calling it
         working-directory: ${{ runner.temp }}
         run: |
