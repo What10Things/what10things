@@ -1,4 +1,12 @@
-# What10Things delivery from 19 December 2026
+## Independent channel release from 21 December 2026
+
+For new releases include due_epoch in the reviewed episode. Map each intended destination (tiktok or youtube) to an integer Unix timestamp for today's London slot at or after 06:00. Use a single key when the companion is blocked. Stage that companion independently when capacity returns, retaining the original source checks and approval records. Never change the date of an old release to force it through. Preserve existing booked work. Unchanged legacy inputs retain their previous defaults.
+
+Check the installed runner for release_one before choosing explicit slots. The producer must check the provider's actual headroom and rolling commitments separately. Assess each edition against its own final hash. Preflight and review via the normal playback tool, falling back to listening.review_pack and listening.verify_pack on the exact export. Play all windows to a fresh reviewer. A successful decode does not approve a release. Keep coverage and timed observations in the private critique.
+
+The publisher holds the outbox lock when hosting and recording each reviewed edition, even when only one is ready. Check each service and slug in the outbox after an error. A successful sibling may already be reserved. Do not replay on an ambiguous response. External records protect connector deliveries from duplicate automatic submission.
+
+## Legacy delivery from 19 December 2026
 
 The reviewed daily pair has one owner on Mainbuyer2. The production workflow still verifies both encodes, and the popup publisher retains its date and slug locks. Once the two digests and edit manifest match, that publisher calls the installed Urban Sky Brain worker. The older hosted Shorts publisher owns pre-cutover receipts and its authorised backlog only. Don't switch an episode to the old path on failure.
 
