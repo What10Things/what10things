@@ -155,7 +155,13 @@ def export_short(source: Path | str, output: Path | str, *, episode: dict[str, A
     media = probe_media(source)
     source_digest = sha256(source)
     if media["duration"] <= max_duration:
-        plan = {"schema_version": 1, "method": "unchanged_short", "selected_pairs": None,
+        retained=None
+        if episode and episode.get("publication_date") in ("2026-12-22","2026-12-23","2026-12-24"):
+            turns=episode["dialogue"]
+            retained=list(range(len(turns)//2))
+            if not retained or len(turns)%2 or episode["youtube_short"]["pair_indices"]!=retained or pair_indices not in (None,retained):
+                raise EditError("The unchanged trial Short must retain every complete pair")
+        plan = {"schema_version": 1, "method": "unchanged_short", "selected_pairs": retained,
                 "source_duration": media["duration"], "max_duration": max_duration,
                 "planned_duration": media["duration"],
                 "segments": [{"start": 0.0, "end": media["duration"], "pairs": None}]}

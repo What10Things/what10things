@@ -47,9 +47,11 @@ def main():
             streams = json.loads(subprocess.check_output([
                 'ffprobe', '-v', 'error', '-show_streams', '-of', 'json', str(source)
             ]))['streams']
+            from production.december_trial import trial_limits
+            low,high=trial_limits(episode)
             for codec in ['h264', 'aac']:
-                if not any(s['codec_name'] == codec and 240 <= float(s['duration']) <= 300 for s in streams):
-                    raise ValueError(f'Missing 240–300 second {codec} stream')
+                if not any(s['codec_name'] == codec and low <= float(s['duration']) <= high for s in streams):
+                    raise ValueError(f'Missing {low}–{high} second {codec} stream')
             episode = json.loads((tmp / 'popup-subject.json').read_text())
             plan = episode_plan(episode, slug)
             shutil.copyfile(source, folder / 'episode.mp4')

@@ -41,7 +41,7 @@ def issue(report, level, code, message, start=None, end=None):
     report["findings"].append(item)
 
 
-def streams(report, path, edition):
+def streams(report, path, edition, limits=(240,300)):
     info = json.loads(run(["ffprobe", "-v", "error", "-show_streams", "-show_format",
                            "-of", "json", str(path)]).stdout)
     tracks = info["streams"]
@@ -67,8 +67,8 @@ def streams(report, path, edition):
         issue(report, "error", "canvas", "Expected a 9:16 portrait picture.")
     if edition != "preview" and (width < 720 or height < 1280):
         issue(report, "error", "resolution", "The release canvas is smaller than 720 x 1280.")
-    if edition == "tiktok" and not all(240 <= d <= 300 for d in [total, *durations]):
-        issue(report, "error", "runtime", "TikTok must measure 240 through 300 seconds.")
+    if edition == "tiktok" and not all(limits[0] <= d <= limits[1] for d in [total, *durations]):
+        issue(report, "error", "runtime", f"TikTok must measure {limits[0]} through {limits[1]} seconds.")
     if edition == "shorts" and not all(61 <= d < 180 for d in [total, *durations]):
         issue(report, "error", "runtime", "Shorts must measure at least 61 and under 180 seconds.")
     if abs(durations[0] - durations[1]) > .5:
@@ -184,6 +184,7 @@ REVIEW = [
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--episode",type=Path)
     parser.add_argument("video", type=Path)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--edition", choices=["preview", "tiktok", "shorts"], required=True)
@@ -197,7 +198,11 @@ def main():
     status = 0
     try:
         report["sha256"] = file_hash(args.video)
-        tracks = streams(report, args.video, args.edition)
+        limits=(240,300)
+        if args.episode:
+            from december_trial import trial_limits
+            limits=trial_limits(json.loads(args.episode.read_text()))
+        tracks = streams(report, args.video, args.edition, limits)
         if tracks:
             video, audio, duration = tracks
             timing = json.loads(args.timing.read_text()) if args.timing else {}

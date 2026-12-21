@@ -45,11 +45,13 @@ python3 - "$episode" <<'PY'
 import json, sys
 from pathlib import Path
 size = (1080, 1920) if (Path('episodes') / sys.argv[1] / 'direction.json').is_file() else (720, 1280)
+from production.december_trial import verify_cue
+low, high = verify_cue(json.loads((Path("episodes")/sys.argv[1]/"episode.json").read_text()),json.load(open("timing.json")))
 streams=json.load(open("probe.json"))["streams"]
-assert any(s["codec_name"]=="h264" and (s["width"],s["height"])==size and 240 <= float(s["duration"]) <= 300 for s in streams)
-assert any(s["codec_name"]=="aac" and 240 <= float(s["duration"]) <= 300 for s in streams)
+assert any(s["codec_name"]=="h264" and (s["width"],s["height"])==size and low <= float(s["duration"]) <= high for s in streams)
+assert any(s["codec_name"]=="aac" and low <= float(s["duration"]) <= high for s in streams)
 print(json.dumps(streams))
 PY
 sha256sum episode.mp4
 
-python3 production/review_video.py episode.mp4 --edition tiktok --timing timing.json --out quality/master
+python3 production/review_video.py episode.mp4 --edition tiktok --episode "episodes/$episode/episode.json" --timing timing.json --out quality/master

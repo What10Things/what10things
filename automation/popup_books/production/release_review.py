@@ -166,6 +166,18 @@ def verify_bundle(slug, main, preview_checkout, folder, decision):
         if digest != manifest["files"][file]:
             raise ValueError(f"Approved {key} digest differs from the encoded preview")
         verify_observations(read(folder / f"quality/{key}/review.json"), decision["observations"][key], digest, edition)
+    episode=read(main / "automation/popup_books/episodes" / slug / "episode.json")
+    if episode.get("publication_date") in ("2026-12-22","2026-12-23","2026-12-24"):
+        from december_trial import trial_limits
+        lo,hi=trial_limits(episode)
+        for key in ("master","short"):
+            report=read(folder / f"quality/{key}/review.json")
+            if not all(lo<=report["streams"][field]<=hi for field in ("duration_s","video_duration_s","audio_duration_s")):
+                raise ValueError("Trial runtime mismatch")
+            evidence=decision["observations"][key]["follow_cue"]
+            trial_limits(dict(publication_date=episode["publication_date"],follow_cue=evidence))
+            if evidence!=episode["follow_cue"]:
+                raise ValueError("Review the actual spoken and visible trial cue on both encodes")
     edit = read(folder / "short.edit.json")
     if edit["source_sha256"] != decision["master_sha256"] or edit["output_sha256"] != decision["short_sha256"]:
         raise ValueError("The approved short did not originate from the approved master")

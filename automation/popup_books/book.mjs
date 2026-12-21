@@ -121,7 +121,8 @@ function render(t){
  if(open>=1&&(turn===0||turn===1))pencil(t,turn===0?0:1);
  captions(g, t)}
 if (!process.argv.includes('--check')) {
- if (!process.argv.includes('--excerpt') && (meta.duration < 240 || meta.duration > 300)) throw Error('Narrated episode must run 240–300 seconds');
+ const [minS,maxS]=['2026-12-22','2026-12-23','2026-12-24'].includes(episode.publication_date)?[89.5,90.5]:[240,300];
+ if (!process.argv.includes('--excerpt') && !(meta.duration>=minS && meta.duration<=maxS)) throw Error('Narration outside episode runtime window');
  if (!director && (typeof cutaway !== 'function' || !cutaway(g,0,T,cue))) throw Error('Missing first-frame visual hook');
 }
 if(process.argv.includes('--check')){for(let t of [0,.8,2.15,4.4, ...T.slice(1), meta.duration-2]){render(t);fs.writeFileSync('f'+t+'.jpg',C.toBuffer('image/jpeg',88))}}else{
