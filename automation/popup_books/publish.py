@@ -22,8 +22,10 @@ def episode_plan(episode, slug):
 
 def main():
     slug = os.environ['BOOK_SLUG']
-    channel = os.environ['BUFFER_TIKTOK_CHANNEL_ID']
-    if channel != '6b0b52da8541f09ecbda429f':
+    channel = os.environ.get('BUFFER_TIKTOK_CHANNEL_ID')
+    episode = json.loads((Path(os.environ['RUNNER_TEMP']) / 'popup-subject.json').read_text())
+    only_short = list(episode.get('due_epoch') or {}) == ['youtube']
+    if not only_short and channel != '6b0b52da8541f09ecbda429f':
         raise ValueError('Expected What10Things TikTok channel')
     tmp = Path(os.environ['RUNNER_TEMP'])
     source = tmp / 'popup-post-media' / 'episode.mp4'
@@ -33,6 +35,11 @@ def main():
     with (folder / 'posting.lock').open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         receipt = folder / 'buffer.json'
+        if only_short:
+            sys.path.insert(0, '/opt/mainbuyer-automation/brain/w10_delivery')
+            from runner import release, release_one
+            release(Path(__file__).resolve().parents[2], source.parent, episode, slug, {})
+            return
         if receipt.exists():
             refresh(folder)
             result = json.loads(receipt.read_text())
@@ -54,6 +61,23 @@ def main():
             slot = folder.parent / (day + '.json')
             with (folder.parent / 'daily.lock').open('a') as daily_lock:
                 fcntl.flock(daily_lock, fcntl.LOCK_EX)
+                if 'due_epoch' in episode:
+                    slots = episode['due_epoch']
+                    if not isinstance(slots, dict) or not slots or set(slots) - {'tiktok','youtube'}:
+                        raise ValueError('Invalid platform selection')
+                    sys.path.insert(0, '/opt/mainbuyer-automation/brain/w10_delivery')
+                    from runner import release, release_one, slot as check_slot
+                    for service in slots:
+                        check_slot(service, day, slots)
+                    if 'tiktok' in slots:
+                        if slot.exists() and json.loads(slot.read_text())['slug'] == slug:
+                            raise ValueError('Reconcile legacy reservation')
+                        destination = folder.parent / (day + '.tiktok.' + str(slots['tiktok']) + '.json')
+                        if destination.exists() and json.loads(destination.read_text())['slug'] != slug:
+                            raise ValueError('TikTok slot reserved')
+                        save(destination, {'slug': slug})
+                    release(Path(__file__).resolve().parents[2], source.parent, episode, slug, plan)
+                    return
                 hour = 18
                 # One authorised second film. Keep the primary reservation intact.
                 if day == '2026-12-17' and slug == 'how-leaves-breathe':
