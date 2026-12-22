@@ -1,0 +1,43 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "UCeACqMNRXaCVYMIeGK5",
+      "request_key": "0789adc33463f1021f5ce069c3975b87d9a002f563ab0f673530c0bd9215cadc",
+      "audio_sha256": "cf58dfbcfd93e3eff71b2fc6bb1a70d0ab414e75e53a528f030a04bfd95147dd",
+      "phrases": [
+        {
+          "text": "Why does leaving one in darts wipe out your whole turn?",
+          "start_s": 0,
+          "end_s": 3.76
+        }
+      ]
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "a14D8qpVMy5HsKlGs03U",
+      "request_key": "16cc4b1593f42c47855892298e0efaa58283f315666fe06c6105ab07cef179b0",
+      "audio_sha256": "23196825de6de1d5eafc417dffac038c47ac0b2cf40b6f596f41c3407dc4bcbe",
+      "phrases": [
+        {
+          "text": "It's a bust.",
+          "start_s": 0,
+          "end_s": 1.25
+        },
+        {
+          "text": "From forty, twenty then nineteen leaves one.",
+          "start_s": 1.45,
+          "end_s": 5.45
+        },
+        {
+          "text": "Your third dart stays in your hand.",
+          "start_s": 5.71,
+          "end_s": 8
+        }
+      ]
+    }
+  ]
+}

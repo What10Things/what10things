@@ -6,7 +6,7 @@ export function prepareCaptions(g, cues) {
   g.font = font;
   const captions = [];
   for (const [start, duration, who, text] of cues) {
-    const words = text.trim().split(/\s+/);
+    const words = text.replace(/\bFollow What Ten Things for more things you've always wondered about\./g, "Follow What10Things for more things you've always wondered about.").trim().split(/\s+/);
     // Balance each two-line page and prefer complete clauses over isolated tails.
     const n = words.length, max = right-left-22;
     const fit = Array.from({length:n},()=>[]);

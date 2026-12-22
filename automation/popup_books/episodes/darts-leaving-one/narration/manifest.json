@@ -1,0 +1,331 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "UCeACqMNRXaCVYMIeGK5",
+      "request_key": "0789adc33463f1021f5ce069c3975b87d9a002f563ab0f673530c0bd9215cadc",
+      "audio_sha256": "cf58dfbcfd93e3eff71b2fc6bb1a70d0ab414e75e53a528f030a04bfd95147dd",
+      "phrases": [
+        {
+          "text": "Why does leaving one in darts wipe out your whole turn?",
+          "start_s": 0,
+          "end_s": 3.76
+        }
+      ]
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "a14D8qpVMy5HsKlGs03U",
+      "request_key": "16cc4b1593f42c47855892298e0efaa58283f315666fe06c6105ab07cef179b0",
+      "audio_sha256": "23196825de6de1d5eafc417dffac038c47ac0b2cf40b6f596f41c3407dc4bcbe",
+      "phrases": [
+        {
+          "text": "It's a bust.",
+          "start_s": 0,
+          "end_s": 1.25
+        },
+        {
+          "text": "From forty, twenty then nineteen leaves one.",
+          "start_s": 1.45,
+          "end_s": 5.45
+        },
+        {
+          "text": "Your third dart stays in your hand.",
+          "start_s": 5.71,
+          "end_s": 8
+        }
+      ]
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "tUMGkyvrKwYrlFPLg2MR",
+      "request_key": "9845cdcedd4049bd012ef72e6ea7eed5a9bc74e32c578d5c5376a7786a90e7b9",
+      "audio_sha256": "d1096e063383a0e9a5f4e5250de74f994250f46761b00e80b35bc76951f972d8",
+      "phrases": [
+        {
+          "text": "What comes back, twenty or forty?",
+          "start_s": 0,
+          "end_s": 2.82
+        },
+        {
+          "text": "Comment your prediction.",
+          "start_s": 2.82,
+          "end_s": 4.4
+        }
+      ]
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "BH57atUkulf5eUlmd6Tk",
+      "request_key": "f0287d004de65e8afcc674b17ddb6e26afdbf98dc698f76c8ed25d882324d1d3",
+      "audio_sha256": "97e3b734ba446d7d826a13d4f763e12964f94953b82dc1ff1afefc6045aba900",
+      "phrases": [
+        {
+          "text": "Forty.",
+          "start_s": 0,
+          "end_s": 0.84
+        },
+        {
+          "text": "You go back to your starting score for that turn.",
+          "start_s": 0.84,
+          "end_s": 4
+        }
+      ]
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "Ql0bWbnXm6DKwrJ9J8Nh",
+      "request_key": "c605f2ab523f9ba7d522673e35783ae22ca6545dd2462fe75e8d9cadcc6f67be",
+      "audio_sha256": "a043454043949bae2e08ec7a4246592da227518bd5c6122ed504a64245b96cdf",
+      "phrases": [
+        {
+          "text": "Why can't one finish it?",
+          "start_s": 0,
+          "end_s": 1.92
+        }
+      ]
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "h56eBVMNMHKLwADG3RFV",
+      "request_key": "538e126d5cfdda1d25d3815f814be0c4edbae737083546c97ed963eb45146507",
+      "audio_sha256": "bdbee568cf06a5f8c070bd2b40eeda2529f2903e8955aec892784f1204b00846",
+      "phrases": [
+        {
+          "text": "You must finish on a double.",
+          "start_s": 0,
+          "end_s": 2.06
+        },
+        {
+          "text": "Even the smallest, double one, scores two.",
+          "start_s": 2.06,
+          "end_s": 5.6
+        }
+      ]
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "urNjwv40BJq7PLYWo30S",
+      "request_key": "5f2c0a42b2804c5ef1c95f3631e802015233cd61cf9ccf70d331ca0f6f54adb2",
+      "audio_sha256": "80b7ca334251535a79b0d243e389d4955d7d914b4799a2134acdb9843b25a143",
+      "phrases": [
+        {
+          "text": "So both darts were wasted?",
+          "start_s": 0,
+          "end_s": 2.24
+        }
+      ]
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "9YzMDI34rO9kr2zE6OCk",
+      "request_key": "a60ac3de42f3d68f8a616b7fddb272c874f996891312dbc1597962d2796f6571",
+      "audio_sha256": "1559b0671e452978e79ffaa7bd2def55fe14c873966808fbbcd88b7da8d60699",
+      "phrases": [
+        {
+          "text": "Yes.",
+          "start_s": 0,
+          "end_s": 0.72
+        },
+        {
+          "text": "Your opponent throws next.",
+          "start_s": 0.72,
+          "end_s": 2.76
+        },
+        {
+          "text": "You stay on forty.",
+          "start_s": 2.76,
+          "end_s": 4.32
+        }
+      ]
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "LsT3Co0yEJ8MJhPzwEO6",
+      "request_key": "d13a00b9ed1390d2f1dc283386bb4681afaa324fbe604396ea624e4e8489b6a1",
+      "audio_sha256": "f24048da353a53a45896f8b60868a6ffad06ff7305576d2efac2664cc5e536f0",
+      "phrases": [
+        {
+          "text": "Follow if you want more darts rules in motion.",
+          "start_s": 0,
+          "end_s": 3.1
+        },
+        {
+          "text": "So how would forty actually finish?",
+          "start_s": 3.1,
+          "end_s": 6.4
+        }
+      ]
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "tUqcOSUy3tK0uAnHjksc",
+      "request_key": "9d6946fc42da08a73a8a28f7d962c58b3abf1925163c822434e083396f5d36aa",
+      "audio_sha256": "453e3e9a241d511aee86b11d4b372fee1b9fe7cfec7b8fa4401ba049cc7cb8ec",
+      "phrases": [
+        {
+          "text": "Rewind to the first dart.",
+          "start_s": 0,
+          "end_s": 1.98
+        },
+        {
+          "text": "Try eighteen instead of nineteen.",
+          "start_s": 1.98,
+          "end_s": 4.65
+        }
+      ],
+      "source_text": "Rewind to the first dart. Try eighteen instead of nineteen. Twenty plus eighteen leaves two.",
+      "keep_prefix_s": 4.65
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "rTuZa5YCgNY5Tz1RV1gY",
+      "request_key": "ee65fca368911ff4dd6e00512c01145e7ded19309db9b28b335caee7e90370dc",
+      "audio_sha256": "09fb4d70a5b20fc757852df0fc3582710f0508c4801a09cd88f3db9a280b0722",
+      "phrases": [
+        {
+          "text": "Can two win it?",
+          "start_s": 0,
+          "end_s": 1.36
+        }
+      ]
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "cZUVjPZnZp6V2M8asIFw",
+      "request_key": "12fd2afcc3454c677348f1e32b6a3aa85a72bb6e3bd3eadd286bb37572789f75",
+      "audio_sha256": "e256c1ae5c90f25a7ff1aa22a1edc91c6b5fd4b213923523b2a77fbfc5cf7d91",
+      "phrases": [
+        {
+          "text": "Yes, on double one.",
+          "start_s": 0,
+          "end_s": 1.78
+        },
+        {
+          "text": "Miss just inside that narrow band and a single one leaves you one again.",
+          "start_s": 1.78,
+          "end_s": 7.2
+        }
+      ]
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "AA3WrDXwXQyBHG4rCjgY",
+      "request_key": "959efda8a1fc57d1934723e1586cf2b2c040d46f2d5c5fd7765895ca59a11d7c",
+      "audio_sha256": "b2fa320b58d4eec61a613fbfe6f6059b07e5800bcf82005447599b9cb29169e4",
+      "phrases": [
+        {
+          "text": "So forty is twenty, eighteen, double one?",
+          "start_s": 0,
+          "end_s": 4.48
+        }
+      ]
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "NC6JnDIeFWYZQ1wTZfhk",
+      "request_key": "2c3a505b2625621b74833789c0b366c1f972bcd11617e00b380ff2aa4d5bf34c",
+      "audio_sha256": "b98a998fd272e85d38c2987c8766a3c4bdae1a99ba4cb104cd3b2b0c41b0e56e",
+      "phrases": [
+        {
+          "text": "Exactly.",
+          "start_s": 0,
+          "end_s": 1.01
+        },
+        {
+          "text": "Twenty, eighteen and double one make forty.",
+          "start_s": 1.01,
+          "end_s": 4.72
+        }
+      ]
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "pQWIwOaMeJdENywwfN7B",
+      "request_key": "39003a5fdb2afe22d5b2907d17306791df7a09e82bd60a8c7d63642f418ee62a",
+      "audio_sha256": "fbd436ab1b56435d2d6cbb97502b36730b80b3e736e2d9f2431fb48eeaef831a",
+      "phrases": [
+        {
+          "text": "What actually separates double from single one?",
+          "start_s": 0,
+          "end_s": 3.52
+        }
+      ]
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "GdIFHqlje47Mruv6FxhO",
+      "request_key": "1c833560445132c39dca6c9e24a566d35f30d1b8ccba3ea19ba81db01bc13c75",
+      "audio_sha256": "98086b38a2efd0fdfe2aa39288c8b67f34d4549ffcba630fab663955bed6fae7",
+      "phrases": [
+        {
+          "text": "The wire.",
+          "start_s": 0,
+          "end_s": 0.96
+        },
+        {
+          "text": "Land in the thin outer band and you score double.",
+          "start_s": 0.96,
+          "end_s": 4.71
+        }
+      ],
+      "source_text": "The wire. Land in the thin outer band and you score double. Just inside it, you score a single.",
+      "keep_prefix_s": 4.71
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "JZIpLa9LO7QhRKbdceoQ",
+      "request_key": "0e7ee5eb150c2ffec74d6bedd0e76417da7bda4ecfe494e2386a47e1958cbdc8",
+      "audio_sha256": "70b9d2e358557598eb71bd1d4cbcbc7d18cb69ad41b8f2f746950f1fdc1ee407",
+      "phrases": [
+        {
+          "text": "Then does this last dart win?",
+          "start_s": 0,
+          "end_s": 2.56
+        }
+      ]
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "qMaEWMIyw1Bcy3tCLGoa",
+      "request_key": "51bf804fc7f0bb463127a7efd197657b84356534dd5280c46ed8d67733c2042e",
+      "audio_sha256": "5fbe4ef4dc8d105c661f5a43d2142ded19214241e4de8c44edf499fb35761ace",
+      "phrases": [
+        {
+          "text": "Yes.",
+          "start_s": 0,
+          "end_s": 0.73
+        },
+        {
+          "text": "It stays between the wires, scores two, and finishes exactly on zero.",
+          "start_s": 0.73,
+          "end_s": 6.59
+        },
+        {
+          "text": "Follow What Ten Things for more things you've always wondered about.",
+          "start_s": 6.59,
+          "end_s": 11.28
+        }
+      ]
+    }
+  ]
+}
