@@ -58,7 +58,11 @@ def main():
             london = ZoneInfo('Europe/London')
             now = datetime.now(london)
             day = now.date().isoformat()
-            if episode.get('publication_date') != day:
+            if 'due_epoch' in episode:
+                sys.path.insert(0, '/opt/mainbuyer-automation/brain/w10_delivery')
+                from runner import publication_day
+                day = publication_day(episode, slug, now)
+            elif episode.get('publication_date') != day:
                 raise ValueError('Only today’s London episode can be submitted')
             slot = folder.parent / (day + '.json')
             with (folder.parent / 'daily.lock').open('a') as daily_lock:
