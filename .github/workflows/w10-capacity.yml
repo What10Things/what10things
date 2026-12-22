@@ -28,11 +28,21 @@ jobs:
                   runs=json.load(u.urlopen(u.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']}),timeout=20))['workflow_runs']
                   print('Recent',wf,[(r['id'],r['created_at'],r['status'],r['conclusion']) for r in runs])
               except Exception as e: print(wf,type(e).__name__)
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          today=datetime.now(ZoneInfo("Europe/London")).date().isoformat()
+          print('London date',today)
           for slot in ('06:00','12:30','16:00','19:30','20:30'):
-              payload={'query':'query($input:DailyPostingLimitsInput!){dailyPostingLimits(input:$input){channelId isAtLimit limit scheduled sent}}','variables':{'input':{'channelIds':['6b0b52da8541f09ecbda429f','6b0b5a6c8541f09ecbda7e3a'],'date':__import__('datetime').date.today().isoformat()+'T'+slot+':00Z'}}}
+              payload={'query':'query($input:DailyPostingLimitsInput!){dailyPostingLimits(input:$input){channelId isAtLimit limit scheduled sent}}','variables':{'input':{'channelIds':['6b0b52da8541f09ecbda429f','6b0b5a6c8541f09ecbda7e3a'],'date':today+'T'+slot+':00Z'}}}
               req=u.Request('https://api.buffer.com',data=json.dumps(payload).encode(),headers={'Content-Type':'application/json','Authorization':'Bearer '+os.environ['BUFFER_ACCESS_TOKEN']})
               rows=json.load(u.urlopen(req,timeout=30))['data']['dailyPostingLimits']
               for row in rows:print('Capacity',slot,'YT' if row['channelId'].endswith('e3a') else 'TT',*[row[k] for k in ('limit','scheduled','sent','isAtLimit')])
+          import shutil
+          for target in ('/opt/mainbuyer-automation','/var/lib/docker'):
+              try:
+                  total,used,free=shutil.disk_usage(target)
+                  print('Disk',target,round(used/total*100,2),round(free/2**30,2))
+              except OSError:print('Disk unavailable',target)
           print('Native config present', (Path.home()/'.config/urbansky/what10things-youtube.json').is_file())
           db=sqlite3.connect('file:'+str(Path.home()/'.local/share/urbansky/w10-delivery/outbox.db')+'?mode=ro',uri=True)
           for table in ('jobs','events','history'):
@@ -50,7 +60,7 @@ jobs:
           root=pathlib.Path('/opt/mainbuyer-automation/brain/w10_delivery')
           for path in root.glob('*.py'):
               for n in ast.walk(ast.parse(path.read_text())):
-                  if isinstance(n,ast.FunctionDef) and n.name in ('release','plan','slot','choose_slot','enqueue','available','plan_slot'):
+                  if isinstance(n,ast.FunctionDef) and n.name in ('release_one','release','plan','slot','choose_slot','enqueue','available','plan_slot'):
                       print(path.name,n.name,[a.arg for a in n.args.args+n.args.kwonlyargs])
                       for l in ast.unparse(n).splitlines():
                           if any(w in l for w in ('due','hour','minute','timedelta','limit','slot','threshold','epoch','86400','interval','spacing')) and not any(w in l.lower() for w in ('secret','token','auth','password','key','url','http')):print(l[:180])
