@@ -70,3 +70,6 @@ jobs:
                       for l in ast.unparse(n).splitlines():
                           if any(w in l for w in ('due','hour','minute','timedelta','limit','slot','threshold','epoch','86400','interval','spacing')) and not any(w in l.lower() for w in ('secret','token','auth','password','key','url','http')):print(l[:180])
           PY
+          ledger=__import__("sqlite3").connect("file:"+str(pathlib.Path.home()/".local/share/urbansky/w10-delivery/outbox.db")+"?mode=ro",uri=True)
+          print("Current commitments",ledger.execute("select service,slug,sha,due,state,remote from jobs where due>=?",(1797811200,)).fetchall())
+          print("Read for boxing-day-before-voice")
