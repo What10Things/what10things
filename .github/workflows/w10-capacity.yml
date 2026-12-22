@@ -70,7 +70,7 @@ jobs:
                   if isinstance(n,ast.FunctionDef) and n.name in ('release_one','release','plan','slot','choose_slot','enqueue','available','planner','plan_slot','dispatch','choose','next_slot','schedule'):
                       print(path.name,n.name,[a.arg for a in n.args.args+n.args.kwonlyargs])
                       for l in ast.unparse(n).splitlines():
-                          if (n.name=='planner' or any(w in l for w in ('due','hour','minute','timedelta','limit','slot','threshold','epoch','86400','interval','spacing','plan(', ' at =','when','return at'))) and not any(w in l.lower() for w in ('secret','token','auth','password','key','url','http')):print(l[:180])
+                          if (n.name=='planner' or 'plan(' in l or 'snapshot' in l or any(w in l for w in ('due','hour','minute','timedelta','limit','slot','threshold','epoch','86400','interval','spacing','plan(', ' at =','when','return at'))) and not any(w in l.lower() for w in ('secret','token','auth','password','url','http')):print(l[:180])
           print('Delivery digest',__import__('hashlib').sha256((root/'delivery.py').read_bytes()).hexdigest())
           for line in (root/'delivery.py').read_text().splitlines():
               if line.startswith('def ') or 'hour' in line or 'time(' in line or '06:00' in line:
