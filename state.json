@@ -4591,6 +4591,263 @@
           "run_url": "https://github.com/What10Things/what10things/actions/runs/50084862721",
           "slug": "how-leaves-breathe",
           "source_key": "popup:2026-12-17:how-leaves-breathe"
+        },
+        "popup:2026-12-22:darts-leaving-one": {
+          "episode": {
+            "bank_credits": {
+              "tiktok": "What10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+              "youtube_short": "What10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things"
+            },
+            "closing_question": "What comes back, twenty or forty? Comment your prediction.",
+            "dialogue": [
+              [
+                "Why does leaving one in darts wipe out your whole turn?"
+              ],
+              [
+                "It's a bust.",
+                "From forty, twenty then nineteen leaves one.",
+                "Your third dart stays in your hand."
+              ],
+              [
+                "What comes back, twenty or forty?",
+                "Comment your prediction."
+              ],
+              [
+                "Forty.",
+                "You go back to your starting score for that turn."
+              ],
+              [
+                "Why can't one finish it?"
+              ],
+              [
+                "You must finish on a double.",
+                "Even the smallest, double one, scores two."
+              ],
+              [
+                "So both darts were wasted?"
+              ],
+              [
+                "Yes.",
+                "Your opponent throws next.",
+                "You stay on forty."
+              ],
+              [
+                "Follow if you want more darts rules in motion.",
+                "So how would forty actually finish?"
+              ],
+              [
+                "Rewind to the first dart.",
+                "Try eighteen instead of nineteen."
+              ],
+              [
+                "Can two win it?"
+              ],
+              [
+                "Yes, on double one.",
+                "Miss just inside that narrow band and a single one leaves you one again."
+              ],
+              [
+                "So forty is twenty, eighteen, double one?"
+              ],
+              [
+                "Exactly.",
+                "Twenty, eighteen and double one make forty."
+              ],
+              [
+                "What actually separates double from single one?"
+              ],
+              [
+                "The wire.",
+                "Land in the thin outer band and you score double."
+              ],
+              [
+                "Then does this last dart win?"
+              ],
+              [
+                "Yes.",
+                "It stays between the wires, scores two, and finishes exactly on zero.",
+                "Follow What Ten Things for more things you've always wondered about."
+              ]
+            ],
+            "due_epoch": {
+              "tiktok": 1797919200,
+              "youtube": 1797919200
+            },
+            "editing_trial": "Show the third dart held back as the early proof. Use the recorded follow after two payoffs, then show the successful alternative. Match first and final throws on both cuts.",
+            "follow_cue": {
+              "on_screen": "Follow for more darts rules in motion",
+              "overlay_start_s": 36.4167,
+              "spoken": "Follow if you want more darts rules in motion.",
+              "start_s": 36.3981
+            },
+            "hashtags": [
+              "Darts",
+              "WorldDartsChampionship",
+              "PDC",
+              "DartsTok",
+              "What10Things"
+            ],
+            "narration": {
+              "provider": "elevenlabs",
+              "status": "recorded"
+            },
+            "opening_sound": "rustle",
+            "publication_date": "2026-12-22",
+            "role_assignments": {
+              "animation": [
+                "match-diagram-across-cut",
+                "track-the-loose-object"
+              ],
+              "captions": [
+                "complete-closing-choice",
+                "keep-football-terms-together"
+              ],
+              "director": [
+                "visible-first-clue",
+                "show-the-named-evidence",
+                "single-heading-through-fold",
+                "time-the-correcting-action",
+                "follow-the-changing-evidence",
+                "make-contact-unmistakable"
+              ],
+              "edit": [
+                "carry-hook-through-payoff"
+              ],
+              "packaging": [
+                "verify-credit-in-posting-cut"
+              ],
+              "script": [
+                "name-the-visible-clue-early",
+                "question-and-standalone-ending"
+              ],
+              "set-design": [
+                "enlarge-the-evidence"
+              ]
+            },
+            "search_phrase": "why is leaving one a bust in darts",
+            "sound_design": {
+              "cues": [
+                {
+                  "action": "second dart lands",
+                  "effect": "thud",
+                  "line": "Why does leaving one in darts wipe out your whole turn?",
+                  "offset_seconds": 1.12
+                },
+                {
+                  "action": "40 returns",
+                  "effect": "click",
+                  "line": "Forty.",
+                  "offset_seconds": 0.12
+                },
+                {
+                  "action": "tip enters double one",
+                  "effect": "thud",
+                  "line": "Then does this last dart win?",
+                  "offset_seconds": 2.18
+                }
+              ],
+              "delivery": "conversational",
+              "version": 1
+            },
+            "source_evidence": [
+              {
+                "source": "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+                "support": "DRA 6.2.6 and 6.3.1–3. Standard double-out visit ends when one remains. Restore 40. A different visit of 20, 18 and D1 makes 40. Board pattern per 6.5.3–10. Hypothetical visit.",
+                "turns": [
+                  0,
+                  1,
+                  3,
+                  5,
+                  7,
+                  9,
+                  11,
+                  13,
+                  15,
+                  17
+                ]
+              },
+              {
+                "source": "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+                "support": "Sisal, narrow 8 mm bands, 20 up and outer scoring radius 170 mm. Enlarged wire profile illustrative.",
+                "turns": [
+                  0,
+                  1,
+                  5,
+                  9,
+                  11,
+                  15,
+                  17
+                ]
+              },
+              {
+                "source": "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+                "support": "Scoring layout and nominal centre radii. Enlarged illustrative section, no measurement claim.",
+                "turns": [
+                  0,
+                  1,
+                  5,
+                  9,
+                  11,
+                  15,
+                  17
+                ]
+              }
+            ],
+            "sources": [
+              "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+              "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+              "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+            ],
+            "title": [
+              "Darts",
+              "Why does one bust?"
+            ],
+            "trend": {
+              "query": "live darts scores",
+              "scope": "GB, trailing 24h on 22 December. Related topic only.",
+              "url": "https://trends.google.com/trending?geo=GB&hours=24&sort=search-volume"
+            },
+            "trial_darts_description": "Darts — Why does leaving one wipe out your turn? 🎯 With 40 left, scoring 38 can be better than scoring 39. After a single 20, which two darts would you use to finish?",
+            "visible_bank_ids": {
+              "tiktok": [
+                "commissioned-1d97028d23eabc792a3dc2849e5c7ae1f4de8bb8b7bf3a1f65e5633778cf1abb"
+              ],
+              "youtube_short": [
+                "commissioned-1d97028d23eabc792a3dc2849e5c7ae1f4de8bb8b7bf3a1f65e5633778cf1abb"
+              ]
+            },
+            "youtube_short": {
+              "cover": {
+                "headline_lines": [
+                  "ONE POINT",
+                  "TOO MANY?"
+                ],
+                "label": "DARTS"
+              },
+              "description": "Watch a 40-point checkout go wrong on the second dart. One point less opens a route to double one.\n\nWhat10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+              "hashtags": [
+                "Darts"
+              ],
+              "pair_indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "title": "Why does leaving one in darts wipe out your whole turn?"
+            }
+          },
+          "head_sha": "02d19dee9bb51da970207c53789745c83d381529",
+          "publication_date": "2026-12-22",
+          "run_id": 50952897868,
+          "run_url": "https://github.com/What10Things/what10things/actions/runs/50952897868",
+          "slug": "darts-leaving-one",
+          "source_key": "popup:2026-12-22:darts-leaving-one"
         }
       },
       "runs": {
@@ -4608,7 +4865,8 @@
         "49046025129": "popup:2026-12-13:geminids-radiant",
         "49854347120": "popup:2026-12-16:sainsburys-one-site-breach",
         "50081183698": "popup:2026-12-17:darts-impossible-169",
-        "50084862721": "popup:2026-12-17:how-leaves-breathe"
+        "50084862721": "popup:2026-12-17:how-leaves-breathe",
+        "50952897868": "popup:2026-12-22:darts-leaving-one"
       }
     },
     "items/0203db78af00ae13a2e2d2fd/buffer.json": {
@@ -6735,9 +6993,9 @@
       ]
     }
   },
-  "generation": 586,
+  "generation": 587,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-22T02:22:14.480552+00:00",
+  "updated_at": "2026-12-22T02:22:18.329353+00:00",
   "writer_id": "52af0a8d6ab84145bc505bc8b4f0ad4d"
 }
