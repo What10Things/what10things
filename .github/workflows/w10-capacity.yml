@@ -76,3 +76,26 @@ jobs:
           print("Current commitments",ledger.execute("select service,slug,sha,due,state,remote from jobs where due>=?",(1797811200,)).fetchall())
           print("Read for boxing-day-verified-reserve")
           PY
+
+      - name: Check receipt-bound two-turn audio spans offline without generating or exporting media
+        working-directory: ${{ runner.temp }}
+        run: |
+          test "$(hostname)" = mainbuyer-server2
+          python3 - <<'PY'
+          from pathlib import Path
+          import json,hashlib,subprocess
+          base=Path.home()/'.local/share/urbansky/boxing-day-bank-holiday'
+          count=0
+          for key,digest,spans in [["0b44dcf5ac6aad81a5c4550b2d4f8273c18c724d4ceadb4ab5514b889e17582c","8bc283d0939ecb4669bf4fef71846e3bd0ca8c79ac5c5128a27ed3040c7825f7",[[0,4.16]]],["8d8de73c05b8f248f3174c8f3b8323a015f352000f0094fe3c335e8732dc432c","6da8e7b3e285abe7929e745c81e824fba829a2762878dc083e4e3b2d7ccfb8e3",[[0,1.92],[2.24,6.64]]]]:
+              rec=json.loads((base/(key+'.json')).read_text())
+              data=(base/(key+'.mp3')).read_bytes()
+              assert rec['key']==key and rec['id'] and rec['sha256']==digest==hashlib.sha256(data).hexdigest() and rec['model']=='eleven_v4'
+              pcm=subprocess.run(['ffmpeg','-nostdin','-v','error','-xerror','-protocol_whitelist','pipe','-i','pipe:','-f','s16le','-ar','22050','-ac','1','pipe:'],input=data,capture_output=True,check=True).stdout
+              end=0
+              for a,b in spans:
+                  assert end<=a<b and round(22050*b)<=len(pcm)//2
+                  assert any(pcm[2*round(22050*a):2*round(22050*b)])
+                  end=b
+                  count+=1
+          print('Verified two cached turns and spans',count)
+          PY
