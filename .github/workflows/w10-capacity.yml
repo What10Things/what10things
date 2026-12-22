@@ -70,3 +70,26 @@ jobs:
                       for l in ast.unparse(n).splitlines():
                           if any(w in l for w in ('due','hour','minute','timedelta','limit','slot','threshold','epoch','86400','interval','spacing')) and not any(w in l.lower() for w in ('secret','token','auth','password','key','url','http')):print(l[:180])
           PY
+
+      - name: Check receipt-bound two-turn audio spans offline without generating or exporting media
+        working-directory: ${{ runner.temp }}
+        run: |
+          test "$(hostname)" = mainbuyer-server2
+          python3 - <<'PY'
+          from pathlib import Path
+          import json,hashlib,subprocess
+          base=Path.home()/'.local/share/urbansky/darts-leaving-one'
+          count=0
+          for key,digest,spans in [["6959c9b9109106d44308b0f86b07257516f83cda86e3b8d46efcba5e0bb8885e","cf58dfbcfd93e3eff71b2fc6bb1a70d0ab414e75e53a528f030a04bfd95147dd",[[0,3.76]]],["0d6608b4f4cca53fb7ce56c885600d69ab434ea6c10574b08db747c2d0dd61e5","23196825de6de1d5eafc417dffac038c47ac0b2cf40b6f596f41c3407dc4bcbe",[[0,1.25],[1.45,5.45],[5.71,8]]]]:
+              rec=json.loads((base/(key+'.json')).read_text())
+              data=(base/(key+'.mp3')).read_bytes()
+              assert rec['key']==key and rec['id'] and rec['sha256']==digest==hashlib.sha256(data).hexdigest() and rec['model']=='eleven_v4'
+              pcm=subprocess.run(['ffmpeg','-nostdin','-v','error','-xerror','-protocol_whitelist','pipe','-i','pipe:','-f','s16le','-ar','22050','-ac','1','pipe:'],input=data,capture_output=True,check=True).stdout
+              end=0
+              for a,b in spans:
+                  assert end<=a<b and round(22050*b)<=len(pcm)//2
+                  assert any(pcm[2*round(22050*a):2*round(22050*b)])
+                  end=b
+                  count+=1
+          print('Verified two cached turns and spans',count)
+          PY
