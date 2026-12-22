@@ -5517,6 +5517,38 @@
       "title": "Why wrestling fans know Bronson Reed by three names",
       "width": 720
     },
+    "items/498073595328eee6cfe058e6/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-4a/darts-leaving-one-4a31203169bef75b.png",
+      "bytes": 789991,
+      "headline_lines": [
+        "ONE POINT",
+        "TOO MANY?"
+      ],
+      "height": 1920,
+      "input_hash": "6e038d2b499f82f278c042c33649c726dccf2496532db573b9f5963daef03273",
+      "label": "DARTS",
+      "prepared_at": "2026-12-22T02:22:26.722260+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "4a31203169bef75b174b24a35863b8dc2694f8e6ef48e4a46b4cb9fa3afb2ecb",
+      "slug": "darts-leaving-one",
+      "source_key": "popup:2026-12-22:darts-leaving-one",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/darts-leaving-one/art.mjs",
+          "ref": "02d19dee9bb51da970207c53789745c83d381529",
+          "sha256": "efd5e38158542fd2193087285e4bb2b34eb164bbbfa656e8436df26f0a6421df"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "02d19dee9bb51da970207c53789745c83d381529",
+        "run_id": 50952897868,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/4d32edef9a10b2e538c0516c/buffer.json": {
       "attempted_at": "2026-12-16T17:06:29.407721+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
@@ -6993,9 +7025,9 @@
       ]
     }
   },
-  "generation": 588,
+  "generation": 589,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-22T02:22:21.051818+00:00",
+  "updated_at": "2026-12-22T02:22:27.048017+00:00",
   "writer_id": "52af0a8d6ab84145bc505bc8b4f0ad4d"
 }
