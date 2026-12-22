@@ -165,6 +165,9 @@ def export_short(source: Path | str, output: Path | str, *, episode: dict[str, A
                 "source_duration": media["duration"], "max_duration": max_duration,
                 "planned_duration": media["duration"],
                 "segments": [{"start": 0.0, "end": media["duration"], "pairs": None}]}
+        if retained is not None:
+            # The daily critique verifies the first retained question against the hook.
+            plan["retained_dialogue"] = turns
     else:
         if episode is None or timing is None:
             raise EditError("Long videos require the source episode and original turn timings")

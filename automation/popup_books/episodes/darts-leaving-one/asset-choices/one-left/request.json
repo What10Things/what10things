@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "id": "one-left",
+  "brief": {
+    "id": "one-left",
+    "query": "dartboard",
+    "action": "A second dart has struck single 19 after single 20 from 40. Show the scoring contact and the first dart in place.",
+    "kind": "scene",
+    "queries": [
+      "darts",
+      "oche",
+      "dart hitting single nineteen"
+    ],
+    "mustShow": [
+      "single 19",
+      "single 20",
+      "wire separating singles and doubles"
+    ],
+    "dataClass": "local",
+    "directions": [
+      "Oblique near-board view with the scored tips in focus.",
+      "Show the flight path from just behind the second dart.",
+      "Show both points from the scorer’s eye line, with the wire legible."
+    ]
+  },
+  "directions": [
+    "Oblique near-board view with the scored tips in focus.",
+    "Show the flight path from just behind the second dart.",
+    "Show both points from the scorer’s eye line, with the wire legible."
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Wire depth",
+      "view": "Low side elevation",
+      "ext": "png",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "3f5947e24ed5947bced596395ad9067644751671e62685550dedf171992dcd3c",
+      "id": "option-1",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/3f5947e24ed5947bced596395ad9067644751671e62685550dedf171992dcd3c.png"
+    },
+    {
+      "label": "Flight path",
+      "view": "Looking past the shafts downhill",
+      "ext": "png",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "8992c08f92f719a6ae593e624139a4cc55ca8eecd767b3263f34ff149216b59a",
+      "id": "option-2",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/8992c08f92f719a6ae593e624139a4cc55ca8eecd767b3263f34ff149216b59a.png"
+    },
+    {
+      "label": "Scorer’s view",
+      "view": "Raised side angle with separated points",
+      "ext": "png",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "1d97028d23eabc792a3dc2849e5c7ae1f4de8bb8b7bf3a1f65e5633778cf1abb",
+      "id": "option-3",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/1d97028d23eabc792a3dc2849e5c7ae1f4de8bb8b7bf3a1f65e5633778cf1abb.png"
+    }
+  ],
+  "sheet": "files/b13678d2dce92206ceadfebce34ed5133f759c78160e6d012f3022fb45fc6f8a.png",
+  "rejection": "No bank match for the requested subject and asset type.",
+  "selection": {
+    "candidateId": "option-3",
+    "assetId": "commissioned-1d97028d23eabc792a3dc2849e5c7ae1f4de8bb8b7bf3a1f65e5633778cf1abb",
+    "reason": "The separate tips on single 20 and single 19 clear both narrow rings, and both numbers remain legible at phone width. Use briefly to compare after the two impacts.",
+    "from": "generated",
+    "reviewRevision": "39a6eeae95438d827c5105f46a7cdcc20f401a4ec0479bd0c4ed73434548a17b",
+    "sha256": "1d97028d23eabc792a3dc2849e5c7ae1f4de8bb8b7bf3a1f65e5633778cf1abb"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": null,
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "23e155aed474f5fc5b1492e588c529759488fe305a61c830a81c5a01b41cf186"
+}

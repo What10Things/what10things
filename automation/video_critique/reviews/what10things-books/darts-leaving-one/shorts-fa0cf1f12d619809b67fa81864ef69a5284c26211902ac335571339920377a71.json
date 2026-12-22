@@ -1,0 +1,197 @@
+{
+  "series": "what10things-books",
+  "episode": "darts-leaving-one",
+  "edition": "shorts",
+  "sha256": "fa0cf1f12d619809b67fa81864ef69a5284c26211902ac335571339920377a71",
+  "decision": "release",
+  "review_method": "Independent shorts listener and producer. Blind opening, masked muted phone sequences, decoded audio throughout, captioned time checks, QA sheets and loudness.",
+  "brief_decision": "Keep follow-the-changing-evidence from darts-impossible-169 measured-comparison and Will’s board feedback. Do not infer audience response from one edit.",
+  "limitations": [
+    "Sequential WAV and time-matched frame review. No native platform playback."
+  ],
+  "findings": [
+    {
+      "id": "moving-proof",
+      "role": "director",
+      "at_s": 6.8,
+      "disposition": "keep",
+      "observed": "The approach to 19 is followed by a close view of each contact in order.",
+      "viewer_effect": "The lost turn can be checked before the prediction.",
+      "action": "Keep the legible first clue and move to physical evidence by ten seconds."
+    },
+    {
+      "id": "choice-dwell",
+      "role": "edit",
+      "at_s": 15.5,
+      "disposition": "improve",
+      "observed": "Both alternatives stay up from 12.4 to 17.04. The gap after the invitation is still under half a second.",
+      "viewer_effect": "A viewer looking down to type has little time after the prompt.",
+      "action": "Budget a longer natural thinking beat in the next recording."
+    },
+    {
+      "id": "comparison-cut",
+      "role": "animation",
+      "at_s": 57.54,
+      "disposition": "keep",
+      "observed": "The two-route comparison now opens with a clear scale and then builds the sum.",
+      "viewer_effect": "The section and the sum can be read independently.",
+      "action": "Clear the old evidence before bringing in the next working surface."
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "at_s": 1.16,
+      "result": "met",
+      "evidence": "The incoming dart lands low on 19. The 20 left becomes one."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "at_s": 80,
+      "result": "met",
+      "evidence": "The magnified point is between the two wires in the green ×2 region. The returning wide score strip shows 20, 18 and 2 for 40."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "at_s": 8.8,
+      "result": "met",
+      "evidence": "“Twenty then nineteen leaves one” accompanies the lower 19, ring marker and 20 − 19 = 1."
+    },
+    {
+      "id": "complete-closing-choice",
+      "at_s": 0,
+      "result": "not-applicable",
+      "evidence": "No closing choice. The prediction is earlier and artwork is credited in the description."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "at_s": 0.63,
+      "result": "met",
+      "evidence": "Visible hand throws at a dartboard. Heard “Why does leaving one in darts wipe out your whole turn?” BUST answers at 4.1."
+    },
+    {
+      "id": "single-heading-through-fold",
+      "at_s": 0,
+      "result": "not-applicable",
+      "evidence": "No book fold. The change to the comparison is a separate edit check."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "at_s": 0,
+      "result": "not-applicable",
+      "evidence": "No football phrases. The double-one proof keeps the winning target legible."
+    },
+    {
+      "id": "time-the-correcting-action",
+      "at_s": 46.8,
+      "result": "met",
+      "evidence": "The rewind withdraws 19. On “try eighteen” the replay goes to 18 at upper right and leaves 2. The target and ledger share the change."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "at_s": 5.8,
+      "result": "met",
+      "evidence": "Commissioned board shown in close-up. Original What10Things commissioned artwork attribution and project URL in caption.txt, no external archive cards."
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "at_s": 8.8,
+      "result": "met",
+      "evidence": "Upper 20 then lower left 19 relative to the bull in wide and enlarged views."
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "at_s": 79.5,
+      "result": "met",
+      "evidence": "One makes a double finish impossible. The return to the opening throw replaces 19 with 18 and shows the double scoring two. All nine ordered pairs survive intact."
+    },
+    {
+      "id": "track-the-loose-object",
+      "at_s": 0,
+      "result": "not-applicable",
+      "evidence": "No deflected object needing recovery. The thrown dart remains in the target."
+    },
+    {
+      "id": "follow-the-changing-evidence",
+      "at_s": 7.6,
+      "result": "met",
+      "evidence": "Camera tracks the dart and cuts to the actual ring. Ledger resets, 19 is exchanged for 18, a cross-section separates single from double, then the last throw lands."
+    },
+    {
+      "id": "make-contact-unmistakable",
+      "at_s": 1.2,
+      "result": "met",
+      "evidence": "Dart tip comes to rest in the lower single. Enlarged proof follows from 5.5. The alternate shot is marked as rewind."
+    },
+    {
+      "id": "question-and-standalone-ending",
+      "at_s": 15.5,
+      "result": "met",
+      "evidence": "Single comment prediction. Forty at 17.06. First Follow banner 36.417, speech 36.44. Complete spoken and captioned brand ending through about. No production notes heard or found."
+    }
+  ],
+  "hook_review": {
+    "spoken_opening": "Why does leaving one in darts wipe out your whole turn?",
+    "first_frame": "The throwing hand faces a board with the first dart embedded above the bull.",
+    "listening_evidence": "Shorts review from 0 through 90.112 decoded seconds with the separate listener. Rising emphasis on whole turn, a firm lower reply at 4.1, a lighter prediction and a clear double-one contrast. The measured −1.3 dBTP at 68.56 in separates sounds clean on replay. No audible join after the alternate shot or the wire. Complete natural “What Ten Things” and “about” at the end. Even packet spacing across more.",
+    "first_answer": {
+      "at_s": 4.1,
+      "observed": "The voice answers “It’s a bust” as BUST covers the target."
+    },
+    "reason_to_stay": {
+      "at_s": 12.4,
+      "observed": "What comes back, twenty or forty? How could a lower score win?"
+    },
+    "payoff": {
+      "at_s": 80,
+      "observed": "The dart rests between the wires of double one, adding the two needed to reach zero."
+    }
+  },
+  "style": {
+    "winner": "Section Camera Through the Wire",
+    "path": "styles/precise-mechanism/STYLE.md",
+    "revision": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "style_decision_sha256": "2a20afa6fb4b7c443fe933e84f19266784937879f2b59ed23f04ecb5b521662f",
+    "sections": [
+      "c1ddd6b2706e93976cae915af17743427976d224bb94a2486efaf40a7c77f3f9",
+      "0de350926865d04237b1c3f663440b98cc329949eb126ffe3fa8ceb300bdb2a1",
+      "8309c1e6aab50647a4159fa9f4ade4612a880dab790b925b8e6c8bf00ead604c",
+      "3e207e71a7cf9d294461025594afd4b5be2078ebd449fbd2fc534432ccf14ba3"
+    ],
+    "alternatives": [
+      {
+        "title": "Section Camera Through the Wire",
+        "style_path": "styles/precise-mechanism/STYLE.md",
+        "cutout": false,
+        "motion": "Throw with release, flight and follow-through. Referee palm stops the third dart. Tiles flip. A dart is withdrawn in a rewind and re-thrown at 18. A ghost dart (dotted, labelled MISS INWARD) is wiped before the real winning throw lands in double 1 between the wires. The camera tracks, pushes into section, orbits and parallaxes.",
+        "rejection": ""
+      },
+      {
+        "title": "Eighties Cel Throw and Referee Stop",
+        "style_path": "styles/cel-anime-80s/STYLE.md",
+        "cutout": false,
+        "motion": "Anticipation, release smear, hand follow-through, impact flash, referee palm-stop with held pose, parallax pan to the replay. The camera is expressive but mostly lateral.",
+        "rejection": "It carries the throw and referee stop well, but the hardest beat needs a clean physical profile where a thin wire and the sisal ring around it decide whether a dart scores 1 or 2. Heavy inked silhouettes, painted texture and hard black cel shadows would thicken the wire, blur sisal against the black and cream sectors, and make single 1 and double 1 harder to read at phone size. It also lacks the plain ledger-clearing logic."
+      },
+      {
+        "title": "Glass Rig Bust Chamber",
+        "style_path": "styles/glass-product/STYLE.md",
+        "cutout": false,
+        "motion": "Dart flight with a light streak, glass column filling and draining, rim reflections sweeping on the camera track, a tracking move through the glass to the ring section.",
+        "rejection": "Refraction and a black ground would hide the black 20 sector, warp the numerals and the 19-versus-18 placement the story must keep separate, and put reflections across the very wire that decides single versus double. The warm pale ground and colour-coded ledger of the winner read better at phone size."
+      }
+    ],
+    "comparison": "Leaf opens a pore, travels into cells and follows veins. Here flight gives way to a stop palm at 11, a changed throw at 46.8 and a journey through sisal and wire at 68–81. The frontal board returns for each distinct state. The 58–66 rails compare scores briefly."
+  },
+  "preview": {
+    "run_id": 50951880757,
+    "run_attempt": 1,
+    "head_sha": "00e38ff4aa2375f69406ced182428c09b6cca6b3"
+  },
+  "follow_cue": {
+    "start_s": 36.3981,
+    "overlay_start_s": 36.4167,
+    "spoken": "Follow if you want more darts rules in motion.",
+    "on_screen": "Follow for more darts rules in motion"
+  }
+}

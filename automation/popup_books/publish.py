@@ -114,6 +114,21 @@ if __name__ == '__main__':
     if len(sys.argv) == 3 and sys.argv[1] == '--preview-caption':
         from release import caption
         directory = Path(sys.argv[2])
-        print(caption(episode_plan(json.loads((directory / 'episode.json').read_text()), directory.name)))
+        episode = json.loads((directory / 'episode.json').read_text())
+        plan = episode_plan(episode, directory.name)
+        if (episode.get('publication_date') in ('2026-12-22','2026-12-23','2026-12-24')
+                and directory.name.startswith('darts-')):
+            import re
+            body = episode['trial_darts_description'].strip()
+            if not re.fullmatch(r'Darts — Why [^?]+\?\s*🎯\s*.+\?\s*', body, re.S) or '#' in body:
+                raise ValueError('Invalid trial darts copy')
+            text = body + ' #Darts #WorldDartsChampionship #PDC #DartsTok #What10Things'
+            if plan.get('media_credits'):
+                text += '\n\n' + plan['media_credits']
+            if len(text)>2200 or text.count('#')!=5:
+                raise ValueError('Check complete trial caption and credits')
+            print(text)
+        else:
+            print(caption(plan))
     else:
         main()

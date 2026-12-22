@@ -1,0 +1,27 @@
+{
+  "title": "Scorer’s view",
+  "view": "Raised side angle with separated points",
+  "kind": "scene",
+  "width": 1080,
+  "height": 1920,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "dartboard",
+    "darts",
+    "oche",
+    "dart hitting single nineteen",
+    "Raised side angle with separated points",
+    "A second dart has struck single 19 after single 20 from 40. Show the scoring contact and the first dart in place.",
+    "single 19",
+    "single 20",
+    "wire separating singles and doubles"
+  ],
+  "source": "What10Things original production artwork",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "id": "commissioned-1d97028d23eabc792a3dc2849e5c7ae1f4de8bb8b7bf3a1f65e5633778cf1abb",
+  "sha256": "1d97028d23eabc792a3dc2849e5c7ae1f4de8bb8b7bf3a1f65e5633778cf1abb",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-1d97028d23eabc792a3dc2849e5c7ae1f4de8bb8b7bf3a1f65e5633778cf1abb/art.png"
+}

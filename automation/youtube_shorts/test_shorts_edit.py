@@ -57,6 +57,16 @@ class ShortsEditTest(unittest.TestCase):
             copied = root / "already-short.mp4"
             self.assertEqual(edit.export_short(source, copied, max_duration=9)["method"], "unchanged_short")
             self.assertEqual(edit.sha256(copied), original_hash)
+            trial = {"publication_date": "2026-12-22", "dialogue": [["Q"],["A"],["Q2"],["A2"]],
+                     "youtube_short": {"pair_indices": [0,1]}}
+            receipt = edit.export_short(source, copied, episode=trial, max_duration=9)
+            self.assertEqual(receipt["retained_dialogue"], trial["dialogue"])
+            self.assertEqual(receipt["selected_pairs"], [0,1])
+            self.assertEqual(receipt["output_sha256"], original_hash)
+            with self.assertRaises(edit.EditError):
+                edit.export_short(source, copied, episode=trial, max_duration=9, pair_indices=[0])
+            trial["publication_date"] = "2026-12-25"
+            self.assertNotIn("retained_dialogue", edit.export_short(source, copied, episode=trial, max_duration=9))
 
     def test_fractional_joins_preserve_frame_rate_and_spoken_time(self):
         # The gaps span fractional 24fps frames. Audio must join on its own

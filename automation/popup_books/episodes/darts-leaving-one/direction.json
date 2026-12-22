@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "s0",
+      "at": [
+        0,
+        0
+      ],
+      "line": "Why does leaving one in darts wipe out your whole turn?",
+      "kind": "illustration",
+      "beat": "hook",
+      "action": "Teal dart already in single 20. Second dart is released at 0.0s, flies and lands in 19 at about 1.1s with sisal compression. Tile drops 20 to 1. START 40 card holds beside the ledger.",
+      "sources": [
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ]
+    },
+    {
+      "id": "s1",
+      "at": [
+        1,
+        0
+      ],
+      "line": "It's a bust.",
+      "kind": "illustration",
+      "beat": "clue",
+      "action": "Third dart is raised in hand. Referee's palm crosses in and stops the wrist. BUST stamp with palm-stop symbol. Dart remains unthrown.",
+      "sources": [
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ],
+      "assetChoice": "one-left"
+    },
+    {
+      "id": "s2",
+      "at": [
+        2,
+        0
+      ],
+      "line": "What comes back, twenty or forty?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Tile motion blurs between numbers with the third slot dashed and empty. No follow overlay.",
+      "sources": [
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ]
+    },
+    {
+      "id": "s3",
+      "at": [
+        3,
+        0
+      ],
+      "line": "Forty.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Tile snaps back to 40. The 20 and 19 chips are swept off the ledger.",
+      "sources": [
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ]
+    },
+    {
+      "id": "s4",
+      "at": [
+        4,
+        0
+      ],
+      "line": "Why can't one finish it?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Camera pushes from the board into a section slice. Single 1 sits inside the inner wire (value 1); double 1 sits between wires (value 2). A dart on single 1 takes the tile from 1 to 0 with a NO DOUBLE flag; double 1 reads 2 and overshoots.",
+      "sources": [
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ]
+    },
+    {
+      "id": "s5",
+      "at": [
+        6,
+        0
+      ],
+      "line": "So both darts were wasted?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Hand removes both darts. The 20 and 19 chips fall into a LOST tray. 40 stays and the third slot remains empty.",
+      "sources": [
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ]
+    },
+    {
+      "id": "s6",
+      "at": [
+        8,
+        0
+      ],
+      "line": "Follow if you want more darts rules in motion.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Overlay ‘Follow for more darts rules in motion’ at 36.40–39.43 while player prepares. Rewind removed darts at 43.04 then show single 20 followed by single 18 instead of 19, leaving 2 at 47.5.",
+      "sources": [
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ]
+    },
+    {
+      "id": "s7",
+      "at": [
+        10,
+        0
+      ],
+      "line": "Can two win it?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Section slice on D1. A dotted ghost dart labelled MISS INWARD hits single 1 and the tile shows 1 with a palm-stop. The ghost is then wiped.",
+      "sources": [
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ]
+    },
+    {
+      "id": "s8",
+      "at": [
+        12,
+        0
+      ],
+      "line": "So forty is twenty, eighteen, double one?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Two ledger rails on one 40-unit scale. Rail A ends at 1, stopped (20+19). Rail B ends at 0 on a ring cap (20+18+D1=2).",
+      "sources": [
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ]
+    },
+    {
+      "id": "s9",
+      "at": [
+        14,
+        0
+      ],
+      "line": "What actually separates double from single one?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Dart tip descends in section: graphite wire and tan sisal are drawn separately. Between the wires it scores double; just inside it scores single.",
+      "sources": [
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ]
+    },
+    {
+      "id": "s10",
+      "at": [
+        16,
+        0
+      ],
+      "line": "Then does this last dart win?",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "Behind shoulder to dart released on question. Strike outer double 1 at 77.61. Show embedded tip between both circular wires; score zero and win. Celebrate then ease out as the final spoken line finishes. No extra follow overlay at end.",
+      "sources": [
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+        "https://cits.wa.gov.au/sport-and-recreation/sports-dimensions-guide/darts",
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "decision": "release",
+  "run_id": 50951880757,
+  "run_attempt": 1,
+  "head_sha": "00e38ff4aa2375f69406ced182428c09b6cca6b3",
+  "master_sha256": "fa0cf1f12d619809b67fa81864ef69a5284c26211902ac335571339920377a71",
+  "short_sha256": "fa0cf1f12d619809b67fa81864ef69a5284c26211902ac335571339920377a71",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 0.63,
+        "observed": "The camera follows a thrown dart towards 19 with a dart already in 20. The question asks why the whole turn goes."
+      },
+      "explanation": {
+        "at_s": 28.58,
+        "observed": "The overshoot on double one explains why the player cannot check out from one. After the two chips fall into LOST the score is 40."
+      },
+      "payoff": {
+        "at_s": 81.21,
+        "observed": "The magnified point lies between the wire boundaries marked double one and the score reads zero."
+      },
+      "sound": "TikTok review from 0 through 90.112 decoded seconds with the separate listener. Rising emphasis on whole turn, a firm lower reply at 4.1, a lighter prediction and a clear double-one contrast. The measured −1.3 dBTP at 68.56 in separates sounds clean on replay. No audible join after the alternate shot or the wire. Complete natural “What Ten Things” and “about” at the end. Even packet spacing across more.",
+      "captions": "At 12.4–17.04 both choices are held clear. At 36.417 the first Follow appears over the waiting hand as the matching spoken caption starts. No chart overlap at 57.54. Final captions display What10Things and end with “you’ve always wondered about.” through about 89.5. Commission credit in description.",
+      "follow_cue": {
+        "start_s": 36.3981,
+        "overlay_start_s": 36.4167,
+        "spoken": "Follow if you want more darts rules in motion.",
+        "on_screen": "Follow for more darts rules in motion"
+      },
+      "warning_disposition": "No technical warnings. Prior chart, score and AAC issues corrected and screened in these bytes."
+    },
+    "short": {
+      "hook": {
+        "at_s": 1.58,
+        "observed": "The second throw leaves one. The player holds the third as a palm intervenes."
+      },
+      "explanation": {
+        "at_s": 53.5,
+        "observed": "The hypothetical inside miss lands on single one. The ledger drops to one and the hand stops play. All nine pairs remain in sequence with no splice."
+      },
+      "payoff": {
+        "at_s": 84.42,
+        "observed": "The three-part bar labels 20, 18 and 2 and the remaining score is zero."
+      },
+      "sound": "Shorts review from 0 through 90.112 decoded seconds with the separate listener. Rising emphasis on whole turn, a firm lower reply at 4.1, a lighter prediction and a clear double-one contrast. The measured −1.3 dBTP at 68.56 in separates sounds clean on replay. No audible join after the alternate shot or the wire. Complete natural “What Ten Things” and “about” at the end. Even packet spacing across more.",
+      "captions": "At 12.4–17.04 both choices are held clear. At 36.417 the first Follow appears over the waiting hand as the matching spoken caption starts. No chart overlap at 57.54. Final captions display What10Things and end with “you’ve always wondered about.” through about 89.5. Commission credit in description.",
+      "follow_cue": {
+        "start_s": 36.3981,
+        "overlay_start_s": 36.4167,
+        "spoken": "Follow if you want more darts rules in motion.",
+        "on_screen": "Follow for more darts rules in motion"
+      },
+      "warning_disposition": "No technical warnings. Prior chart, score and AAC issues corrected and screened in these bytes."
+    }
+  }
+}
