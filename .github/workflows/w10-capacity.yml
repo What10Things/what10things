@@ -79,3 +79,4 @@ jobs:
           print('Planner slot dry check, no dispatch',when,out.get('at'),out.get('at')==when)
           PY
 # Read check 2026-12-23 01:17:34 UTC
+# Read check 2026-12-23 02:03:03 UTC
