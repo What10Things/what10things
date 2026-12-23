@@ -4848,6 +4848,260 @@
           "run_url": "https://github.com/What10Things/what10things/actions/runs/50952897868",
           "slug": "darts-leaving-one",
           "source_key": "popup:2026-12-22:darts-leaving-one"
+        },
+        "popup:2026-12-23:darts-doubles": {
+          "episode": {
+            "bank_credits": {
+              "tiktok": "What10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+              "youtube_short": "What10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things"
+            },
+            "closing_question": "Comment your guess. Eight millimetres off, which miss still scores double twenty? Up, down or sideways?",
+            "daily_slot": "darts",
+            "daily_trial": true,
+            "dialogue": [
+              [
+                "Why are doubles so hard to hit in darts?"
+              ],
+              [
+                "Because that red double twenty is a sliver.",
+                "On a round-wire World Darts Federation board it's eight millimetres wide."
+              ],
+              [
+                "Comment your guess.",
+                "Eight millimetres off, which miss still scores double twenty?",
+                "Up, down or sideways?"
+              ],
+              [
+                "Start dead centre at the top of the double.",
+                "Eight millimetres up is outside the wire: zero."
+              ],
+              [
+                "Eight millimetres down drops into single twenty."
+              ],
+              [
+                "Eight millimetres sideways?",
+                "Still double twenty.",
+                "That's forty points."
+              ],
+              [
+                "Follow for more darts puzzles like this one."
+              ],
+              [
+                "Aim dead centre, and you've got about four millimetres either way for the point."
+              ],
+              [
+                "So the score comes from the embedded point."
+              ],
+              [
+                "Exactly.",
+                "Here we've drawn wires a millimetre and a half thick."
+              ],
+              [
+                "Trebles are equal width here, yet sit closer to the centre, with shorter arcs."
+              ],
+              [
+                "The treble's outside edge is about a hundred and seven millimetres from centre.",
+                "The double's is a hundred and seventy."
+              ],
+              [
+                "So these measurements are for this type of board?"
+              ],
+              [
+                "Yes.",
+                "Other boards use different dividers."
+              ],
+              [
+                "Did you guess sideways?"
+              ],
+              [
+                "Up and down were the cruel ones.",
+                "Sideways, you've got room along the curve."
+              ],
+              [
+                "Next question: What makes a dart fly straight?"
+              ],
+              [
+                "Follow What Ten Things for more things you've always wondered about."
+              ]
+            ],
+            "due_epoch": {
+              "tiktok": 1798005600
+            },
+            "editing_trial": "Use the same point through impact and into the first close-up. Check legibility after the perspective change without captions.",
+            "follow_cue": {
+              "on_screen": "Follow for more darts puzzles",
+              "overlay_start_s": 37.2917,
+              "spoken": "Follow for more darts puzzles like this one.",
+              "start_s": 37.2751
+            },
+            "hashtags": [
+              "Darts",
+              "WorldDartsChampionship",
+              "PDC",
+              "DartsTok",
+              "What10Things"
+            ],
+            "narration": {
+              "provider": "elevenlabs",
+              "status": "recorded"
+            },
+            "opening_sound": "rustle",
+            "publication_date": "2026-12-23",
+            "role_assignments": {
+              "animation": [
+                "match-diagram-across-cut",
+                "track-the-loose-object"
+              ],
+              "captions": [
+                "complete-closing-choice",
+                "keep-football-terms-together"
+              ],
+              "director": [
+                "visible-first-clue",
+                "show-the-named-evidence",
+                "single-heading-through-fold",
+                "time-the-correcting-action",
+                "follow-the-changing-evidence",
+                "make-contact-unmistakable"
+              ],
+              "edit": [
+                "carry-hook-through-payoff"
+              ],
+              "packaging": [
+                "verify-credit-in-posting-cut"
+              ],
+              "script": [
+                "name-the-visible-clue-early",
+                "question-and-standalone-ending"
+              ],
+              "set-design": [
+                "enlarge-the-evidence"
+              ]
+            },
+            "search_phrase": "why are doubles so hard to hit in darts",
+            "sound_design": {
+              "cues": [
+                {
+                  "action": "The dart lands just outside double twenty.",
+                  "effect": "thud",
+                  "line": "Why are doubles so hard to hit in darts?",
+                  "offset_seconds": 1.46
+                },
+                {
+                  "action": "The caliper touches both inside faces.",
+                  "effect": "click",
+                  "line": "On a round-wire World Darts Federation board it's eight millimetres wide.",
+                  "offset_seconds": 2.68
+                },
+                {
+                  "action": "Point hits outside scoring ring.",
+                  "effect": "thud",
+                  "line": "Eight millimetres up is outside the wire: zero.",
+                  "offset_seconds": 1.66
+                },
+                {
+                  "action": "Point enters single twenty.",
+                  "effect": "thud",
+                  "line": "Eight millimetres down drops into single twenty.",
+                  "offset_seconds": 1.59
+                },
+                {
+                  "action": "Point enters double twenty.",
+                  "effect": "thud",
+                  "line": "Still double twenty.",
+                  "offset_seconds": 0.2
+                }
+              ],
+              "delivery": "conversational",
+              "version": 1
+            },
+            "source_evidence": [
+              {
+                "source": "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+                "support": "WDF section 4 conventional round wire. 8 mm clear, example 1.5 mm wire, radii to outer edge 107.4 and 170 mm. On centreline r=164.5, +8 high gives 172.5 and low 156.5. Tangential 8 mm gives r=164.69, still red.",
+                "turns": [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  7,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ]
+              },
+              {
+                "source": "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+                "support": "DRA 6.4.1–2 point determines score.",
+                "turns": [
+                  3,
+                  4,
+                  5,
+                  8
+                ]
+              }
+            ],
+            "sources": [
+              "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+              "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+            ],
+            "title": [
+              "Darts",
+              "Why are doubles so hard?"
+            ],
+            "trend": {
+              "query": "darts double twenty width",
+              "scope": "Evergreen WDF board geometry, checked 23 December. No measured query rank.",
+              "url": "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf"
+            },
+            "trial_darts_description": "Darts — Why are doubles so hard to hit? 🎯 An 8 mm difference can turn 40 points into none. If you miss the centre of double 20 by 8 mm, would you rather go high, low or sideways?",
+            "visible_bank_ids": {
+              "tiktok": [
+                "commissioned-cb2657fb157acf9eb7fef33606458a76c3257565ac7abc737416ccab5fc562a4"
+              ],
+              "youtube_short": [
+                "commissioned-cb2657fb157acf9eb7fef33606458a76c3257565ac7abc737416ccab5fc562a4"
+              ]
+            },
+            "youtube_short": {
+              "cover": {
+                "headline_lines": [
+                  "WHY ARE DOUBLES",
+                  "SO HARD?"
+                ],
+                "label": "DARTS"
+              },
+              "description": "Follow a dart to the wire and compare three throws that miss their target by exactly the same distance.\n\nWhat10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+              "hashtags": [
+                "Darts",
+                "DoubleTwenty"
+              ],
+              "pair_indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "title": "Why are doubles so hard to hit in darts?"
+            }
+          },
+          "head_sha": "552e96f1b43af3036000f49aafe809794f8a2c2a",
+          "publication_date": "2026-12-23",
+          "run_id": 51224370639,
+          "run_url": "https://github.com/What10Things/what10things/actions/runs/51224370639",
+          "slug": "darts-doubles",
+          "source_key": "popup:2026-12-23:darts-doubles"
         }
       },
       "runs": {
@@ -4866,7 +5120,8 @@
         "49854347120": "popup:2026-12-16:sainsburys-one-site-breach",
         "50081183698": "popup:2026-12-17:darts-impossible-169",
         "50084862721": "popup:2026-12-17:how-leaves-breathe",
-        "50952897868": "popup:2026-12-22:darts-leaving-one"
+        "50952897868": "popup:2026-12-22:darts-leaving-one",
+        "51224370639": "popup:2026-12-23:darts-doubles"
       }
     },
     "items/0203db78af00ae13a2e2d2fd/buffer.json": {
@@ -7025,9 +7280,9 @@
       ]
     }
   },
-  "generation": 597,
+  "generation": 598,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-23T02:05:10.978991+00:00",
+  "updated_at": "2026-12-23T02:05:14.668022+00:00",
   "writer_id": "54e458292c47443bb09107dbbf48db24"
 }
