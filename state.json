@@ -6887,15 +6887,10 @@
         }
       ],
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-      "checked_at": "2026-12-23T02:05:20.163834+00:00",
+      "checked_at": "2026-12-23T02:38:46.201603+00:00",
       "covers_applied_to_youtube": false,
-      "covers_prepared": 29,
-      "issues": [
-        {
-          "error": "Cover preparation failed: Cover renderer failed: Cover generation failed: Headline line is too long to render boldly: WHY ARE DOUBLES",
-          "source_key": "popup:2026-12-23:darts-doubles"
-        }
-      ],
+      "covers_prepared": 30,
+      "issues": [],
       "records": [
         {
           "attempted_at": "2026-12-08T00:46:29.764886+00:00",
@@ -7045,7 +7040,7 @@
         {
           "attempted_at": "2026-12-07T00:23:06.196950+00:00",
           "channel_id": "6b0b5a6c8541f09ecbda7e3a",
-          "checked_at": "2026-12-23T02:05:17.077505+00:00",
+          "checked_at": "2026-12-23T02:38:37.011958+00:00",
           "description": "What did Leomie Anderson want to do before she stepped onto a catwalk? Explore the British model's earlier ambition in this short animated explainer.\n\n#LeomieAnderson #BritishFashion #Modelling #What10Things #Shorts",
           "due_at": "2026-12-12T13:00:00.000Z",
           "external_link": null,
@@ -7317,9 +7312,9 @@
       ]
     }
   },
-  "generation": 603,
+  "generation": 604,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-23T02:38:43.716655+00:00",
+  "updated_at": "2026-12-23T02:38:46.522949+00:00",
   "writer_id": "307522b82b8a401eb55605df385e5492"
 }
