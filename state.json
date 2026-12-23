@@ -5648,6 +5648,38 @@
       "title": "How can a narrowboat go uphill without a crane?",
       "width": 720
     },
+    "items/41a48063cdd427d3abfff915/cover.json": {
+      "asset_url": "https://github.com/What10Things/what10things/releases/download/youtube-shorts-covers-51/darts-doubles-51d86b5eed2fa030.png",
+      "bytes": 789215,
+      "headline_lines": [
+        "WHY DOUBLES",
+        "ARE HARD"
+      ],
+      "height": 1920,
+      "input_hash": "fd4e7f1931bd9edd853bbc528b55aa37b227f3d6cd2cd1919d85174454bd69f2",
+      "label": "DARTS",
+      "prepared_at": "2026-12-23T02:38:43.323948+00:00",
+      "public_sha256_verified": true,
+      "schema_version": 1,
+      "sha256": "51d86b5eed2fa030452c940119de62138f4f72fb1e75929a949e68e7c8bf2315",
+      "slug": "darts-doubles",
+      "source_key": "popup:2026-12-23:darts-doubles",
+      "source_refs": {
+        "art": {
+          "path": "automation/popup_books/episodes/darts-doubles/art.mjs",
+          "ref": "552e96f1b43af3036000f49aafe809794f8a2c2a",
+          "sha256": "df08d7859c7acc9fc195f69cca32e6ac5afd638b5add4a04559b98958aa31fc0"
+        },
+        "font_sha256": "e1d733afbbfce842a1b43dced0c9885a76a4e67290dc7e690c4e9b76ebfc7d23",
+        "generator_sha256": "9978739b942d44d50afb96b246cb252cd07c4cc0dc9da6cb836a2a366345bef2",
+        "head_sha": "552e96f1b43af3036000f49aafe809794f8a2c2a",
+        "run_id": 51224370639,
+        "runtime_lock_sha256": "71e88522498d2e595599d1e553dab37dc0ab19fd28305fa540f19f8ff4f2e451"
+      },
+      "status": "prepared",
+      "uploaded_to_youtube": false,
+      "width": 1080
+    },
     "items/4329fd2beb276fdc074f3fcc/buffer.json": {
       "attempted_at": "2026-12-08T00:46:29.764886+00:00",
       "channel_id": "6b0b5a6c8541f09ecbda7e3a",
@@ -7285,9 +7317,9 @@
       ]
     }
   },
-  "generation": 602,
+  "generation": 603,
   "repository": "What10Things/what10things",
   "schema_version": 1,
-  "updated_at": "2026-12-23T02:38:37.293327+00:00",
+  "updated_at": "2026-12-23T02:38:43.716655+00:00",
   "writer_id": "307522b82b8a401eb55605df385e5492"
 }
