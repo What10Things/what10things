@@ -1,0 +1,348 @@
+{
+  "research_basis": {
+    "date": "2026-12-23",
+    "source": "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+    "observation": "SPECS pairs measure time against known distance, matching registration marks.",
+    "choice": "Show matching plate and distinct time stamps, then turn a measured road into unequal clock intervals.",
+    "application": "Show matching plate and distinct time stamps, then turn a measured road into unequal clock intervals."
+  },
+  "hooks": [
+    {
+      "spoken": "How can a camera know your average speed?",
+      "visual": "Car passes gantry, plate framed, first clock stamps",
+      "score": [
+        24,
+        19,
+        20,
+        15,
+        15,
+        4
+      ],
+      "total": 97,
+      "audio": "tyre swish then a quiet clock tick",
+      "clue2": "first mast and moving wheel",
+      "change5": "first time stamped against fictional plate",
+      "answer10": "linked cameras time the same car",
+      "payoff": "equal miles, unequal minutes, 40 mph",
+      "line": "How can a camera know your average speed?",
+      "picture": "Car passes gantry, plate framed, first clock stamps",
+      "chosen": true,
+      "research_basis": {
+        "date": "2026-12-23",
+        "source": "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "observation": "SPECS pairs measure time against known distance, matching registration marks.",
+        "choice": "Show matching plate and distinct time stamps, then turn a measured road into unequal clock intervals.",
+        "application": "Show matching plate and distinct time stamps, then turn a measured road into unequal clock intervals."
+      }
+    },
+    {
+      "spoken": "Can one camera measure the whole trip?",
+      "visual": "One cone tracks moving car then leaves second time blank",
+      "score": [
+        21,
+        17,
+        16,
+        13,
+        13,
+        4
+      ],
+      "total": 84,
+      "audio": "tyre swish then a quiet clock tick",
+      "clue2": "first mast and moving wheel",
+      "change5": "first time stamped against fictional plate",
+      "answer10": "linked cameras time the same car",
+      "payoff": "equal miles, unequal minutes, 40 mph",
+      "line": "Can one camera measure the whole trip?",
+      "picture": "One cone tracks moving car then leaves second time blank",
+      "chosen": false,
+      "research_basis": {
+        "date": "2026-12-23",
+        "source": "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "observation": "SPECS pairs measure time against known distance, matching registration marks.",
+        "choice": "Show matching plate and distinct time stamps, then turn a measured road into unequal clock intervals.",
+        "application": "Show matching plate and distinct time stamps, then turn a measured road into unequal clock intervals."
+      }
+    },
+    {
+      "spoken": "Why are there two clocks on this road?",
+      "visual": "Twin clock hands tick as car clears first mast",
+      "score": [
+        20,
+        17,
+        17,
+        12,
+        14,
+        4
+      ],
+      "total": 84,
+      "audio": "tyre swish then a quiet clock tick",
+      "clue2": "first mast and moving wheel",
+      "change5": "first time stamped against fictional plate",
+      "answer10": "linked cameras time the same car",
+      "payoff": "equal miles, unequal minutes, 40 mph",
+      "line": "Why are there two clocks on this road?",
+      "picture": "Twin clock hands tick as car clears first mast",
+      "chosen": false,
+      "research_basis": {
+        "date": "2026-12-23",
+        "source": "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "observation": "SPECS pairs measure time against known distance, matching registration marks.",
+        "choice": "Show matching plate and distinct time stamps, then turn a measured road into unequal clock intervals.",
+        "application": "Show matching plate and distinct time stamps, then turn a measured road into unequal clock intervals."
+      }
+    },
+    {
+      "spoken": "A mile at thirty, a mile at sixty. Forty-five?",
+      "visual": "Wheels spin under equal measured mile markers, clocks diverge",
+      "score": [
+        23,
+        20,
+        16,
+        14,
+        15,
+        5
+      ],
+      "total": 93,
+      "audio": "tyre swish then a quiet clock tick",
+      "clue2": "first mast and moving wheel",
+      "change5": "first time stamped against fictional plate",
+      "answer10": "linked cameras time the same car",
+      "payoff": "equal miles, unequal minutes, 40 mph",
+      "line": "A mile at thirty, a mile at sixty. Forty-five?",
+      "picture": "Wheels spin under equal measured mile markers, clocks diverge",
+      "chosen": false,
+      "research_basis": {
+        "date": "2026-12-23",
+        "source": "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "observation": "SPECS pairs measure time against known distance, matching registration marks.",
+        "choice": "Show matching plate and distinct time stamps, then turn a measured road into unequal clock intervals.",
+        "application": "Show matching plate and distinct time stamps, then turn a measured road into unequal clock intervals."
+      }
+    },
+    {
+      "spoken": "What connects those two yellow cameras?",
+      "visual": "Gantry passes overhead, scan box links to distant mast",
+      "score": [
+        20,
+        16,
+        18,
+        14,
+        13,
+        3
+      ],
+      "total": 84,
+      "audio": "tyre swish then a quiet clock tick",
+      "clue2": "first mast and moving wheel",
+      "change5": "first time stamped against fictional plate",
+      "answer10": "linked cameras time the same car",
+      "payoff": "equal miles, unequal minutes, 40 mph",
+      "line": "What connects those two yellow cameras?",
+      "picture": "Gantry passes overhead, scan box links to distant mast",
+      "chosen": false,
+      "research_basis": {
+        "date": "2026-12-23",
+        "source": "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "observation": "SPECS pairs measure time against known distance, matching registration marks.",
+        "choice": "Show matching plate and distinct time stamps, then turn a measured road into unequal clock intervals.",
+        "application": "Show matching plate and distinct time stamps, then turn a measured road into unequal clock intervals."
+      }
+    }
+  ],
+  "selected_hook": 0,
+  "treatments": [
+    {
+      "title": "Precise Mechanism: Low Track to Crane Reveal",
+      "style_path": "styles/precise-mechanism/STYLE.md",
+      "cutout": false,
+      "opening": "Frame one: a low tracking camera runs beside a fictional silver hatchback with spinning wheels. It passes a physical yellow gantry and first mast, and plate DEMO • A is framed with clock one stamping 10:00:00. Muted, a viewer sees a car being timed.",
+      "mechanism": "Perspective solids with own-colour edges. Wheel angle is driven by distance and clock hands by elapsed time. Foreground kerb, mid-ground car and far mast and hills move at different speeds for parallax. A thin orange link runs from gantry one to a distant mast and the same plate is read there. The camera cranes up to show the paired stamps and mile pins on one road.",
+      "proof": "By 5s the plate reads DEMO • A at mast one and the link line reaches the far mast. By 9s mast two shows the same plate with a later stamp, 10:03:00. For the 1-mile comparison, both miles use the same length and one time scale, so 2:00 and 1:00 are visibly unequal. A ghost 45 mph car would finish at 2:40, but the real car arrives at 3:00.",
+      "risk": "Orange must stay the only accent, so reserve it for elapsed time and the link. Plate and clock text must stay readable at phone size. The wide crane shot needs a separate landscape layout.",
+      "motion": "Car drives continuously with wheels turning. Low tracking gives way to a crane up on 'known distance'. Three cuts use three different viewpoints: a gantry close-up, a side road ribbon and a time-scaled clock wedge. Camera holds still while the paired clocks are compared.",
+      "rejection": ""
+    },
+    {
+      "title": "Iso Infographic: Cutaway Road Block",
+      "style_path": "styles/iso-infographic/STYLE.md",
+      "cutout": false,
+      "opening": "A true isometric road block with a car moving through a cutaway toward a gantry. The plate DEMO • A is seen in a small inset and the first clock starts.",
+      "mechanism": "Fixed three-tone isometric cutaway. Internals animate: ANPR lens, plate read, and the clock comparator. Quantities are drawn in equal units: one-mile tiles and one-minute tiles.",
+      "proof": "By 5–10s the cutaway shows camera one and camera two reading the same plate and a tile bar of 3 minutes over 2 miles. The 30 and 60 mph miles are shown as 2 and 1 minute tiles.",
+      "risk": "The fixed axes remove low tracking and true parallax. The wheel and car read small in a block view. A cutaway of the plate reader tends to become a diagram of internals rather than a road event. Repeated tile bars could feel like a repeated board.",
+      "motion": "Car and tiles slide along the iso axes. Internals light up in sequence. Camera only re-frames or changes layers, not viewpoint.",
+      "rejection": "It handles quantities clearly, but it cannot give the low vehicle track, real parallax and crane reveal this story depends on. A block view makes the wheels and the passing gantry small, and the fixed projection pushes the explanation toward a diagram rather than a car timed at two places."
+    },
+    {
+      "title": "Paper Pop-up: Macro Desk Road",
+      "style_path": "styles/paper-popup/STYLE.md",
+      "cutout": true,
+      "opening": "On a macro desk, a paper car on a fold-up V road passes a paper gantry. The plate DEMO • A is printed on the cutout and the first clock tab turns.",
+      "mechanism": "Hinged V folds raise the road and mast. Paper actors move on hinges and tabs. Clocks are paper wheels turned by hand.",
+      "proof": "By 5–10s, two paper masts show the same printed plate and different clock-tab times. Mile pins are cut to equal length.",
+      "risk": "Rigid pieces slid and turned over a desk read as cutout motion. Wheels and a real moving car would be faked with sliding pieces. Parallax is shallow, and the repeated desk risks a repeated board.",
+      "motion": "Paper pieces slide and hinge into place, with the camera moving over the desk. No real car motion or rotating wheel physics.",
+      "rejection": "Cutout is a last resort and only if both non-cutout looks fail. It does not fail, because the first two clear the checks. Paper pieces cannot give a truly moving car with wheel angle from distance, so it loses the proof and the measured clocks."
+    }
+  ],
+  "selected": "Precise Mechanism: Low Track to Crane Reveal",
+  "rationale": "Selected on evidence of what each look can animate at the opening, hardest beat and payoff. The story is a moving car, wheel rotation, a physical gantry and clocks driven by elapsed time. Precise Mechanism does all of these natively: wheel angle comes from distance, the clock from time, and the camera tracks low then cranes up to expose the paired measurements. The hardest beat, unequal 2:00 and 1:00 miles, is drawn on a common scale. Iso is eligible and clear on quantities, but its fixed axes block the tracking, parallax and gantry pass. Paper-pop-up is cutout, so it is last and rejected. Varied viewpoints (gantry close-up, road ribbon, time-scaled wedge, wide crane) avoid the repeated frontal board that Will flagged in darts-impossible-169 at 2/110/140/250s.",
+  "storyboard": [
+    {
+      "cues": [
+        0,
+        1
+      ],
+      "t_s": [
+        0,
+        9
+      ],
+      "portrait": "Low track beside the car, plate at lower-mid, captions clear of the wheel. Crane up 3s to 8s reveals the second mast.",
+      "landscape": "Wide side track with gantry at right third and far mast visible.",
+      "action": "Car and wheels move at once. Gantry passes overhead and clock one stamps 10:00:00 on plate DEMO • A. The orange link runs to the far mast and the same plate reads there at 10:03:00.",
+      "parallax": "Kerb, car and far mast at three speeds."
+    },
+    {
+      "cues": [
+        2,
+        3
+      ],
+      "t_s": [
+        9,
+        19
+      ],
+      "portrait": "Side view of road from above and behind.",
+      "landscape": "Elevated side view.",
+      "action": "A single cone from one mast follows the car, and the second clock stays blank. As the car leaves the cone, the label 'one moment' disappears, so no average can be formed.",
+      "parallax": "Mast, car and distant hills."
+    },
+    {
+      "cues": [
+        4,
+        5
+      ],
+      "t_s": [
+        19,
+        29
+      ],
+      "portrait": "Close track on the plate, then a jump to the far mast.",
+      "landscape": "Two-panel pan between masts, not split static.",
+      "action": "ANPR frame locks on DEMO • A at mast one with a stamp. The camera travels the road and finds the same plate at mast two with a second stamp."
+    },
+    {
+      "cues": [
+        6,
+        7
+      ],
+      "t_s": [
+        29,
+        37
+      ],
+      "portrait": "Crane up to show the road with two mile pins above and clock below.",
+      "landscape": "High wide with the road across the frame.",
+      "action": "A mile ruler is laid along the road, and the clock hand sweeps elapsed time. Distance divides by time: the ruler length rides over the clock arc."
+    },
+    {
+      "cues": [
+        8
+      ],
+      "t_s": [
+        37,
+        41
+      ],
+      "portrait": "Follow text in upper safe band; car and clocks stay visible below.",
+      "landscape": "Follow text bottom-left clear of clocks.",
+      "action": "The car keeps moving through the follow line. Spoken 'Follow...' and caption start together, within 0.5s, and nothing covers the clocks."
+    },
+    {
+      "cues": [
+        9,
+        10
+      ],
+      "t_s": [
+        41,
+        50
+      ],
+      "portrait": "Tracking shot past two mile pins with an INVENTED EXAMPLE label.",
+      "landscape": "Same road, wider, label upper-left.",
+      "action": "Two miles are drawn as two equal segments, a three-minute clock sweeps, and the result dial stops on 40."
+    },
+    {
+      "cues": [
+        11,
+        12
+      ],
+      "t_s": [
+        50,
+        60
+      ],
+      "portrait": "Two lanes stacked on a common scale: equal one-mile segments.",
+      "landscape": "Two lanes side by side on a common time scale.",
+      "action": "A car at 30 mph and a car at 60 mph cover one mile each. Wheels turn the same number of times per mile, but the 30 mph clock sweeps 2:00 and the 60 mph clock 1:00. Time bars show unequal lengths on one shared scale. This is a different view from the opening road."
+    },
+    {
+      "cues": [
+        13,
+        14
+      ],
+      "t_s": [
+        60,
+        69
+      ],
+      "portrait": "Single car crosses both miles.",
+      "landscape": "Low track alongside the car.",
+      "action": "The car's clock accumulates 2:00 then 1:00 to 3:00 and a dial reads 40. A ghost car at 45 mph finishes at 2:40, ahead of the real car at 3:00. The '45?' label is struck off and removed."
+    },
+    {
+      "cues": [
+        15,
+        16
+      ],
+      "t_s": [
+        69,
+        77
+      ],
+      "portrait": "Road ribbon redrawn with length proportional to time.",
+      "landscape": "Wide ribbon with a time scale.",
+      "action": "The slow mile stretches into two thirds of the ribbon and the fast mile one third, with the orange accent on the slow part."
+    },
+    {
+      "cues": [
+        17,
+        18
+      ],
+      "t_s": [
+        77,
+        83
+      ],
+      "portrait": "Crane up to the full stretch gantry to gantry.",
+      "landscape": "High wide shot of the full stretch.",
+      "action": "A whole stretch of road, car, two stamps and one average dial. The idea is drawn as a stretch, not a single moment."
+    },
+    {
+      "cues": [
+        19,
+        20
+      ],
+      "t_s": [
+        83,
+        87
+      ],
+      "portrait": "Car on a new road toward camera. Comment question in the caption band.",
+      "landscape": "Same, captions lower third.",
+      "action": "The car moves to the next average-speed zone with no road names, and a beat is left for the viewer to think."
+    },
+    {
+      "cues": [
+        21
+      ],
+      "t_s": [
+        87,
+        90
+      ],
+      "portrait": "Car passes the final gantry and the What10Things wordmark settles above the lower controls.",
+      "landscape": "Wordmark lower right.",
+      "action": "Closing line spoken as What Ten Things and displayed as What10Things, once, with captions through 'about'."
+    }
+  ],
+  "style_decision_sha256": "1f9b230bd6f91c5d02eb06cd499e5bd23961f6cab7935208a5069fc04a971850"
+}

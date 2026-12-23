@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "plate-check",
+  "brief": {
+    "id": "plate-check",
+    "query": "average speed camera",
+    "action": "Show the camera recognising DEMO • A on the rear of the same teal car. No real number plates. Preserve space for a matching time stamp.",
+    "kind": "scene",
+    "queries": [
+      "road",
+      "car passing camera",
+      "ANPR",
+      "number plate"
+    ],
+    "mustShow": [
+      "teal car",
+      "yellow plate marked DEMO • A",
+      "rear view of the car"
+    ],
+    "dataClass": "local",
+    "directions": [
+      "Head-on rear view in a reader frame.",
+      "Raised oblique angle with camera mast.",
+      "Macro of plate from bumper height."
+    ]
+  },
+  "directions": [
+    "Head-on rear view in a reader frame.",
+    "Raised oblique angle with camera mast.",
+    "Macro of plate from bumper height."
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Reader axis",
+      "view": "Clear path to the registration",
+      "ext": "png",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "c007141b74f14cc6c7a20d2ef8900847a9e6611b9a1df874b02f23e92fab9d48",
+      "id": "option-1",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/c007141b74f14cc6c7a20d2ef8900847a9e6611b9a1df874b02f23e92fab9d48.png"
+    },
+    {
+      "label": "Below the mast",
+      "view": "Three-quarter recognition",
+      "ext": "png",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "d7676010a697641b4a16f887bc0d3cc3769e9b5b4cd0c7c1d8f9330799d388ad",
+      "id": "option-2",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/d7676010a697641b4a16f887bc0d3cc3769e9b5b4cd0c7c1d8f9330799d388ad.png"
+    },
+    {
+      "label": "Bumper close",
+      "view": "Plate close-up",
+      "ext": "png",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "3adaf0d78f810289c538ea36afae2009a3972327631ff3c573d694c4c9aec84f",
+      "id": "option-3",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/3adaf0d78f810289c538ea36afae2009a3972327631ff3c573d694c4c9aec84f.png"
+    }
+  ],
+  "sheet": "files/a144c55ff24a79f2d979f769e4f97f9f097f414f46b74bc039e1a7042f94c5c4.png",
+  "rejection": "Both distant road scenes omit the moving teal car and a legible fictitious plate. Neither is suitable for the actual ANPR read.",
+  "selection": {
+    "candidateId": "option-1",
+    "assetId": "commissioned-c007141b74f14cc6c7a20d2ef8900847a9e6611b9a1df874b02f23e92fab9d48",
+    "reason": "Straight rear view keeps the DEMO marker and full car legible during both reads. The oblique view reduces the plate and the macro drops the car silhouette.",
+    "from": "generated",
+    "reviewRevision": "2a467caf3804f87db0eb2dae5780d2a65126304be79b516576e417829becf61d",
+    "sha256": "c007141b74f14cc6c7a20d2ef8900847a9e6611b9a1df874b02f23e92fab9d48"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": {
+    "sheet": "files/b4c3a2a7df65180c38ee74771a251d9a48a3d8fd0212ad2a8c67983f5da1ce82.png",
+    "ids": [
+      "world-valley-road",
+      "world-rainy-street"
+    ],
+    "reason": "Both distant road scenes omit the moving teal car and a legible fictitious plate. Neither is suitable for the actual ANPR read."
+  },
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "5daf117f02d5f3bfd8f399c42792834a9801db8adc104ea0ac7107a365c56a58"
+}

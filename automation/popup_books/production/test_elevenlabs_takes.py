@@ -72,6 +72,28 @@ class NarrationHandoffTests(unittest.TestCase):
                 mix(self.spec, self.cast, self.root)
             self.turns[index].pop("reply_pause_s")
 
+    def test_quiet_tail_must_be_silent_and_leave_cues_intact(self):
+        for index, ms in [(0, 20), (0, True), (0, 101), (1, 1)]:
+            self.turns[index]["quiet_tail_ms"] = ms
+            self.write_manifest()
+            with self.assertRaisesRegex(ValueError, "quiet tail"):
+                mix(self.spec, self.cast, self.root)
+            self.turns[index].pop("quiet_tail_ms")
+        turn = self.turns[0]
+        data = (self.take_dir / turn["audio_sha256"]).read_bytes()
+        data = data[:-RATE//3] + bytes(RATE//3)
+        turn["audio_sha256"] = hashlib.sha256(data).hexdigest()
+        (self.take_dir / turn["audio_sha256"]).write_bytes(data)
+        turn["quiet_tail_ms"] = 40
+        self.write_manifest()
+        mix(self.spec, self.cast, self.root)
+        clock = json.loads((self.root / "timing.json").read_text())
+        self.assertAlmostEqual(clock["turns"][0][1], 1, places=4)
+        turn["quiet_tail_ms"] = 90
+        self.write_manifest()
+        with self.assertRaisesRegex(ValueError, "boundary"):
+            mix(self.spec, self.cast, self.root)
+
     def test_changed_script_and_changed_audio_hold(self):
         key = self.turns[0]["request_key"]
         self.turns[0]["request_key"] = "stale"

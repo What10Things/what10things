@@ -1,0 +1,28 @@
+{
+  "title": "Reader axis",
+  "view": "Clear path to the registration",
+  "kind": "scene",
+  "width": 1080,
+  "height": 1920,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "average speed camera",
+    "road",
+    "car passing camera",
+    "ANPR",
+    "number plate",
+    "Clear path to the registration",
+    "Show the camera recognising DEMO • A on the rear of the same teal car. No real number plates. Preserve space for a matching time stamp.",
+    "teal car",
+    "yellow plate marked DEMO • A",
+    "rear view of the car"
+  ],
+  "source": "What10Things original production artwork",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "id": "commissioned-c007141b74f14cc6c7a20d2ef8900847a9e6611b9a1df874b02f23e92fab9d48",
+  "sha256": "c007141b74f14cc6c7a20d2ef8900847a9e6611b9a1df874b02f23e92fab9d48",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-c007141b74f14cc6c7a20d2ef8900847a9e6611b9a1df874b02f23e92fab9d48/art.png"
+}

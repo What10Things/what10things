@@ -1,0 +1,422 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "s0",
+      "at": [
+        0,
+        0
+      ],
+      "line": "How can a camera know your average speed?",
+      "kind": "illustration",
+      "beat": "hook",
+      "action": "Car and wheels move at once. Gantry passes overhead and clock one stamps 10:00:00 on plate DEMO • A. The orange link runs to the far mast and the same plate reads there at 10:03:00.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s1",
+      "at": [
+        1,
+        0
+      ],
+      "line": "Two linked cameras read the same number plate, and time the gap between them.",
+      "kind": "illustration",
+      "beat": "clue",
+      "action": "Car and wheels move at once. Gantry passes overhead and clock one stamps 10:00:00 on plate DEMO • A. The orange link runs to the far mast and the same plate reads there at 10:03:00.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s2",
+      "at": [
+        2,
+        0
+      ],
+      "line": "But why can't one camera do it alone?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "A single cone from one mast follows the car, and the second clock stays blank. As the car leaves the cone, the label 'one moment' disappears, so no average can be formed.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s3",
+      "at": [
+        3,
+        0
+      ],
+      "line": "One camera sees a car at one moment.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "A single cone from one mast follows the car, and the second clock stays blank. As the car leaves the cone, the label 'one moment' disappears, so no average can be formed.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s4",
+      "at": [
+        3,
+        1
+      ],
+      "line": "An average needs a start, an end, and the time between.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "A single cone from one mast follows the car, and the second clock stays blank. As the car leaves the cone, the label 'one moment' disappears, so no average can be formed.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s5",
+      "at": [
+        4,
+        0
+      ],
+      "line": "So what does the system record?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "ANPR frame locks on DEMO • A at mast one with a stamp. The camera travels the road and finds the same plate at mast two with a second stamp.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s6",
+      "at": [
+        5,
+        0
+      ],
+      "line": "Camera one reads the plate with ANPR and stamps the time.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "ANPR frame locks on DEMO • A at mast one with a stamp. The camera travels the road and finds the same plate at mast two with a second stamp.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ],
+      "assetChoice": "plate-check"
+    },
+    {
+      "id": "s7",
+      "at": [
+        5,
+        1
+      ],
+      "line": "Camera two repeats it further along.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "ANPR frame locks on DEMO • A at mast one with a stamp. The camera travels the road and finds the same plate at mast two with a second stamp.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s8",
+      "at": [
+        6,
+        0
+      ],
+      "line": "How does that become a speed?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "A mile ruler is laid along the road, and the clock hand sweeps elapsed time. Distance divides by time: the ruler length rides over the clock arc.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s9",
+      "at": [
+        7,
+        0
+      ],
+      "line": "It divides the known distance by the elapsed time.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "A mile ruler is laid along the road, and the clock hand sweeps elapsed time. Distance divides by time: the ruler length rides over the clock arc.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s10",
+      "at": [
+        8,
+        0
+      ],
+      "line": "Follow for more everyday mysteries — now watch the clocks.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "The car keeps moving through the follow line. Spoken 'Follow...' and caption start together, within 0.5s, and nothing covers the clocks.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s11",
+      "at": [
+        8,
+        1
+      ],
+      "line": "Can you show me with numbers?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Two miles are drawn as two equal segments, a three-minute clock sweeps, and the result dial stops on 40.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s12",
+      "at": [
+        9,
+        0
+      ],
+      "line": "Take an invented example.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Two miles are drawn as two equal segments, a three-minute clock sweeps, and the result dial stops on 40.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s13",
+      "at": [
+        9,
+        1
+      ],
+      "line": "Two miles in three minutes works out at forty miles per hour.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Two miles are drawn as two equal segments, a three-minute clock sweeps, and the result dial stops on 40.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s14",
+      "at": [
+        10,
+        0
+      ],
+      "line": "Why isn't one mile at thirty, then one at sixty, averaging forty-five?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "A car at 30 mph and a car at 60 mph cover one mile each. Wheels turn the same number of times per mile, but the 30 mph clock sweeps 2:00 and the 60 mph clock 1:00. Time bars show unequal lengths on one shared scale. This is a different view from the opening road.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s15",
+      "at": [
+        11,
+        0
+      ],
+      "line": "Because the slower mile takes two minutes, and the faster mile takes just one.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "A car at 30 mph and a car at 60 mph cover one mile each. Wheels turn the same number of times per mile, but the 30 mph clock sweeps 2:00 and the 60 mph clock 1:00. Time bars show unequal lengths on one shared scale. This is a different view from the opening road.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s16",
+      "at": [
+        12,
+        0
+      ],
+      "line": "So what's the whole journey?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "The car's clock accumulates 2:00 then 1:00 to 3:00 and a dial reads 40. A ghost car at 45 mph finishes at 2:40, ahead of the real car at 3:00. The '45?' label is struck off and removed.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s17",
+      "at": [
+        13,
+        0
+      ],
+      "line": "Two miles in three minutes.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "The car's clock accumulates 2:00 then 1:00 to 3:00 and a dial reads 40. A ghost car at 45 mph finishes at 2:40, ahead of the real car at 3:00. The '45?' label is struck off and removed.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s18",
+      "at": [
+        13,
+        1
+      ],
+      "line": "That's forty, not forty-five.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "The car's clock accumulates 2:00 then 1:00 to 3:00 and a dial reads 40. A ghost car at 45 mph finishes at 2:40, ahead of the real car at 3:00. The '45?' label is struck off and removed.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s19",
+      "at": [
+        14,
+        0
+      ],
+      "line": "Why does the slow mile count for more?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "The slow mile stretches into two thirds of the ribbon and the fast mile one third, with the orange accent on the slow part.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s20",
+      "at": [
+        15,
+        0
+      ],
+      "line": "You spend longer going slowly, so it weighs more.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "The slow mile stretches into two thirds of the ribbon and the fast mile one third, with the orange accent on the slow part.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s21",
+      "at": [
+        16,
+        0
+      ],
+      "line": "So what's the big idea?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "A whole stretch of road, car, two stamps and one average dial. The idea is drawn as a stretch, not a single moment.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s22",
+      "at": [
+        17,
+        0
+      ],
+      "line": "A speed measured over a whole stretch of road, not one moment.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "A whole stretch of road, car, two stamps and one average dial. The idea is drawn as a stretch, not a single moment.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s23",
+      "at": [
+        18,
+        0
+      ],
+      "line": "Which road near you has average-speed cameras?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "The car moves to the next average-speed zone with no road names, and a beat is left for the viewer to think.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s24",
+      "at": [
+        19,
+        0
+      ],
+      "line": "Tell us in the comments.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "The car moves to the next average-speed zone with no road names, and a beat is left for the viewer to think.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    },
+    {
+      "id": "s25",
+      "at": [
+        19,
+        1
+      ],
+      "line": "Follow What Ten Things for more things you've always wondered about.",
+      "kind": "illustration",
+      "beat": "outro",
+      "action": "Closing line spoken as What Ten Things and displayed as What10Things, once, with captions through 'about'.",
+      "sources": [
+        "https://www.avonandsomerset.police.uk/request/speed-camera-information/types-of-speed-cameras/",
+        "https://www.gov.uk/government/publications/specs-3-traffic-cameras",
+        "https://assets.publishing.service.gov.uk/media/6579ac310467eb000d55f6e1/Collision%2BReduction%2BEquipment%2BHOTA%2BHandbook%2Bconsolidation%2Bv2.0.pdf"
+      ]
+    }
+  ]
+}

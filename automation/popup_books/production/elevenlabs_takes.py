@@ -70,6 +70,17 @@ def mix(episode_path, cast_path, output_dir):
             if stop >= len(samples) or stop < RATE // 50 or np.max(np.abs(samples[stop-RATE//50:stop])) > 500:
                 raise ValueError("Expected a measured pause inside the source take")
             samples = samples[:stop]
+        # Some provider MP3s have trailing near-zero PCM before our reply gap.
+        # Only remove a measured, explicitly requested tail on intact interior
+        # takes. Check every removed sample and leave 30 ms of quiet intact.
+        if "quiet_tail_ms" in turn:
+            ms = turn["quiet_tail_ms"]
+            if (type(ms) is not int or not 1 <= ms <= 100 or trim is not None
+                    or index == len(manifest["turns"]) - 1
+                    or len(samples) <= round(RATE * (ms + 30) / 1000)
+                    or np.max(np.abs(samples[-round(RATE * (ms + 30) / 1000):])) > 25):
+                raise ValueError("Expected verified quiet tail before reply")
+            samples = samples[:-round(RATE * ms / 1000)]
         if not samples.size or np.max(np.abs(samples)) <= 65:
             raise ValueError(f"Empty or silent provider audio for turn {index}")
         spans = turn["phrases"]
