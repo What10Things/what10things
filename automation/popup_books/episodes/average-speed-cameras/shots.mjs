@@ -1,3 +1,4 @@
+import {comparison} from './comparison.mjs'
 import {journey} from "./journey.mjs"
 import {tracking} from "./tracking.mjs"
 import {stage} from './motor.mjs'
@@ -11,7 +12,8 @@ export function renderShot(g,id,progress,{t,assetChoice}){
  h.plate=()=>assetChoice.draw(g,0,0,480,480*16/9,'cover')
  const i=Number(id.slice(1))
  h.insert=i===6
- if(i<11)tracking(g,t,h)
+ if(i>=16&&i<=18)comparison(g,t,h)
+ else if(i<11)tracking(g,t,h)
  else if(i>=11&&i<21)elapsed(g,t,h)
  else journey(g,t,h)
  return true

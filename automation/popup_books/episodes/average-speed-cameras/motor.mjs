@@ -9,27 +9,34 @@ export function stage(g,t){
  function car(x,y,s,v,spin){
  g.save();g.translate(x,y);g.scale(s,s)
  g.fillStyle='#102f3b55';g.beginPath();g.ellipse(0,69,99,13,0,0,7);g.fill()
- const d=55*v
+ const d=43*v
  g.translate(-d/2,0)
+ function round(x,y,w,h,r,c){g.beginPath();g.roundRect(x,y,w,h,r);g.fillStyle=c;g.fill()}
  for(let z of [-1,1]){
- const a=z*76
- box(a-11,24,22,46,ink)
+ const a=z*70
  if(z*v>0){
- poly('#08746e',[a,0],[a+0.84*d,-39],[a+d,-6],[a+d,23],[a,56])
- for(let [b,r,h] of [[a+d,11,20],[a+9*z,16,49]]){
- g.save();g.translate(b,h);g.scale(.32*Math.abs(v),1);dot(0,0,r+5,ink);dot(0,0,r,'#cde2df');g.rotate(spin);line(ink,4,[-r,0],[r,0]);line(ink,4,[0,-r],[0,r]);g.restore()
+ const edge=z*87
+ poly('#086961',[edge,-12],[edge+d,-26],[edge+d,23],[edge,50],[z*54,43])
+ poly('#08746e',[z*60,-68],[z*60+d,-68],[edge+d,-26],[edge,2],[z*60,2])
+ poly(ink,[z*64,-59],[z*53+d,-59],[z*73+d,-25],[z*64,-16])
+ poly('#42747b',[z*65,-55],[z*50+d,-55],[z*65+d,-31],[z*65,-23])
+ for(let [b,r,h] of [[edge+d*.73,11,23],[edge+3*z,15,49]]){
+ g.save();g.translate(b,h);g.scale(.47*Math.abs(v),1);dot(0,0,r+5,ink);dot(0,0,r,'#cde2df');g.rotate(spin);line(ink,4,[-r,0],[r,0]);line(ink,4,[0,-r],[0,r]);g.restore()
  }
- }}
- poly('#08746e',[-85,3],[-50,-59],[-40+d,-70],[46+d,-70],[61+d,-47],[85,4])
- poly('#54d5ba',[-55,-57],[-39+d,-70],[45+d,-70],[55,-57])
- poly(ink,[-75,3],[-48,-51],[48,-51],[75,3])
- poly('#7cb8be',[-62,-5],[-43,-44],[42,-44],[61,-5])
- poly('#b8e4df',[-37,-44],[-4,-44],[-35,-5],[-60,-5])
- line(ink,4,[0,-4],[28,-20])
- box(-90,0,180,54,teal);box(-90,0,180,6,'#40d5bd')
- for(let a of [-83,49]){box(a,10,34,17,ink);box(a+2,12,30,13,red);box(a+5,15,24,3,'#ffb580')}
- box(-88,45,176,11,ink);box(-37,12,74,25,amber)
- g.font='bold 13px sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillStyle=ink;g.fillText('DEMO • A',0,25)
+ }
+ round(a-13,24,26,46,5,ink)
+ }
+ round(-70,-68,140,98,24,ink)
+ round(-65,-63,130,91,20,teal)
+ round(-58,-55,116,55,14,ink)
+ round(-51,-49,102,49,10,'#286067')
+ poly('#40777c',[-38,-49],[-3,-49],[-39,-12],[-51,-12],[-51,-36])
+ round(-89,-14,178,72,18,ink)
+ round(-85,-10,170,64,14,teal)
+ round(-75,-7,150,5,2,'#40d5bd')
+ for(let a of [-81,47]){round(a,6,34,21,5,ink);round(a+2,8,30,17,4,red);round(a+5,10,24,4,2,'#ffb580')}
+ round(-39,6,78,29,4,ink);round(-37,8,74,25,3,amber)
+ g.font='bold 13px sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillStyle=ink;g.fillText('DEMO • A',0,21)
  g.restore()
  }
  function road(p,c,h,v){
