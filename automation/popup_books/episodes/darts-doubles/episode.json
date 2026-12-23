@@ -1,0 +1,246 @@
+{
+  "dialogue": [
+    [
+      "Why are doubles so hard to hit in darts?"
+    ],
+    [
+      "Because that red double twenty is a sliver.",
+      "On a round-wire World Darts Federation board it's eight millimetres wide."
+    ],
+    [
+      "Comment your guess.",
+      "Eight millimetres off, which miss still scores double twenty?",
+      "Up, down or sideways?"
+    ],
+    [
+      "Start dead centre at the top of the double.",
+      "Eight millimetres up is outside the wire: zero."
+    ],
+    [
+      "Eight millimetres down drops into single twenty."
+    ],
+    [
+      "Eight millimetres sideways?",
+      "Still double twenty.",
+      "That's forty points."
+    ],
+    [
+      "Follow for more darts puzzles like this one."
+    ],
+    [
+      "Aim dead centre, and you've got about four millimetres either way for the point."
+    ],
+    [
+      "So the score comes from the embedded point."
+    ],
+    [
+      "Exactly.",
+      "Here we've drawn wires a millimetre and a half thick."
+    ],
+    [
+      "Trebles are equal width here, yet sit closer to the centre, with shorter arcs."
+    ],
+    [
+      "The treble's outside edge is about a hundred and seven millimetres from centre.",
+      "The double's is a hundred and seventy."
+    ],
+    [
+      "So these measurements are for this type of board?"
+    ],
+    [
+      "Yes.",
+      "Other boards use different dividers."
+    ],
+    [
+      "Did you guess sideways?"
+    ],
+    [
+      "Up and down were the cruel ones.",
+      "Sideways, you've got room along the curve."
+    ],
+    [
+      "Next question: What makes a dart fly straight?"
+    ],
+    [
+      "Follow What Ten Things for more things you've always wondered about."
+    ]
+  ],
+  "opening_sound": "rustle",
+  "sound_design": {
+    "version": 1,
+    "delivery": "conversational",
+    "cues": [
+      {
+        "line": "Why are doubles so hard to hit in darts?",
+        "offset_seconds": 1.46,
+        "effect": "thud",
+        "action": "The dart lands just outside double twenty."
+      },
+      {
+        "line": "On a round-wire World Darts Federation board it's eight millimetres wide.",
+        "offset_seconds": 2.68,
+        "effect": "click",
+        "action": "The caliper touches both inside faces."
+      },
+      {
+        "line": "Eight millimetres up is outside the wire: zero.",
+        "offset_seconds": 1.66,
+        "effect": "thud",
+        "action": "Point hits outside scoring ring."
+      },
+      {
+        "line": "Eight millimetres down drops into single twenty.",
+        "offset_seconds": 1.59,
+        "effect": "thud",
+        "action": "Point enters single twenty."
+      },
+      {
+        "line": "Still double twenty.",
+        "offset_seconds": 0.2,
+        "effect": "thud",
+        "action": "Point enters double twenty."
+      }
+    ]
+  },
+  "publication_date": "2026-12-23",
+  "daily_slot": "darts",
+  "daily_trial": true,
+  "due_epoch": {
+    "tiktok": 1798005600
+  },
+  "title": [
+    "Darts",
+    "Why are doubles so hard?"
+  ],
+  "trial_darts_description": "Darts — Why are doubles so hard to hit? 🎯 An 8 mm difference can turn 40 points into none. If you miss the centre of double 20 by 8 mm, would you rather go high, low or sideways?",
+  "hashtags": [
+    "Darts",
+    "WorldDartsChampionship",
+    "PDC",
+    "DartsTok",
+    "What10Things"
+  ],
+  "search_phrase": "why are doubles so hard to hit in darts",
+  "closing_question": "Comment your guess. Eight millimetres off, which miss still scores double twenty? Up, down or sideways?",
+  "narration": {
+    "provider": "elevenlabs",
+    "status": "recorded"
+  },
+  "follow_cue": {
+    "start_s": 37.2751,
+    "overlay_start_s": 37.2917,
+    "spoken": "Follow for more darts puzzles like this one.",
+    "on_screen": "Follow for more darts puzzles"
+  },
+  "youtube_short": {
+    "pair_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "title": "Why are doubles so hard to hit in darts?",
+    "description": "Follow a dart to the wire and compare three throws that miss their target by exactly the same distance.\n\nWhat10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+    "hashtags": [
+      "Darts",
+      "DoubleTwenty"
+    ],
+    "cover": {
+      "headline_lines": [
+        "WHY ARE DOUBLES",
+        "SO HARD?"
+      ],
+      "label": "DARTS"
+    }
+  },
+  "trend": {
+    "query": "darts double twenty width",
+    "url": "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+    "scope": "Evergreen WDF board geometry, checked 23 December. No measured query rank."
+  },
+  "sources": [
+    "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+    "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+  ],
+  "bank_credits": {
+    "tiktok": "What10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+    "youtube_short": "What10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things"
+  },
+  "visible_bank_ids": {
+    "tiktok": [
+      "commissioned-cb2657fb157acf9eb7fef33606458a76c3257565ac7abc737416ccab5fc562a4"
+    ],
+    "youtube_short": [
+      "commissioned-cb2657fb157acf9eb7fef33606458a76c3257565ac7abc737416ccab5fc562a4"
+    ]
+  },
+  "editing_trial": "Use the same point through impact and into the first close-up. Check legibility after the perspective change without captions.",
+  "source_evidence": [
+    {
+      "source": "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+      "turns": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "support": "WDF section 4 conventional round wire. 8 mm clear, example 1.5 mm wire, radii to outer edge 107.4 and 170 mm. On centreline r=164.5, +8 high gives 172.5 and low 156.5. Tangential 8 mm gives r=164.69, still red."
+    },
+    {
+      "source": "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf",
+      "turns": [
+        3,
+        4,
+        5,
+        8
+      ],
+      "support": "DRA 6.4.1–2 point determines score."
+    }
+  ],
+  "role_assignments": {
+    "director": [
+      "visible-first-clue",
+      "show-the-named-evidence",
+      "single-heading-through-fold",
+      "time-the-correcting-action",
+      "follow-the-changing-evidence",
+      "make-contact-unmistakable"
+    ],
+    "set-design": [
+      "enlarge-the-evidence"
+    ],
+    "captions": [
+      "complete-closing-choice",
+      "keep-football-terms-together"
+    ],
+    "script": [
+      "name-the-visible-clue-early",
+      "question-and-standalone-ending"
+    ],
+    "packaging": [
+      "verify-credit-in-posting-cut"
+    ],
+    "animation": [
+      "match-diagram-across-cut",
+      "track-the-loose-object"
+    ],
+    "edit": [
+      "carry-hook-through-payoff"
+    ]
+  }
+}

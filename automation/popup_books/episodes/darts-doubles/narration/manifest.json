@@ -1,0 +1,328 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "80Njd7pGj6oz5trcON41",
+      "request_key": "56cbaf2526534864a5c84a98e61a5d97630b9e304e30ab2b81df0e44cca273de",
+      "audio_sha256": "7d4dc47c7e500322bccccdc1787adc3cacf4a31cee1eb9c2ff17e2c9448ec4d5",
+      "phrases": [
+        {
+          "text": "Why are doubles so hard to hit in darts?",
+          "start_s": 0,
+          "end_s": 3.2
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "aXeW5HpYNEqGAmUEbr80",
+      "request_key": "a0058472d71614e500c53ea5ec85921662af06dfd746baec849e56abb2366c8a",
+      "audio_sha256": "726b19e0e645e6326b1ac7a4fa7c78e957d751da7d4b0f34390f82630dc7aefd",
+      "phrases": [
+        {
+          "text": "Because that red double twenty is a sliver.",
+          "start_s": 0,
+          "end_s": 3.28
+        },
+        {
+          "text": "On a round-wire World Darts Federation board it's eight millimetres wide.",
+          "start_s": 3.28,
+          "end_s": 8.32
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "0CXc4zHZWFSeHsWVjLYn",
+      "request_key": "c482386ca2343589d720f93c3140fbc4b263e271e960708894dfedfb87ace01f",
+      "audio_sha256": "d6bfd59d861e72c95bae1dd07323b17bc3d16d82999e91b4d29e6029ae35d547",
+      "phrases": [
+        {
+          "text": "Comment your guess.",
+          "start_s": 0,
+          "end_s": 1.32
+        },
+        {
+          "text": "Eight millimetres off, which miss still scores double twenty?",
+          "start_s": 1.32,
+          "end_s": 6.06
+        },
+        {
+          "text": "Up, down or sideways?",
+          "start_s": 6.06,
+          "end_s": 8.64
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "YKo1gNVsdG92GDQTOosw",
+      "request_key": "851b60eb25b44dc1e4dfbd6f27233f38e991b08adf2e36c95145040179f76c44",
+      "audio_sha256": "55b9573aa10f9dd2cdbae36b5e8e3abc0e4d9655567176a64e1a80bb448ed546",
+      "phrases": [
+        {
+          "text": "Start dead centre at the top of the double.",
+          "start_s": 0,
+          "end_s": 2.92
+        },
+        {
+          "text": "Eight millimetres up is outside the wire: zero.",
+          "start_s": 2.92,
+          "end_s": 7.12
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "afd74i8qaLdib5oCTXH6",
+      "request_key": "221364696d98361ee387edb634b9def89a5a0c9611c14be3eff787c71ee3bd8b",
+      "audio_sha256": "4e055ae19afe08a9499eeceda1b13454a3b64a70bf0ab916240b34d71e1ac21d",
+      "phrases": [
+        {
+          "text": "Eight millimetres down drops into single twenty.",
+          "start_s": 0,
+          "end_s": 3.52
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "BzpfXhNhUfWxplL0I9Om",
+      "request_key": "09553c393b4b8cc47842897fea9630e4ff362f62b2f0a6cc86928adc26b4350c",
+      "audio_sha256": "9fe30f7087976cbb4b4bedbe026676725f998cabd1e51ca89988e0d5e28f49bf",
+      "phrases": [
+        {
+          "text": "Eight millimetres sideways?",
+          "start_s": 0,
+          "end_s": 2
+        },
+        {
+          "text": "Still double twenty.",
+          "start_s": 2,
+          "end_s": 3.99
+        },
+        {
+          "text": "That's forty points.",
+          "start_s": 3.99,
+          "end_s": 5.52
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "vTghrljO8fgOBJa9W99v",
+      "request_key": "63b5726c17d95f2e9d29daf7faef9b42161de07e5918525e569cfdcbb866a445",
+      "audio_sha256": "82f0ec31ffe516e2dafbcb5a3db0ba9af34f9205c650e1838f910a1dc05a9c0b",
+      "phrases": [
+        {
+          "text": "Follow for more darts puzzles like this one.",
+          "start_s": 0,
+          "end_s": 2.8
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "EQ1jt8wTXcTBt8yMr6mq",
+      "request_key": "063bd94c330eb4b166581d09f4e086e68975860dd0d553114352577ebfae9766",
+      "audio_sha256": "9c66790394845be20c88f51d83f0adf7f5b00688ea6594ba059f18ab98b1c468",
+      "phrases": [
+        {
+          "text": "Aim dead centre, and you've got about four millimetres either way for the point.",
+          "start_s": 0,
+          "end_s": 4.91
+        }
+      ],
+      "source_text": "Aim dead centre, and you've got about four millimetres either way for the point. That's half the gap.",
+      "keep_prefix_s": 4.91,
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "6lTkTOIAAFyfKIV5jU9p",
+      "request_key": "402286f761914906f76669f658511f7214c4e890f7e7f6f1918ac803b0d15990",
+      "audio_sha256": "3bcc9596c66da0c69b463107d402cbc8f0213631240dcc9d36cb3c5da3ed167c",
+      "phrases": [
+        {
+          "text": "So the score comes from the embedded point.",
+          "start_s": 0,
+          "end_s": 2.96
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "BgfwWuhbYwVItP5sNsBT",
+      "request_key": "9d08ce204c239278a5281bd887055afae36c4ea94c197d7fad15a75bb1e15dae",
+      "audio_sha256": "1562b1b4fded6b62a93b8b0d81d4203d3800fc9d5a91e50bb19d12f7e3418548",
+      "phrases": [
+        {
+          "text": "Exactly.",
+          "start_s": 0,
+          "end_s": 0.94
+        },
+        {
+          "text": "Here we've drawn wires a millimetre and a half thick.",
+          "start_s": 0.94,
+          "end_s": 4.94
+        }
+      ],
+      "source_text": "Exactly. Here we've drawn wires a millimetre and a half thick. We measure between them.",
+      "keep_prefix_s": 4.94,
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "TMsc3IQHThlWPalSrPag",
+      "request_key": "60c309807fed0e28427d3e7798af33b3b80b0c51ec77d4bfbd49a02f3137b655",
+      "audio_sha256": "c38534849ba15df9a7a3e8b897bd39e0d5289e0d9461cb25eeba2fb1b881771f",
+      "phrases": [
+        {
+          "text": "Trebles are equal width here, yet sit closer to the centre, with shorter arcs.",
+          "start_s": 0,
+          "end_s": 5.44
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "qZRCaCz6sNpJ6yfPLQT7",
+      "request_key": "0cbab47da5f3e0dcc60bfb09ff94297853dde8f3456d9e53e57dace67cd0fd02",
+      "audio_sha256": "e11f6112eb5a2549c33753df71875b94ae54f6746e05f888173dd45c25fbed53",
+      "phrases": [
+        {
+          "text": "The treble's outside edge is about a hundred and seven millimetres from centre.",
+          "start_s": 0,
+          "end_s": 4.85
+        },
+        {
+          "text": "The double's is a hundred and seventy.",
+          "start_s": 4.85,
+          "end_s": 7.52
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "IL5y3hsL5tVIPSbcJlSb",
+      "request_key": "645cabfd89b9d44ea80e6fcb250fc6c84be7568930430f8b0370cc1dbe0f42ec",
+      "audio_sha256": "e2401aaf6f19b1fcb8de67d2d44151acc47a3f782b330bbd0dd189f018a2c2e6",
+      "phrases": [
+        {
+          "text": "So these measurements are for this type of board?",
+          "start_s": 0,
+          "end_s": 3.12
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "BxTl2qREGKnqIAwzEiCT",
+      "request_key": "0c4b0bb47a796329546811719978905faaccac40c556c4355ec743cf6286f3a2",
+      "audio_sha256": "3d3c9af1d4ceadb9ab00ae521594489f8c5e136f89a7e6229bf42620f11512b5",
+      "phrases": [
+        {
+          "text": "Yes.",
+          "start_s": 0,
+          "end_s": 0.81
+        },
+        {
+          "text": "Other boards use different dividers.",
+          "start_s": 0.81,
+          "end_s": 3.36
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "wtZkGhIMBjxMFXpfNVhb",
+      "request_key": "494180b660ecde7e6c2417532da8b2e1ac67877e9c4dd9da4806b17e4da62740",
+      "audio_sha256": "433221aa324f4d387a7834702fdd54afd3e76dd6ce2013166294f30f98ccf7f4",
+      "phrases": [
+        {
+          "text": "Did you guess sideways?",
+          "start_s": 0,
+          "end_s": 2.0
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "p3UT2xnoBGSb6lpEP3l2",
+      "request_key": "f7b679d17dda4d0bab389a476b2e8eda2e35248e10b7b646d1f944aeadae2dad",
+      "audio_sha256": "cc76cdbe0a2c51e03e3f57b2e6531511ca26615d73fe16475823108a070b465f",
+      "phrases": [
+        {
+          "text": "Up and down were the cruel ones.",
+          "start_s": 0,
+          "end_s": 2.42
+        },
+        {
+          "text": "Sideways, you've got room along the curve.",
+          "start_s": 2.42,
+          "end_s": 5.28
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "kvz3FAef9vnj4kXDx0qf",
+      "request_key": "2be028f11297828103cea0e3ee57ae7c99034086df542729c78d062064b34402",
+      "audio_sha256": "1d1887de51b6d9b9ba7ed3d87685d226a56143867f40c54360ae7c467b178add",
+      "phrases": [
+        {
+          "text": "Next question: What makes a dart fly straight?",
+          "start_s": 0,
+          "end_s": 3.76
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "0c304BKrtKQeX5cecw7e",
+      "request_key": "7913b068f145b35cef6ef4d8a575751384465e8b6fbf4c76a9b17ee49a90b1bf",
+      "audio_sha256": "935eee07131b025c6d9f7ce478ede0199260b5ea9b0131b40a1849a4ff9be7b5",
+      "phrases": [
+        {
+          "text": "Follow What Ten Things for more things you've always wondered about.",
+          "start_s": 0,
+          "end_s": 4.48
+        }
+      ]
+    }
+  ]
+}

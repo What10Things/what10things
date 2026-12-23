@@ -1,0 +1,291 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "s0",
+      "at": [
+        0,
+        0
+      ],
+      "line": "Why are doubles so hard to hit in darts?",
+      "kind": "illustration",
+      "beat": "hook",
+      "action": "A dart is already in flight on frame 1, grooved barrel in foreground and flight trail carrying the series tag. It crosses a conventional round-wire board at an oblique angle and the point lands just outside the outer wire of the red double 20 at the crown at 1.5 s. The board-surround edge shakes slightly. Quiet tick on contact.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s1",
+      "at": [
+        1,
+        0
+      ],
+      "line": "Because that red double twenty is a sliver.",
+      "kind": "illustration",
+      "beat": "clue",
+      "action": "Show selected rising wire profile with a live tracing of the gap between point and curved wire, hand off to the mechanical caliper.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ],
+      "assetChoice": "double-bed"
+    },
+    {
+      "id": "s2",
+      "at": [
+        1,
+        1
+      ],
+      "line": "On a round-wire World Darts Federation board it's eight millimetres wide.",
+      "kind": "illustration",
+      "beat": "clue",
+      "action": "Matte solid caliper jaws close inside to inside across the red ring, inside the wire edges, and the 8 mm gap reads against the barrel. Source detail: outside double radius 170 mm, nominal wire 1.5 mm.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s3",
+      "at": [
+        2,
+        0
+      ],
+      "line": "Comment your guess.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "The tip hovers dead centre on the crown of the double. Three soft arrows, up, down and sideways, are drawn as 3D guides on the board. They are not labels-only: each arrow is a small physical route the point can take.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s4",
+      "at": [
+        3,
+        0
+      ],
+      "line": "Start dead centre at the top of the double.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Trial A at 'Start dead centre'. The point is placed dead centre at the top of the red double 20. On 'up' the point slides 8 mm up and its tip clears the outer wire and sits in the unscored area outside the double. A 'SLOW MOTION' tag appears. A hard cut-through plane slices the board at the point and shows the sisal fibres, the curved round wire and the point beyond it.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s5",
+      "at": [
+        4,
+        0
+      ],
+      "line": "Eight millimetres down drops into single twenty.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Trial B. The point slides 8 mm down, clears the inner wire and lodges in the black single 20, with the same cut-through showing the point past the inner wire. Red double 20 stays red beside black single.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s6",
+      "at": [
+        5,
+        0
+      ],
+      "line": "Eight millimetres sideways?",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "Trial C. The point slides 8 mm sideways along the ring and stays inside both wires, still in the red double 20. A visible wire-to-wire strip stays unchanged. The consequence is the point resting in red.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s7",
+      "at": [
+        6,
+        0
+      ],
+      "line": "Follow for more darts puzzles like this one.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Overlay text 'Follow for more darts puzzles' appears at the same time as the speech, within 0.5 s. The explanation keeps moving behind it: the camera tilts away from the crown to show the barrel and point.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s8",
+      "at": [
+        7,
+        0
+      ],
+      "line": "Aim dead centre, and you've got about four millimetres either way for the point.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "From dead centre, a thin gauge strip marks about 4 mm each side. The point sits with the barrel clearly wider, so the room is for the point only.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s9",
+      "at": [
+        8,
+        0
+      ],
+      "line": "So the score comes from the embedded point.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "A dart is embedded in the board and the cut plane shows the point inside the fibre, the barrel resting outside. A small physical arrow connects the point to the score region.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s10",
+      "at": [
+        9,
+        0
+      ],
+      "line": "Exactly.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Reveal the illustrative 1.5 mm drawn wire diameter separate from the 8 mm clear bed.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s11",
+      "at": [
+        10,
+        0
+      ],
+      "line": "Trebles are equal width here, yet sit closer to the centre, with shorter arcs.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "The camera lifts to a high oblique view on the same board. A treble ring of the same width is shown nearer the centre, with a shorter arc than the double, and both are marked on one board in one continuous move.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s12",
+      "at": [
+        11,
+        0
+      ],
+      "line": "The treble's outside edge is about a hundred and seven millimetres from centre.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Two physical radius tapes run from the board centre, one to the outside of the treble and one to the outside of the double, each labelled with its distance.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s13",
+      "at": [
+        12,
+        0
+      ],
+      "line": "So these measurements are for this type of board?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "The camera returns to the crown and the board is labelled as a conventional round-wire WDF board. A subtle outline marks it as one board only.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s14",
+      "at": [
+        13,
+        0
+      ],
+      "line": "Yes.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Pivot a round wire to show its circular cross-section alongside a thin blade divider. Mark the illustration as a comparison only.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s15",
+      "at": [
+        14,
+        0
+      ],
+      "line": "Did you guess sideways?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "The sideways trial returns at the point resting in red.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s16",
+      "at": [
+        15,
+        0
+      ],
+      "line": "Up and down were the cruel ones.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "The up and down outcomes flash back as ghost positions around the point.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s17",
+      "at": [
+        16,
+        0
+      ],
+      "line": "Next question: What makes a dart fly straight?",
+      "kind": "illustration",
+      "beat": "outro",
+      "action": "The barrel and flight rotate in the air, showing grooves and flights, and the dart leaves frame as a teaser.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    },
+    {
+      "id": "s18",
+      "at": [
+        17,
+        0
+      ],
+      "line": "Follow What Ten Things for more things you've always wondered about.",
+      "kind": "illustration",
+      "beat": "outro",
+      "action": "Flight continues moving into depth. Leave the exact wordmark and closing captions to the external renderer.",
+      "sources": [
+        "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf",
+        "https://www.thedra.co.uk/_files/ugd/20bb2f_e8eb0fa5677540c0907b333f3c4b52b4.pdf"
+      ]
+    }
+  ]
+}

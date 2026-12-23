@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "id": "double-bed",
+  "brief": {
+    "id": "double-bed",
+    "query": "dartboard",
+    "action": "At the top of the board the steel point of a dart has struck the blank surround just beyond the red double twenty. Expose the narrow double bed and its two circular wires.",
+    "kind": "scene",
+    "queries": [
+      "darts",
+      "oche",
+      "dart hitting double twenty"
+    ],
+    "mustShow": [
+      "red double twenty at the top",
+      "dart point outside scoring ring",
+      "black single twenty"
+    ],
+    "dataClass": "local",
+    "directions": [
+      "Direct scoring view with the radial clearance unobscured.",
+      "View along the curve from the right of the raised wire.",
+      "Look past a foreshortened shaft towards the boundary from above."
+    ]
+  },
+  "directions": [
+    "Direct scoring view with the radial clearance unobscured.",
+    "View along the curve from the right of the raised wire.",
+    "Look past a foreshortened shaft towards the boundary from above."
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Crown square on",
+      "view": "Clear gap over wire",
+      "ext": "png",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "e9c27037ed080e18c3339262641ab38c9993bf5b1a5a90cd58f49008318a3a2b",
+      "id": "option-1",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/e9c27037ed080e18c3339262641ab38c9993bf5b1a5a90cd58f49008318a3a2b.png"
+    },
+    {
+      "label": "Along the rim",
+      "view": "Rising wire profile",
+      "ext": "png",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "cb2657fb157acf9eb7fef33606458a76c3257565ac7abc737416ccab5fc562a4",
+      "id": "option-2",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/cb2657fb157acf9eb7fef33606458a76c3257565ac7abc737416ccab5fc562a4.png"
+    },
+    {
+      "label": "Over the barrel",
+      "view": "Foreshortened arc",
+      "ext": "png",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "e64e0b60fe74d66de705d57758caba72e0ccca530619326549fab5d7ece0ce97",
+      "id": "option-3",
+      "width": 1080,
+      "height": 1920,
+      "kind": "scene",
+      "file": "files/e64e0b60fe74d66de705d57758caba72e0ccca530619326549fab5d7ece0ce97.png"
+    }
+  ],
+  "sheet": "files/92968f601da489fa98fda8ba2ae614fe1f65d9d6fa86e0d6a4e9b98908a3a205.png",
+  "rejection": "Both points are in singles and no miss at the outer boundary is visible.",
+  "selection": {
+    "candidateId": "option-2",
+    "assetId": "commissioned-cb2657fb157acf9eb7fef33606458a76c3257565ac7abc737416ccab5fc562a4",
+    "reason": "Raking angle leaves a clear gap under the tip, with both wires legible and the twenty unobscured at phone width.",
+    "from": "generated",
+    "reviewRevision": "b17df0b97717e676d080b7c21695e5b6cc484fcf9d034958da808d93f8fc0122",
+    "sha256": "cb2657fb157acf9eb7fef33606458a76c3257565ac7abc737416ccab5fc562a4"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": {
+    "sheet": "files/6423e1a8822d8532557fe217abc80c83cf16f0f2a0f2fe606d3ef7468396beca.png",
+    "ids": [
+      "commissioned-1d97028d23eabc792a3dc2849e5c7ae1f4de8bb8b7bf3a1f65e5633778cf1abb"
+    ],
+    "reason": "Both points are in singles and no miss at the outer boundary is visible."
+  },
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "187eeaa26a1bdfbe4d608a83bc650a56ad13740a4d87fb788f07f158c2f9e3cc"
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Along the rim",
+  "view": "Rising wire profile",
+  "kind": "scene",
+  "width": 1080,
+  "height": 1920,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "dartboard",
+    "darts",
+    "oche",
+    "dart hitting double twenty",
+    "Rising wire profile",
+    "At the top of the board the steel point of a dart has struck the blank surround just beyond the red double twenty. Expose the narrow double bed and its two circular wires.",
+    "red double twenty at the top",
+    "dart point outside scoring ring",
+    "black single twenty"
+  ],
+  "source": "What10Things original production artwork",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "id": "commissioned-cb2657fb157acf9eb7fef33606458a76c3257565ac7abc737416ccab5fc562a4",
+  "sha256": "cb2657fb157acf9eb7fef33606458a76c3257565ac7abc737416ccab5fc562a4",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-cb2657fb157acf9eb7fef33606458a76c3257565ac7abc737416ccab5fc562a4/art.png"
+}
