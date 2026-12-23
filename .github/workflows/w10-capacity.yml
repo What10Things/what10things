@@ -74,9 +74,10 @@ jobs:
           print('Single release',any(isinstance(n,ast.FunctionDef) and n.name=='release_one' for n in ast.parse((root/'runner.py').read_text()).body))
           zone=ZoneInfo('Europe/London')
           day=dt.datetime.now(zone).date()
-          when=int(dt.datetime.combine(day,dt.time(6,0),zone).timestamp())
+          when=int(dt.datetime.combine(day,dt.time(12,30),zone).timestamp())
           out=delivery.planner(dict(version=1,ticket=uuid.uuid4().hex,service='tiktok',events=[],when=when,oauthVerified=False))
           print('Planner slot dry check, no dispatch',when,out.get('at'),out.get('at')==when)
           PY
 # Read check 2026-12-23 01:17:34 UTC
 # Read check 2026-12-23 02:03:03 UTC
+# Read check 2026-12-23 02:05:31 UTC
