@@ -1,0 +1,350 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "Kal6pE3V4YQtRKDI2Zih",
+      "request_key": "02c07108e2538a7b1d3b797d922e5be15854a0da0290a97449f8b65e900509c7",
+      "audio_sha256": "5f383b7a616aa4df1a499f1d29abc824bb3dfe3dc2da44be536ca96fa14c075b",
+      "phrases": [
+        {
+          "text": "How can a camera know your average speed?",
+          "start_s": 0,
+          "end_s": 2.8
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "Or9PkniiHXHMOdFHTGyr",
+      "request_key": "63cc4f682469d79d5259b5c24d647b3df23e9a2ddbfee36c539af938a1a58b52",
+      "audio_sha256": "5dc66fd29bf1df36daf406f6be2317445e7d2e865b2726a4e2b871d98ee7d888",
+      "phrases": [
+        {
+          "text": "Two linked cameras read the same number plate, and time the gap between them.",
+          "start_s": 0,
+          "end_s": 5.15
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "tfPsFHVq4Dk3VuS8XUEu",
+      "request_key": "19d8e51b25ef6c5a61bc6b3938eb47c1a1849e780c6ee45e608e8346a692540b",
+      "audio_sha256": "bd274f3732b10fcf8eb6f3befa144ee111f6dcefa4c175f82cc391a9cf1ec76e",
+      "phrases": [
+        {
+          "text": "But why can't one camera do it alone?",
+          "start_s": 0,
+          "end_s": 2.72
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "y2lEiINGAgF0dpjFHNVG",
+      "request_key": "4be3824db2d9c27a575a9df174ef954ec00b36bfa0603f3f5c7a22727aa43009",
+      "audio_sha256": "5a11234b52fd6fcaab06ef084ffc4cfd33c91b1fddf9ce273953961bae030813",
+      "phrases": [
+        {
+          "text": "One camera sees a car at one moment.",
+          "start_s": 0,
+          "end_s": 2.92
+        },
+        {
+          "text": "An average needs a start, an end, and the time between.",
+          "start_s": 2.92,
+          "end_s": 7.47
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "4hiRIAqWXhp0H1zqz5gU",
+      "request_key": "1165645a7b915793d5a19638e5602c00703e33854890444440dab1175df3d711",
+      "audio_sha256": "a1950032c26cb7d2543b043f5fd5b45dad9b8ef67ac94b09b6b4273f6c1282c5",
+      "phrases": [
+        {
+          "text": "So what does the system record?",
+          "start_s": 0,
+          "end_s": 2.43
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "gIXGFJnv4DdRrcgqrFnL",
+      "request_key": "50a36dac65fbcbd035e9772556a414a36eff12ac634209c50d5664b8b8cb341e",
+      "audio_sha256": "d4b9cf6a6cb5e4c0a3941cc83e25024a19967e0e6f3016b93906b03be61e1d50",
+      "phrases": [
+        {
+          "text": "Camera one reads the plate with ANPR and stamps the time.",
+          "start_s": 0,
+          "end_s": 4.7
+        },
+        {
+          "text": "Camera two repeats it further along.",
+          "start_s": 4.7,
+          "end_s": 7.3100000000000005
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "z3LXrgOo3Xp4JNXhSW7x",
+      "request_key": "a39adf93618edd28a590270c6d96986cbda364ce239b43fc61cd34c80049bbc2",
+      "audio_sha256": "092623eb1c7f341c0211d3ada74a4c07fc15f932cd32efd6782fe1a4d1d1f2ea",
+      "phrases": [
+        {
+          "text": "How does that become a speed?",
+          "start_s": 0,
+          "end_s": 2.0300000000000002
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "iNoNJ9veRGqJsGU8fFzP",
+      "request_key": "932cc40d3be07163c8660676fe4a3dc2786f3f32c9bfe416d41a9a6a25d67c67",
+      "audio_sha256": "03e036494340648db1129119d7a85bd9442c07775fcdc823e53ee8a46275f8fa",
+      "phrases": [
+        {
+          "text": "It divides the known distance by the elapsed time.",
+          "start_s": 0,
+          "end_s": 3.71
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "yuUlWlXxjaRDJhOiC0bf",
+      "request_key": "d7784f04dc371265e107e684ad998d90406f9d35d6d2eb89d262f2985f8a9cf7",
+      "audio_sha256": "918aa95aeb89ed6b59a27c7a2baac1173da35301ba8e9813ce0bbdae3d8daa1e",
+      "phrases": [
+        {
+          "text": "Follow for more everyday mysteries — now watch the clocks.",
+          "start_s": 0,
+          "end_s": 4.51
+        },
+        {
+          "text": "Can you show me with numbers?",
+          "start_s": 4.51,
+          "end_s": 6.19
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "E428XrHdj4ROw66YW06a",
+      "request_key": "fe2aa0524b892cebd1fe8003f27c6d4698acd98819d41bb61f0ae6cb57f9f552",
+      "audio_sha256": "ada1f32ca835343b3eb51e0249ee5c315ae784e260e206ede3ca190c0332299e",
+      "phrases": [
+        {
+          "text": "Take an invented example.",
+          "start_s": 0,
+          "end_s": 2
+        },
+        {
+          "text": "Two miles in three minutes works out at forty miles per hour.",
+          "start_s": 2,
+          "end_s": 6.67
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "xYbbSorc3EAbxI6bal5q",
+      "request_key": "b6b7440c448330b4f82c7814e48ef0ef5d56a59d2a7186c1da8646b0b245bc21",
+      "audio_sha256": "ab28e065f0900e68aa8eee8639037ebe7394dc90922083e362488140150953d4",
+      "phrases": [
+        {
+          "text": "Why isn't one mile at thirty, then one at sixty, averaging forty-five?",
+          "start_s": 0,
+          "end_s": 5.23
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "5UBySSmyiDcjFNctduqn",
+      "request_key": "3192894d1b51508f4f7050ae588309be7b33742a55dc17ce1d29ede174a01c68",
+      "audio_sha256": "63ec04942e0cacbe800d3fc296290171f1b066cc792105f723f688ca6b91d3d2",
+      "phrases": [
+        {
+          "text": "Because the slower mile takes two minutes, and the faster mile takes just one.",
+          "start_s": 0,
+          "end_s": 5.07
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "lW64PB5Yih0ZTDodmW59",
+      "request_key": "05d30b4df104a50dc74295de90d6bb2deca86b9056ec3cc61f00cd454b949cfe",
+      "audio_sha256": "7d17d002fd7f750224e0d475ced56c000681ebdc6799547af726fd44917fc418",
+      "phrases": [
+        {
+          "text": "So what's the whole journey?",
+          "start_s": 0,
+          "end_s": 2.1100000000000003
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "yOIhVz9euQrJMVeoaLSE",
+      "request_key": "b8645ec75d3890913f65711ccbb592b855e51951c5cae92781a90eb2381b59c7",
+      "audio_sha256": "eee5365f584200e86c73445149f70b2a6b6a691ec57e1c97ad1e1de30742b696",
+      "phrases": [
+        {
+          "text": "Two miles in three minutes.",
+          "start_s": 0,
+          "end_s": 2.43
+        },
+        {
+          "text": "That's forty, not forty-five.",
+          "start_s": 2.43,
+          "end_s": 4.91
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "aimZKnjBZZZbMcRzn2DI",
+      "request_key": "5884456cae94a5eb1e05127e02b062344fe2a94647b5cdd7e373ecbb4b47d1d5",
+      "audio_sha256": "830954842fcdf0006070308b68bfe76fbe19420867292a7ddd2f23c90f0c1390",
+      "phrases": [
+        {
+          "text": "Why does the slow mile count for more?",
+          "start_s": 0,
+          "end_s": 2.6700000000000004
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "IzjRgRE5MrahcE9xijC5",
+      "request_key": "ff592f10335108716f2e4589a32f85f2237a4914c0c554a33693161e93a7a89a",
+      "audio_sha256": "32e36ba102219ba8b460005b16a94973c1f276080bef1e3b5ec7892fdcf2c500",
+      "phrases": [
+        {
+          "text": "You spend longer going slowly, so it weighs more.",
+          "start_s": 0,
+          "end_s": 4.03
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "bovvBGCDF7qV5andp9fu",
+      "request_key": "1178714a493b7024718172ffab7cf8a61d3fdd5fd58f3bc9530a9c32b29e69b4",
+      "audio_sha256": "769759b43e5a59ff54494da85a7cf2c0a82d6605f2649506b393f8222d93a29b",
+      "phrases": [
+        {
+          "text": "So what's the big idea?",
+          "start_s": 0,
+          "end_s": 2.32
+        }
+      ],
+      "reply_pause_s": 0.14
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "afwJ5qZ9395VQyqCewo0",
+      "request_key": "e7516323211f0f7d413732ffde838a7a2335b45ed5a9e9b303fddf2fb020a3b5",
+      "audio_sha256": "90b498919c540934797b01fe3dc057f9428a7cc81ee7ffcac966566608d3f6a8",
+      "phrases": [
+        {
+          "text": "A speed measured over a whole stretch of road, not one moment.",
+          "start_s": 0,
+          "end_s": 4.59
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "AwZKkJoI6Iuau1kMOCSQ",
+      "request_key": "039e2ff22e985b224185b39986c6a8495fd25c0b5441afc4552be29f62cb2b3b",
+      "audio_sha256": "6b63af3a1b451156633e72646bddaa8172152a43d23842ac5f59de5aa5d7edca",
+      "phrases": [
+        {
+          "text": "Which road near you has average-speed cameras?",
+          "start_s": 0,
+          "end_s": 3.1500000000000004
+        }
+      ],
+      "reply_pause_s": 0.14,
+      "quiet_tail_ms": 50
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "EM5smnHtdLjdjWz45o4o",
+      "request_key": "f22c6ceccba06e539300b6bb5a4577a7d07850a22c3663bd089b89ec4388ba8b",
+      "audio_sha256": "8a4d703b8387e2e86dca722235a4a4643b9aa51008fcc84f6ac680949513c7c7",
+      "phrases": [
+        {
+          "text": "Tell us in the comments.",
+          "start_s": 0,
+          "end_s": 1.55
+        },
+        {
+          "text": "Follow What Ten Things for more things you've always wondered about.",
+          "start_s": 1.55,
+          "end_s": 5.92
+        }
+      ]
+    }
+  ]
+}

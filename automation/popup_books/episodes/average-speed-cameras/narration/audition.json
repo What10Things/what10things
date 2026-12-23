@@ -1,0 +1,33 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "Kal6pE3V4YQtRKDI2Zih",
+      "request_key": "02c07108e2538a7b1d3b797d922e5be15854a0da0290a97449f8b65e900509c7",
+      "audio_sha256": "5f383b7a616aa4df1a499f1d29abc824bb3dfe3dc2da44be536ca96fa14c075b",
+      "phrases": [
+        {
+          "text": "How can a camera know your average speed?",
+          "start_s": 0,
+          "end_s": 2.8
+        }
+      ]
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "Or9PkniiHXHMOdFHTGyr",
+      "request_key": "63cc4f682469d79d5259b5c24d647b3df23e9a2ddbfee36c539af938a1a58b52",
+      "audio_sha256": "5dc66fd29bf1df36daf406f6be2317445e7d2e865b2726a4e2b871d98ee7d888",
+      "phrases": [
+        {
+          "text": "Two linked cameras read the same number plate, and time the gap between them.",
+          "start_s": 0,
+          "end_s": 5.2
+        }
+      ]
+    }
+  ]
+}

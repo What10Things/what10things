@@ -1,4 +1,5 @@
 {
+  "popup:2026-12-23:darts-doubles": {"slug":"darts-doubles","headline_lines":["WHY DOUBLES","ARE HARD"],"label":"DARTS"},
   "popup:2026-12-16:sainsburys-one-site-breach": {
     "slug": "sainsburys-one-site-breach",
     "headline_lines": ["ONE SITE", "HACKED"],
@@ -90,3 +91,4 @@
     "motif": "planet"
   }
 }
+

@@ -1,0 +1,56 @@
+{
+  "decision": "release",
+  "run_id": 51228943396,
+  "run_attempt": 1,
+  "head_sha": "4a9278bb37552498dcd3028e768256679e1007b3",
+  "master_sha256": "ad89dd8cb7878ed0233b13cf49ab51a061cb3d65bb807791c206c010999d46e6",
+  "short_sha256": "ad89dd8cb7878ed0233b13cf49ab51a061cb3d65bb807791c206c010999d46e6",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 0.5,
+        "observed": "Tracking the moving teal car puts the first camera and plate together as the questioner asks how the camera can know your average speed."
+      },
+      "explanation": {
+        "at_s": 62.25,
+        "observed": "The lower predicted 45 mph car reaches two miles in 2:40 while the actual upper car is still moving."
+      },
+      "payoff": {
+        "at_s": 64.96,
+        "observed": "The dial reads three minutes, 2 ÷ 3 × 60 gives 40 mph and the 45 prediction is crossed out. The unequal time strips then show why."
+      },
+      "sound": "TikTok. Producer heard from opening through about. Bright questioning pitch, measured lower answer with emphasis on same number plate and three minutes. ANPR spelled distinctly. Slightly rehearsed shift from watch the clocks into asking for numbers, responsive otherwise. No narration notes, clips or broken joins. Final Follow clean on 83–87 replay including peak near 85.233 at −1.3 dBTP, integrated −16.4 LUFS.",
+      "captions": "Opening question on two lines. First Follow absent 34.875, present 34.917 with audible phrase starting 34.88 and held through 38.84. Local road question 80.2 then brief comment prompt. Single closing What10Things line from 85.05, about visible through 89.4. No on-screen credit collision.",
+      "follow_cue": {
+        "start_s": 34.8803,
+        "overlay_start_s": 34.9167,
+        "spoken": "Follow for more everyday mysteries — now watch the clocks.",
+        "on_screen": "Follow for more everyday mysteries"
+      },
+      "warning_disposition": "All technical checks passed. No flagged intervals. Peak replayed independently."
+    },
+    "short": {
+      "hook": {
+        "at_s": 0.5,
+        "observed": "The green car passes the reader and the plate is framed under a yellow camera. A clear female voice asks how a camera knows average speed."
+      },
+      "explanation": {
+        "at_s": 62.63,
+        "observed": "The actual car has just reached the end at three minutes. The comparison marked 45 mph got there at 2:40 under the same clock."
+      },
+      "payoff": {
+        "at_s": 72.4,
+        "observed": "Equal miles sit over a two-to-one time split. The slower mile lasts twice as long and the 40 mph calculation is repeated at 78.66."
+      },
+      "sound": "Short. Producer heard from opening through about. Bright questioning pitch, measured lower answer with emphasis on same number plate and three minutes. ANPR spelled distinctly. Slightly rehearsed shift from watch the clocks into asking for numbers, responsive otherwise. No narration notes, clips or broken joins. Final Follow clean on 83–87 replay including peak near 85.233 at −1.3 dBTP, integrated −16.4 LUFS.",
+      "captions": "Opening question on two lines. First Follow absent 34.875, present 34.917 with audible phrase starting 34.88 and held through 38.84. Local road question 80.2 then brief comment prompt. Single closing What10Things line from 85.05, about visible through 89.4. No on-screen credit collision.",
+      "follow_cue": {
+        "start_s": 34.8803,
+        "overlay_start_s": 34.9167,
+        "spoken": "Follow for more everyday mysteries — now watch the clocks.",
+        "on_screen": "Follow for more everyday mysteries"
+      },
+      "warning_disposition": "All technical checks passed. No flagged intervals. Peak replayed independently."
+    }
+  }
+}
