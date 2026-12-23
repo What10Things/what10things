@@ -1,0 +1,33 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "80Njd7pGj6oz5trcON41",
+      "request_key": "56cbaf2526534864a5c84a98e61a5d97630b9e304e30ab2b81df0e44cca273de",
+      "audio_sha256": "7d4dc47c7e500322bccccdc1787adc3cacf4a31cee1eb9c2ff17e2c9448ec4d5",
+      "phrases": [
+        {
+          "text": "Why are doubles so hard to hit in darts?",
+          "start_s": 0,
+          "end_s": 3.2
+        }
+      ]
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "aXeW5HpYNEqGAmUEbr80",
+      "request_key": "a0058472d71614e500c53ea5ec85921662af06dfd746baec849e56abb2366c8a",
+      "audio_sha256": "726b19e0e645e6326b1ac7a4fa7c78e957d751da7d4b0f34390f82630dc7aefd",
+      "phrases": [
+        {
+          "text": "Because that red double twenty is a sliver. On a round-wire World Darts Federation board it's eight millimetres wide.",
+          "start_s": 0,
+          "end_s": 8.32
+        }
+      ]
+    }
+  ]
+}

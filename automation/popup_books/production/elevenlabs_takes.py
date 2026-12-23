@@ -84,7 +84,12 @@ def mix(episode_path, cast_path, output_dir):
             cues.append([position / RATE + start, end - start, index % 2, line])
             previous_end = end
         turns.append([position / RATE, (position + len(samples)) / RATE])
-        gap = np.zeros(round(pause_seconds(lines[-1], True) * RATE), dtype=np.float32)
+        standard = pause_seconds(lines[-1], True)
+        pause = turn.get("reply_pause_s", standard)
+        if (type(pause) not in (int, float) or not .14 <= pause <= standard
+                or (index == len(manifest["turns"]) - 1 and pause != standard)):
+            raise ValueError("Invalid reply pause")
+        gap = np.zeros(round(pause * RATE), dtype=np.float32)
         chunks.extend((samples, gap))
         position += len(samples) + len(gap)
         receipts.append({k: turn[k] for k in ("generation_id", "request_key", "audio_sha256", "voice_id", "model_id")})

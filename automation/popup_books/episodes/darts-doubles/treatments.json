@@ -1,0 +1,417 @@
+{
+  "research_basis": {
+    "source": "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf WDF 20th revision §4.01 checked 2026-12-23, owner series plan 23 December",
+    "observation": "Conventional wire board has only 8 mm nominal clear radial width in doubles. Strip measurements use a different convention. Evergreen, no search rank.",
+    "application": "Track a dart into the 20 at the crown and show why the much wider sideways span does not rescue a small high or low error."
+  },
+  "hooks": [
+    {
+      "line": "Why are doubles so hard to hit in darts?",
+      "picture": "Dart skims past outer red bed into black surround",
+      "sound": "Muted thud",
+      "clue_2s": "Point embedded beyond double twenty",
+      "change_5s": "Section opens along flight path",
+      "answer_10s": "The scoring strip is long but narrow",
+      "payoff": "Equal sideways displacement still scores forty",
+      "scores": [
+        25,
+        19,
+        20,
+        15,
+        15,
+        5
+      ],
+      "score": 99,
+      "chosen": true,
+      "research_basis": {
+        "source": "https://site.dartswdf.com/wp-content/uploads/2020/05/2018-02-28_WDF_Playing_and_Tournament_Rules_rev20.pdf WDF 20th revision §4.01 checked 2026-12-23, owner series plan 23 December",
+        "observation": "Conventional wire board has only 8 mm nominal clear radial width in doubles. Strip measurements use a different convention. Evergreen, no search rank.",
+        "application": "Track a dart into the 20 at the crown and show why the much wider sideways span does not rescue a small high or low error."
+      }
+    },
+    {
+      "line": "How can a tiny miss turn forty into nothing?",
+      "picture": "A dart hits beyond double twenty",
+      "sound": "Thud",
+      "clue_2s": "Empty red strip under point",
+      "change_5s": "Rake across outer wire",
+      "answer_10s": "Beyond doubles scores nothing",
+      "payoff": "Single inside scores twenty",
+      "scores": [
+        24,
+        19,
+        19,
+        14,
+        15,
+        5
+      ],
+      "score": 96,
+      "chosen": false
+    },
+    {
+      "line": "Which way can this dart miss by more?",
+      "picture": "Point approaches red stripe at twelve",
+      "sound": "Flight swish",
+      "clue_2s": "Slim curved red ribbon",
+      "change_5s": "Camera turns edge on",
+      "answer_10s": "More room along the arc",
+      "payoff": "Two measured deviations compared",
+      "scores": [
+        22,
+        18,
+        18,
+        14,
+        14,
+        5
+      ],
+      "score": 91,
+      "chosen": false
+    },
+    {
+      "line": "Can you hit the twenty and still miss your double?",
+      "picture": "Dart sticks just below band",
+      "sound": "Sisal impact",
+      "clue_2s": "Single twenty",
+      "change_5s": "Trace wire as point flexes",
+      "answer_10s": "Inner bed counts once",
+      "payoff": "Adjacent double across the wire",
+      "scores": [
+        22,
+        17,
+        20,
+        14,
+        13,
+        4
+      ],
+      "score": 90,
+      "chosen": false
+    },
+    {
+      "line": "How much space does a dart have in that red strip?",
+      "picture": "Dart sinks between curved wires",
+      "sound": "Impact",
+      "clue_2s": "Clear space on both sides",
+      "change_5s": "Caliper closes",
+      "answer_10s": "Eight millimetres on conventional wire board",
+      "payoff": "Centre leaves four each way for point",
+      "scores": [
+        23,
+        17,
+        19,
+        13,
+        13,
+        4
+      ],
+      "score": 89,
+      "chosen": false
+    }
+  ],
+  "treatments": [
+    {
+      "title": "Precise Mechanism: Chase to the Cut Wire",
+      "opening": "Dart already moving on frame 1. The grooved barrel is tracked to a landing just outside the red double 20 at the crown by 2.0 s, with the series tag riding on the flight trail.",
+      "mechanism": "Perspective matte two-tone solids outlined in a darker self-colour on warm ivory. The camera follows the actual point across the first cut, slices the board to show fibres and the curved round wires, and shows the 8 mm ring against the barrel and a fixed gauge.",
+      "proof": "Three matched trials from dead centre at the top: 8 mm up gives zero, 8 mm down gives single 20, 8 mm sideways stays double 20. Each is shown in a cut-through with a visible reset, and the labelled slow-motion hold keeps the three outcomes comparable.",
+      "risk": "Flat ivory with dark outlines could look like paper cutouts if pieces only slide. Mitigated by procedural 3D geometry with real depth, parallax and the point travelling through the fibres. Red double 20 must stay clearly distinct from black single 20.",
+      "style_path": "styles/precise-mechanism/STYLE.md",
+      "cutout": false,
+      "motion": "Chase camera behind the barrel, lateral dolly along the ring, cut-plane push through the fibres to the wires, orbit following the point sideways, matched resets between trials. Each move reveals either the gap to the wire, the wire profile or the consequence.",
+      "rejection": ""
+    },
+    {
+      "title": "Glass Product: Rack-Focus Cross-Section",
+      "opening": "A dart flies in a dark studio and its barrel catches a strip rim light before it reaches a translucent board section and stops outside the red double 20.",
+      "mechanism": "Dark studio with strip-rim lighting on a transparent explanatory cross-section. Rack focus moves from the barrel to the wires. Scoring areas stay opaque.",
+      "proof": "The same three 8 mm trials seen through the glass section, with the point passing the wire in each.",
+      "risk": "Dark glass reflections can soften the 8 mm edges and make wire position ambiguous at phone size. Rack focus blurs the very region the viewer must compare. The red ring loses contrast against a dark studio, weakening the red double 20 versus black single 20 distinction.",
+      "style_path": "styles/glass-product/STYLE.md",
+      "cutout": false,
+      "motion": "Rack focus from barrel to wire, slow orbit round the glass cross-section, strip-light sweep across the wire.",
+      "rejection": "Rack focus and glass reflection work against a millimetre comparison, because the sharp wire edge is what the viewer must read. The dark studio weakens red against black at phone size. Transparency also makes it harder to tell the scoring region from the explanatory section."
+    },
+    {
+      "title": "Cel Anime 80s: Painted Keys Through the Wire",
+      "opening": "A hand-painted dart streaks across a moving-perspective background and lands just outside the red double 20, with ink taper and physical follow-through on the flight.",
+      "mechanism": "Hand-painted keys, moving perspective and ink taper. A painted cut-away shows the fibre and a wire arc, and the point is followed through the cut.",
+      "proof": "The same three 8 mm trials painted as three key poses, ending in a labelled slow-motion hold.",
+      "risk": "Hand-painted line weight and ink taper drift between keys, so an 8 mm offset could read differently from shot to shot. A fixed scale cannot be guaranteed across painted frames, and matched resets are harder to verify.",
+      "style_path": "styles/cel-anime-80s/STYLE.md",
+      "cutout": false,
+      "motion": "Streaking dart with ink taper, camera swoops along a painted ring, key-pose cut-away of the wire, follow-through shake on impact.",
+      "rejection": "Painted keys vary in line weight and shape, so the 8 mm offsets could not be held identical across three trials. That undermines a story whose payoff is an exact matched comparison. Ink taper also thins the wire edge the viewer needs to judge."
+    }
+  ],
+  "selected": "Precise Mechanism: Chase to the Cut Wire",
+  "rationale": "The payoff is a precise comparison of three 8 mm offsets from one starting point, so the look must keep edges, scale and resets exact. Precise Mechanism uses perspective matte solids with darker self-colour outlines on warm ivory, which keeps the red double 20 clearly separate from the black single 20 and keeps the wire edges and the gauge crisp at phone size. It lets the camera follow the actual point from the first landing through the cut into the fibres and curved wires, then to the consequence with a matched reset. Glass Product is rejected because rack focus and reflections blur the wire edges the viewer must read. Cel Anime 80s is rejected because painted keys cannot hold an identical 8 mm scale across trials. This also avoids the frontal board layout Will rejected in darts-impossible-169, since every view is a different oblique or cut-through angle that reveals a new physical fact, not labels or zoom alone.",
+  "storyboard": [
+    {
+      "first": 0,
+      "last": 0,
+      "subject": "Why are doubles so hard to hit in darts?",
+      "action": "A dart is already in flight on frame 1, grooved barrel in foreground and flight trail carrying the series tag. It crosses a conventional round-wire board at an oblique angle and the point lands just outside the outer wire of the red double 20 at the crown at 1.5 s. The board-surround edge shakes slightly. Quiet tick on contact.",
+      "camera": "Layer 1: low chase camera behind the flight, tracking the barrel grooves. Layer 2: slight parallax roll. At 1.1 s the camera pulls out and sideways to a 3/4 view of the crown so the point-to-wire gap reads.",
+      "framing": {
+        "9:16": "Board crown in the upper-middle third. Tag on the trail in the top safe area. Captions below the board."
+      },
+      "payoff": "Why are doubles so hard to hit in darts?",
+      "reveal": 1.5,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 1,
+      "last": 1,
+      "subject": "Because that red double twenty is a sliver.",
+      "action": "Show selected rising wire profile with a live tracing of the gap between point and curved wire, hand off to the mechanical caliper.",
+      "camera": "Lateral dolly with depth parallax, then a low rake along the ring so its thin width reads against the dart barrel.",
+      "framing": {
+        "9:16": "Ring runs diagonally up the frame with the gauge in the middle third."
+      },
+      "payoff": "Because that red double twenty is a sliver.",
+      "reveal": 3.6441,
+      "hold": 1.5,
+      "assets": [
+        "commissioned-cb2657fb157acf9eb7fef33606458a76c3257565ac7abc737416ccab5fc562a4"
+      ]
+    },
+    {
+      "first": 2,
+      "last": 2,
+      "subject": "On a round-wire World Darts Federation board it's eight millimetres wide.",
+      "action": "Matte solid caliper jaws close inside to inside across the red ring, inside the wire edges, and the 8 mm gap reads against the barrel. Source detail: outside double radius 170 mm, nominal wire 1.5 mm.",
+      "camera": "Push-in to a macro 3/4 angle. Hold still while the gauge is read.",
+      "framing": {
+        "9:16": "Caliper in the upper-middle third, away from the caption zone."
+      },
+      "payoff": "On a round-wire World Darts Federation board it's eight millimetres wide.",
+      "reveal": 9.3541,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 3,
+      "last": 5,
+      "subject": "Comment your guess. Eight millimetres off, which miss still scores double twenty? Up, down or sideways?",
+      "action": "The tip hovers dead centre on the crown of the double. Three soft arrows, up, down and sideways, are drawn as 3D guides on the board. They are not labels-only: each arrow is a small physical route the point can take.",
+      "camera": "Slow orbit that keeps the tip and ring in view.",
+      "framing": {
+        "9:16": "Tip centred, arrows radiating, captions below."
+      },
+      "payoff": "Up, down or sideways?",
+      "reveal": 12.8683,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 6,
+      "last": 7,
+      "subject": "Start dead centre at the top of the double. Eight millimetres up is outside the wire: zero.",
+      "action": "Trial A at 'Start dead centre'. The point is placed dead centre at the top of the red double 20. On 'up' the point slides 8 mm up and its tip clears the outer wire and sits in the unscored area outside the double. A 'SLOW MOTION' tag appears. A hard cut-through plane slices the board at the point and shows the sisal fibres, the curved round wire and the point beyond it.",
+      "camera": "Layer 1: low track along the barrel. Layer 2: cut-plane reveal through the fibres to the curved wire section, then a macro push to the contact.",
+      "framing": {
+        "9:16": "Cross-section in the middle third. 8 mm gauge for scale at left."
+      },
+      "payoff": "Eight millimetres up is outside the wire: zero.",
+      "reveal": 25.2359,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 8,
+      "last": 8,
+      "subject": "Eight millimetres down drops into single twenty.",
+      "action": "Trial B. The point slides 8 mm down, clears the inner wire and lodges in the black single 20, with the same cut-through showing the point past the inner wire. Red double 20 stays red beside black single.",
+      "camera": "Same oblique angle as Trial A, so the two outcomes are compared along one route. The cut plane is mirrored to show the inner wire.",
+      "framing": {
+        "9:16": "Same placement as Trial A."
+      },
+      "payoff": "Eight millimetres down drops into single twenty.",
+      "reveal": 29.5184,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 9,
+      "last": 11,
+      "subject": "Eight millimetres sideways? Still double twenty. That's forty points.",
+      "action": "Trial C. The point slides 8 mm sideways along the ring and stays inside both wires, still in the red double 20. A visible wire-to-wire strip stays unchanged. The consequence is the point resting in red.",
+      "camera": "Orbit that follows the point sideways and ends with the three trial positions overlapped in ghost form for comparison.",
+      "framing": {
+        "9:16": "Ghost overlay of three trials in the middle third."
+      },
+      "payoff": "That's forty points.",
+      "reveal": 33.7961,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 12,
+      "last": 12,
+      "subject": "Follow for more darts puzzles like this one.",
+      "action": "Overlay text 'Follow for more darts puzzles' appears at the same time as the speech, within 0.5 s. The explanation keeps moving behind it: the camera tilts away from the crown to show the barrel and point.",
+      "camera": "Gentle tilt, no wire covered.",
+      "framing": {
+        "9:16": "Overlay in the lower-left safe area, above the caption zone."
+      },
+      "payoff": "Follow for more darts puzzles like this one.",
+      "reveal": 37.2751,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 13,
+      "last": 13,
+      "subject": "Aim dead centre, and you've got about four millimetres either way for the point.",
+      "action": "From dead centre, a thin gauge strip marks about 4 mm each side. The point sits with the barrel clearly wider, so the room is for the point only.",
+      "camera": "Macro slide along the barrel to the point.",
+      "framing": {
+        "9:16": "Point centred with the gauge strip."
+      },
+      "payoff": "Aim dead centre, and you've got about four millimetres either way for the point.",
+      "reveal": 41.1374,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 14,
+      "last": 14,
+      "subject": "So the score comes from the embedded point.",
+      "action": "A dart is embedded in the board and the cut plane shows the point inside the fibre, the barrel resting outside. A small physical arrow connects the point to the score region.",
+      "camera": "Orbit around the cut plane.",
+      "framing": {
+        "9:16": "Cut plane in the middle third."
+      },
+      "payoff": "So the score comes from the embedded point.",
+      "reveal": 45.8374,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 15,
+      "last": 16,
+      "subject": "Exactly. Here we've drawn wires a millimetre and a half thick.",
+      "action": "Reveal the illustrative 1.5 mm drawn wire diameter separate from the 8 mm clear bed.",
+      "camera": "Macro cut-through at a low angle, rack through fibres to wire.",
+      "framing": {
+        "9:16": "Wire in the upper-middle third."
+      },
+      "payoff": "Here we've drawn wires a millimetre and a half thick.",
+      "reveal": 49.9065,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 17,
+      "last": 17,
+      "subject": "Trebles are equal width here, yet sit closer to the centre, with shorter arcs.",
+      "action": "The camera lifts to a high oblique view on the same board. A treble ring of the same width is shown nearer the centre, with a shorter arc than the double, and both are marked on one board in one continuous move.",
+      "camera": "Crane up and over the ring, parallax across the two arcs.",
+      "framing": {
+        "9:16": "Both rings in the middle third."
+      },
+      "payoff": "Trebles are equal width here, yet sit closer to the centre, with shorter arcs.",
+      "reveal": 54.3365,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 18,
+      "last": 19,
+      "subject": "The treble's outside edge is about a hundred and seven millimetres from centre. The double's is a hundred and seventy.",
+      "action": "Two physical radius tapes run from the board centre, one to the outside of the treble and one to the outside of the double, each labelled with its distance.",
+      "camera": "Slow lateral track along the tapes.",
+      "framing": {
+        "9:16": "Tapes diagonal."
+      },
+      "payoff": "The double's is a hundred and seventy.",
+      "reveal": 60.0872,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 20,
+      "last": 20,
+      "subject": "So these measurements are for this type of board?",
+      "action": "The camera returns to the crown and the board is labelled as a conventional round-wire WDF board. A subtle outline marks it as one board only.",
+      "camera": "Pull-back that keeps the crown in shot.",
+      "framing": {
+        "9:16": "Board edge in the middle third."
+      },
+      "payoff": "So these measurements are for this type of board?",
+      "reveal": 67.1515,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 21,
+      "last": 22,
+      "subject": "Yes. Other boards use different dividers.",
+      "action": "Pivot a round wire to show its circular cross-section alongside a thin blade divider. Mark the illustration as a comparison only.",
+      "camera": "Quick-cut angles on the same route.",
+      "framing": {
+        "9:16": "Same placement."
+      },
+      "payoff": "Other boards use different dividers.",
+      "reveal": 70.4773,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 23,
+      "last": 23,
+      "subject": "Did you guess sideways?",
+      "action": "The sideways trial returns at the point resting in red.",
+      "camera": "Held close.",
+      "framing": {
+        "9:16": "Point centred."
+      },
+      "payoff": "Did you guess sideways?",
+      "reveal": 73.8382,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 24,
+      "last": 25,
+      "subject": "Up and down were the cruel ones. Sideways, you've got room along the curve.",
+      "action": "The up and down outcomes flash back as ghost positions around the point.",
+      "camera": "Orbit.",
+      "framing": {
+        "9:16": "Ghost positions above and below."
+      },
+      "payoff": "Sideways, you've got room along the curve.",
+      "reveal": 76.3907,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 26,
+      "last": 26,
+      "subject": "Next question: What makes a dart fly straight?",
+      "action": "The barrel and flight rotate in the air, showing grooves and flights, and the dart leaves frame as a teaser.",
+      "camera": "Dart-led chase.",
+      "framing": {
+        "9:16": "Dart centred."
+      },
+      "payoff": "Next question: What makes a dart fly straight?",
+      "reveal": 81.3846,
+      "hold": 1.5,
+      "assets": []
+    },
+    {
+      "first": 27,
+      "last": 27,
+      "subject": "Follow What Ten Things for more things you've always wondered about.",
+      "action": "Flight continues moving into depth. Leave the exact wordmark and closing captions to the external renderer.",
+      "camera": "Slow pull-back on the dart in the board.",
+      "framing": {
+        "9:16": "Wordmark centred in the lower third."
+      },
+      "payoff": "Follow What Ten Things for more things you've always wondered about.",
+      "reveal": 85.4374,
+      "hold": 1.5,
+      "assets": []
+    }
+  ],
+  "style_decision_sha256": "7cf8f4bf597751a34d85db3afd2cd77434e83d6f0cdc6290736b6cf939cb0a07"
+}

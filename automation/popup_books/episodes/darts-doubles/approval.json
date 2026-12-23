@@ -1,0 +1,56 @@
+{
+  "decision": "release",
+  "run_id": 51222871882,
+  "run_attempt": 1,
+  "head_sha": "b00f57e6b2a41858363b29a1dcec8d377f240910",
+  "master_sha256": "d8d74b03c75473392e093205532ecfb1d6a6cb855cded0363bdb53f7b8e03f59",
+  "short_sha256": "d8d74b03c75473392e093205532ecfb1d6a6cb855cded0363bdb53f7b8e03f59",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 0.5,
+        "observed": "A grooved dart is moving across the 20 towards the thin red double. The woman asks why doubles are hard to hit."
+      },
+      "explanation": {
+        "at_s": 25.86,
+        "observed": "The same 8 mm vertical error above the red bed leaves the point in black surround and scores zero."
+      },
+      "payoff": {
+        "at_s": 80.5,
+        "observed": "The last replay shows 40 along the curve versus 0 above and 20 below, confirming the earlier sideways landing."
+      },
+      "sound": "TikTok. Curious upward opening, lower warm reply, punch on forty points at 36 and a quieter female invitation at 37.3. A little formal on the radius comparison. Producer and fresh listener heard 0 to end, including clean joins and full What Ten Things ending through about at 89.4. No production notes. Integrated −16.6 LUFS, peak −1.2 dBTP near 62.023, clean replay on hundred and seven.",
+      "captions": "Series heading readable, question from 0.04, comment choices together at 19.7. First Follow absent at 37.25, visible 37.292 with same timed speech at 37.275. Banner repeats part of caption. 85.04–89.53 What10Things and final words readable. Commission credit in description.",
+      "follow_cue": {
+        "start_s": 37.2751,
+        "overlay_start_s": 37.2917,
+        "spoken": "Follow for more darts puzzles like this one.",
+        "on_screen": "Follow for more darts puzzles"
+      },
+      "warning_disposition": "All technical checks passed. No flagged intervals. Peak replayed independently."
+    },
+    "short": {
+      "hook": {
+        "at_s": 0.25,
+        "observed": "The barrel crosses the 20 towards the outside wire as the question asks why doubles are hard."
+      },
+      "explanation": {
+        "at_s": 30.3,
+        "observed": "The point is below the inner wire in the black single. The result reads 20."
+      },
+      "payoff": {
+        "at_s": 80.66,
+        "observed": "After the first 40 at 34.7 the recap follows the arc to the red landing, with 0 and 20 on opposite sides."
+      },
+      "sound": "Shorts. Warm reply at 3.4 and distinct rising prediction at 18. Measured turn-taking, slight stiffness in the 170 phrase but unambiguous with the ruler. Producer and fresh listener heard 0 to end, including clean joins and full What Ten Things ending through about at 89.4. No production notes. Integrated −16.6 LUFS, peak −1.2 dBTP near 62.023, clean replay on hundred and seven.",
+      "captions": "Series heading readable, question from 0.04, comment choices together at 19.7. First Follow absent at 37.25, visible 37.292 with same timed speech at 37.275. Banner repeats part of caption. 85.04–89.53 What10Things and final words readable. Commission credit in description.",
+      "follow_cue": {
+        "start_s": 37.2751,
+        "overlay_start_s": 37.2917,
+        "spoken": "Follow for more darts puzzles like this one.",
+        "on_screen": "Follow for more darts puzzles"
+      },
+      "warning_disposition": "All technical checks passed. No flagged intervals. Peak replayed independently."
+    }
+  }
+}

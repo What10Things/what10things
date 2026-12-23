@@ -58,6 +58,20 @@ class NarrationHandoffTests(unittest.TestCase):
         mix(self.spec, self.cast, self.root)
         self.assertEqual(first, (self.root / "mix.wav").read_bytes())
 
+    def test_reply_pause_preserves_both_recordings_and_tail(self):
+        self.turns[0]["reply_pause_s"] = .16
+        self.write_manifest()
+        mix(self.spec, self.cast, self.root)
+        t = json.loads((self.root / "timing.json").read_text())
+        self.assertAlmostEqual(t["turns"][1][0], 1.20, places=4)
+        self.assertAlmostEqual(t["duration"], 2.79, places=4)
+        for index, value in [(0, 0), (0, True), (0, .25), (1, .16)]:
+            self.turns[index]["reply_pause_s"] = value
+            self.write_manifest()
+            with self.assertRaisesRegex(ValueError, "reply pause"):
+                mix(self.spec, self.cast, self.root)
+            self.turns[index].pop("reply_pause_s")
+
     def test_changed_script_and_changed_audio_hold(self):
         key = self.turns[0]["request_key"]
         self.turns[0]["request_key"] = "stale"

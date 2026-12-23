@@ -1,0 +1,149 @@
+{
+  "series": "what10things-books",
+  "episode": "darts-doubles",
+  "edition": "tiktok",
+  "sha256": "d8d74b03c75473392e093205532ecfb1d6a6cb855cded0363bdb53f7b8e03f59",
+  "decision": "release",
+  "review_method": "Original episode.mp4 checked independently. Blind muted opening with lower 29% covered, ordered phone frames at 0.5 s, producer 0.5s masked samples and captioned beat checks incl boundaries. Full sequential WAV against timed picture, independent peak check. One segment 0–90.125, pairs 0–8.",
+  "limitations": [
+    "Sampled phone frames cannot exclude single-frame faults. Platform interface and audience impact unverified. Video Tool unavailable. Audio heard by strict lossless PCM windows on the same timeline."
+  ],
+  "brief_decision": "Keep the visible contact test and moving cutaway. No rule change for one minor overlap. Director to check labels against board numerals throughout the moving shot next time.",
+  "findings": [
+    {
+      "id": "visible-answer",
+      "role": "director",
+      "at_s": 25.86,
+      "observed": "The same 8 mm vertical error above the red bed leaves the point in black surround and scores zero.",
+      "viewer_effect": "The wire separates three distinct outcomes without requiring mental arithmetic.",
+      "action": "Anchor the comparison on the visible point.",
+      "disposition": "keep"
+    },
+    {
+      "id": "voice-performance",
+      "role": "performance",
+      "at_s": 0.5,
+      "observed": "TikTok. Curious upward opening, lower warm reply, punch on forty points at 36 and a quieter female invitation at 37.3. A little formal on the radius comparison. Producer and fresh listener heard 0 to end, including clean joins and full What Ten Things ending through about at 89.4. No production notes. Integrated −16.6 LUFS, peak −1.2 dBTP near 62.023, clean replay on hundred and seven.",
+      "viewer_effect": "Helps the viewer distinguish prediction from explanation.",
+      "action": "Keep continuous takes and check joins with both speakers on the exact mix.",
+      "disposition": "keep"
+    },
+    {
+      "id": "arc-label",
+      "role": "director",
+      "at_s": 56.75,
+      "observed": "Longer arc label overlaps part of the printed 20. The label itself names Double 20 clearly and leaves both arcs visible.",
+      "viewer_effect": "A small distraction while comparing arcs, with no loss of the score or measurement.",
+      "action": "On the next moving board proof, reserve space above the number for the entire camera move.",
+      "disposition": "improve"
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "at_s": 1.75,
+      "evidence": "Point lands outside above red, identifiable without the title."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "at_s": 9.7,
+      "evidence": "Caliper closes to 8 mm with red between jaws."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "at_s": 46.8,
+      "evidence": "Embedded point is visible inside red fibres."
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "not-applicable",
+      "evidence": "Credit is in description. No closing choice shared with credit."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "at_s": 0.5,
+      "evidence": "Why are doubles so hard to hit in darts? Dart visible against crown."
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "evidence": "No folding headings."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "met",
+      "at_s": 30.3,
+      "evidence": "Single twenty kept together. At 34.7 double twenty stays on the same page."
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "evidence": "No replacement instruction."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "at_s": 4.5,
+      "evidence": "Original artwork credit with commissioning attribution and GitHub URL matches bank command in the actual caption."
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "met",
+      "at_s": 5,
+      "evidence": "Red ring remains below the gap on the oblique cut and above black single."
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "met",
+      "at_s": 34.7,
+      "evidence": "Visible sideways double answers the 8 mm prediction after first width clue."
+    },
+    {
+      "id": "track-the-loose-object",
+      "result": "not-applicable",
+      "evidence": "No player recovery of a loose object."
+    },
+    {
+      "id": "follow-the-changing-evidence",
+      "result": "met",
+      "at_s": 41,
+      "evidence": "0–2 impact, 9.7 gauge, 41 moving section, 80.66 arc and red landing. Repeated crown used for comparing real hits."
+    },
+    {
+      "id": "make-contact-unmistakable",
+      "result": "met",
+      "at_s": 1.9,
+      "evidence": "Blind reader placed the missed tip above red. 25.86 outside, 30.3 below red, 34.7 in red."
+    },
+    {
+      "id": "question-and-standalone-ending",
+      "result": "met",
+      "at_s": 89.38,
+      "evidence": "One comment prompt at 11.87, three choices by 20.5, spoken and visible Follow at 37.3, exact closing once from 85.04 including about."
+    }
+  ],
+  "hook_review": {
+    "spoken_opening": "Why are doubles so hard to hit in darts?",
+    "first_frame": "A grooved dart is moving across the 20 towards the thin red double. The woman asks why doubles are hard to hit.",
+    "listening_evidence": "TikTok. Curious upward opening, lower warm reply, punch on forty points at 36 and a quieter female invitation at 37.3. A little formal on the radius comparison. Producer and fresh listener heard 0 to end, including clean joins and full What Ten Things ending through about at 89.4. No production notes. Integrated −16.6 LUFS, peak −1.2 dBTP near 62.023, clean replay on hundred and seven.",
+    "first_answer": {
+      "at_s": 4.5,
+      "observed": "The oblique view exposes daylight above the outside of the thin red bed. The caliper reads 8 mm at 9.7."
+    },
+    "reason_to_stay": {
+      "at_s": 12.4,
+      "observed": "Can an 8 mm miss still score the double? The three directions frame a prediction."
+    },
+    "payoff": {
+      "at_s": 80.5,
+      "observed": "The last replay shows 40 along the curve versus 0 above and 20 below, confirming the earlier sideways landing."
+    }
+  },
+  "direction_review": "Precise Mechanism: Chase to the Cut Wire, styles/precise-mechanism/STYLE.md. Glass rack focus risked losing the wire in reflections. Painted cel keys risked varying identical offsets. At 1.5 the rotating barrel meets the surround. 13–37 repeatedly returns to the crown but real changes in landing and oblique sightline matter. 40–53 section shows the metal penetrating fibres, slower after insertion. 54–66 pullback makes the short inner arc visible. 80.66 sideways point remains red then 83.7 isolates rotating flight. Compared to leaf opening, mid slit and closing pullback the section is slower but through-plane motion and the return show consequences. No sliding cutout. Bank commissioned-cb2657fb157acf9eb7fef33606458a76c3257565ac7abc737416ccab5fc562a4 at 3.4–6.67.",
+  "caption_review": "Series heading readable, question from 0.04, comment choices together at 19.7. First Follow absent at 37.25, visible 37.292 with same timed speech at 37.275. Banner repeats part of caption. 85.04–89.53 What10Things and final words readable. Commission credit in description.",
+  "revision": "b00f57e6b2a41858363b29a1dcec8d377f240910"
+}
