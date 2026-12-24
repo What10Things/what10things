@@ -1,0 +1,197 @@
+{
+  "dialogue": [
+    [
+      "Why do Christmas crackers go bang?"
+    ],
+    [
+      "Watch the overlap.",
+      "Two specially treated strips rub together.",
+      "Friction sets off a tiny pop."
+    ],
+    [
+      "Comment your guess: sweet or hat first?"
+    ],
+    [
+      "Sweet first.",
+      "London confectioner Tom Smith",
+      "found a sugared almond twisted in tissue on a Paris trip."
+    ],
+    [
+      "So he copied that?"
+    ],
+    [
+      "Yes. He kept the twist.",
+      "Later, he hid two narrow strips inside, so pulling made the pop."
+    ],
+    [
+      "Didn't a crackling fire inspire it?"
+    ],
+    [
+      "That's the legend."
+    ],
+    [
+      "Follow for more hidden mechanisms.",
+      "So what else went inside?"
+    ],
+    [
+      "Tom Smith put a love motto inside.",
+      "His son Walter added elaborate paper hats and sourced novelties."
+    ],
+    [
+      "Was it all done by hand?"
+    ],
+    [
+      "A film from nineteen ten shows workers",
+      "cutting, folding and packing crackers by hand."
+    ],
+    [
+      "Back to the pull. Where does the force actually go?"
+    ],
+    [
+      "Pulling both ends slides the strips across each other.",
+      "A rough patch rubs against a special coating, and it pops."
+    ],
+    [
+      "And why that twisted shape?"
+    ],
+    [
+      "It comes from the wrapper around that Paris almond."
+    ],
+    [
+      "So the shape and sound aren't connected?"
+    ],
+    [
+      "Two reasons: a twist remembered from the sweet,",
+      "and a bang made by friction.",
+      "Follow What Ten Things for more things you've always wondered about."
+    ]
+  ],
+  "opening_sound": "rustle",
+  "sound_design": {
+    "version": 1,
+    "delivery": "conversational",
+    "cues": []
+  },
+  "role_assignments": {
+    "director": [
+      "visible-first-clue",
+      "show-the-named-evidence",
+      "single-heading-through-fold",
+      "time-the-correcting-action",
+      "follow-the-changing-evidence",
+      "make-contact-unmistakable"
+    ],
+    "set-design": [
+      "enlarge-the-evidence"
+    ],
+    "captions": [
+      "complete-closing-choice",
+      "keep-football-terms-together"
+    ],
+    "script": [
+      "name-the-visible-clue-early",
+      "question-and-standalone-ending"
+    ],
+    "packaging": [
+      "verify-credit-in-posting-cut"
+    ],
+    "animation": [
+      "match-diagram-across-cut",
+      "track-the-loose-object"
+    ],
+    "edit": [
+      "carry-hook-through-payoff"
+    ]
+  },
+  "bank_credits": {
+    "tiktok": "What10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+    "youtube_short": "What10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things"
+  },
+  "narration": {
+    "provider": "elevenlabs",
+    "status": "recorded"
+  },
+  "date": "2026-12-24",
+  "publication_date": "2026-12-24",
+  "daily_slot": "discovery",
+  "daily_trial": true,
+  "due_epoch": {
+    "tiktok": 1798092900,
+    "youtube": 1798092900
+  },
+  "native_release_v1": true,
+  "booking_checked_clear": true,
+  "title": [
+    "Christmas",
+    "crackers"
+  ],
+  "search_phrase": "Christmas crackers",
+  "hashtags": [
+    "ChristmasCrackers",
+    "ChristmasEve"
+  ],
+  "closing_question": "Sweet or hat first?",
+  "follow_cue": {
+    "start_s": 36.47555555555556,
+    "overlay_start_s": 36.5,
+    "spoken": "Follow for more hidden mechanisms.",
+    "on_screen": "Follow for more hidden mechanisms"
+  },
+  "youtube_short": {
+    "pair_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "title": "Why do Christmas crackers go bang?",
+    "description": "Look inside a Christmas cracker to see where the snap comes from and why the wrapper twists at both ends. AI-assisted illustration and narration.\n\nWhat10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+    "hashtags": [
+      "ChristmasCrackers",
+      "ChristmasEve"
+    ],
+    "cover": {
+      "headline_lines": [
+        "WHAT MAKES",
+        "THE BANG?"
+      ],
+      "label": "CHRISTMAS"
+    }
+  },
+  "trend": {
+    "query": "Christmas crackers",
+    "url": "https://www.vam.ac.uk/articles/the-christmas-cracker",
+    "scope": "Evergreen UK editorial selection."
+  },
+  "sources": [
+    "https://www.vam.ac.uk/articles/the-christmas-cracker"
+  ],
+  "visible_bank_ids": {
+    "tiktok": [
+      "commissioned-206660457945efb7d551d4df6ce8302892a75eeb3e6faa85d8815cf16a64f62d"
+    ],
+    "youtube_short": [
+      "commissioned-206660457945efb7d551d4df6ce8302892a75eeb3e6faa85d8815cf16a64f62d"
+    ]
+  },
+  "editing_trial": "Keep the physical proof moving through the invitation.",
+  "source_evidence": [
+    {
+      "id": "F1",
+      "claim": "Look inside a Christmas cracker to see where the snap comes from and why the wrapper twists at both ends.",
+      "sources": [
+        "S1"
+      ],
+      "script_cues": [
+        1,
+        5,
+        9
+      ]
+    }
+  ]
+}

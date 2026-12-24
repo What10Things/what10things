@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "sweet-twist",
+  "brief": {
+    "id": "sweet-twist",
+    "query": "sugared almond bonbon twisted tissue",
+    "action": "Reveal a single white sugared almond in the middle of a twist of tissue paper before the sides wind in.",
+    "kind": "scene",
+    "queries": [],
+    "mustShow": [
+      "white oval sweet",
+      "twisted ends",
+      "thin tissue"
+    ],
+    "dataClass": "local",
+    "directions": [
+      "Overhead opened tissue with the almond clearly exposed",
+      "Macro cutaway lengthwise through a wrapped sweet",
+      "At a French sweet counter with an open tissue in front"
+    ]
+  },
+  "directions": [
+    "Overhead opened tissue with the almond clearly exposed",
+    "Macro cutaway lengthwise through a wrapped sweet",
+    "At a French sweet counter with an open tissue in front"
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Overhead unwrapped twist",
+      "view": "Overhead unwrapped twist",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "206660457945efb7d551d4df6ce8302892a75eeb3e6faa85d8815cf16a64f62d",
+      "id": "option-1",
+      "width": 720,
+      "height": 1280,
+      "kind": "scene",
+      "file": "files/206660457945efb7d551d4df6ce8302892a75eeb3e6faa85d8815cf16a64f62d.svg"
+    },
+    {
+      "label": "Cross section inside the sweet",
+      "view": "Cross section inside the sweet",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "f1039b6d1caa76b38f1d320e6cf4a6d2bea2027ac2bd6dc94559939a73c8c5fc",
+      "id": "option-2",
+      "width": 720,
+      "height": 1280,
+      "kind": "scene",
+      "file": "files/f1039b6d1caa76b38f1d320e6cf4a6d2bea2027ac2bd6dc94559939a73c8c5fc.svg"
+    },
+    {
+      "label": "Confectioner counter",
+      "view": "Confectioner counter",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "8ed9473aa463e5dc5a1c1f140222fe72b1d0682131d9002343f33f20790b9723",
+      "id": "option-3",
+      "width": 720,
+      "height": 1280,
+      "kind": "scene",
+      "file": "files/8ed9473aa463e5dc5a1c1f140222fe72b1d0682131d9002343f33f20790b9723.svg"
+    }
+  ],
+  "sheet": "files/4d24146911f6d2ad17646a790731cfe70e51b1e810a78f12299becc729e94320.png",
+  "rejection": "No bank match for the requested subject and asset type.",
+  "selection": {
+    "candidateId": "option-1",
+    "assetId": "commissioned-206660457945efb7d551d4df6ce8302892a75eeb3e6faa85d8815cf16a64f62d",
+    "reason": "The overhead view shows the full white almond and both paper twists in one silhouette. The section hides half the sweet and the jars draw attention away from the twist.",
+    "from": "generated",
+    "reviewRevision": "fc5b0a96e35bf7fc7fff8a0e0af84d2830ffdec8937143a0d9bd2c0440960703",
+    "sha256": "206660457945efb7d551d4df6ce8302892a75eeb3e6faa85d8815cf16a64f62d"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": null,
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "eea51263a580d28c0c2abeb4827c1c9621f0fb10d5de07bc37e9135f350a09ae"
+}
