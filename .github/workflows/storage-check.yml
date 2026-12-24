@@ -26,56 +26,98 @@ jobs:
             out.extend(x for x in page if not x['expired'])
             if len(page)<100:break
            return out
-          import datetime as dt,hashlib,zipfile,tempfile,time
+          """Keep verified media outside disposable runner workspaces."""
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          import re
+          import shutil
+          import sys
+          import tempfile
+          
+          def index(folder):
+              result = {}
+              for path in folder.rglob("*"):
+                  if path.is_symlink():
+                      raise ValueError("Unexpected link")
+                  if path.is_file():
+                      with path.open("rb") as stream:
+                          digest = hashlib.sha256()
+                          for chunk in iter(lambda: stream.read(1048576), b""):
+                              digest.update(chunk)
+                      result[str(path.relative_to(folder))] = digest.hexdigest()
+              if "episode.mp4" not in result:
+                  raise ValueError("Missing episode")
+              return result
+          
+          def media(mode, key, folder):
+              if not re.fullmatch(r"(video-review-\d+-\d+|what10things-popup-book-\d+-\d+)", key):
+                  raise ValueError("Invalid run key")
+              os.umask(0o077)
+              base = Path.home() / "actions-archive" / "what10things" / "verified"
+              base.mkdir(parents=True, exist_ok=True, mode=0o700)
+              target = base / key
+              if mode == "save":
+                  if shutil.disk_usage(base).free < 16_000_000_000:
+                      raise OSError("Runner disk reserve reached")
+                  hashes = index(folder)
+                  with tempfile.TemporaryDirectory(dir=base) as temp:
+                      staging = Path(temp) / "staging"
+                      shutil.copytree(folder, staging / "media")
+                      if index(staging / "media") != hashes:
+                          raise ValueError("Copy mismatch")
+                      (staging / "manifest.json").write_text(json.dumps(hashes))
+                      staging.rename(target)
+              elif mode == "restore":
+                  hit = target.exists()
+                  if hit:
+                      hashes = json.loads((target / "manifest.json").read_text())
+                      if index(target / "media") != hashes:
+                          raise ValueError("Local copy failed validation")
+                      shutil.copytree(target / "media", folder, dirs_exist_ok=True)
+                      if index(folder) != hashes:
+                          raise ValueError("Restored files differ")
+                  with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+                      print("hit=" + str(hit).lower(), file=out)
+              else:
+                  raise ValueError(mode)
+          
+          import datetime as dt,zipfile
           assert os.uname().nodename=='mainbuyer-server2'
           os.umask(0o077)
-          root=pathlib.Path.home()/'actions-archive'/os.environ['GITHUB_REPOSITORY'].split('/')[-1]
-          root.mkdir(mode=0o700,parents=True,exist_ok=True)
-          class Safe(u.HTTPRedirectHandler):
-           def redirect_request(self,req,fp,code,msg,h,url):
-            assert url.startswith('https://')
-            return u.Request(url)
-          def save(x):
-           i=str(int(x['id']))
-           dest=root/(i+'.zip')
-           digest=x.get('digest')
-           def verify(p):
-            assert p.stat().st_size==x['size_in_bytes']
-            with open(p,'rb') as f:
-             h=hashlib.sha256()
-             for chunk in iter(lambda:f.read(1048576),b''):h.update(chunk)
-            if digest:assert 'sha256:'+h.hexdigest()==digest
-            with zipfile.ZipFile(p) as z:
-             assert sum(e.file_size for e in z.infolist())<8000000000
-             assert z.testzip() is None
-            return h.hexdigest()
-           if not dest.exists():
-            assert shutil.disk_usage(root).free>15000000000+x['size_in_bytes']
-            req=u.Request('https://api.github.com/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+i+'/zip')
-            req.add_unredirected_header('Authorization','Bearer '+os.environ['GH_TOKEN'])
-            tmp=root/(i+'.part')
-            try:
-             with u.build_opener(Safe).open(req,timeout=90) as r,open(tmp,'wb') as f:
-              shutil.copyfileobj(r,f,1048576)
-              f.flush()
-              os.fsync(f.fileno())
-             verify(tmp)
-             tmp.replace(dest)
-            finally:tmp.unlink(missing_ok=True)
-           sha=verify(dest)
-           (root/(i+'.json')).write_text(json.dumps(dict(x,local_sha256=sha)))
-           return sha
+          root=Path.home()/'actions-archive'/'what10things'
           aa=artifacts()
           now=dt.datetime.now(dt.timezone.utc)
-          for x in sorted(aa,key=lambda a:-a['size_in_bytes']):
-           if not x['name'].startswith(('verified-master-','held-review-','held-master-','video-review-','what10things-popup-book-')):continue
+          for x in aa:
+           i=str(x['id'])
+           name=x['name']
            age=(now-dt.datetime.fromisoformat(x['created_at'].replace('Z','+00:00'))).total_seconds()
+           if age<86400 or not re.fullmatch(r'video-review-\d+-\d+|what10things-popup-book-\d+',name):continue
            try:
-            save(x)
-            print('verified',x['id'],x['size_in_bytes'],flush=True)
-            if age>86400 and x['name'].startswith(('verified-master-','held-review-','held-master-')) and api('actions/runs/'+str(x['workflow_run']['id']))['status']=='completed':
-             print('removed',x['id'],api('actions/artifacts/'+str(x['id']),'DELETE'),flush=True)
-           except Exception as e:print('failed',x['id'],type(e).__name__,getattr(e,'code',None))
+            run=api('actions/runs/'+str(x['workflow_run']['id']))
+            if run['status']!='completed' or run['conclusion']!='success':continue
+            key=name
+            if name.startswith('what10things-popup-book-'):
+             if run['run_attempt']!=1:continue
+             key+='-1'
+            meta=json.loads((root/(i+'.json')).read_text())
+            assert meta['id']==x['id'] and meta['name']==name and x['digest']=='sha256:'+meta['local_sha256']
+            source=root/(i+'.zip')
+            assert hashlib.sha256(source.read_bytes()).hexdigest()==meta['local_sha256']
+            with tempfile.TemporaryDirectory(dir=root) as tmp:
+             with zipfile.ZipFile(source) as z:
+              assert all('..' not in Path(p).parts and not Path(p).is_absolute() for p in z.namelist())
+              z.extractall(tmp)
+             if not (root/'verified'/key).exists():media('save',key,Path(tmp))
+             assert index(root/'verified'/key/'media')==index(Path(tmp))
+            print('verified',i,x['size_in_bytes'],flush=True)
+            if name.startswith('video-review-') and any(y['name'].startswith('video-review-') and y['created_at']>x['created_at'] and y['workflow_run']['head_branch']==x['workflow_run']['head_branch'] and (root/(str(y['id'])+'.json')).exists() for y in aa):
+             print('removed',i,api('actions/artifacts/'+i,'DELETE'),flush=True)
+           except Exception as e:print('failed',i,type(e).__name__)
           aa=artifacts()
           print('remaining',len(aa),sum(x['size_in_bytes'] for x in aa))
+          for prefix in ['video-review','verified-master','what10things-popup-book','held','other']:
+           print('group',prefix,sum(x['size_in_bytes'] for x in aa if x['name'].startswith(prefix)))
+          
           PY
