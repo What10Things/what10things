@@ -5,7 +5,7 @@ export function renderShot(g,id,progress,{t,assetChoice}){
  const i=parseInt(id.slice(1),10)
  g.save()
  try{paint(g,t,i,assetChoice&&(()=>assetChoice.draw(g,0,0,480,480*16/9,'cover')))}finally{g.restore()}
- const text=t>=36.47555555555556&&t<38.97555555555556?"Follow for more hidden mechanisms":t<3.2?"":''
+ const text=t>=10.22&&t<14.1?"Which came first?":t>=36.47555555555556&&t<38.97555555555556?"Follow for more hidden mechanisms":t<3.2?"":''
  if(text){g.save();g.font='bold 19px DejaVu Sans';g.fillStyle='#122b41';g.fillRect(24,48,410,45);g.textAlign='center';g.fillStyle='white';g.fillText(text,229,77,392);g.restore()}
  return true
 }
