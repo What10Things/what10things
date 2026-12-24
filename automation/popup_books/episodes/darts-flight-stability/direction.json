@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "s0",
+      "at": [
+        0,
+        0
+      ],
+      "line": "What makes a dart fly straight?",
+      "kind": "illustration",
+      "beat": "hook",
+      "action": "Hand opens, dart leaves tail high. Thin travel line extends ahead.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s1",
+      "at": [
+        1,
+        0
+      ],
+      "line": "Watch the tail. It tips back just after the dart leaves the hand.",
+      "kind": "illustration",
+      "beat": "clue",
+      "action": "Pitched side view, tail tips back toward the travel line on 'tips back'.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s2",
+      "at": [
+        2,
+        0
+      ],
+      "line": "Comment your guess. Does that tail swing up and down or side to side?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Comment prediction at about 10.6s. Two small labelled markers show an up-and-down swing versus side-to-side. The dart keeps flying and swings on the vertical, held for the guess.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s3",
+      "at": [
+        3,
+        0
+      ],
+      "line": "Here it's up and down. That's pitch. Watch each swing get smaller.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Answer: pitch. A trace of the axis angle is drawn in space behind the dart with each peak smaller.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s4",
+      "at": [
+        4,
+        0
+      ],
+      "line": "So what turns it back?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Rear quarter orbit. Air streaks hit the underside of the tilted flights, with a marked centre of mass ahead of them and a push arrow behind it.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ],
+      "assetChoice": "dart-tail"
+    },
+    {
+      "id": "s5",
+      "at": [
+        5,
+        0
+      ],
+      "line": "Air hits the tilted flights behind the centre of mass. That push turns the dart back toward its travel.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Rear quarter orbit. Air streaks hit the underside of the tilted flights, with a marked centre of mass ahead of them and a push arrow behind it.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s6",
+      "at": [
+        6,
+        0
+      ],
+      "line": "Does it stop dead?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Dart overshoots across the travel line, swings back smaller, settles.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s7",
+      "at": [
+        7,
+        0
+      ],
+      "line": "No. It overshoots, swings back less, then settles.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Dart overshoots across the travel line, swings back smaller, settles.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s8",
+      "at": [
+        8,
+        0
+      ],
+      "line": "Follow for more dart flight puzzles. How long is one wobble?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Follow request spoken and on screen together while the dart keeps moving. Text sits in an upper safe zone, away from the dart, the line and captions.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s9",
+      "at": [
+        9,
+        0
+      ],
+      "line": "In the study, mean wavelength was two point one six metres, on a throw of two point three seven metres.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "One wobble length laid on the floor against the throw: bar for 2.16 m, bar for 2.37 m at a common scale, gap of 0.21 m.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s10",
+      "at": [
+        10,
+        0
+      ],
+      "line": "So one wobble per throw?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "One wobble length laid on the floor against the throw: bar for 2.16 m, bar for 2.37 m at a common scale, gap of 0.21 m.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s11",
+      "at": [
+        11,
+        0
+      ],
+      "line": "About one, on average. Not every dart, and not always a straight path.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Three paths differ: one wobbles little, one wobbles more, one path is not straight. A label says 'not every dart'.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s12",
+      "at": [
+        12,
+        0
+      ],
+      "line": "Do players aim for that wobble?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Three paths differ: one wobbles little, one wobbles more, one path is not straight. A label says 'not every dart'.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s13",
+      "at": [
+        13,
+        0
+      ],
+      "line": "The study didn't test intent. Researchers filmed two hundred and twenty five throws by nineteen amateurs at high speed.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Many faint wobble traces stack up, with labels 225 throws and 19 amateurs. No intent shown.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s14",
+      "at": [
+        14,
+        0
+      ],
+      "line": "Did they test bounce outs too?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "One damped wobble goes into a plain board face. A marker notes the tilt at arrival. The label says 'bounce outs not measured here'. No numbers or sectors on the board.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s15",
+      "at": [
+        15,
+        0
+      ],
+      "line": "No. They tracked the dart in the air. Look at the angle as it arrives.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "One damped wobble goes into a plain board face. A marker notes the tilt at arrival. The label says 'bounce outs not measured here'. No numbers or sectors on the board.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s16",
+      "at": [
+        16,
+        0
+      ],
+      "line": "What should we watch for next time?",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "Teaser repeats the arrival shot, then the final closing card shows What10Things with the full closing line.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    },
+    {
+      "id": "s17",
+      "at": [
+        17,
+        0
+      ],
+      "line": "The tail can still be moving at impact. Next time, why do darts bounce out? Follow What Ten Things for more things you've always wondered about.",
+      "kind": "illustration",
+      "beat": "outro",
+      "action": "Teaser repeats the arrival shot, then the final closing card shows What10Things with the full closing line.",
+      "sources": [
+        "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Rear, exact cross of four vanes",
+  "view": "Rear, exact cross of four vanes",
+  "kind": "scene",
+  "width": 720,
+  "height": 1280,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "steel dart stabilising rear flights",
+    "Rear, exact cross of four vanes",
+    "Show the four fins meeting behind a narrow shaft on the moving dart",
+    "slender shaft",
+    "four vanes",
+    "central join"
+  ],
+  "source": "What10Things original production artwork",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "id": "commissioned-5680b0ffbd08d5c1879455dfde95613aa6a8eacfbfd563b9d7c93c47cc45f56c",
+  "sha256": "5680b0ffbd08d5c1879455dfde95613aa6a8eacfbfd563b9d7c93c47cc45f56c",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-5680b0ffbd08d5c1879455dfde95613aa6a8eacfbfd563b9d7c93c47cc45f56c/art.svg"
+}
