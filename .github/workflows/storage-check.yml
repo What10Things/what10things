@@ -4,11 +4,11 @@ on:
     branches: [ops/storage-audit-20261224]
 permissions:
   contents: read
-  actions: read
+  actions: write
 jobs:
   inspect:
-    runs-on: ubuntu-latest
-    timeout-minutes: 8
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 30
     steps:
       - shell: bash
         env:
@@ -26,16 +26,56 @@ jobs:
             out.extend(x for x in page if not x['expired'])
             if len(page)<100:break
            return out
+          import datetime as dt,hashlib,zipfile,tempfile,time
+          assert os.uname().nodename=='mainbuyer-server2'
+          os.umask(0o077)
+          root=pathlib.Path.home()/'actions-archive'/os.environ['GITHUB_REPOSITORY'].split('/')[-1]
+          root.mkdir(mode=0o700,parents=True,exist_ok=True)
+          class Safe(u.HTTPRedirectHandler):
+           def redirect_request(self,req,fp,code,msg,h,url):
+            assert url.startswith('https://')
+            return u.Request(url)
+          def save(x):
+           i=str(int(x['id']))
+           dest=root/(i+'.zip')
+           digest=x.get('digest')
+           def verify(p):
+            assert p.stat().st_size==x['size_in_bytes']
+            with open(p,'rb') as f:
+             h=hashlib.sha256()
+             for chunk in iter(lambda:f.read(1048576),b''):h.update(chunk)
+            if digest:assert 'sha256:'+h.hexdigest()==digest
+            with zipfile.ZipFile(p) as z:
+             assert sum(e.file_size for e in z.infolist())<8000000000
+             assert z.testzip() is None
+            return h.hexdigest()
+           if not dest.exists():
+            assert shutil.disk_usage(root).free>15000000000+x['size_in_bytes']
+            req=u.Request('https://api.github.com/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+i+'/zip')
+            req.add_unredirected_header('Authorization','Bearer '+os.environ['GH_TOKEN'])
+            tmp=root/(i+'.part')
+            try:
+             with u.build_opener(Safe).open(req,timeout=90) as r,open(tmp,'wb') as f:
+              shutil.copyfileobj(r,f,1048576)
+              f.flush()
+              os.fsync(f.fileno())
+             verify(tmp)
+             tmp.replace(dest)
+            finally:tmp.unlink(missing_ok=True)
+           sha=verify(dest)
+           (root/(i+'.json')).write_text(json.dumps(dict(x,local_sha256=sha)))
+           return sha
           aa=artifacts()
-          print('total',len(aa),sum(x['size_in_bytes'] for x in aa))
-          for x in sorted(aa,key=lambda a:-a['size_in_bytes'])[:24]:print(x['id'],x['name'],x['size_in_bytes'],x['created_at'][:10],x['expires_at'][:10],x['workflow_run']['head_branch'])
-          files=api('contents/.github/workflows?ref=main')
-          print('workflows',len(files))
-          import base64
-          for f in files:
-           if not f['name'].endswith(('.yml','.yaml')):continue
-           s=base64.b64decode(api('git/blobs/'+f['sha'])['content']).decode()
-           lines=[l.strip() for l in s.splitlines() if any(w in l.lower() for w in ['upload-artifact','download-artifact','retention-days','gh run download'])]
-           print(f['name'],lines)
-          
+          now=dt.datetime.now(dt.timezone.utc)
+          for x in sorted(aa,key=lambda a:-a['size_in_bytes']):
+           if not x['name'].startswith(('verified-master-','held-review-','held-master-','video-review-','what10things-popup-book-')):continue
+           age=(now-dt.datetime.fromisoformat(x['created_at'].replace('Z','+00:00'))).total_seconds()
+           try:
+            save(x)
+            print('verified',x['id'],x['size_in_bytes'],flush=True)
+            if age>86400 and x['name'].startswith(('verified-master-','held-review-','held-master-')) and api('actions/runs/'+str(x['workflow_run']['id']))['status']=='completed':
+             print('removed',x['id'],api('actions/artifacts/'+str(x['id']),'DELETE'),flush=True)
+           except Exception as e:print('failed',x['id'],type(e).__name__,getattr(e,'code',None))
+          aa=artifacts()
+          print('remaining',len(aa),sum(x['size_in_bytes'] for x in aa))
           PY
