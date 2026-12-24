@@ -72,4 +72,4 @@ jobs:
         with:
           name: story-${{ github.run_id }}
           path: automation/stories/output/
-          retention-days: 3
+          retention-days: 1

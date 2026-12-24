@@ -60,8 +60,15 @@ jobs:
           ref: ${{ steps.release.outputs.ref }}
           path: release-${{ github.run_id }}-${{ github.run_attempt }}/.review-source
           persist-credentials: false
-      - name: Download the reviewed encodes
+      - name: Restore the exact local review if available
+        id: local
         if: steps.release.outputs.mode == 'reviewed'
+        env:
+          KEY: ${{ steps.release.outputs.artifact }}
+          DEST: ${{ steps.release.outputs.dir }}
+        run: python3 automation/runner_media.py restore "$KEY" "$DEST"
+      - name: Download the reviewed encodes
+        if: steps.release.outputs.mode == 'reviewed' && steps.local.outputs.hit != 'true'
         uses: actions/download-artifact@v7
         with:
           name: ${{ steps.release.outputs.artifact }}
@@ -77,12 +84,16 @@ jobs:
           set -euo pipefail
           python3 automation/popup_books/production/release_review.py verify "$EPISODE" --preview-checkout .review-source --folder "$DEST"
           python3 automation/video_critique/critique.py daily "$EPISODE" .review-source "$DEST"
+      - name: Save the authorised release on Mainbuyer2
+        env:
+          DEST: ${{ steps.release.outputs.dir }}
+        run: python3 automation/runner_media.py save "what10things-popup-book-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" "$DEST"
       - uses: actions/upload-artifact@v6
         with:
           name: what10things-popup-book-${{ github.run_id }}
           path: ${{ steps.release.outputs.dir }}/
           if-no-files-found: error
-          retention-days: 30
+          retention-days: 1
           overwrite: true
       - name: Clean up staging copies
         if: always() && steps.release.outcome == 'success'

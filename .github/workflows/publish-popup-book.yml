@@ -46,8 +46,15 @@ jobs:
           [[ "$slug" =~ ^[a-z0-9][a-z0-9-]+$ ]]
           read_at_commit "episodes/$slug/episode.json" > "$RUNNER_TEMP/popup-subject.json"
           echo "slug=$slug" >> "$GITHUB_OUTPUT"
+          echo "attempt=$(jq -er .run_attempt <<<"$data")" >> "$GITHUB_OUTPUT"
           echo "run=$run" >> "$GITHUB_OUTPUT"
+      - name: Restore the successful release attempt
+        id: local
+        env:
+          KEY: what10things-popup-book-${{ steps.source.outputs.run }}-${{ steps.source.outputs.attempt }}
+        run: python3 automation/runner_media.py restore "$KEY" "$RUNNER_TEMP/popup-post-media"
       - uses: actions/download-artifact@v7
+        if: steps.local.outputs.hit != 'true'
         with:
           name: what10things-popup-book-${{ steps.source.outputs.run }}
           run-id: ${{ steps.source.outputs.run }}

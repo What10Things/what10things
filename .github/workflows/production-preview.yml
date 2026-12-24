@@ -75,7 +75,7 @@ jobs:
             master-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books/quality/master/
           compression-level: 0
           if-no-files-found: error
-          retention-days: 7
+          retention-days: 1
       - name: Keep diagnostics from held masters
         if: failure()
         uses: actions/upload-artifact@v6
@@ -83,7 +83,7 @@ jobs:
           name: held-master-${{ github.run_id }}-${{ github.run_attempt }}
           path: master-${{ github.run_id }}-${{ github.run_attempt }}/automation/popup_books/quality/master/
           if-no-files-found: ignore
-          retention-days: 3
+          retention-days: 1
       - name: Remove only this job's disposable ARM checkout
         if: always() && runner.arch == 'ARM64'
         working-directory: ${{ runner.temp }}
@@ -98,6 +98,8 @@ jobs:
               shutil.rmtree(checkout)
           PY
   preview:
+    outputs:
+      review_id: ${{ steps.review.outputs.artifact-id }}
     needs: master
     if: github.event.repository.private == false
     runs-on: ubuntu-latest
@@ -149,13 +151,14 @@ jobs:
           python3 publish.py --preview-caption "episodes/$EPISODE" > quality/master/caption.txt
           python3 -c 'import json,sys; sys.path.insert(0,"../youtube_shorts"); from publish import short_description; print(short_description(json.load(open(sys.argv[1])), json.load(open("short.edit.json"))["selected_pairs"]))' "episodes/$EPISODE/episode.json" > quality/short/caption.txt
           python3 production/release_review.py bundle "$EPISODE" --folder "$BUNDLE_DIR"
-      - uses: actions/upload-artifact@v6
+      - id: review
+        uses: actions/upload-artifact@v6
         with:
           name: video-review-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/review-bundle/
           compression-level: 0
           if-no-files-found: error
-          retention-days: 7
+          retention-days: 1
       - name: Keep diagnostics from held Shorts edits
         if: failure()
         uses: actions/upload-artifact@v6
@@ -163,4 +166,25 @@ jobs:
           name: held-review-${{ github.run_id }}-${{ github.run_attempt }}
           path: automation/popup_books/quality/
           if-no-files-found: ignore
-          retention-days: 3
+          retention-days: 1
+
+  archive:
+    needs: preview
+    runs-on: [self-hosted, Linux, ARM64]
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout: automation/runner_media.py
+          sparse-checkout-cone-mode: false
+          path: archive-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/download-artifact@v7
+        with:
+          artifact-ids: ${{ needs.preview.outputs.review_id }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/review-copy-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Verify the review bundle on Mainbuyer2
+        working-directory: ${{ runner.temp }}
+        run: |
+          python3 "$GITHUB_WORKSPACE/archive-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT/automation/runner_media.py" save "video-review-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" "$RUNNER_TEMP/review-copy-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"

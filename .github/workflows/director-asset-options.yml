@@ -82,7 +82,7 @@ jobs:
           name: director-asset-options-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ env.ASSET_JOB_DIR }}/artifact/
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 1
           compression-level: 3
       - name: Link the portable result
         env:

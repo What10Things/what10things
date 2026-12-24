@@ -71,7 +71,7 @@ jobs:
           name: what10things-youtube-shorts-${{ github.run_id }}
           path: ${{ runner.temp }}/youtube-shorts-receipts/
           if-no-files-found: warn
-          retention-days: 7
+          retention-days: 1
 
   delivery-reconciliation:
     if: github.repository == 'What10Things/what10things' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'push')

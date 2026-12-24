@@ -93,7 +93,7 @@ jobs:
           name: verified-studio-art
           path: automation/popup_books/production/assets/bank/
           if-no-files-found: error
-          retention-days: 7
+          retention-days: 1
           compression-level: 1
   server:
     needs: bake
