@@ -1,0 +1,212 @@
+{
+  "series": "what10things-books",
+  "episode": "darts-flight-stability",
+  "edition": "shorts",
+  "sha256": "8a2878cb77c2e64f4af31b5f1bd070f3ab20ce22e6e1bf8c1cd045db3c31d7cd",
+  "decision": "release",
+  "review_method": "Original local hash verification, phone-scale ordered muted crops at 3 fps, captioned samples at 2 fps with extra boundary frames, independent blind reviews and complete sequential lossless FFmpeg WAV listening for the exact file. short",
+  "limitations": [
+    "Sampled picture sequences. No physical phone or platform transcode. Video Tool unavailable.",
+    "Illustrative paths are not individual study data."
+  ],
+  "brief_decision": "Retain the isolated high-contrast flight clue. Check quantities stay together at phone size across actual encoded caption pages.",
+  "findings": [
+    {
+      "id": "flight-reference",
+      "at_s": 5,
+      "role": "director",
+      "disposition": "keep",
+      "observed": "Bright rear fins cross a dark travel guide.",
+      "viewer_effect": "The angle can be read without knowing the term pitch.",
+      "action": "Retain the fixed reference during the first reveal."
+    },
+    {
+      "id": "fine-motion",
+      "at_s": 80,
+      "role": "director",
+      "disposition": "improve",
+      "observed": "The last tail movement is subtle against the arrival trace.",
+      "viewer_effect": "Small screens may make this last movement harder to see.",
+      "action": "Test a closer crop while retaining both tip and tail."
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "at_s": 5,
+      "evidence": "Tail drops through guide in opening exchange."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "at_s": 48.5,
+      "evidence": "Two labelled length bars remain visible together."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "at_s": 26,
+      "evidence": "Flights and barrel centre visible as air force is explained."
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "not-applicable",
+      "at_s": null,
+      "evidence": "Credits in post copy. No end choice."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "at_s": 0.5,
+      "evidence": "Released dart identified in opening question."
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "at_s": null,
+      "evidence": "No folding headings."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "met",
+      "at_s": 64,
+      "evidence": "Keep the entire count together."
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "at_s": null,
+      "evidence": "No item substitution."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "at_s": 20,
+      "evidence": "Rear cross original commissioned insert and project credit in posting copy."
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "met",
+      "at_s": 47.9,
+      "evidence": "Longer lower bar shares origin and direction."
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "met",
+      "at_s": 5.5,
+      "evidence": "Tail goes past the guide before the mechanism and impact answer."
+    },
+    {
+      "id": "track-the-loose-object",
+      "result": "not-applicable",
+      "at_s": null,
+      "evidence": "No fumble or person trying to recover the dart."
+    },
+    {
+      "id": "follow-the-changing-evidence",
+      "result": "met",
+      "at_s": 24,
+      "evidence": "Rear, angled, and side views connect the rotating flight to the point."
+    },
+    {
+      "id": "make-contact-unmistakable",
+      "result": "met",
+      "at_s": 74.8,
+      "evidence": "One arrival in side profile rotates from behind the tail and ends on board fibres."
+    },
+    {
+      "id": "question-and-standalone-ending",
+      "result": "met",
+      "at_s": 10,
+      "evidence": "Prediction asked once, answer at 13.2 and full spoken closing follows the impact."
+    }
+  ],
+  "style_decision_sha256": "990d5ed0bd64de08cf68f5cd42b58528442f7abdd249aaeef61dd406afe3393d",
+  "motion_evidence": "Leaf 1–3s changes from pore to field, 36–38s follows particles and 65–67s reconnects scales. Here the hand releases at 0.5s, rear profile reveals the axis 20–27, length bars grow under the throw at 43–49 and the tip sticks while the tail moves at 80.7, followed by a macro of fibres at 83. Less visual variation after impact. Repeat throws reset to demonstrate different consequences. No rotating scores on a static board.",
+  "style_evidence": [
+    {
+      "style_path": "styles/precise-mechanism/STYLE.md",
+      "motion": "The camera tracks from the hand to a pitched side view, holds still on the tilt-versus-travel comparison, then orbits to a rear quarter. Depth, occlusion and foreshortening of the flights reveal where the air acts, and a final side tracking shot follows one damped wobble into a blank board face.",
+      "rejection": "",
+      "cutout": false,
+      "title": "Solid Dart Through Pale Space"
+    },
+    {
+      "style_path": "styles/flat-space-explainer/STYLE.md",
+      "motion": "The lens moves along the sheet and drops into the flight area, revealing scale and flight geometry. It does not show real depth or an orbit.",
+      "rejection": "One-shade solids on deep blue remove the high-left light, shading and occlusion that show the tail tilting out of the travel line and air catching the rear flights, so the rear quarter payoff would rely on arrows rather than a visible three-dimensional change.",
+      "cutout": false,
+      "title": "True-Scale Blueprint Flight"
+    },
+    {
+      "style_path": "styles/urban-sketch/STYLE.md",
+      "motion": "The camera moves between hand-drawn side and rear perspectives, with ink marks appearing in time with each swing. It reveals the air on the flights but the exact tilt versus travel is only approximate.",
+      "rejection": "Variable ink marks and wash bleeds cannot hold one exact travel line and a repeatable shrinking tilt angle across views, so the damped wobble and the metre comparison would be less checkable than with the solid dart.",
+      "cutout": false,
+      "title": "Pen and Wash Wobble Study"
+    }
+  ],
+  "voice": "Distinct, inquisitive question then a warmer emphatic Watch the tail at 2.65. Brisk natural exchange, slower figures. No stage notes, audible clip or artificial pace change. No splice, all nine pairs. Clear reply on overshoot at 31.3 and complete bounce-out tease. Topic Follow at 36.3 and one full closer at 85.2 to 89.3.",
+  "delivery": {
+    "hook": {
+      "at_s": 0.5,
+      "observed": "The hand opens under a nose-down blue dart. The orange flights remain distinct as the hand recedes."
+    },
+    "explanation": {
+      "at_s": 27,
+      "observed": "The red push at the flights is behind the barrel centre. A change in pitch turns the nose towards travel."
+    },
+    "payoff": {
+      "at_s": 80.7,
+      "observed": "The point reaches the board in profile with the orange flights still settling. The close view then reveals fibres around the point."
+    },
+    "sound": "Distinct, inquisitive question then a warmer emphatic Watch the tail at 2.65. Brisk natural exchange, slower figures. No stage notes, audible clip or artificial pace change. No splice, all nine pairs. Clear reply on overshoot at 31.3 and complete bounce-out tease. Topic Follow at 36.3 and one full closer at 85.2 to 89.3.",
+    "captions": "Comment guess at 8s. Spoken and visible Follow at 36.3–38.9. Study quantities grouped at 44–49 and 64–67. Bounce-out question clears before final Follow What10Things at 85.15, about visible through 89.4.",
+    "warning_disposition": "No technical warnings.",
+    "follow_cue": {
+      "start_s": 36.24861678004535,
+      "overlay_start_s": 36.25,
+      "spoken": "Follow for more dart flight puzzles.",
+      "on_screen": "Follow for more dart flight puzzles"
+    }
+  },
+  "screening": [
+    "0.5 fingers open",
+    "4.5 rear dips past axis",
+    "9 two arrow directions",
+    "13.8 vertical circled, path drawn",
+    "20.2 commissioned cross of flights",
+    "26.8 force aft of barrel",
+    "30 new throw",
+    "33.5 smaller return",
+    "36.3 follow, new flight",
+    "48 two length bars",
+    "50 gap between bars",
+    "55 three different paths",
+    "58 variation remains on screen",
+    "66 illustrative sample and counts",
+    "68.6 enlarged fins",
+    "71 board rotates into profile",
+    "76 nose dips, tail rises",
+    "80.7 tip arrives, 83 fibre detail"
+  ],
+  "revision": "8221f041aeb568a60f49032373ac4e6c31aa8022",
+  "hook_review": {
+    "spoken_opening": "What makes a dart fly straight?",
+    "first_frame": "The hand opens under a nose-down blue dart. The orange flights remain distinct as the hand recedes.",
+    "listening_evidence": "Distinct, inquisitive question then a warmer emphatic Watch the tail at 2.65. Brisk natural exchange, slower figures. No stage notes, audible clip or artificial pace change. No splice, all nine pairs. Clear reply on overshoot at 31.3 and complete bounce-out tease. Topic Follow at 36.3 and one full closer at 85.2 to 89.3.",
+    "first_answer": {
+      "at_s": 5.5,
+      "observed": "The tail crosses the travel guide while the barrel goes on moving right, under the cue to watch the tail."
+    },
+    "reason_to_stay": {
+      "at_s": 9.8,
+      "observed": "Two perpendicular arrow options invite the viewer to name the motion. The vertical arrow is circled as pitch is named."
+    },
+    "payoff": {
+      "at_s": 80.7,
+      "observed": "The point reaches the board in profile with the orange flights still settling. The close view then reveals fibres around the point."
+    }
+  }
+}

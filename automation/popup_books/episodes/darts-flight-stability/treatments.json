@@ -1,0 +1,368 @@
+{
+  "hooks": [
+    {
+      "line": "What makes a dart fly straight?",
+      "first_frame": "Dart leaves hand tail high",
+      "clue_by_2": "Dart leaves hand tail high",
+      "audio": "release swish",
+      "proof_by_5": "Tail visibly tips back",
+      "answer_by_10": "Air on flights turns dart back toward travel",
+      "payoff": "Follow one damped wobble into board",
+      "scores": [
+        25,
+        19,
+        20,
+        15,
+        15,
+        4
+      ],
+      "score": 98,
+      "chosen": true,
+      "picture": "Dart leaves hand tail high",
+      "research_basis": {
+        "date": "2026-12-24",
+        "source": "https://link.springer.com/article/10.1007/s12283-018-0279-9",
+        "observation": "225 measured throws, damped pitching. Show real wobble beside direction of travel.",
+        "reason": "Owner series plan, evergreen. No verified trend rank. Keep visible cause during handover.",
+        "application": "Dart leaves hand tail high"
+      }
+    },
+    {
+      "line": "Can a wobbling dart still hit its mark?",
+      "first_frame": "Point shakes",
+      "clue_by_2": "Point shakes",
+      "audio": "release swish",
+      "proof_by_5": "Tail reverses",
+      "answer_by_10": "Wobble shrinks",
+      "payoff": "Impact",
+      "scores": [
+        23,
+        19,
+        18,
+        14,
+        14,
+        4
+      ],
+      "score": 92,
+      "chosen": false,
+      "picture": "Point shakes",
+      "research_basis": {
+        "date": "2026-12-24",
+        "source": "https://link.springer.com/article/10.1007/s12283-018-0279-9",
+        "observation": "225 measured throws, damped pitching. Show real wobble beside direction of travel.",
+        "reason": "Owner series plan, evergreen. No verified trend rank. Keep visible cause during handover.",
+        "application": "Dart leaves hand tail high"
+      }
+    },
+    {
+      "line": "Why put fins on a dart?",
+      "first_frame": "Fins cross lens",
+      "clue_by_2": "Fins cross lens",
+      "audio": "release swish",
+      "proof_by_5": "Air bends",
+      "answer_by_10": "Fins steer tail",
+      "payoff": "Point aligns",
+      "scores": [
+        22,
+        18,
+        18,
+        14,
+        14,
+        4
+      ],
+      "score": 90,
+      "chosen": false,
+      "picture": "Fins cross lens",
+      "research_basis": {
+        "date": "2026-12-24",
+        "source": "https://link.springer.com/article/10.1007/s12283-018-0279-9",
+        "observation": "225 measured throws, damped pitching. Show real wobble beside direction of travel.",
+        "reason": "Owner series plan, evergreen. No verified trend rank. Keep visible cause during handover.",
+        "application": "Dart leaves hand tail high"
+      }
+    },
+    {
+      "line": "Does a dart stay level?",
+      "first_frame": "Profile released",
+      "clue_by_2": "Profile released",
+      "audio": "release swish",
+      "proof_by_5": "Nose dips",
+      "answer_by_10": "Pitch changes",
+      "payoff": "Level line separates",
+      "scores": [
+        21,
+        18,
+        17,
+        13,
+        14,
+        4
+      ],
+      "score": 87,
+      "chosen": false,
+      "picture": "Profile released",
+      "research_basis": {
+        "date": "2026-12-24",
+        "source": "https://link.springer.com/article/10.1007/s12283-018-0279-9",
+        "observation": "225 measured throws, damped pitching. Show real wobble beside direction of travel.",
+        "reason": "Owner series plan, evergreen. No verified trend rank. Keep visible cause during handover.",
+        "application": "Dart leaves hand tail high"
+      }
+    },
+    {
+      "line": "How far does one dart wobble take?",
+      "first_frame": "Dart launches",
+      "clue_by_2": "Dart launches",
+      "audio": "release swish",
+      "proof_by_5": "Arc starts",
+      "answer_by_10": "One cycle measured",
+      "payoff": "2.16 m vs 2.37 m",
+      "scores": [
+        20,
+        18,
+        16,
+        14,
+        13,
+        4
+      ],
+      "score": 85,
+      "chosen": false,
+      "picture": "Dart launches",
+      "research_basis": {
+        "date": "2026-12-24",
+        "source": "https://link.springer.com/article/10.1007/s12283-018-0279-9",
+        "observation": "225 measured throws, damped pitching. Show real wobble beside direction of travel.",
+        "reason": "Owner series plan, evergreen. No verified trend rank. Keep visible cause during handover.",
+        "application": "Dart leaves hand tail high"
+      }
+    }
+  ],
+  "research_basis": {
+    "date": "2026-12-24",
+    "source": "https://link.springer.com/article/10.1007/s12283-018-0279-9",
+    "observation": "225 measured throws, damped pitching. Show real wobble beside direction of travel.",
+    "reason": "Owner series plan, evergreen. No verified trend rank. Keep visible cause during handover.",
+    "application": "Dart leaves hand tail high"
+  },
+  "selected": "Solid Dart Through Pale Space",
+  "treatments": [
+    {
+      "title": "Solid Dart Through Pale Space",
+      "opening": "Frame one is a hand opening and a colour-coded dart leaving it tail high on a pale field, with a thin straight travel line ahead of it.",
+      "mechanism": "One moving system carries the colour: a body-and-barrel solid with a contrasting flight set. In pitched side view the axis tilts against the fixed travel line, the tail tips back, overshoots and settles with smaller swings. A rear quarter orbit then shows air streaks striking the underside of the tilted flights behind a marked centre of mass.",
+      "proof": "A pitch trace is drawn in space behind the dart, with peaks shrinking against the unchanging travel line. A marked arrow behind the centre of mass shows the restoring push, and a ruler on the floor shows 2.16 m against 2.37 m.",
+      "risk": "A viewer may read the exaggerated tilt as the real size of the wobble, or the orbit may be mistaken for the dart turning, so the travel line and centre-of-mass marker must stay visible in every view and the real angles stay unlabelled.",
+      "style_path": "styles/precise-mechanism/STYLE.md",
+      "cutout": false,
+      "motion": "The camera tracks from the hand to a pitched side view, holds still on the tilt-versus-travel comparison, then orbits to a rear quarter. Depth, occlusion and foreshortening of the flights reveal where the air acts, and a final side tracking shot follows one damped wobble into a blank board face.",
+      "rejection": ""
+    },
+    {
+      "title": "True-Scale Blueprint Flight",
+      "opening": "Frame one is a single-shade dart outline on deep blue leaving a hand, with a travelling lens sliding through the sheet.",
+      "mechanism": "The lens travels along the dart at true relative scale, then magnifies the rear flights to show a pressure arrow acting behind a centre-of-mass dot. The pitch curve is drawn across the sheet as the dart overshoots and settles.",
+      "proof": "A true-scale strip shows the 2.16 m wavelength beside the 2.37 m throw, with the pitch curve shrinking along it.",
+      "risk": "Flat solid colours on one deep blue shade give weak occlusion, so a tail tipping toward or away from the camera is ambiguous in the rear view.",
+      "style_path": "styles/flat-space-explainer/STYLE.md",
+      "cutout": false,
+      "motion": "The lens moves along the sheet and drops into the flight area, revealing scale and flight geometry. It does not show real depth or an orbit.",
+      "rejection": "One-shade solids on deep blue remove the high-left light, shading and occlusion that show the tail tilting out of the travel line and air catching the rear flights, so the rear quarter payoff would rely on arrows rather than a visible three-dimensional change."
+    },
+    {
+      "title": "Pen and Wash Wobble Study",
+      "opening": "Frame one is a pen-and-wash hand releasing a dart on textured paper, with ink marks showing its arc.",
+      "mechanism": "Ink strokes build the dart's tilting body from changing perspectives as wash bleeds mark the air pushing on the flights. Successive swings are inked smaller, then settle.",
+      "proof": "Overlaid ink traces of the dart's axis shrink against a straight inked travel line, with the two metre figures written beside a hand-drawn ruler.",
+      "risk": "Expressive ink and wash bleeds can blur small angles and change line weight between frames, so the tilt and the 2.16 m versus 2.37 m comparison could read as artistic rather than measured.",
+      "style_path": "styles/urban-sketch/STYLE.md",
+      "cutout": false,
+      "motion": "The camera moves between hand-drawn side and rear perspectives, with ink marks appearing in time with each swing. It reveals the air on the flights but the exact tilt versus travel is only approximate.",
+      "rejection": "Variable ink marks and wash bleeds cannot hold one exact travel line and a repeatable shrinking tilt angle across views, so the damped wobble and the metre comparison would be less checkable than with the solid dart."
+    }
+  ],
+  "rationale": "Opening: only the precise solid shows a tail-high release against a fixed travel line that a muted viewer can compare within two seconds. Hardest explanation: air on tilted rear flights needs depth, occlusion and a rear quarter orbit, which the high-left light and colour-coded flights make readable; the blueprint look flattens that and the ink look blurs it. Payoff: a single dart is followed from hand to board with its tilt visibly shrinking and crossing the travel line, the one image all three scripts depend on. The winner is not a cutout and no rigid flat pieces are slid. It keeps the exact tilt against travel unambiguous and keeps scale honest for the 2.16 m versus 2.37 m comparison.",
+  "storyboard": {
+    "timing_note": "Provisional times at roughly 0.44s per word, to be re-timed to the recorded voice. Cues refer to complete dialogue turns.",
+    "palette_rule": "One colour code for the moving dart system: body one hue, flights a contrasting hue, never colour alone, with a text label and leader line. Travel line is thin, grey and fixed. Light from high left.",
+    "scenes": [
+      {
+        "id": 1,
+        "start_s": 0.0,
+        "end_s": 2.6,
+        "turns": [
+          0
+        ],
+        "action": "Hand opens, dart leaves tail high. Thin travel line extends ahead.",
+        "camera": "Tracks the hand, then pulls to follow the dart.",
+        "portrait": "Dart centred in the middle third, hand lower left, clear of caption zone.",
+        "landscape": "Hand left third, dart and travel line across the centre.",
+        "removes": "Hand falls away behind the dart.",
+        "muted_viewer": "A dart is thrown and its tail is high."
+      },
+      {
+        "id": 2,
+        "start_s": 2.6,
+        "end_s": 8.4,
+        "turns": [
+          1
+        ],
+        "action": "Pitched side view, tail tips back toward the travel line on 'tips back'.",
+        "camera": "Settles to a locked side view. Holds still to compare tilt with the line.",
+        "portrait": "Side view fills the width, line across the upper centre.",
+        "landscape": "Wide side view with space ahead of the dart.",
+        "removes": "Hand-release framing.",
+        "muted_viewer": "The tail swings down toward the line."
+      },
+      {
+        "id": 3,
+        "start_s": 8.4,
+        "end_s": 14.6,
+        "turns": [
+          2
+        ],
+        "action": "Comment prediction at about 10.6s. Two small labelled markers show an up-and-down swing versus side-to-side. The dart keeps flying and swings on the vertical, held for the guess.",
+        "camera": "Slow three-quarter drift so the swing stays readable.",
+        "portrait": "Dart centre, markers at the sides, clear of the caption area.",
+        "landscape": "Markers above and below the dart's path.",
+        "removes": "Markers fade after the answer.",
+        "muted_viewer": "Two options, and the dart swings up and down."
+      },
+      {
+        "id": 4,
+        "start_s": 14.6,
+        "end_s": 20.3,
+        "turns": [
+          3
+        ],
+        "action": "Answer: pitch. A trace of the axis angle is drawn in space behind the dart with each peak smaller.",
+        "camera": "Holds side view, then pulls back to show the full trace.",
+        "portrait": "Trace across the middle with peaks stacked above the dart.",
+        "landscape": "Trace spans the full width behind the dart.",
+        "removes": "The up-down and side-to-side markers.",
+        "muted_viewer": "The swings shrink."
+      },
+      {
+        "id": 5,
+        "start_s": 20.3,
+        "end_s": 30.9,
+        "turns": [
+          4,
+          5
+        ],
+        "action": "Rear quarter orbit. Air streaks hit the underside of the tilted flights, with a marked centre of mass ahead of them and a push arrow behind it.",
+        "camera": "Orbits from side to rear quarter, occluding the barrel behind the flights, holds still on the force arrow.",
+        "portrait": "Flights large in the lower middle, arrow readable above captions.",
+        "landscape": "Flights right of centre, centre-of-mass dot left, labels with leader lines.",
+        "removes": "Pitch trace fades so the earlier angle label is not left false.",
+        "muted_viewer": "Air pushes on the rear flights and turns the dart."
+      },
+      {
+        "id": 6,
+        "start_s": 30.9,
+        "end_s": 36.4,
+        "turns": [
+          6,
+          7
+        ],
+        "action": "Dart overshoots across the travel line, swings back smaller, settles.",
+        "camera": "Returns to side view and tracks with the dart.",
+        "portrait": "Dart at centre, line and overshoot visible.",
+        "landscape": "Full swing with both sides of the line.",
+        "removes": "Rear-view arrows.",
+        "muted_viewer": "It overshoots and settles."
+      },
+      {
+        "id": 7,
+        "start_s": 36.4,
+        "end_s": 41.0,
+        "turns": [
+          8
+        ],
+        "action": "Follow request spoken and on screen together while the dart keeps moving. Text sits in an upper safe zone, away from the dart, the line and captions.",
+        "camera": "Gentle tracking continues, no new cut.",
+        "portrait": "Text top, dart centre.",
+        "landscape": "Text top left, dart right.",
+        "removes": "Nothing, so the explanation stays visible.",
+        "muted_viewer": "The on-screen text asks for a follow."
+      },
+      {
+        "id": 8,
+        "start_s": 41.0,
+        "end_s": 52.1,
+        "turns": [
+          8,
+          9,
+          10
+        ],
+        "action": "One wobble length laid on the floor against the throw: bar for 2.16 m, bar for 2.37 m at a common scale, gap of 0.21 m.",
+        "camera": "Rises to a high side view, then a close-up on both numbers before a wide shot with the full throw.",
+        "portrait": "Close-up reads both figures. Wide shot shows the two bars in the lower half.",
+        "landscape": "Bars side by side beneath the dart.",
+        "removes": "Dart trace.",
+        "muted_viewer": "One wobble is a little shorter than the throw."
+      },
+      {
+        "id": 9,
+        "start_s": 52.1,
+        "end_s": 60.4,
+        "turns": [
+          10,
+          11,
+          12
+        ],
+        "action": "Three paths differ: one wobbles little, one wobbles more, one path is not straight. A label says 'not every dart'.",
+        "camera": "Low rear sweep over three lanes.",
+        "portrait": "Lanes stacked vertically.",
+        "landscape": "Lanes side by side.",
+        "removes": "Floor scale bars.",
+        "muted_viewer": "Darts differ."
+      },
+      {
+        "id": 10,
+        "start_s": 60.4,
+        "end_s": 67.5,
+        "turns": [
+          12,
+          13
+        ],
+        "action": "Many faint wobble traces stack up, with labels 225 throws and 19 amateurs. No intent shown.",
+        "camera": "Slow push into the stack.",
+        "portrait": "Stack centred.",
+        "landscape": "Stack across the width.",
+        "removes": "Single-dart paths.",
+        "muted_viewer": "Many throws were measured."
+      },
+      {
+        "id": 11,
+        "start_s": 67.5,
+        "end_s": 75.4,
+        "turns": [
+          14,
+          15
+        ],
+        "action": "One damped wobble goes into a plain board face. A marker notes the tilt at arrival. The label says 'bounce outs not measured here'. No numbers or sectors on the board.",
+        "camera": "Side tracking, then close on the tip meeting the board.",
+        "portrait": "Tip and board in the middle, tilt marker above.",
+        "landscape": "Full travel with board at the right.",
+        "removes": "Stacked traces.",
+        "muted_viewer": "A dart arrives still swinging."
+      },
+      {
+        "id": 12,
+        "start_s": 75.4,
+        "end_s": 90.0,
+        "turns": [
+          16,
+          17
+        ],
+        "action": "Teaser repeats the arrival shot, then the final closing card shows What10Things with the full closing line.",
+        "camera": "Holds still for the full card.",
+        "portrait": "Closing text in one card, no orphaned words.",
+        "landscape": "Closing text in one card.",
+        "removes": "All diagram labels.",
+        "muted_viewer": "The wordmark and follow line."
+      }
+    ]
+  },
+  "style_decision_sha256": "990d5ed0bd64de08cf68f5cd42b58528442f7abdd249aaeef61dd406afe3393d",
+  "selected_hook": 0
+}

@@ -1,0 +1,56 @@
+{
+  "run_id": 51489461078,
+  "head_sha": "8221f041aeb568a60f49032373ac4e6c31aa8022",
+  "run_attempt": 1,
+  "decision": "release",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 0.5,
+        "observed": "The hand opens under a nose-down blue dart. The orange flights remain distinct as the hand recedes."
+      },
+      "explanation": {
+        "at_s": 27,
+        "observed": "The red push at the flights is behind the barrel centre. A change in pitch turns the nose towards travel."
+      },
+      "payoff": {
+        "at_s": 80.7,
+        "observed": "The point reaches the board in profile with the orange flights still settling. The close view then reveals fibres around the point."
+      },
+      "sound": "Distinct, inquisitive question then a warmer emphatic Watch the tail at 2.65. Brisk natural exchange, slower figures. No stage notes, audible clip or artificial pace change. No splice, all nine pairs. At 36.3 the questioner invites follows for dart flight puzzles. The final voice says What Ten Things and finishes about at 89.3.",
+      "captions": "Comment guess at 8s. Spoken and visible Follow at 36.3–38.9. Study quantities grouped at 44–49 and 64–67. Bounce-out question clears before final Follow What10Things at 85.15, about visible through 89.4.",
+      "warning_disposition": "No technical warnings.",
+      "follow_cue": {
+        "start_s": 36.24861678004535,
+        "overlay_start_s": 36.25,
+        "spoken": "Follow for more dart flight puzzles.",
+        "on_screen": "Follow for more dart flight puzzles"
+      }
+    },
+    "short": {
+      "hook": {
+        "at_s": 0.5,
+        "observed": "The hand opens under a nose-down blue dart. The orange flights remain distinct as the hand recedes."
+      },
+      "explanation": {
+        "at_s": 27,
+        "observed": "The red push at the flights is behind the barrel centre. A change in pitch turns the nose towards travel."
+      },
+      "payoff": {
+        "at_s": 80.7,
+        "observed": "The point reaches the board in profile with the orange flights still settling. The close view then reveals fibres around the point."
+      },
+      "sound": "Distinct, inquisitive question then a warmer emphatic Watch the tail at 2.65. Brisk natural exchange, slower figures. No stage notes, audible clip or artificial pace change. No splice, all nine pairs. Clear reply on overshoot at 31.3 and complete bounce-out tease. Topic Follow at 36.3 and one full closer at 85.2 to 89.3.",
+      "captions": "Comment guess at 8s. Spoken and visible Follow at 36.3–38.9. Study quantities grouped at 44–49 and 64–67. Bounce-out question clears before final Follow What10Things at 85.15, about visible through 89.4.",
+      "warning_disposition": "No technical warnings.",
+      "follow_cue": {
+        "start_s": 36.24861678004535,
+        "overlay_start_s": 36.25,
+        "spoken": "Follow for more dart flight puzzles.",
+        "on_screen": "Follow for more dart flight puzzles"
+      }
+    }
+  },
+  "master_sha256": "8a2878cb77c2e64f4af31b5f1bd070f3ab20ce22e6e1bf8c1cd045db3c31d7cd",
+  "short_sha256": "8a2878cb77c2e64f4af31b5f1bd070f3ab20ce22e6e1bf8c1cd045db3c31d7cd"
+}

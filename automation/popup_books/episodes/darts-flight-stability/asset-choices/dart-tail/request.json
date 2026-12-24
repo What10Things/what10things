@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "id": "dart-tail",
+  "brief": {
+    "id": "dart-tail",
+    "query": "steel dart stabilising rear flights",
+    "action": "Show the four fins meeting behind a narrow shaft on the moving dart",
+    "kind": "scene",
+    "queries": [],
+    "mustShow": [
+      "slender shaft",
+      "four vanes",
+      "central join"
+    ],
+    "dataClass": "local",
+    "directions": [
+      "Rear, exact cross of four vanes",
+      "Three quarter sightline along barrel",
+      "Top diagonal spread"
+    ]
+  },
+  "directions": [
+    "Rear, exact cross of four vanes",
+    "Three quarter sightline along barrel",
+    "Top diagonal spread"
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Rear, exact cross of four vanes",
+      "view": "Rear, exact cross of four vanes",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "5680b0ffbd08d5c1879455dfde95613aa6a8eacfbfd563b9d7c93c47cc45f56c",
+      "id": "option-1",
+      "width": 720,
+      "height": 1280,
+      "kind": "scene",
+      "file": "files/5680b0ffbd08d5c1879455dfde95613aa6a8eacfbfd563b9d7c93c47cc45f56c.svg"
+    },
+    {
+      "label": "Three quarter sightline along barrel",
+      "view": "Three quarter sightline along barrel",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "a50f37e0f1a45599af5bf6e192564d2ac769a5461ec6786bca1bef985a5ca818",
+      "id": "option-2",
+      "width": 720,
+      "height": 1280,
+      "kind": "scene",
+      "file": "files/a50f37e0f1a45599af5bf6e192564d2ac769a5461ec6786bca1bef985a5ca818.svg"
+    },
+    {
+      "label": "Top diagonal spread",
+      "view": "Top diagonal spread",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "9daf56c8654c90914111d7c68197d7d27946a987a00f1a2213faf46c1009bc1a",
+      "id": "option-3",
+      "width": 720,
+      "height": 1280,
+      "kind": "scene",
+      "file": "files/9daf56c8654c90914111d7c68197d7d27946a987a00f1a2213faf46c1009bc1a.svg"
+    }
+  ],
+  "sheet": "files/257328d841fe86d0b85e3380a50f9d879107dd0e0e33ae0c1e1220661579a5e0.png",
+  "rejection": "No bank match for the requested subject and asset type.",
+  "selection": {
+    "candidateId": "option-1",
+    "assetId": "commissioned-5680b0ffbd08d5c1879455dfde95613aa6a8eacfbfd563b9d7c93c47cc45f56c",
+    "reason": "Rear cross keeps all four vanes separately countable at phone width. Use only in a brief rear comparison as camera approaches the moving dart.",
+    "from": "generated",
+    "reviewRevision": "8412a20e029d478466cb20ed0eea176c09c5855efa1cfca4226fcd41b83538d1",
+    "sha256": "5680b0ffbd08d5c1879455dfde95613aa6a8eacfbfd563b9d7c93c47cc45f56c"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": null,
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "c5e3245adaa1e14b0e7b99f30e19d6f251baafd7ca05e24ee757201fc9f3a4c9"
+}

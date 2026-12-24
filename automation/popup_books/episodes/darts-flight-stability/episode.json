@@ -1,0 +1,194 @@
+{
+  "dialogue": [
+    [
+      "What makes a dart fly straight?"
+    ],
+    [
+      "Watch the tail. It tips back just after the dart leaves the hand."
+    ],
+    [
+      "Comment your guess. Does that tail swing up and down or side to side?"
+    ],
+    [
+      "Here it's up and down. That's pitch. Watch each swing get smaller."
+    ],
+    [
+      "So what turns it back?"
+    ],
+    [
+      "Air hits the tilted flights behind the centre of mass. That push turns the dart back toward its travel."
+    ],
+    [
+      "Does it stop dead?"
+    ],
+    [
+      "No. It overshoots, swings back less, then settles."
+    ],
+    [
+      "Follow for more dart flight puzzles.",
+      "How long is one wobble?"
+    ],
+    [
+      "In the study, mean wavelength was two point one six metres,",
+      "on a throw of two point three seven metres."
+    ],
+    [
+      "So one wobble per throw?"
+    ],
+    [
+      "About one, on average. Not every dart, and not always a straight path."
+    ],
+    [
+      "Do players aim for that wobble?"
+    ],
+    [
+      "The study didn't test intent.",
+      "Researchers filmed",
+      "two hundred and twenty five throws",
+      "by nineteen amateurs at high speed."
+    ],
+    [
+      "Did they test bounce outs too?"
+    ],
+    [
+      "No. They tracked the dart in the air. Look at the angle as it arrives."
+    ],
+    [
+      "What should we watch for next time?"
+    ],
+    [
+      "The tail can still be moving at impact.",
+      "Next time, why do darts bounce out?",
+      "Follow What Ten Things for more things you've always wondered about."
+    ]
+  ],
+  "opening_sound": "rustle",
+  "sound_design": {
+    "version": 1,
+    "delivery": "conversational",
+    "cues": []
+  },
+  "role_assignments": {
+    "director": [
+      "visible-first-clue",
+      "show-the-named-evidence",
+      "single-heading-through-fold",
+      "time-the-correcting-action",
+      "follow-the-changing-evidence",
+      "make-contact-unmistakable"
+    ],
+    "set-design": [
+      "enlarge-the-evidence"
+    ],
+    "captions": [
+      "complete-closing-choice",
+      "keep-football-terms-together"
+    ],
+    "script": [
+      "name-the-visible-clue-early",
+      "question-and-standalone-ending"
+    ],
+    "packaging": [
+      "verify-credit-in-posting-cut"
+    ],
+    "animation": [
+      "match-diagram-across-cut",
+      "track-the-loose-object"
+    ],
+    "edit": [
+      "carry-hook-through-payoff"
+    ]
+  },
+  "bank_credits": {
+    "tiktok": "What10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+    "youtube_short": "What10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things"
+  },
+  "narration": {
+    "provider": "elevenlabs",
+    "status": "recorded"
+  },
+  "date": "2026-12-24",
+  "publication_date": "2026-12-24",
+  "daily_slot": "darts",
+  "daily_trial": true,
+  "due_epoch": {
+    "tiktok": 1798092000,
+    "youtube": 1798092000
+  },
+  "native_release_v1": true,
+  "booking_checked_clear": true,
+  "title": [
+    "Dart",
+    "flight"
+  ],
+  "search_phrase": "Dart flight",
+  "hashtags": [
+    "Darts",
+    "DartFlight"
+  ],
+  "closing_question": "Does that tail swing up and down or side to side?",
+  "follow_cue": {
+    "start_s": 36.24861678004535,
+    "overlay_start_s": 36.25,
+    "spoken": "Follow for more dart flight puzzles.",
+    "on_screen": "Follow for more dart flight puzzles"
+  },
+  "youtube_short": {
+    "pair_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "title": "What makes a dart fly straight?",
+    "description": "A dart can pitch up and down on its way to the board. Watch the tail and compare the distance of one wobble with a regulation throw. AI-assisted illustration and narration.\n\nWhat10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+    "hashtags": [
+      "Darts",
+      "DartFlight"
+    ],
+    "cover": {
+      "headline_lines": [
+        "WHY DARTS",
+        "WOBBLE"
+      ],
+      "label": "DART"
+    }
+  },
+  "trend": {
+    "query": "Dart flight",
+    "url": "https://link.springer.com/article/10.1007/s12283-018-0279-9",
+    "scope": "Evergreen UK editorial selection."
+  },
+  "sources": [
+    "https://link.springer.com/article/10.1007/s12283-018-0279-9"
+  ],
+  "visible_bank_ids": {
+    "tiktok": [
+      "commissioned-5680b0ffbd08d5c1879455dfde95613aa6a8eacfbfd563b9d7c93c47cc45f56c"
+    ],
+    "youtube_short": [
+      "commissioned-5680b0ffbd08d5c1879455dfde95613aa6a8eacfbfd563b9d7c93c47cc45f56c"
+    ]
+  },
+  "editing_trial": "Keep the physical proof moving through the invitation.",
+  "source_evidence": [
+    {
+      "id": "F1",
+      "claim": "A dart can pitch up and down on its way to the board. Watch the tail and compare the distance of one wobble with a regulation throw.",
+      "sources": [
+        "S1"
+      ],
+      "script_cues": [
+        1,
+        5,
+        9
+      ]
+    }
+  ],
+  "trial_darts_description": "Darts — Why do darts wobble before they reach the board? 🎯 In high speed video of 225 throws, the mean wobble wavelength was 2.16 m on a 2.37 m throw. Can you spot the moment the tail overshoots?"
+}
