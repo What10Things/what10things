@@ -1,0 +1,29 @@
+name: Host approved Christmas cracker master
+on:
+  push:
+    branches: [delivery/approved-cracker-37df0479349048d3]
+    paths: ['.github/workflows/approved-cracker.yml']
+permissions:
+  actions: read
+  contents: write
+jobs:
+  host:
+    if: github.run_attempt == 1 && github.repository == 'What10Things/what10things'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 6f94edb319ec316918c7910de414a0da4b67d007
+          persist-credentials: false
+          sparse-checkout: automation/paper_shorts
+      - name: Verify review archive and serve only approved MP4
+        env:
+          GH_MEDIA_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          curl -fsSL -H "Authorization: Bearer $GH_MEDIA_TOKEN" https://api.github.com/repos/What10Things/what10things/actions/artifacts/17735436444/zip -o reviewed.zip
+          echo "74496f78f3fa80c85460a6c3b7d2aa40445369e29f45be981e9cf5028b204806  reviewed.zip" | sha256sum -c -
+          unzip -p reviewed.zip episode.mp4 > episode.mp4
+          echo "37df0479349048d3a131501ad89fc51d3c231c22a64d89ea7f93404fd926a29e  episode.mp4" | sha256sum -c -
+          PYTHONPATH=automation/paper_shorts python3 -c 'from release import host,Path;print("VERIFIED_URL",host(Path("."),"christmas-cracker-snap"))'
