@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "s0",
+      "at": [
+        0,
+        0
+      ],
+      "line": "Why do Christmas crackers go bang?",
+      "kind": "illustration",
+      "beat": "hook",
+      "action": "Two sculpted hands pull against each other. Strong foreshortening as striped crimson and gold paper cracker rotates to reveal twisted ends and a cutaway with two strips by two seconds.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s1",
+      "at": [
+        1,
+        0
+      ],
+      "line": "Watch the overlap.",
+      "kind": "illustration",
+      "beat": "clue",
+      "action": "Push inside layer by layer. Show warm red rough hatch against teal coating. Hands draw them in opposite directions across the overlap and the first spark happens exactly there on pop. Sleeve parts after contact.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s2",
+      "at": [
+        2,
+        0
+      ],
+      "line": "Comment your guess: sweet or hat first?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "From falling contents a paper crown springs up beside a wrapped sweet. Which came first? Leave the choice open.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s3",
+      "at": [
+        3,
+        0
+      ],
+      "line": "Sweet first.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Compare flared ends. Move from the sweet to a map showing the London to Paris journey.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s3a",
+      "at": [
+        3,
+        2
+      ],
+      "line": "found a sugared almond twisted in tissue on a Paris trip.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Travel through the window to the sweet and magnify the twist.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ],
+      "assetChoice": "sweet-twist"
+    },
+    {
+      "id": "s4",
+      "at": [
+        4,
+        0
+      ],
+      "line": "So he copied that?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Match cut close on a spiral crease carried over as a longer tube turns into view.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s5",
+      "at": [
+        5,
+        0
+      ],
+      "line": "Yes. He kept the twist.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Paper wraps around a hollow core. Two narrow strip ends slide in from opposite sides, visibly overlap, and separate with flash at the join.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s6",
+      "at": [
+        6,
+        0
+      ],
+      "line": "Didn't a crackling fire inspire it?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Track a curl of paper to a glowing log and flickering sparks in a fireplace. Label Legend from the outset.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s7",
+      "at": [
+        7,
+        0
+      ],
+      "line": "That's the legend.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Drift from reflected firelight into a real almond in curled tissue and the two distinct strips. Clear Legend.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s8",
+      "at": [
+        8,
+        0
+      ],
+      "line": "Follow for more hidden mechanisms.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Keep rotating through the open end of the barrel during follow. Tilt as a rolled message slips out. Host supplies overlay.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s9",
+      "at": [
+        9,
+        0
+      ],
+      "line": "Tom Smith put a love motto inside.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Motto slip unfurls revealing a heart. A folded crown opens in concertina pleats then a little top spins free.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s10",
+      "at": [
+        10,
+        0
+      ],
+      "line": "Was it all done by hand?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Camera tracks paper down into a workshop viewed over a pair of sleeves. Show hands moving to fold, not a photo.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s11",
+      "at": [
+        11,
+        0
+      ],
+      "line": "A film from nineteen ten shows workers",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Label 1910 illustrated reconstruction. Show sequential hand actions cutting tissue by scissors, folding and packing. Original drawings only, no imitated footage.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s12",
+      "at": [
+        12,
+        0
+      ],
+      "line": "Back to the pull. Where does the force actually go?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Return to a close oblique cross section of the same coloured strips. Reveal attachment to opposite ends so one hand draws each strip.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s13",
+      "at": [
+        13,
+        0
+      ],
+      "line": "Pulling both ends slides the strips across each other.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Zoom to two facing treated surfaces. Show rough hatching graze teal patch as the two parts separate, with a tiny flash local to overlap on pops. Follow the reaction, never suggest plain paper.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s14",
+      "at": [
+        14,
+        0
+      ],
+      "line": "And why that twisted shape?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Lens arcs out to a pinked tissue spiral at one pinched end. Turn to reveal the hollow core.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s15",
+      "at": [
+        15,
+        0
+      ],
+      "line": "It comes from the wrapper around that Paris almond.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Match cut to a tissue twisting snugly round a white almond in a confectioner's hand.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s16",
+      "at": [
+        16,
+        0
+      ],
+      "line": "So the shape and sound aren't connected?",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "Pull out to compare a twisted bonbon beside an opened cracker with its snap, no labels moving the story.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    },
+    {
+      "id": "s17",
+      "at": [
+        17,
+        0
+      ],
+      "line": "Two reasons: a twist remembered from the sweet,",
+      "kind": "illustration",
+      "beat": "outro",
+      "action": "Show twist form and the central friction flash in sequence. Pull out along tumbling crown to a festive table with a slowly spinning top settling during the branded closing.",
+      "sources": [
+        "https://www.vam.ac.uk/articles/the-christmas-cracker"
+      ]
+    }
+  ]
+}

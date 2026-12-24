@@ -1,0 +1,221 @@
+{
+  "series": "what10things-books",
+  "episode": "christmas-cracker-snap",
+  "edition": "shorts",
+  "sha256": "37df0479349048d3a131501ad89fc51d3c231c22a64d89ea7f93404fd926a29e",
+  "decision": "release",
+  "review_method": "Original local hash verification, phone-scale ordered muted crops at 3 fps, captioned samples at 2 fps with extra boundary frames, independent blind reviews and complete sequential lossless FFmpeg WAV listening for the exact file. short",
+  "limitations": [
+    "Sampled picture sequences. No physical phone or platform transcode. Video Tool unavailable.",
+    "Illustrative mechanism, hand work reconstructed, no archive frames."
+  ],
+  "brief_decision": "Keep hands in the inset while revealing the pull. Align both coloured contact patches across every return.",
+  "findings": [
+    {
+      "id": "hands-inset",
+      "at_s": 63,
+      "role": "director",
+      "disposition": "keep",
+      "observed": "The whole pull stays above a large view of contact.",
+      "viewer_effect": "The small cause and the whole action remain connected.",
+      "action": "Keep this combination at the hardest reveal."
+    },
+    {
+      "id": "contact-order",
+      "at_s": 66,
+      "role": "animation",
+      "disposition": "keep",
+      "observed": "Revised cutaway repeats the upper teal and lower rough patches in the same order.",
+      "viewer_effect": "Contact is easier to locate between wide and tight views.",
+      "action": "Use the same colour and direction on the return."
+    },
+    {
+      "id": "guess-time",
+      "at_s": 13,
+      "role": "edit",
+      "disposition": "improve",
+      "observed": "Which came first appears by 10.3, but the spoken answer follows the question quickly.",
+      "viewer_effect": "Viewers may still be choosing.",
+      "action": "Give the next script an extra beat before answering."
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "at_s": 3,
+      "evidence": "Moving hands bracket a revealed overlap."
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "at_s": 83,
+      "evidence": "Teal and rough surfaces appear in close view before paired causes."
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "at_s": 66,
+      "evidence": "A rough patch rubs against a special coating over the illustrated sliding join."
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "not-applicable",
+      "at_s": null,
+      "evidence": "Credit in copy, no final choice."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "at_s": 0.5,
+      "evidence": "Why do Christmas crackers go bang? A striped cracker is already moving."
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "at_s": null,
+      "evidence": "No folded labelled headings."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "met",
+      "at_s": 83,
+      "evidence": "The phrase a bang made by friction stays together."
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "at_s": null,
+      "evidence": "No wrong item."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "at_s": 19,
+      "evidence": "Commissioned sweet and Paris window. Credit in post text."
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "met",
+      "at_s": 66,
+      "evidence": "6, 29, 66, 84: teal upper left and rough red lower right, travel opposed. Hand inset matches close view."
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "met",
+      "at_s": 9.67,
+      "evidence": "Contact flash opens the shape question resolved by aligned ends."
+    },
+    {
+      "id": "track-the-loose-object",
+      "result": "not-applicable",
+      "at_s": null,
+      "evidence": "No accidental loss or chase."
+    },
+    {
+      "id": "follow-the-changing-evidence",
+      "result": "met",
+      "at_s": 39,
+      "evidence": "Tilt through the tube shows the contents then the note opens."
+    },
+    {
+      "id": "make-contact-unmistakable",
+      "result": "met",
+      "at_s": 69,
+      "evidence": "The flash at the rubbing surfaces precedes separation of the barrel."
+    },
+    {
+      "id": "question-and-standalone-ending",
+      "result": "met",
+      "at_s": 11,
+      "evidence": "One choice, answer sweet first at 14.15 and one branded close."
+    }
+  ],
+  "style_decision_sha256": "7f0000fc6246aa6d3aecff93a49477fcba3fc952ad4545112c16113cb416723b",
+  "motion_evidence": "Leaf 1–3 s pore to field, 36–38 s particles crossing, 65–67 s return to plant. Here 0–3 s pull into contact planes, 36–41 s rotation into a tube and free-falling contents, 62–69 s continuous opposing hands above the large cutaway, 82–85 s wrapper and friction in linked panels. More diagram repetition than Leaf, with depth strongest in the tip and spill.",
+  "style_evidence": [
+    {
+      "style_path": "styles/precise-mechanism/STYLE.md",
+      "motion": "Foreshortened cylinders and creased wrapper with depth occlusion. The camera pushes into the overlap for the friction, then swings back out to follow the twist back to the almond, so the lens reveals a hidden mechanism and then the sweet's origin.",
+      "rejection": "",
+      "cutout": false,
+      "title": "Overlap Under the Wrapper"
+    },
+    {
+      "style_path": "styles/flat-space-explainer/STYLE.md",
+      "motion": "The lens travels in through the wrapper to the strips, then out to a scale comparison with the almond.",
+      "rejection": "The solid-colour, single-shade deep blue treatment flattens the creased wrapper and the foreshortened cylinders, which are what show the strips sliding in friction. It would also weaken the pop at the overlap and the twisted tissue that links the cracker to the almond.",
+      "cutout": false,
+      "title": "Blue Field Lens Through the Sheet"
+    },
+    {
+      "style_path": "styles/urban-sketch/STYLE.md",
+      "motion": "The perspective swings from the street sketch to the cracker interior, then back out to the whole cracker, so the camera reveals the origin as well as the mechanism.",
+      "rejection": "Loose pen marks and wash bleeds suit the Paris trip but not the central reveal. Two narrow strips, section hatching and force arrows must stay exact through the overlap, and bleeding wash would blur that and undermine the two-reason conclusion.",
+      "cutout": false,
+      "title": "Pen and Wash Paris Trip"
+    }
+  ],
+  "voice": "Question with lifted emphasis on bang, warm lower reply directing attention to overlap. Breath before Later at 26.5, natural, no audible clipping at 26.8 (-1.2 dBTP). Nine consecutive pairs. Clear and distinct voices. No stage notes or abrupt splice heard. Follow heard over the tipping barrel at 36.5, list of hand operations clear at 54–57. Final about audible to 89.3.",
+  "delivery": {
+    "hook": {
+      "at_s": 0.5,
+      "observed": "Hands begin pulling the striped cracker, exposing a window inside."
+    },
+    "explanation": {
+      "at_s": 66,
+      "observed": "Hand inset above the cutaway shows how pulling drags the two treated surfaces apart."
+    },
+    "payoff": {
+      "at_s": 83,
+      "observed": "Matched ends above, separating strips below. The almond explains the shape and friction triggers the pop."
+    },
+    "sound": "Question with lifted emphasis on bang, warm lower reply directing attention to overlap. Breath before Later at 26.5, natural, no audible clipping at 26.8 (-1.2 dBTP). Nine consecutive pairs. Clear and distinct voices. No stage notes or abrupt splice heard. Follow heard over the tipping barrel at 36.5, list of hand operations clear at 54–57. Final about audible to 89.3.",
+    "captions": "Comment choice 10.4–13.9, Follow for more hidden mechanisms spoken and visible 36.5–38.9. Closing on two timed pages 85.17–89.42 including about.",
+    "warning_disposition": "No technical warnings.",
+    "follow_cue": {
+      "start_s": 36.47555555555556,
+      "overlay_start_s": 36.5,
+      "spoken": "Follow for more hidden mechanisms.",
+      "on_screen": "Follow for more hidden mechanisms"
+    }
+  },
+  "screening": [
+    "0.5 hands pulling",
+    "9.67 friction flash",
+    "11 crown and sweet settle",
+    "14.5 lens then 19 commissioned almond in Paris",
+    "22 barrel turns",
+    "27 two strips installed. Pull back to show both ends before flash at 31.5.",
+    "32 fire labelled legend",
+    "35 candy and strips",
+    "37 turn through tube then spill",
+    "43 motto heart then crown and spinning top",
+    "50 paper to bench",
+    "52–57 scissors fold and pack",
+    "59 two hands and paths",
+    "66 teal now on top, rough patch red below. Flash and separation 69.08.",
+    "71 end spirals",
+    "73 spiral on sweet",
+    "77 two ends connected",
+    "83 matched answers then crown settles 87"
+  ],
+  "revision": "4b48deb3ada9c3696f00edbeb8157ea46f056bdf",
+  "hook_review": {
+    "spoken_opening": "Why do Christmas crackers go bang?",
+    "first_frame": "Hands begin pulling the striped cracker, exposing a window inside.",
+    "listening_evidence": "Question with lifted emphasis on bang, warm lower reply directing attention to overlap. Breath before Later at 26.5, natural, no audible clipping at 26.8 (-1.2 dBTP). Nine consecutive pairs. Clear and distinct voices. No stage notes or abrupt splice heard. Follow heard over the tipping barrel at 36.5, list of hand operations clear at 54–57. Final about audible to 89.3.",
+    "first_answer": {
+      "at_s": 9.67,
+      "observed": "Red rough patch rubs the coated strip. A flash appears where they meet."
+    },
+    "reason_to_stay": {
+      "at_s": 11,
+      "observed": "Hat and sweet land on scales. Which came first and why are the ends twisted?"
+    },
+    "payoff": {
+      "at_s": 83,
+      "observed": "Matched ends above, separating strips below. The almond explains the shape and friction triggers the pop."
+    }
+  }
+}

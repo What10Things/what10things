@@ -1,0 +1,56 @@
+{
+  "run_id": 51504716860,
+  "head_sha": "4b48deb3ada9c3696f00edbeb8157ea46f056bdf",
+  "run_attempt": 1,
+  "decision": "release",
+  "observations": {
+    "master": {
+      "hook": {
+        "at_s": 0.5,
+        "observed": "Hands begin pulling the striped cracker, exposing a window inside."
+      },
+      "explanation": {
+        "at_s": 66,
+        "observed": "Hand inset above the cutaway shows how pulling drags the two treated surfaces apart."
+      },
+      "payoff": {
+        "at_s": 83,
+        "observed": "Matched ends above, separating strips below. The almond explains the shape and friction triggers the pop."
+      },
+      "sound": "Question with lifted emphasis on bang, warm lower reply directing attention to overlap. Breath before Later at 26.5, natural, no audible clipping at 26.8 (-1.2 dBTP). Nine consecutive pairs. Clear and distinct voices. No stage notes or abrupt splice heard. Clear qualification of the fire story as legend, Follow for more hidden mechanisms at 36.5, What Ten Things and final about intact.",
+      "captions": "Comment choice 10.4–13.9, Follow for more hidden mechanisms spoken and visible 36.5–38.9. Closing on two timed pages 85.17–89.42 including about.",
+      "warning_disposition": "No technical warnings.",
+      "follow_cue": {
+        "start_s": 36.47555555555556,
+        "overlay_start_s": 36.5,
+        "spoken": "Follow for more hidden mechanisms.",
+        "on_screen": "Follow for more hidden mechanisms"
+      }
+    },
+    "short": {
+      "hook": {
+        "at_s": 0.5,
+        "observed": "Hands begin pulling the striped cracker, exposing a window inside."
+      },
+      "explanation": {
+        "at_s": 66,
+        "observed": "Hand inset above the cutaway shows how pulling drags the two treated surfaces apart."
+      },
+      "payoff": {
+        "at_s": 83,
+        "observed": "Matched ends above, separating strips below. The almond explains the shape and friction triggers the pop."
+      },
+      "sound": "Question with lifted emphasis on bang, warm lower reply directing attention to overlap. Breath before Later at 26.5, natural, no audible clipping at 26.8 (-1.2 dBTP). Nine consecutive pairs. Clear and distinct voices. No stage notes or abrupt splice heard. Follow heard over the tipping barrel at 36.5, list of hand operations clear at 54–57. Final about audible to 89.3.",
+      "captions": "Comment choice 10.4–13.9, Follow for more hidden mechanisms spoken and visible 36.5–38.9. Closing on two timed pages 85.17–89.42 including about.",
+      "warning_disposition": "No technical warnings.",
+      "follow_cue": {
+        "start_s": 36.47555555555556,
+        "overlay_start_s": 36.5,
+        "spoken": "Follow for more hidden mechanisms.",
+        "on_screen": "Follow for more hidden mechanisms"
+      }
+    }
+  },
+  "master_sha256": "37df0479349048d3a131501ad89fc51d3c231c22a64d89ea7f93404fd926a29e",
+  "short_sha256": "37df0479349048d3a131501ad89fc51d3c231c22a64d89ea7f93404fd926a29e"
+}

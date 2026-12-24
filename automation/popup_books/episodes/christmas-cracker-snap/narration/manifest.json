@@ -1,0 +1,331 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "ALMUvVmjWgT9LZBPn2vO",
+      "request_key": "38a29017a04fc59157c5954e68700663c82b68692efff767078488cd6fadde0d",
+      "audio_sha256": "d12ab69079d2aec564dd8b87cdd05ee150a44683e1159a1ff1ebde28c1e68858",
+      "phrases": [
+        {
+          "text": "Why do Christmas crackers go bang?",
+          "start_s": 0,
+          "end_s": 2.56108843537415
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "11pGI3flE02sQPwEskLk",
+      "request_key": "1e9f498c2dfc7095e763e8bab7545b40ed17bf7f387c0d9e34ad28e7a64c9042",
+      "audio_sha256": "71ec20f3e68dae65c0663b55f4abc84f820c66b725931f8650397a3e1dfb89e1",
+      "phrases": [
+        {
+          "text": "Watch the overlap.",
+          "start_s": 0.0,
+          "end_s": 1.3489115646258503
+        },
+        {
+          "text": "Two specially treated strips rub together.",
+          "start_s": 1.6689115646258506,
+          "end_s": 4.72891156462585
+        },
+        {
+          "text": "Friction sets off a tiny pop.",
+          "start_s": 4.998911564625851,
+          "end_s": 7.367619047619048
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "qReTS9ULpiHQnqutQEvD",
+      "request_key": "467286cbea4b8f5c993e4e648537caf279d80029e841144605cc5682e4964fb3",
+      "audio_sha256": "37ae36819325fafee09088a4924060bd0def4cbbfbf5b1aeb14de1167f66836b",
+      "phrases": [
+        {
+          "text": "Comment your guess: sweet or hat first?",
+          "start_s": 0,
+          "end_s": 3.605986394557823
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "rjztUMuYPhbK6o4a1x8A",
+      "request_key": "2d0139106f490741133d79d2a4678b9ca2ce3ac2d5b6bba0c33257fcf3662895",
+      "audio_sha256": "16fa7f72e9ef53a5eda302d345f6c62ec35603c5a88234b77e82b1103bed9489",
+      "phrases": [
+        {
+          "text": "Sweet first.",
+          "start_s": 0.0,
+          "end_s": 1.4353061224489796
+        },
+        {
+          "text": "London confectioner Tom Smith",
+          "start_s": 1.6653061224489782,
+          "end_s": 3.6953061224489776
+        },
+        {
+          "text": "found a sugared almond twisted in tissue on a Paris trip.",
+          "start_s": 3.6953061224489776,
+          "end_s": 7.863945578231293
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "tuh2BiDSBw55mnJyA6sZ",
+      "request_key": "1a7dc82ec98b6ec041dc0ce59a0369ff068556189c9f41ef57ef9d161d8b935f",
+      "audio_sha256": "97a7abc56850a5bae4c3a6750331042586f143996fdeacfea66f3931695e43d9",
+      "phrases": [
+        {
+          "text": "So he copied that?",
+          "start_s": 0,
+          "end_s": 1.7774149659863945
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "hlookLmkz80914q5JDBI",
+      "request_key": "36d9009f08bb65f19e639c37ce705bab04c1d350d5ad09b5af208e5567c37a6a",
+      "audio_sha256": "2a05b91cbd95df49c0aa9a2e3cd88d9bdf94c6b12997b810fbddd496c25d5f6d",
+      "phrases": [
+        {
+          "text": "Yes. He kept the twist.",
+          "start_s": 0.0,
+          "end_s": 2.223945578231291
+        },
+        {
+          "text": "Later, he hid two narrow strips inside, so pulling made the pop.",
+          "start_s": 2.503945578231292,
+          "end_s": 7.8639455782312915
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "TofQ04jvv8JlMs8C30Yq",
+      "request_key": "8b907ff791c345e4fea77741dc8cb5459f0ba8ddcd9d1f5ce1f3ce4e4d43fbea",
+      "audio_sha256": "e3fd4b11110383e9ef5be41e2a52b7daf17102f1f8320816e5a9989c26a53d47",
+      "phrases": [
+        {
+          "text": "Didn't a crackling fire inspire it?",
+          "start_s": 0,
+          "end_s": 2.665578231292517
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "zXATqL2zSmWxQwrdIXyd",
+      "request_key": "b14943e58b1e4d0519438bd1abd3189348c01af6ee8e74af5480cc6610a1869a",
+      "audio_sha256": "7516752f556add2e8d9f311a05f0119750c8cce7e727abc8f30579c535e1d122",
+      "phrases": [
+        {
+          "text": "That's the legend.",
+          "start_s": 0,
+          "end_s": 1.29
+        }
+      ],
+      "source_text": "That's the legend. We know about the almond and the strips.",
+      "keep_prefix_s": 1.29,
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "lRCOOnh3isIVPaMIxMha",
+      "request_key": "28e0bd2f610e6c1876c771c7fb56316607b46028a37787f5c234ec422226e9eb",
+      "audio_sha256": "4d799cdf6cbbd5d52d1ec22c69c64f0f9b54e2205bab0130ced346c2fb31ab59",
+      "phrases": [
+        {
+          "text": "Follow for more hidden mechanisms.",
+          "start_s": 0.0,
+          "end_s": 2.4344444444444377
+        },
+        {
+          "text": "So what else went inside?",
+          "start_s": 2.6244444444444426,
+          "end_s": 4.885986394557818
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "uR9eGbQ7TjU4OlUVv2kf",
+      "request_key": "9134e4bb05b1432b5ab2f4d58d8ce2fb049e0c3b88b1778211165201a8885988",
+      "audio_sha256": "4d2894dc7812e7f340a85241e84700021c6d9207446560a278eea2262e6203b5",
+      "phrases": [
+        {
+          "text": "Tom Smith put a love motto inside.",
+          "start_s": 0.0,
+          "end_s": 2.698458049886625
+        },
+        {
+          "text": "His son Walter added elaborate paper hats and sourced novelties.",
+          "start_s": 2.908458049886626,
+          "end_s": 7.68108843537415
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "SdHhn5IIKuI8YF1mhn3Y",
+      "request_key": "40bf97903be38ad8716878eece07fa5e6deb20d856563c05e2c5d8012449b3da",
+      "audio_sha256": "9e7857a4814cd21cd8e4cae489517af592369d5d6f2e61e458351749fdb4da6a",
+      "phrases": [
+        {
+          "text": "Was it all done by hand?",
+          "start_s": 0,
+          "end_s": 1.9341496598639456
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "Ekj6OGc2c5ypO89sXguc",
+      "request_key": "d68f71ff8762fedb1bb73dd87521f78ae1fc93dbac7a90f184bb0dc2fe1ebb08",
+      "audio_sha256": "f915c1c6396aad1b69088d157b5eb394991eeef641405155f5df9068e203d9c7",
+      "phrases": [
+        {
+          "text": "A film from nineteen ten shows workers",
+          "start_s": 0.0,
+          "end_s": 2.7632199546485268
+        },
+        {
+          "text": "cutting, folding and packing crackers by hand.",
+          "start_s": 2.7632199546485268,
+          "end_s": 6.244353741496596
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "263iM8Va8OisbR0qrrih",
+      "request_key": "42bad8dd25dc860a9e4845c8ebb69d84101538af770323a2ba00e2aa8771ce40",
+      "audio_sha256": "f007bb7056eea15180ba5e2b75f2866ecda464a2bef2d27a4de8f4a2d8bc6161",
+      "phrases": [
+        {
+          "text": "Back to the pull. Where does the force actually go?",
+          "start_s": 0,
+          "end_s": 3.5276190476190474
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "2P0HBWSRmuBbA0tk4ZDS",
+      "request_key": "fbddd806be990d6f70de1ff6e153e29340dbdfc373ad24e94caa7295aa9acd34",
+      "audio_sha256": "3c09957657300e9bcaf0dbdc9735f7e1a096e42a15a45010335626b0a14f60b0",
+      "phrases": [
+        {
+          "text": "Pulling both ends slides the strips across each other.",
+          "start_s": 0.0,
+          "end_s": 3.561247165532876
+        },
+        {
+          "text": "A rough patch rubs against a special coating, and it pops.",
+          "start_s": 3.771247165532884,
+          "end_s": 7.863945578231295
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "S3LGB02vuCQw6Q0ubIHV",
+      "request_key": "8f68f5b45059d2c85a4c5d32712a2ec59ba44d087eb9f84e6bf4fda6ab154ce4",
+      "audio_sha256": "87d6da6866bed0d07a5c9f5cc9262fb7ab55c0d999695d5e64a35fbf026ae1b4",
+      "phrases": [
+        {
+          "text": "And why that twisted shape?",
+          "start_s": 0,
+          "end_s": 2.2476190476190476
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "wVF6doz3SiYj5vuRWiH0",
+      "request_key": "3ebf486edb32d1e490b4b77fcc4a32ceb0c2fee116bf6ef80a7098dad5e8315e",
+      "audio_sha256": "c3aec72622284275a41b42535dda4fb9d5f4594cd9be28f36aa6a5bbacc6c758",
+      "phrases": [
+        {
+          "text": "It comes from the wrapper around that Paris almond.",
+          "start_s": 0,
+          "end_s": 3.2141496598639456
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "7WHF5RnXOvPBjY6R2ebm",
+      "request_key": "9b1690aadb9af1d3f0d88dea32df01737c590678c5a8e943ac7d88fb865fd4e2",
+      "audio_sha256": "aefab6df28d66a55191ab1fed16e6674d839949bf80c3895e93f20142fcd8e54",
+      "phrases": [
+        {
+          "text": "So the shape and sound aren't connected?",
+          "start_s": 0,
+          "end_s": 3.13578231292517
+        }
+      ],
+      "reply_pause_s": 0.18
+    },
+    {
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "YeWVN7vUayjJEIVpfcKb",
+      "request_key": "f8174b93b66f03501550f6f019fab37ef37a9217a75fd09f9a8128b3974af053",
+      "audio_sha256": "ede0ca0c1071abe4a4573594142ca5fe80491b27c1cbb329192aa6fe9be819a9",
+      "phrases": [
+        {
+          "text": "Two reasons: a twist remembered from the sweet,",
+          "start_s": 0.0,
+          "end_s": 3.5197505668934213
+        },
+        {
+          "text": "and a bang made by friction.",
+          "start_s": 3.699750566893428,
+          "end_s": 5.949750566893428
+        },
+        {
+          "text": "Follow What Ten Things for more things you've always wondered about.",
+          "start_s": 6.319750566893433,
+          "end_s": 10.58068027210885
+        }
+      ]
+    }
+  ]
+}

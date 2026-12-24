@@ -1,0 +1,271 @@
+{
+  "hooks": [
+    {
+      "line": "Why do Christmas crackers go bang?",
+      "first_frame": "Ends twist apart under tension",
+      "sound": "soft paper flick",
+      "clue": "first 2s edge of inner strip",
+      "proof": "5s shell opens and camera goes inside",
+      "answer": "By 10s contact and slip make the snap, retain twist",
+      "payoff": "From sugared almond to hat. Reassemble the layers and repeat the pull.",
+      "scores": [
+        25,
+        19,
+        20,
+        15,
+        15,
+        4
+      ],
+      "score": 98,
+      "chosen": true,
+      "picture": "Ends twist apart under tension",
+      "research_basis": {
+        "date": "2026-12-24",
+        "source": "https://www.vam.ac.uk/articles/the-christmas-cracker",
+        "observation": "Look inside a Christmas cracker to see where the snap comes from and why the wrapper twists at both ends.",
+        "application": "Ends twist apart under tension"
+      }
+    },
+    {
+      "line": "Why is a Christmas cracker shaped like a sweet?",
+      "first_frame": "Sweet spins into matching twist",
+      "sound": "soft paper flick",
+      "clue": "first 2s matching ends",
+      "proof": "5s shell opens and camera goes inside",
+      "answer": "By 10s contact and slip make the snap, retain twist",
+      "payoff": "From sugared almond to hat. Reassemble the layers and repeat the pull.",
+      "scores": [
+        22,
+        18,
+        19,
+        14,
+        14,
+        5
+      ],
+      "score": 92,
+      "chosen": false,
+      "picture": "Sweet spins into matching twist",
+      "research_basis": {
+        "date": "2026-12-24",
+        "source": "https://www.vam.ac.uk/articles/the-christmas-cracker",
+        "observation": "Look inside a Christmas cracker to see where the snap comes from and why the wrapper twists at both ends.",
+        "application": "Ends twist apart under tension"
+      }
+    },
+    {
+      "line": "Which came first in a Christmas cracker, the hat or the bang?",
+      "first_frame": "Crown unfolds from separated tube",
+      "sound": "soft paper flick",
+      "clue": "first 2s hat emerges",
+      "proof": "5s shell opens and camera goes inside",
+      "answer": "By 10s contact and slip make the snap, retain twist",
+      "payoff": "From sugared almond to hat. Reassemble the layers and repeat the pull.",
+      "scores": [
+        18,
+        19,
+        17,
+        15,
+        13,
+        5
+      ],
+      "score": 87,
+      "chosen": false,
+      "picture": "Crown unfolds from separated tube",
+      "research_basis": {
+        "date": "2026-12-24",
+        "source": "https://www.vam.ac.uk/articles/the-christmas-cracker",
+        "observation": "Look inside a Christmas cracker to see where the snap comes from and why the wrapper twists at both ends.",
+        "application": "Ends twist apart under tension"
+      }
+    },
+    {
+      "line": "What does a sugared almond have to do with Christmas dinner?",
+      "first_frame": "Almond rolls into tissue",
+      "sound": "soft paper flick",
+      "clue": "first 2s twisted paper",
+      "proof": "5s shell opens and camera goes inside",
+      "answer": "By 10s contact and slip make the snap, retain twist",
+      "payoff": "From sugared almond to hat. Reassemble the layers and repeat the pull.",
+      "scores": [
+        18,
+        17,
+        17,
+        14,
+        14,
+        5
+      ],
+      "score": 85,
+      "chosen": false,
+      "picture": "Almond rolls into tissue",
+      "research_basis": {
+        "date": "2026-12-24",
+        "source": "https://www.vam.ac.uk/articles/the-christmas-cracker",
+        "observation": "Look inside a Christmas cracker to see where the snap comes from and why the wrapper twists at both ends.",
+        "application": "Ends twist apart under tension"
+      }
+    },
+    {
+      "line": "Is that bang just the Christmas cracker tearing?",
+      "first_frame": "Outer seam splits to show two strips",
+      "sound": "soft paper flick",
+      "clue": "first 2s overlap",
+      "proof": "5s shell opens and camera goes inside",
+      "answer": "By 10s contact and slip make the snap, retain twist",
+      "payoff": "From sugared almond to hat. Reassemble the layers and repeat the pull.",
+      "scores": [
+        21,
+        17,
+        19,
+        14,
+        14,
+        4
+      ],
+      "score": 89,
+      "chosen": false,
+      "picture": "Outer seam splits to show two strips",
+      "research_basis": {
+        "date": "2026-12-24",
+        "source": "https://www.vam.ac.uk/articles/the-christmas-cracker",
+        "observation": "Look inside a Christmas cracker to see where the snap comes from and why the wrapper twists at both ends.",
+        "application": "Ends twist apart under tension"
+      }
+    }
+  ],
+  "research_basis": {
+    "date": "2026-12-24",
+    "source": "https://www.vam.ac.uk/articles/the-christmas-cracker",
+    "observation": "Look inside a Christmas cracker to see where the snap comes from and why the wrapper twists at both ends.",
+    "application": "Ends twist apart under tension"
+  },
+  "selected_hook": 0,
+  "treatments": [
+    {
+      "title": "Overlap Under the Wrapper",
+      "opening": "A hand pulls a creased paper cracker from frame one, and by 2 seconds the wrapper peels away from the overlap to expose two colour-coded strips.",
+      "mechanism": "Pulling from opposing ends drags one hatched paper strip across the other in the overlap, and friction releases the tiny pop as the wrapper tears open.",
+      "proof": "At 5-10 seconds the strips rub in close-up and a visible pop flash and shake appear at the overlap. In the final comparison the twisted wrapper traces back to the almond.",
+      "risk": "Viewers may think the wrapper tearing is the bang, so the strips must stay clearly distinct from the outer wrapper and the pull must stay on screen throughout.",
+      "style_path": "styles/precise-mechanism/STYLE.md",
+      "cutout": false,
+      "motion": "Foreshortened cylinders and creased wrapper with depth occlusion. The camera pushes into the overlap for the friction, then swings back out to follow the twist back to the almond, so the lens reveals a hidden mechanism and then the sweet's origin.",
+      "rejection": ""
+    },
+    {
+      "title": "Blue Field Lens Through the Sheet",
+      "opening": "On a deep blue field, a single-shade cracker is pulled apart from frame one and a travelling lens slides toward the paper surface.",
+      "mechanism": "The lens passes through the sheet to show the two strips at true relative scale as they slide, with the pull direction marked by solid colour blocks.",
+      "proof": "The strips and a small pop shape are visible inside the sheet, and an almond appears at the same scale beside the cracker for comparison.",
+      "risk": "Solid shapes on a single shade of blue could hide paper creases and friction texture, so the viewer may not read the strips as rubbing paper.",
+      "style_path": "styles/flat-space-explainer/STYLE.md",
+      "cutout": false,
+      "motion": "The lens travels in through the wrapper to the strips, then out to a scale comparison with the almond.",
+      "rejection": "The solid-colour, single-shade deep blue treatment flattens the creased wrapper and the foreshortened cylinders, which are what show the strips sliding in friction. It would also weaken the pop at the overlap and the twisted tissue that links the cracker to the almond."
+    },
+    {
+      "title": "Pen and Wash Paris Trip",
+      "opening": "A lively pen and wash cracker is pulled apart from frame one on textured paper, with ink marks showing the stretch of the twist.",
+      "mechanism": "Changing perspective follows the pull into the cracker, where wash-coloured strips cross and ink marks flick at the overlap as friction makes a pop.",
+      "proof": "The strips rub in a loose ink close-up and a pop burst is drawn, then the same twist appears around a sketched almond on a Paris street.",
+      "risk": "Expressive ink marks and wash bleeds could blur which strip is which, and the viewer may take the pop burst as decoration rather than friction.",
+      "style_path": "styles/urban-sketch/STYLE.md",
+      "cutout": false,
+      "motion": "The perspective swings from the street sketch to the cracker interior, then back out to the whole cracker, so the camera reveals the origin as well as the mechanism.",
+      "rejection": "Loose pen marks and wash bleeds suit the Paris trip but not the central reveal. Two narrow strips, section hatching and force arrows must stay exact through the overlap, and bleeding wash would blur that and undermine the two-reason conclusion."
+    }
+  ],
+  "selected": "Overlap Under the Wrapper",
+  "rationale": "Precise-mechanism wins the comparison. At the opening, the pulled cylinder and creased wrapper make the viewer's question visible from frame one. For the hardest beat, hatched section edges and colour-coded strips with forces drawn from both ends show the friction in the overlap, which neither the flat blue field nor the loose ink wash can keep exact. At the payoff, the same creased twist can be matched from almond to cracker, so the two reasons, twist from the sweet and bang from friction, are both visible. No cutout look is used, and all drawings are original with no logos. Sources are the V&A article The Christmas cracker (updated 16 December) and the 1910 film described in it. The claims cover the original Tom Smith design only, with no chemical names, no instructions and no universal claims about modern versions. The fire inspiration is shown as a story only.",
+  "storyboard": [
+    {
+      "start_s": 0,
+      "end_s": 3,
+      "cue": "Why do Christmas crackers go bang?",
+      "action": "Two hands already pull a creased paper cracker apart in a pale studio field. The cylinder is foreshortened and the twisted ends are visibly stretched.",
+      "camera": "Medium lens, slight low angle. A slow push toward the middle band, where the wrapper bulges.",
+      "portrait": "Cracker vertical and centred in the upper two thirds, with the captions below it.",
+      "landscape": "Cracker horizontal, centre left, with space on the right for the section view."
+    },
+    {
+      "start_s": 2,
+      "end_s": 9.5,
+      "cue": "Watch the overlap. Two paper strips rub together, and that friction makes a tiny pop.",
+      "action": "By 2 s the outer wrapper peels to a cutaway. Two narrow strips are colour-coded, one warm and one cool, and hatched at the section edges. Force arrows run in from opposing ends into the overlap. At 5-9 s the strips rub, a tiny pop appears and the paper shivers.",
+      "camera": "Close motivated lens into the overlap for the friction. It holds still while the strips slide, then swings back out as the wrapper snaps shut.",
+      "portrait": "Overlap enlarged to fill the width, with arrows from top and bottom.",
+      "landscape": "Left and right pulls converge on a centred overlap."
+    },
+    {
+      "start_s": 9.5,
+      "end_s": 12.5,
+      "cue": "Comment your guess: sweet or hat first?",
+      "action": "A sweet outline and a paper hat outline sit as two labelled choices above the cracker, which keeps its pulled shape as a reference. Both choices stay until the answer.",
+      "camera": "Hold still so the labels are readable.",
+      "portrait": "Choices stacked above the cracker.",
+      "landscape": "Choices left and right of the cracker."
+    },
+    {
+      "start_s": 12.5,
+      "end_s": 20,
+      "cue": "Sweet first. London confectioner Tom Smith found a sugared almond twisted in tissue on a Paris trip.",
+      "action": "The hat choice fades out. The sweet slides into a Paris street sketch. A single original sugared almond is rolled into tissue and twisted at both ends. The tissue creases are drawn to match the cracker wrapper.",
+      "camera": "Lateral pan from the cracker to the sweet. Push onto the twist as it forms.",
+      "portrait": "Vertical stack: cracker above, almond below.",
+      "landscape": "Side by side."
+    },
+    {
+      "start_s": 20,
+      "end_s": 30,
+      "cue": "So he copied that? Yes. His original design kept that twisted wrapper, then hid two narrow strips inside.",
+      "action": "The almond tissue and the cracker wrapper are matched ends to ends. Two strips are inserted inside the matching shape, with the same colours as the earlier overlap. The pull is repeated and the same pop appears, so this second payoff lands by about 30 s.",
+      "camera": "Match cut on the twist, then travel into the wrapper and out again.",
+      "portrait": "Match on twisted ends at centre.",
+      "landscape": "Match with the strips at centre and the almond at left."
+    },
+    {
+      "start_s": 30,
+      "end_s": 36,
+      "cue": "Didn't a crackling fire inspire it? Only a story. Records show almond and strips.",
+      "action": "A small flame sketch appears with a dotted outline and the label story only. It is crossed out gently, while a document sketch gives V&A source labels for the almond and strips.",
+      "camera": "Hold still on the label, then a small pull-back.",
+      "portrait": "Flame at top, document at bottom.",
+      "landscape": "Flame at left, document at right."
+    },
+    {
+      "start_s": 36,
+      "end_s": 41,
+      "cue": "Follow for more hidden mechanisms. So what else went inside?",
+      "action": "Overlay text, Follow for more hidden mechanisms, appears at the same time as the speech. Meanwhile a sweet is wrapped in tissue and twisted shut. A love motto slip is drawn into the unfolded wrapper.",
+      "camera": "Close on the wrapping hands, then follow the sweet into the wrapper. Overlay clear of the sweet.",
+      "portrait": "Overlay in the safe area above the captions, sweet in the middle.",
+      "landscape": "Overlay top right, sweet centre left."
+    },
+    {
+      "start_s": 41,
+      "end_s": 57,
+      "cue": "Tom Smith put a love motto inside... A 1910 film shows workers' hands cutting, folding and packing each cracker.",
+      "action": "The motto slip is revealed inside the cracker. Walter's elaborate paper hat unfolds from the same cutaway. A film strip sketch shows hands cutting, folding and packing, with the sequence marked by numbered steps.",
+      "camera": "Wide cutaway, then a slide along the film strip as the three steps pass.",
+      "portrait": "Cracker top, film frames stacked below.",
+      "landscape": "Cracker left, film frames on the right."
+    },
+    {
+      "start_s": 57,
+      "end_s": 73,
+      "cue": "Back to the pull. Where does the force actually go? Pulling from both ends slides the strips across each other.",
+      "action": "The same overlap view returns, with colours, hatching and arrow directions matching the earlier shot. The strips slide, friction marks appear and the pop is repeated.",
+      "camera": "Motivated close lens into the overlap, held for friction, then swung back to the whole cracker.",
+      "portrait": "Overlap enlarged.",
+      "landscape": "Left and right force arrows converge."
+    },
+    {
+      "start_s": 73,
+      "end_s": 90,
+      "cue": "And why that twisted shape? It's the sweet's wrapping... Two reasons... Follow What10Things for more things you've always wondered about.",
+      "action": "A split, labelled comparison: twisted shape traces back to the almond; bang traces to the rubbing strips. The sweet and strips are shown side by side. The wordmark What10Things appears for the final phrase.",
+      "camera": "Swing out to the full cracker with both explanations labelled, then a still hold through the closing line.",
+      "portrait": "Labels stacked above and below the cracker, with the wordmark in the safe area.",
+      "landscape": "Labels left and right, wordmark centred below."
+    }
+  ],
+  "style_decision_sha256": "7f0000fc6246aa6d3aecff93a49477fcba3fc952ad4545112c16113cb416723b"
+}
