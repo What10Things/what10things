@@ -35,3 +35,4 @@ if(ring){g.strokeStyle='rgba(20,51,74,.25)';g.lineWidth=1.5;g.beginPath();g.arc(
 if(d){g.globalAlpha=K.max(0,K.min(1,al));dart(g,d[0],d[1],d[2],d[3]);g.globalAlpha=1}
 if(sp>0){g.strokeStyle='#fff';g.lineWidth=2;g.lineCap='round';g.beginPath();for(let k=0;k<8;k++){const an=k*.785+.2,r0=4,r1=6+16*sp*(.6+.4*K.sin(t*40+k));g.moveTo(spx+K.cos(an)*r0,spy+K.sin(an)*r0);g.lineTo(spx+K.cos(an)*r1,spy+K.sin(an)*r1)}g.stroke()}
 g.restore()}
+export {dart,wd,fib}

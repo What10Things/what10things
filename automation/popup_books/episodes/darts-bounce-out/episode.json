@@ -106,7 +106,9 @@
       "What happens to the board afterwards?"
     ],
     [
-      "Pull the dart out and watch the gap. How does a dartboard heal itself? Follow What Ten Things for more things you've always wondered about."
+      "Pull the dart out and watch the gap.",
+      "How does a dartboard heal itself?",
+      "Follow What Ten Things for more things you've always wondered about."
     ]
   ],
   "sound_design": {
@@ -161,7 +163,8 @@
   "publication_date": "2026-12-25",
   "daily_trial": false,
   "due_epoch": {
-    "youtube": 1798219800
+    "youtube": 1798219800,
+    "tiktok": 1798219800
   },
   "title": [
     "Darts",
