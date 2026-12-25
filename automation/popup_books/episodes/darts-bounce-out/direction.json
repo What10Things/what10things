@@ -1,0 +1,582 @@
+{
+  "version": 1,
+  "shots": [
+    {
+      "id": "s0",
+      "at": [
+        0,
+        0
+      ],
+      "line": "Ever hit the board and watched your dart bounce straight back?",
+      "kind": "illustration",
+      "beat": "hook",
+      "action": "Impact at frame zero, rebound already moving by the second frame. The first line starts on impact.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s1",
+      "at": [
+        1,
+        0
+      ],
+      "line": "Here the steel point hit the wire between two scores. It bounced before it reached the fibres.",
+      "kind": "illustration",
+      "beat": "clue",
+      "action": "Edge replay at quarter speed, point against hatched wire, fibres still.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s2",
+      "at": [
+        2,
+        0
+      ],
+      "line": "Comment your guess. Which wire can steer it into the board, round or slim?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Round wire and slim sloped wedge shown at one scale, with equal point ghosts.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s3",
+      "at": [
+        3,
+        0
+      ],
+      "line": "Look at the strip between the scores. That wire is metal, and so is the point.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Close dive into the strip, highlights on wire and point.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s4",
+      "at": [
+        4,
+        0
+      ],
+      "line": "What does a round wire do?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Point meets round wire square on, highlight flares, point recoils along the path and falls.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ],
+      "assetChoice": "wire-section"
+    },
+    {
+      "id": "s5",
+      "at": [
+        5,
+        0
+      ],
+      "line": "On this older board it stands proud. Hit the middle of that curve squarely and the dart can bounce straight back. It never touches the fibres. Follow for more darts puzzles you can see in slow motion.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Point meets round wire square on, highlight flares, point recoils along the path and falls. Keep going into slow motion while Follow is spoken.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s6",
+      "at": [
+        6,
+        0
+      ],
+      "line": "And the slim one?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Reset to the same start position and cross to the slim wedge.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s7",
+      "at": [
+        7,
+        0
+      ],
+      "line": "Now watch the point down the sloping face. The slim blade offers less metal to hit. Clip the slope and the tip can slip sideways. Catch the edge squarely and it can still kick back.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Skate and drop aside, then an edge catch and kick-back.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s8",
+      "at": [
+        8,
+        0
+      ],
+      "line": "Could a hit on metal actually end in the board?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Point slides aside, enters fibres, fibres parted only on entry, point stays.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s9",
+      "at": [
+        9,
+        0
+      ],
+      "line": "It can. The point slides aside into the fibres and stays. Possible, not guaranteed.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "Point slides aside, enters fibres, fibres parted only on entry, point stays.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s10",
+      "at": [
+        10,
+        0
+      ],
+      "line": "Is that the same as a dart falling out later?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Dart that briefly stuck holds, then drops; rebound at once from wire; side view of the same instant.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s11",
+      "at": [
+        11,
+        0
+      ],
+      "line": "No. A dart can stick for a moment and then drop out. Look at this one from the side. The point hits the wire and turns back before it gets a grip.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Dart that briefly stuck holds, then drops; rebound at once from wire; side view of the same instant.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s12",
+      "at": [
+        12,
+        0
+      ],
+      "line": "What are those fibres, exactly?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Sisal fibres part around a steel point and grip it.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s13",
+      "at": [
+        13,
+        0
+      ],
+      "line": "Winmau describes premium Kenyan sisal, with its density controlled. Fibres usually part around a steel point and grip it. That grip is the normal ending for a dart.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Sisal fibres part around a steel point and grip it.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s14",
+      "at": [
+        14,
+        0
+      ],
+      "line": "So why would old round wire cause trouble?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Old round wire contact patch against a slim blade at one scale.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s15",
+      "at": [
+        15,
+        0
+      ],
+      "line": "Look straight down the path of the dart. That rounded strip hides a whole band of fibres. The wider that strip looks from here, the more board it covers.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Old round wire contact patch against a slim blade at one scale.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s16",
+      "at": [
+        16,
+        0
+      ],
+      "line": "What did newer boards change?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Staples versus thin flush blade as sections; the point meets each. ",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s17",
+      "at": [
+        17,
+        0
+      ],
+      "line": "Harrows compares staples with a thin, flush blade. Thinner wire leaves less metal facing the point, so fewer points may meet it. Fewer exposed edges mean fewer surprises, though never none.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Staples versus thin flush blade as sections; the point meets each. ",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s18",
+      "at": [
+        18,
+        0
+      ],
+      "line": "Is wire the only cause?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Three physical views: tip condition, thin patch, two arrival paths.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s19",
+      "at": [
+        19,
+        0
+      ],
+      "line": "No. Harrows also lists point condition, worn patches and approach angle. Any of them can play a part. Contact is a small event with many ingredients.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Three physical views: tip condition, thin patch, two arrival paths.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s20",
+      "at": [
+        20,
+        0
+      ],
+      "line": "How does a patch wear out?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Worn patch with thinner fibres beside a fresh one at one scale.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s21",
+      "at": [
+        21,
+        0
+      ],
+      "line": "Watch where the darts land. On a well used board you can often pick out the most popular targets. When the sisal breaks down there, it can lose its grip.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Worn patch with thinner fibres beside a fresh one at one scale.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s22",
+      "at": [
+        22,
+        0
+      ],
+      "line": "Where does the sloped wire idea come from?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Sloped wire profile tilts into view as a manufacturer's account.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s23",
+      "at": [
+        23,
+        0
+      ],
+      "line": "Winmau describes an angled wire designed to divert the point into a scoring area. Watch the tip, though. A slope gives it somewhere to go. There’s no guarantee it’ll go that way.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Sloped wire profile tilts into view as a manufacturer's account.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s24",
+      "at": [
+        24,
+        0
+      ],
+      "line": "What decides slide or kick?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Top-edge contact versus face contact.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s25",
+      "at": [
+        25,
+        0
+      ],
+      "line": "Watch what happens when we move the point just a little. In one replay it strikes the top edge. In the other it catches the sloping face.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Top-edge contact versus face contact.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s26",
+      "at": [
+        26,
+        0
+      ],
+      "line": "Does approach angle change that?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Glancing and square arrivals along different paths.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s27",
+      "at": [
+        27,
+        0
+      ],
+      "line": "Yes, it can. A glancing hit travels along the slope; a square hit meets it head on. Both reach the same wire, but the point arrives differently.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Glancing and square arrivals along different paths.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s28",
+      "at": [
+        28,
+        0
+      ],
+      "line": "Can anyone predict which outcome happens?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Several variant paths fade, no numbers or tallies.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s29",
+      "at": [
+        29,
+        0
+      ],
+      "line": "Not from a single picture. Our sections are representative, with no measured odds. Real boards and real points vary. Slow motion can show the path, not the odds.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Several variant paths fade, no numbers or tallies.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s30",
+      "at": [
+        30,
+        0
+      ],
+      "line": "Why show both wires at one scale?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Outlines of both wires overlaid at one scale, point the same size.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s31",
+      "at": [
+        31,
+        0
+      ],
+      "line": "A comparison at one scale keeps the point the same size beside each wire. Change one scale and your eye can be fooled.",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Outlines of both wires overlaid at one scale, point the same size.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s32",
+      "at": [
+        32,
+        0
+      ],
+      "line": "So what should we remember about rebounds?",
+      "kind": "illustration",
+      "beat": "development",
+      "action": "Connected pull-back from the point in fibres across the whole section.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s33",
+      "at": [
+        33,
+        0
+      ],
+      "line": "A wire can stop the point before it reaches the fibres. But if the tip glances off a slope, the same wire can guide it straight in.",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "Connected pull-back from the point in fibres across the whole section.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s34",
+      "at": [
+        34,
+        0
+      ],
+      "line": "What happens to the board afterwards?",
+      "kind": "illustration",
+      "beat": "payoff",
+      "action": "Dart withdraws, follow closing fibres into a matched cut back to the wire and resolve the two alternatives in motion.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    },
+    {
+      "id": "s35",
+      "at": [
+        35,
+        0
+      ],
+      "line": "Pull the dart out and watch the gap.",
+      "kind": "illustration",
+      "beat": "outro",
+      "action": "Dart withdraws, follow closing fibres into a matched cut back to the wire and resolve the two alternatives in motion.",
+      "sources": [
+        "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+        "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "https://winmau.com/pages/dartboard-setup-instructions"
+      ]
+    }
+  ]
+}

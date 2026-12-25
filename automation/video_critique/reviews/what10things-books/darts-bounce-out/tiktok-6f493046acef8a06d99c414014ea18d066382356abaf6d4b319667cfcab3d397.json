@@ -1,0 +1,174 @@
+{
+  "series": "what10things-books",
+  "episode": "darts-bounce-out",
+  "edition": "tiktok",
+  "sha256": "6f493046acef8a06d99c414014ea18d066382356abaf6d4b319667cfcab3d397",
+  "review_method": "Verified exact file, phone-size muted sequence at 1s intervals without captions plus targeted captioned frames, full start-to-end listening with Video Tool, contact sheets, studio screen worksheets and actual caption text.",
+  "limitations": [
+    "Sampled picture checks cannot exclude isolated frame errors. No public playback or audience evidence.",
+    "Rescreen follows earlier screening of same episode."
+  ],
+  "brief_decision": "Keep the first legible contact and test a faster switch from the prediction to its demonstration. No retention conclusion.",
+  "findings": [
+    {
+      "id": "contact",
+      "role": "director",
+      "disposition": "keep",
+      "at_s": 6.2,
+      "observed": "The orange ring locates the collision on the curved wire above the fibre bed, answering why this dart bounced.",
+      "viewer_effect": "A causal answer is visible without the title.",
+      "action": "Retain a real impact as the entry into the cutaway."
+    },
+    {
+      "id": "performance",
+      "role": "performance",
+      "disposition": "keep",
+      "at_s": 4.1,
+      "observed": "Bright rising 'straight back' at 3s followed by warm lower reply at 4s. Clear diction, contrast on squarely, brief considered pause before 'not guaranteed'. Continuous two-voice pacing, no clipped words, notes or clicks. Small vowel change on Winmau at 82/158. Same speaker, clear context. -1.2 dBTP at 206, clean emphasis.",
+      "viewer_effect": "Different speakers distinguish puzzle from explanation.",
+      "action": "Keep uninterrupted turns and listen at each reply."
+    },
+    {
+      "id": "next-change",
+      "role": "edit",
+      "disposition": "improve",
+      "at_s": 102,
+      "observed": "Small projected dots above both sections demand close attention.",
+      "viewer_effect": "Fine detail can be lost at phone width although the silhouette remains legible.",
+      "action": "Let the comparison occupy the full width earlier on the next subject."
+    }
+  ],
+  "follow_up": [
+    {
+      "id": "visible-first-clue",
+      "result": "met",
+      "evidence": "The dart springs clear of the round metal cross section above gold fibres. The view widens to the board and returns to the steel.",
+      "at_s": 0.2
+    },
+    {
+      "id": "enlarge-the-evidence",
+      "result": "met",
+      "evidence": "The blade face and steel point fill the centre as the point slips to the right.",
+      "at_s": 47
+    },
+    {
+      "id": "show-the-named-evidence",
+      "result": "met",
+      "evidence": "The orange ring locates the collision on the curved wire above the fibre bed, answering why this dart bounced.",
+      "at_s": 6.2
+    },
+    {
+      "id": "complete-closing-choice",
+      "result": "not-applicable",
+      "evidence": "Credit in description. No closing vote shares a credit frame."
+    },
+    {
+      "id": "name-the-visible-clue-early",
+      "result": "met",
+      "evidence": "The questioner names the dart and the rebound as it happens.",
+      "at_s": 0.4
+    },
+    {
+      "id": "single-heading-through-fold",
+      "result": "not-applicable",
+      "evidence": "No folding views or duplicate headings."
+    },
+    {
+      "id": "keep-football-terms-together",
+      "result": "met",
+      "evidence": "The edge strike and kick-back share a caption and action.",
+      "at_s": 52
+    },
+    {
+      "id": "time-the-correcting-action",
+      "result": "not-applicable",
+      "evidence": "No object substitution instruction."
+    },
+    {
+      "id": "verify-credit-in-posting-cut",
+      "result": "met",
+      "evidence": "Commissioned comparison inset present. Project credit with repository link checked in caption.txt.",
+      "at_s": 24
+    },
+    {
+      "id": "match-diagram-across-cut",
+      "result": "met",
+      "evidence": "The tip remains on the right of the blade across the cut to withdrawal.",
+      "at_s": 236.6
+    },
+    {
+      "id": "carry-hook-through-payoff",
+      "result": "met",
+      "evidence": "The tip has slipped down the right face and stays in the fibres. The square hit just before bounced instead.",
+      "at_s": 62
+    },
+    {
+      "id": "track-the-loose-object",
+      "result": "met",
+      "evidence": "Steel point exits away from the wire at contact. No catch or recovery implied.",
+      "at_s": 1
+    },
+    {
+      "id": "follow-the-changing-evidence",
+      "result": "met",
+      "evidence": "From the board to a section through its separator. Later movement follows the slope into sisal.",
+      "at_s": 3
+    },
+    {
+      "id": "make-contact-unmistakable",
+      "result": "met",
+      "evidence": "The orange ring locates the collision on the curved wire above the fibre bed, answering why this dart bounced.",
+      "at_s": 6.2
+    },
+    {
+      "id": "question-and-standalone-ending",
+      "result": "met",
+      "evidence": "One spoken and captioned prediction. Resolved by 62s. Topic follow near 35s, brand close after withdrawal.",
+      "at_s": 11
+    }
+  ],
+  "decision": "release",
+  "hook_review": {
+    "spoken_opening": "Ever hit the board and watched your dart bounce straight back?",
+    "first_frame": "The dart springs clear of the round metal cross section above gold fibres. The view widens to the board and returns to the steel.",
+    "listening_evidence": "Bright rising 'straight back' at 3s followed by warm lower reply at 4s. Clear diction, contrast on squarely, brief considered pause before 'not guaranteed'. Continuous two-voice pacing, no clipped words, notes or clicks. Small vowel change on Winmau at 82/158. Same speaker, clear context. -1.2 dBTP at 206, clean emphasis.",
+    "first_answer": {
+      "at_s": 6.2,
+      "observed": "The orange ring locates the collision on the curved wire above the fibre bed, answering why this dart bounced."
+    },
+    "reason_to_stay": {
+      "at_s": 12,
+      "observed": "Two wire shapes invite a prediction about which can steer the point."
+    },
+    "payoff": {
+      "at_s": 62,
+      "observed": "The tip has slipped down the right face and stays in the fibres. The square hit just before bounced instead."
+    }
+  },
+  "visual_decision": [
+    {
+      "title": "Cut Section: Steel Meets Wire",
+      "style_path": "styles/precise-mechanism/STYLE.md",
+      "cutout": false,
+      "motion": "The camera holds on frame zero, pushes to the point, pulls aside for the edge replay, tilts back to reveal both wires at one scale, then rides alongside the point down the slope and finally pushes into the fibres, with fibre layers parallaxing independently.",
+      "rejection": ""
+    },
+    {
+      "title": "Point's-Eye Descent",
+      "style_path": "styles/flat-space-explainer/STYLE.md",
+      "cutout": false,
+      "motion": "A single long lens move travels with the point through the whole event and across the strip, revealing the scale of the event but not the cut faces of the metal.",
+      "rejection": "One hard shade step and solid colours on navy cannot separate bright steel from sisal at the instant of contact, which is the whole claim of this story, and the long foreshortened lens would drift toward the repeated frontal-board look Will rejected on 17 December."
+    },
+    {
+      "title": "Sketchbook Contact Study",
+      "style_path": "styles/urban-sketch/STYLE.md",
+      "cutout": false,
+      "motion": "The camera orbits the strip with changing perspective and reflected light, revealing different faces of the wire but with contours that wobble between frames.",
+      "rejection": "Expressive ink marks and wash bleeds shift the outline from frame to frame, which undermines the same-scale comparison of two wire profiles and the exact edge-versus-face contact that separates a kick-back from a slide."
+    }
+  ],
+  "comparison": "Precise mechanism section with steel hatching, parallax and physical deflection. Like leaf pore to plant at 0-4s, 35-37s cell detail and 63-65s scale return, cut from steel to board 2-4s, then 82-94 fibre deformation, 112-126 staple comparison, 145 worn area flyover, 184-210 path replays, 240-249 gap closes and board returns. More diagrammatic than leaf. Side profile repeats but the point changes path and depth.",
+  "closing_s": 245.2,
+  "review_head": "97d9093e1fa08d7ef83224dfb17592153e1e3c83"
+}

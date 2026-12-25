@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "id": "wire-section",
+  "brief": {
+    "id": "wire-section",
+    "query": "dartboard steel dart point round divider bevel sisal",
+    "action": "Compare contact of a steel dart with round wire and the sloping blade between fibre beds.",
+    "kind": "scene",
+    "queries": [],
+    "mustShow": [
+      "steel point",
+      "round wire",
+      "sloped blade",
+      "sisal"
+    ],
+    "dataClass": "local",
+    "directions": [
+      "Magnified cross section at impact showing both profiles",
+      "Oblique angle down the wire",
+      "Matched section with traced deflection"
+    ]
+  },
+  "directions": [
+    "Magnified cross section at impact showing both profiles",
+    "Oblique angle down the wire",
+    "Matched section with traced deflection"
+  ],
+  "status": "selected",
+  "candidates": [
+    {
+      "label": "Section at contact",
+      "view": "Head on profile",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "46fe0c0e8cab90ec6ec0275af9a918f50379717770107c4e842ec239878d4056",
+      "id": "option-1",
+      "width": 720,
+      "height": 1280,
+      "kind": "scene",
+      "file": "files/46fe0c0e8cab90ec6ec0275af9a918f50379717770107c4e842ec239878d4056.svg"
+    },
+    {
+      "label": "Down the divider",
+      "view": "Oblique projection",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "6e19bb37aaba013c8abd571acb76e822e29d7c7cd3b13c49e066e1f6558db3aa",
+      "id": "option-2",
+      "width": 720,
+      "height": 1280,
+      "kind": "scene",
+      "file": "files/6e19bb37aaba013c8abd571acb76e822e29d7c7cd3b13c49e066e1f6558db3aa.svg"
+    },
+    {
+      "label": "Possible paths",
+      "view": "Vector diagram",
+      "ext": "svg",
+      "source": "What10Things original production artwork",
+      "license": "Project artwork",
+      "sha256": "1ad9658e1ad7a582dc69b10a51d92031c96987a3e986a809a191e7f222890283",
+      "id": "option-3",
+      "width": 720,
+      "height": 1280,
+      "kind": "scene",
+      "file": "files/1ad9658e1ad7a582dc69b10a51d92031c96987a3e986a809a191e7f222890283.svg"
+    }
+  ],
+  "sheet": "files/ffc2e36c96db35a749089f5052602c2c3ee3fd0c4f646e0a88afa36fae347675.png",
+  "rejection": "No bank match for the requested subject and asset type.",
+  "selection": {
+    "candidateId": "option-1",
+    "assetId": "commissioned-46fe0c0e8cab90ec6ec0275af9a918f50379717770107c4e842ec239878d4056",
+    "reason": "Matched vertical sections keep the point, curved crown and narrow bevel clear at phone width without foreshortening or arrows giving away the answer.",
+    "from": "generated",
+    "reviewRevision": "1dda657b1304bc4de2fa61bfe15860f526da9e967218b720a20ce9ecb3d73392",
+    "sha256": "46fe0c0e8cab90ec6ec0275af9a918f50379717770107c4e842ec239878d4056"
+  },
+  "batch": 1,
+  "previousSets": [],
+  "bankReview": null,
+  "awaitingArtist": false,
+  "artistMessage": null,
+  "revision": "bfedff8e1150beb9995584cf94bcfa3fe6e2eb2a25f61607505f9273256157d4"
+}

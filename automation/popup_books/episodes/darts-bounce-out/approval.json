@@ -1,0 +1,57 @@
+{
+  "head_sha": "97d9093e1fa08d7ef83224dfb17592153e1e3c83",
+  "run_id": 51814114021,
+  "run_attempt": 1,
+  "inputs_sha256": "9ca321cd52de0088ba19a426fb73741e23076fedc1108a7e2fb561d10536a371",
+  "observations": {
+    "short": {
+      "hook": {
+        "at_s": 0.2,
+        "observed": "The dart springs clear of the round metal cross section above gold fibres. The view widens to the board and returns to the steel."
+      },
+      "explanation": {
+        "at_s": 6.2,
+        "observed": "The orange ring locates the collision on the curved wire above the fibre bed, answering why this dart bounced."
+      },
+      "payoff": {
+        "at_s": 62,
+        "observed": "The tip has slipped down the right face and stays in the fibres. The square hit just before bounced instead."
+      },
+      "sound": "Bright rising 'straight back' at 3s followed by warm lower reply at 4s. Clear diction, contrast on squarely, brief considered pause before 'not guaranteed'. Continuous two-voice pacing, no clipped words, notes or clicks. 65.375s cut clean into question. -0.6 dBTP near 1.85, no audible distortion.",
+      "captions": "Round/slim choice readable at 16. Single Follow caption at 35.55 and 38.75 with the spoken benefit. Right side entry held into withdrawal. 73.55 question only then 74 What10Things, last words still visible at 77.91.",
+      "follow_cue": {
+        "start_s": 35.15,
+        "overlay_start_s": 35.15,
+        "spoken": "Follow for more darts puzzles you can see in slow motion.",
+        "on_screen": "Follow for more darts puzzles you can see in slow motion."
+      },
+      "warning_disposition": "No technical findings. AAC payload identical to first preview of this edition."
+    },
+    "master": {
+      "hook": {
+        "at_s": 0.2,
+        "observed": "The dart springs clear of the round metal cross section above gold fibres. The view widens to the board and returns to the steel."
+      },
+      "explanation": {
+        "at_s": 6.2,
+        "observed": "The orange ring locates the collision on the curved wire above the fibre bed, answering why this dart bounced."
+      },
+      "payoff": {
+        "at_s": 62,
+        "observed": "The tip has slipped down the right face and stays in the fibres. The square hit just before bounced instead."
+      },
+      "sound": "Bright rising 'straight back' at 3s followed by warm lower reply at 4s. Clear diction, contrast on squarely, brief considered pause before 'not guaranteed'. Continuous two-voice pacing, no clipped words, notes or clicks. Small vowel change on Winmau at 82/158. Same speaker, clear context. -1.2 dBTP at 206, clean emphasis.",
+      "captions": "Round/slim choice readable at 16. Single Follow caption at 35.55 and 38.75 with the spoken benefit. Right side entry held into withdrawal. 242.1 question, 245.2 What10Things after it, last words visible at 249.03.",
+      "follow_cue": {
+        "start_s": 35.15,
+        "overlay_start_s": 35.15,
+        "spoken": "Follow for more darts puzzles you can see in slow motion.",
+        "on_screen": "Follow for more darts puzzles you can see in slow motion."
+      },
+      "warning_disposition": "No technical findings. AAC payload identical to first preview of this edition."
+    }
+  },
+  "short_sha256": "5af78e40bbb1cdf3fadaad76a4d47497752334f6ce2728e7e21bcabc413c3b4a",
+  "master_sha256": "6f493046acef8a06d99c414014ea18d066382356abaf6d4b319667cfcab3d397",
+  "decision": "release"
+}
