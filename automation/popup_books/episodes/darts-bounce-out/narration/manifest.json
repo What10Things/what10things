@@ -1,0 +1,513 @@
+{
+  "provider": "ElevenLabs",
+  "turns": [
+    {
+      "request_key": "8d41e73bbe22cc4fed75b37c2f57f9d457e0a5b52a61a86097ea6e376af667ce",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "Ab4mSPg2soAwPtSjMu4G",
+      "audio_sha256": "d4be3dfa76e9f999a171421a95532ddcf870a4f6e22aed0760a9f3995a9798bb",
+      "phrases": [
+        {
+          "text": "Ever hit the board and watched your dart bounce straight back?",
+          "start_s": 0,
+          "end_s": 3.6
+        }
+      ]
+    },
+    {
+      "request_key": "7f6ac16c9ef65b6cc9e631a05f958a6f0e58c9a00b7113101ccc6d1939dcd08e",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "X1yogng4beK08kQZ3dyM",
+      "audio_sha256": "32ed0af5c3a2fdf451849e86b6c1d60d422f08bfb6a08bf593f4be90389a1e87",
+      "phrases": [
+        {
+          "text": "Here the steel point hit the wire between two scores. It bounced before it reached the fibres.",
+          "start_s": 0,
+          "end_s": 6.72
+        }
+      ]
+    },
+    {
+      "request_key": "066e2170dcd1fe9476457ecd6b4f72c295aac35aa5f31c79919cbaa5c3473299",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "1YnBF3RWv4Yjvs1f0FHs",
+      "audio_sha256": "aa679fc3ace5c33346ed6884a64414dbf83cec67cf92268094341b9198e7ecf6",
+      "phrases": [
+        {
+          "text": "Comment your guess. Which wire can steer it into the board, round or slim?",
+          "start_s": 0,
+          "end_s": 5.84
+        }
+      ]
+    },
+    {
+      "request_key": "fd2e666eb6bdd11e145ca038abd0cf740060c44042aa3c9c6b621cdb09cbf38d",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "oCTLPx4PP5ALMfDYRLFM",
+      "audio_sha256": "d1909839d6776b0b71a8d76b035ccd1923f0aca5253b7a579e932de746240a48",
+      "phrases": [
+        {
+          "text": "Look at the strip between the scores. That wire is metal, and so is the point.",
+          "start_s": 0,
+          "end_s": 5.68
+        }
+      ]
+    },
+    {
+      "request_key": "64008dfb45493825ac6aa2813399ad401cfbca288cd1348687566320cb2a37a6",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "rgYjdMlLrMn4ND2DxvAd",
+      "audio_sha256": "83ad93fed0060e01d6f65169602c31e6472a4811a15ef12967b18f84614415a0",
+      "phrases": [
+        {
+          "text": "What does a round wire do?",
+          "start_s": 0,
+          "end_s": 2.08
+        }
+      ]
+    },
+    {
+      "request_key": "e03b0eb7a1aa6d567ade0b26d50f4b4de9d4bf7fd98137ef4f3e6c6a2c6c65c1",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "YKFc7IUq9jeNfKMf4Rwi",
+      "audio_sha256": "e3add15b444d0529253be3c0718a464e75acddca8ab067a4b8ad9be34d0f5b91",
+      "phrases": [
+        {
+          "text": "On this older board it stands proud. Hit the middle of that curve squarely and the dart can bounce straight back. It never touches the fibres. Follow for more darts puzzles you can see in slow motion.",
+          "start_s": 0,
+          "end_s": 14.08
+        }
+      ]
+    },
+    {
+      "request_key": "fd4981199a9d384a162df065cf352ca2c7310e85927ecada8632de9c58d091aa",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "Y4o29fCbCzDJ2XY3kQPa",
+      "audio_sha256": "5fb8ecf145941f1eda107e7611c12742e9d2dd2f286fd49affa497ab440a8776",
+      "phrases": [
+        {
+          "text": "And the slim one?",
+          "start_s": 0,
+          "end_s": 1.28
+        }
+      ]
+    },
+    {
+      "request_key": "9c9274186d628344f64f583aef5177ee2926f658d4dede3d18e23b5e523a9619",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "YVFowxOJNDmUuYZiP18v",
+      "audio_sha256": "35b557278fa6931f9c3ce12de389a9ba207af4191424268d3edffef7725955fb",
+      "phrases": [
+        {
+          "text": "Now watch the point down the sloping face. The slim blade offers less metal to hit. Clip the slope and the tip can slip sideways. Catch the edge squarely and it can still kick back.",
+          "start_s": 0,
+          "end_s": 13.04
+        }
+      ]
+    },
+    {
+      "request_key": "94cbca278bbd7944ba3e88b943397b72350d47d819762c575e2ef73e9883a592",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "P43NBLrV5TvJXlJB7jbm",
+      "audio_sha256": "8dee0f1ccec858bd0bdd4051efc91614f8788a594170825cab4cc64ef74fa005",
+      "phrases": [
+        {
+          "text": "Could a hit on metal actually end in the board?",
+          "start_s": 0,
+          "end_s": 3.28
+        }
+      ]
+    },
+    {
+      "request_key": "4fd917ab3639c86547374e5c8e6bc0ff67b347c9c4c011a2c8d717fd4dd35e0e",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "nVrMuSTCrWBdfXpiCeT7",
+      "audio_sha256": "bfe8229aba488986407146a708e353d5738bb095931198fa0668c2a85020342f",
+      "phrases": [
+        {
+          "text": "It can. The point slides aside into the fibres and stays. Possible, not guaranteed.",
+          "start_s": 0,
+          "end_s": 7.2
+        }
+      ]
+    },
+    {
+      "request_key": "5cd82ccde1370783e68d288e7659d899abf1c839f53c08b60987cfa0e29cf108",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "HUtG2lo6xNXdBgen0LaD",
+      "audio_sha256": "7f67c3d6fe11a5edc254796547709fca0d717da8b69345a8186e90d368cf0266",
+      "phrases": [
+        {
+          "text": "Is that the same as a dart falling out later?",
+          "start_s": 0,
+          "end_s": 2.96
+        }
+      ]
+    },
+    {
+      "request_key": "ad116ddd029bfc5f736d6a30b7684c03411fd5375872c3be8b71b803a76445ee",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "UEdodM7iBRf0rMAST25Q",
+      "audio_sha256": "bd89433aaf28de25a647c8495b4a52e0f60fd30781a4cdb18ac499b89d7ecdd7",
+      "phrases": [
+        {
+          "text": "No. A dart can stick for a moment and then drop out. Look at this one from the side. The point hits the wire and turns back before it gets a grip.",
+          "start_s": 0,
+          "end_s": 10.4
+        }
+      ]
+    },
+    {
+      "request_key": "25585e0aeb09e9247e6bad5a76bd5d83b64ce53bb34774977a2cd52f05f25985",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "d0JL0Z3hblGLyg6i8h3T",
+      "audio_sha256": "281d9ab8d076a3779498233bca8b572398b0914d1bbe60ae8b757f49f0a6ff31",
+      "phrases": [
+        {
+          "text": "What are those fibres, exactly?",
+          "start_s": 0,
+          "end_s": 2.4
+        }
+      ]
+    },
+    {
+      "request_key": "b4b73b42b6549d9f5c54b739ffc9f0a7079f7fcac6076fd364af4ede7fa113f6",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "BdvaTCm6hMO5uhs2hJr2",
+      "audio_sha256": "76d556729e5599a5a156f321d427db1feb45166e35aaebc0d924e2d8f1a6e5df",
+      "phrases": [
+        {
+          "text": "Winmau describes premium Kenyan sisal, with its density controlled. Fibres usually part around a steel point and grip it. That grip is the normal ending for a dart.",
+          "start_s": 0,
+          "end_s": 12.56
+        }
+      ]
+    },
+    {
+      "request_key": "a27460d059dfba592a5bd24f5538979b527245aba555a5c2d8a6c0e14f5995f4",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "e80dxH8FSPKQbSWOkUpj",
+      "audio_sha256": "5668e6241c0f0e0899b82f27e8e1bec528a180e2d8c0b53edb0882c7a159db3e",
+      "phrases": [
+        {
+          "text": "So why would old round wire cause trouble?",
+          "start_s": 0,
+          "end_s": 3.2
+        }
+      ]
+    },
+    {
+      "request_key": "703324faaab4f7a701403dacd14263f32b8dc95c1aa989d40b59ba8d2b25096d",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "7Ud5iqTSB9QTjnjaCHsB",
+      "audio_sha256": "257b74b49cc34c9e4362141c8cfeaed6b1f86964f77b24aad1e9c9122d2dbacd",
+      "phrases": [
+        {
+          "text": "Look straight down the path of the dart. That rounded strip hides a whole band of fibres. The wider that strip looks from here, the more board it covers.",
+          "start_s": 0,
+          "end_s": 11.04
+        }
+      ]
+    },
+    {
+      "request_key": "d891c0309bf004acbdcc68f6b197e9dac743b28da0c2f4abfc0a139590d87fb0",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "TaEOZOYfKvlCarT20PoS",
+      "audio_sha256": "0b8080020166024dcfcdb43a5baa8445fcf75d6eb93cffb37033243c0c492ba5",
+      "phrases": [
+        {
+          "text": "What did newer boards change?",
+          "start_s": 0,
+          "end_s": 2.16
+        }
+      ]
+    },
+    {
+      "request_key": "3aee57b9ac9e0fb02dc2343488627eec5139bc1acc738eafda1891ca50533ea0",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "nS1KCszOT3UvGeAcBdBg",
+      "audio_sha256": "738c651a6051ef6ce1c15116dc169149b8d11877a919d9e72ef550072688d825",
+      "phrases": [
+        {
+          "text": "Harrows compares staples with a thin, flush blade. Thinner wire leaves less metal facing the point, so fewer points may meet it. Fewer exposed edges mean fewer surprises, though never none.",
+          "start_s": 0,
+          "end_s": 14.88
+        }
+      ]
+    },
+    {
+      "request_key": "256a22e1b77d5d86cbeafe1e072015723fa35b1f072d7963d408c88c862fe790",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "IVYWfQpbRwTzWLcWpQhe",
+      "audio_sha256": "b12107c5212432906af12ea0218e41979f90d200c21dd03748083a10b20ec543",
+      "phrases": [
+        {
+          "text": "Is wire the only cause?",
+          "start_s": 0,
+          "end_s": 2.16
+        }
+      ]
+    },
+    {
+      "request_key": "5711345380a407b05815b8362278b043044b2baa5b7ad1ca1f51c50969405360",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "MhsH3SkF4L9JcCDAA6vp",
+      "audio_sha256": "e4d314a2212b1cf87f9c12546c104b6bf2b32ae99491e0610d642b51bd706b94",
+      "phrases": [
+        {
+          "text": "No. Harrows also lists point condition, worn patches and approach angle. Any of them can play a part. Contact is a small event with many ingredients.",
+          "start_s": 0,
+          "end_s": 11.92
+        }
+      ]
+    },
+    {
+      "request_key": "a25d953e4b4e18977249a36cb687130a9fbc0b922ca7179e5e01bd1fad18bc46",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "tKJ4P6NLuvW3bIKlnHRV",
+      "audio_sha256": "6562bd9fb5ec469ba39345570fec8e54ffe44253d46302af770e2117cadd06fe",
+      "phrases": [
+        {
+          "text": "How does a patch wear out?",
+          "start_s": 0,
+          "end_s": 2.0
+        }
+      ]
+    },
+    {
+      "request_key": "c56c77df73ce738a85735c0d11fa3ded2088d9b70f945af08cdcd1fd68168690",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "Og8h0Kma7bwpvWQ50mrg",
+      "audio_sha256": "091d02bbd67abf1bf8d56db5338fc1f6ee9bbe08b2b9890699d9d000985957f0",
+      "phrases": [
+        {
+          "text": "Watch where the darts land. On a well used board you can often pick out the most popular targets. When the sisal breaks down there, it can lose its grip.",
+          "start_s": 0,
+          "end_s": 10.16
+        }
+      ]
+    },
+    {
+      "request_key": "e1aeb3b68f86b88380ccec90c1398c27da9bd130c0345fcc5c0660ca708b3921",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "EFsFmNGTpqdvx49e3Iya",
+      "audio_sha256": "b6fcefb4d3960e61ad5642e6b1cc6f169f3b73ce852fa7a5308bbc9a7aba6f4d",
+      "phrases": [
+        {
+          "text": "Where does the sloped wire idea come from?",
+          "start_s": 0,
+          "end_s": 2.96
+        }
+      ]
+    },
+    {
+      "request_key": "dbd56b50804459823569b2d3573a526727e800b2e0215212939eaa3d2f0a791c",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "DIaJSOwSUZp7YwAyFs9K",
+      "audio_sha256": "39e963bbede8738b9acf055a84896e7b9485bf131a4a5a41e4f9fbeca2af9a96",
+      "phrases": [
+        {
+          "text": "Winmau describes an angled wire designed to divert the point into a scoring area. Watch the tip, though. A slope gives it somewhere to go. There’s no guarantee it’ll go that way.",
+          "start_s": 0,
+          "end_s": 11.76
+        }
+      ]
+    },
+    {
+      "request_key": "437347ed304d253ba57f664eda220e1fda571a0196aaf6f2b51bad25b47f7e03",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "PptZ4pjmXF2VzJn1jpyb",
+      "audio_sha256": "d310567fc4372aa577bd666236b749631c18af0ee6978706c92101404c602aec",
+      "phrases": [
+        {
+          "text": "What decides slide or kick?",
+          "start_s": 0,
+          "end_s": 2.72
+        }
+      ]
+    },
+    {
+      "request_key": "b6aa00a1cb0e4a0c17eb5432d617a0d6eec77c4793c115a9103f52e58357c71e",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "OBcAafOK1iR0vnRScwNJ",
+      "audio_sha256": "07d09e0d1b4481f719adf9712530ae8b4253544fab7b97edf8866ee67a2f2e8e",
+      "phrases": [
+        {
+          "text": "Watch what happens when we move the point just a little. In one replay it strikes the top edge. In the other it catches the sloping face.",
+          "start_s": 0,
+          "end_s": 9.52
+        }
+      ]
+    },
+    {
+      "request_key": "882c224e0e6d9bbe6e1da8df20e8232d9832a98811c79754b5fc3373e3d4ec89",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "Y3XykBPGAy71XY8D5NLK",
+      "audio_sha256": "2735cda371063264c767e75adcba5083162e4eed4bfed35ff94874923a8ec458",
+      "phrases": [
+        {
+          "text": "Does approach angle change that?",
+          "start_s": 0,
+          "end_s": 2.24
+        }
+      ]
+    },
+    {
+      "request_key": "a4d26f2e797c8aa4795b433c4a436db2ac9333363030554b010e5593ceb20fbe",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "UIoEuWESOfAiXc9J2aSP",
+      "audio_sha256": "5809ab4a4900bd31cef2e3bf34aa9ec18bae5237779c97c813f36a709fd21967",
+      "phrases": [
+        {
+          "text": "Yes, it can. A glancing hit travels along the slope; a square hit meets it head on. Both reach the same wire, but the point arrives differently.",
+          "start_s": 0,
+          "end_s": 11.44
+        }
+      ]
+    },
+    {
+      "request_key": "33b98bbd1e81c5133ec0db097f3fa6be20d790177307e854e7d783869ca95c64",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "thdF099Sj1JPhFGbTZD5",
+      "audio_sha256": "95866b4b6e4009af0290e56afbe1606753adcecfcdd81f9fc0dfc24f4e3aa2b5",
+      "phrases": [
+        {
+          "text": "Can anyone predict which outcome happens?",
+          "start_s": 0,
+          "end_s": 2.88
+        }
+      ]
+    },
+    {
+      "request_key": "1119225d86d8d22e9e798b709ee504257a46f217665076ed800415d8a586a3e8",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "3gvtZcOLmOhcR6vBpuXv",
+      "audio_sha256": "fc76b3060928d697b8456d6675b97f0b280597c8c40c764cd071584aba802d88",
+      "phrases": [
+        {
+          "text": "Not from a single picture. Our sections are representative, with no measured odds. Real boards and real points vary. Slow motion can show the path, not the odds.",
+          "start_s": 0,
+          "end_s": 12.24
+        }
+      ]
+    },
+    {
+      "request_key": "ee98d78bfd65a61d3a7f2c612a8309293b1f0c14db192f80aa7babe1f6abe991",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "nS8a2MstkoIFu0hh7mqu",
+      "audio_sha256": "dbf942b16f8c4e6a47af8ac8c02a8051ab8b9b54984eeb9f03f1d498153e155f",
+      "phrases": [
+        {
+          "text": "Why show both wires at one scale?",
+          "start_s": 0,
+          "end_s": 2.56
+        }
+      ]
+    },
+    {
+      "request_key": "50a8c85b5e9ab9e7a3516877a2306883a8cf0a468072b822f807adc14c2547ea",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "WXWDd2YDPJACwSKx29Ln",
+      "audio_sha256": "9d68050e201b0d523e9e4ffcd7342ebaa7235bc09ec59849597e2e809c0deeb9",
+      "phrases": [
+        {
+          "text": "A comparison at one scale keeps the point the same size beside each wire. Change one scale and your eye can be fooled.",
+          "start_s": 0,
+          "end_s": 8.8
+        }
+      ]
+    },
+    {
+      "request_key": "d45bedb2a6d41fcff4a58ef9a42ac04c0fabf1d74cb246b25cb4effbddd4a5b9",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "rza5hgd4IfakwK81gKm7",
+      "audio_sha256": "212cb40e7c381db9c2da1eb54e4807e4b0ae731d0cdbb0569048a2f235327efb",
+      "phrases": [
+        {
+          "text": "So what should we remember about rebounds?",
+          "start_s": 0,
+          "end_s": 3.04
+        }
+      ]
+    },
+    {
+      "request_key": "7f7bee8a560a582531fee242ee7aa3f85489f96b9a545866db5479eb92a31bd7",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "nH0gbyVVXcZfUwZ9kHob",
+      "audio_sha256": "6ef5d5b9441fe4ebbf307c5631ae8594ed3afe748169cc03f8b93175954bf859",
+      "phrases": [
+        {
+          "text": "A wire can stop the point before it reaches the fibres. But if the tip glances off a slope, the same wire can guide it straight in.",
+          "start_s": 0,
+          "end_s": 9.03
+        }
+      ]
+    },
+    {
+      "request_key": "506277804e6edfbbb524bdc062e146dc4a099bdab060716ef1e9b157c4e3f272",
+      "voice_id": "22N9cF8z0o7y23njdyaY",
+      "model_id": "eleven_v4",
+      "generation_id": "uREPRhRRrV9TmW3xFVOO",
+      "audio_sha256": "70395d9e368b8d87ba23c59fa0e412f82243df2b9a8896a3a4f60a0125834fd9",
+      "phrases": [
+        {
+          "text": "What happens to the board afterwards?",
+          "start_s": 0,
+          "end_s": 2.31
+        }
+      ]
+    },
+    {
+      "request_key": "567726ccde1f21eed350a684b0c295e18e20d4fbe9d0151b7a3b5d1eb1b41fdc",
+      "voice_id": "6WwXjDDEMyNmFG95zycZ",
+      "model_id": "eleven_v4",
+      "generation_id": "y7t6QIbJVecveCIInZVx",
+      "audio_sha256": "33d27e738922c7c5dca4ead81d8633699ca11e50fee1242dbc340ece75a33e87",
+      "phrases": [
+        {
+          "text": "Pull the dart out and watch the gap. How does a dartboard heal itself? Follow What Ten Things for more things you've always wondered about.",
+          "start_s": 0,
+          "end_s": 10.08
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-25",
+  "publication_date": "2026-12-25",
+  "daily_slot": "darts",
+  "daily_trial": false
+}

@@ -1,0 +1,170 @@
+{
+  "selected": 0,
+  "rationale": "Compared on the three beats that matter. Opening: only the precise-mechanism section can show steel striking hatched metal at frame zero. Hardest explanation: only it keeps the edge-versus-face contact and the slope readable at one scale, with highlights locating the metal. Payoff: fibres displaced only on entry show the slide-aside stay without a tally or odds. Flat-space gives scale but loses material contrast, and urban-sketch gives atmosphere but wobbles the profile. No cutout is used, so no cutout fallback was needed. The header style is the verified winner and is preserved for production and repair.",
+  "treatments": [
+    {
+      "title": "Cut Section: Steel Meets Wire",
+      "opening": "Frame zero is a pale technical edge view where a steel point is already striking the hatched cut face of a round wire and rebounding, with the header '10 Things About Darts • 03/10' small and the leader label 'Why did it bounce out?' arriving by 1.5s.",
+      "mechanism": "A replay from the edge slows the same instant to show the point meeting metal instead of sisal, then the view drops to a same-scale section with a round wire and a slim sloped wedge over one fibre bed, tracking the point down the slope to a skate-aside or an edge kick-back.",
+      "proof": "Reflected highlights locate the steel on point and wire, the rebounding point is tracked until it falls away, and in the twist the fibres sit still until the point enters and are displaced only on entry, at distinct parallax depths.",
+      "risk": "Two sections at one scale could be read as a measured diagram or as odds, so labels say representative, no figures appear, and the on-screen text for the follow cue must not cover the wires.",
+      "style_path": "styles/precise-mechanism/STYLE.md",
+      "cutout": false,
+      "motion": "The camera holds on frame zero, pushes to the point, pulls aside for the edge replay, tilts back to reveal both wires at one scale, then rides alongside the point down the slope and finally pushes into the fibres, with fibre layers parallaxing independently.",
+      "rejection": ""
+    },
+    {
+      "title": "Point's-Eye Descent",
+      "opening": "Frame zero is deep navy with strong foreshortening, where a crisp silhouetted dart tip has just struck a wire and flies back toward the lens.",
+      "mechanism": "A connected travelling lens follows the point into and across a full-scale event, passing between two score areas and down a sloping face, with one hard shade step separating lit and shadowed faces.",
+      "proof": "The proof would be a bright silhouette bouncing off a dark wall shape and a second silhouette sliding into a shaded fibre mass, with the lens movement carrying the viewer through.",
+      "risk": "Foreshortened silhouettes risk reading metal and fibre as flat blocks of the same weight, so the viewer might not tell which surface the point struck.",
+      "style_path": "styles/flat-space-explainer/STYLE.md",
+      "cutout": false,
+      "motion": "A single long lens move travels with the point through the whole event and across the strip, revealing the scale of the event but not the cut faces of the metal.",
+      "rejection": "One hard shade step and solid colours on navy cannot separate bright steel from sisal at the instant of contact, which is the whole claim of this story, and the long foreshortened lens would drift toward the repeated frontal-board look Will rejected on 17 December."
+    },
+    {
+      "title": "Sketchbook Contact Study",
+      "opening": "Frame zero is a warm cream page where a hand-drawn dart point strikes an inked wire in the middle of a sepia contour, with the rebound smeared by a wet wash.",
+      "mechanism": "Observational close shots change perspective around the strip, first from the edge, then from above, then along the slope, each with layered transparent washes and a warm highlight on the metal.",
+      "proof": "The proof would be a bright reflected stroke on the wire and the point lifting away, then fibres drawn as loose pen strokes parting for the slide-aside point.",
+      "risk": "Loose ink and wash bleeds could blur the exact edge where the point meets the slope, so a viewer might not see whether the contact was on the top edge or the face.",
+      "style_path": "styles/urban-sketch/STYLE.md",
+      "cutout": false,
+      "motion": "The camera orbits the strip with changing perspective and reflected light, revealing different faces of the wire but with contours that wobble between frames.",
+      "rejection": "Expressive ink marks and wash bleeds shift the outline from frame to frame, which undermines the same-scale comparison of two wire profiles and the exact edge-versus-face contact that separates a kick-back from a slide."
+    }
+  ],
+  "hooks": [
+    {
+      "line": "Ever hit the board and watched your dart bounce straight back?",
+      "frame": "Dart strikes and rebounds",
+      "sound": "ping",
+      "clue2": "tip meets round divider",
+      "proof5": "move side on, freeze contact",
+      "answer10": "wire can block entry",
+      "payoff": "angled face diverts point into sisal",
+      "scores": [
+        25,
+        19,
+        20,
+        15,
+        15,
+        4
+      ],
+      "score": 98,
+      "chosen": true,
+      "picture": "Dart strikes and rebounds",
+      "research_basis": {
+        "source": "25 Dec 2026. https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out, https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "observation": "25 Dec 2026. Harrows equipment guide describes round wire impacts and Winmau's account of sloped wire explains why contact can lead to two outcomes. Show the same instant from the side. Evergreen, no current search rank asserted.",
+        "application": "Show the wire stopping the point before the fibre layer. Follow the alternative path along the bevel."
+      }
+    },
+    {
+      "line": "Can you hit a dartboard and miss the fibres?",
+      "frame": "Point stops on metal",
+      "sound": "tick",
+      "clue2": "shine on wire",
+      "proof5": "see fibres beside it",
+      "answer10": "metal intercepted it",
+      "payoff": "two landings flank the divider",
+      "scores": [
+        23,
+        19,
+        18,
+        13,
+        14,
+        4
+      ],
+      "score": 91,
+      "chosen": false,
+      "picture": "Point stops on metal",
+      "research_basis": {
+        "source": "25 Dec 2026. https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out, https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "observation": "25 Dec 2026. Harrows equipment guide describes round wire impacts and Winmau's account of sloped wire explains why contact can lead to two outcomes. Show the same instant from the side. Evergreen, no current search rank asserted.",
+        "application": "Show the wire stopping the point before the fibre layer. Follow the alternative path along the bevel."
+      }
+    },
+    {
+      "line": "Ever hit the wire and still scored?",
+      "frame": "Glancing blow",
+      "sound": "tap",
+      "clue2": "dart veers in",
+      "proof5": "side replay slopes",
+      "answer10": "sloping wire can redirect",
+      "payoff": "one sticks",
+      "scores": [
+        22,
+        18,
+        18,
+        15,
+        13,
+        4
+      ],
+      "score": 90,
+      "chosen": false,
+      "picture": "Glancing blow",
+      "research_basis": {
+        "source": "25 Dec 2026. https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out, https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "observation": "25 Dec 2026. Harrows equipment guide describes round wire impacts and Winmau's account of sloped wire explains why contact can lead to two outcomes. Show the same instant from the side. Evergreen, no current search rank asserted.",
+        "application": "Show the wire stopping the point before the fibre layer. Follow the alternative path along the bevel."
+      }
+    },
+    {
+      "line": "Why does a dart sometimes ping back?",
+      "frame": "Dart tumbles away",
+      "sound": "ping",
+      "clue2": "flights drop",
+      "proof5": "reverse to contact",
+      "answer10": "round wire can stop it",
+      "payoff": "compare angled edge",
+      "scores": [
+        23,
+        16,
+        19,
+        13,
+        14,
+        3
+      ],
+      "score": 88,
+      "chosen": false,
+      "picture": "Dart tumbles away",
+      "research_basis": {
+        "source": "25 Dec 2026. https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out, https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "observation": "25 Dec 2026. Harrows equipment guide describes round wire impacts and Winmau's account of sloped wire explains why contact can lead to two outcomes. Show the same instant from the side. Evergreen, no current search rank asserted.",
+        "application": "Show the wire stopping the point before the fibre layer. Follow the alternative path along the bevel."
+      }
+    },
+    {
+      "line": "What can stop a dart before it even touches the sisal?",
+      "frame": "Barrel tips back",
+      "sound": "clink",
+      "clue2": "metal strip catches tip",
+      "proof5": "show strip depth",
+      "answer10": "wire blocks direct path",
+      "payoff": "projected width comparison",
+      "scores": [
+        20,
+        17,
+        16,
+        13,
+        12,
+        4
+      ],
+      "score": 82,
+      "chosen": false,
+      "picture": "Barrel tips back",
+      "research_basis": {
+        "source": "25 Dec 2026. https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out, https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+        "observation": "25 Dec 2026. Harrows equipment guide describes round wire impacts and Winmau's account of sloped wire explains why contact can lead to two outcomes. Show the same instant from the side. Evergreen, no current search rank asserted.",
+        "application": "Show the wire stopping the point before the fibre layer. Follow the alternative path along the bevel."
+      }
+    }
+  ],
+  "research_basis": "25 Dec 2026. Harrows equipment guide describes round wire impacts and Winmau's account of sloped wire explains why contact can lead to two outcomes. Show the same instant from the side. Evergreen, no current search rank asserted.",
+  "drawing_reason": "The bank has no point, wire and fibre mechanism, so every profile is drawn bespoke in depth: steel point, round wire, sloped wire section and sisal fibre layers. No cutouts, sliding shapes, reusable board, brand marks or copied media.",
+  "date": "2026-12-25",
+  "style_decision_sha256": "323f461b0f06f538a77d0d044efcf4fbc6b88f9d3cee795e737788d597963d71"
+}

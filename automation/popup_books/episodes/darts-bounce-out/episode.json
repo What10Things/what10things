@@ -1,0 +1,270 @@
+{
+  "dialogue": [
+    [
+      "Ever hit the board and watched your dart bounce straight back?"
+    ],
+    [
+      "Here the steel point hit the wire between two scores. It bounced before it reached the fibres."
+    ],
+    [
+      "Comment your guess. Which wire can steer it into the board, round or slim?"
+    ],
+    [
+      "Look at the strip between the scores. That wire is metal, and so is the point."
+    ],
+    [
+      "What does a round wire do?"
+    ],
+    [
+      "On this older board it stands proud. Hit the middle of that curve squarely and the dart can bounce straight back. It never touches the fibres. Follow for more darts puzzles you can see in slow motion."
+    ],
+    [
+      "And the slim one?"
+    ],
+    [
+      "Now watch the point down the sloping face. The slim blade offers less metal to hit. Clip the slope and the tip can slip sideways. Catch the edge squarely and it can still kick back."
+    ],
+    [
+      "Could a hit on metal actually end in the board?"
+    ],
+    [
+      "It can. The point slides aside into the fibres and stays. Possible, not guaranteed."
+    ],
+    [
+      "Is that the same as a dart falling out later?"
+    ],
+    [
+      "No. A dart can stick for a moment and then drop out. Look at this one from the side. The point hits the wire and turns back before it gets a grip."
+    ],
+    [
+      "What are those fibres, exactly?"
+    ],
+    [
+      "Winmau describes premium Kenyan sisal, with its density controlled. Fibres usually part around a steel point and grip it. That grip is the normal ending for a dart."
+    ],
+    [
+      "So why would old round wire cause trouble?"
+    ],
+    [
+      "Look straight down the path of the dart. That rounded strip hides a whole band of fibres. The wider that strip looks from here, the more board it covers."
+    ],
+    [
+      "What did newer boards change?"
+    ],
+    [
+      "Harrows compares staples with a thin, flush blade. Thinner wire leaves less metal facing the point, so fewer points may meet it. Fewer exposed edges mean fewer surprises, though never none."
+    ],
+    [
+      "Is wire the only cause?"
+    ],
+    [
+      "No. Harrows also lists point condition, worn patches and approach angle. Any of them can play a part. Contact is a small event with many ingredients."
+    ],
+    [
+      "How does a patch wear out?"
+    ],
+    [
+      "Watch where the darts land. On a well used board you can often pick out the most popular targets. When the sisal breaks down there, it can lose its grip."
+    ],
+    [
+      "Where does the sloped wire idea come from?"
+    ],
+    [
+      "Winmau describes an angled wire designed to divert the point into a scoring area. Watch the tip, though. A slope gives it somewhere to go. There’s no guarantee it’ll go that way."
+    ],
+    [
+      "What decides slide or kick?"
+    ],
+    [
+      "Watch what happens when we move the point just a little. In one replay it strikes the top edge. In the other it catches the sloping face."
+    ],
+    [
+      "Does approach angle change that?"
+    ],
+    [
+      "Yes, it can. A glancing hit travels along the slope; a square hit meets it head on. Both reach the same wire, but the point arrives differently."
+    ],
+    [
+      "Can anyone predict which outcome happens?"
+    ],
+    [
+      "Not from a single picture. Our sections are representative, with no measured odds. Real boards and real points vary. Slow motion can show the path, not the odds."
+    ],
+    [
+      "Why show both wires at one scale?"
+    ],
+    [
+      "A comparison at one scale keeps the point the same size beside each wire. Change one scale and your eye can be fooled."
+    ],
+    [
+      "So what should we remember about rebounds?"
+    ],
+    [
+      "A wire can stop the point before it reaches the fibres. But if the tip glances off a slope, the same wire can guide it straight in."
+    ],
+    [
+      "What happens to the board afterwards?"
+    ],
+    [
+      "Pull the dart out and watch the gap. How does a dartboard heal itself? Follow What Ten Things for more things you've always wondered about."
+    ]
+  ],
+  "sound_design": {
+    "version": 1,
+    "delivery": "conversational",
+    "cues": []
+  },
+  "opening_sound": "click",
+  "role_assignments": {
+    "director": [
+      "visible-first-clue",
+      "show-the-named-evidence",
+      "single-heading-through-fold",
+      "time-the-correcting-action",
+      "follow-the-changing-evidence",
+      "make-contact-unmistakable"
+    ],
+    "set-design": [
+      "enlarge-the-evidence"
+    ],
+    "captions": [
+      "complete-closing-choice",
+      "keep-football-terms-together"
+    ],
+    "script": [
+      "name-the-visible-clue-early",
+      "question-and-standalone-ending"
+    ],
+    "packaging": [
+      "verify-credit-in-posting-cut"
+    ],
+    "animation": [
+      "match-diagram-across-cut",
+      "track-the-loose-object"
+    ],
+    "edit": [
+      "carry-hook-through-payoff"
+    ]
+  },
+  "bank_credits": {
+    "tiktok": "What10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+    "youtube_short": "What10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things"
+  },
+  "narration": {
+    "provider": "elevenlabs",
+    "status": "recorded"
+  },
+  "daily_slot": "darts",
+  "native_release_v1": true,
+  "booking_checked_clear": true,
+  "date": "2026-12-25",
+  "publication_date": "2026-12-25",
+  "daily_trial": false,
+  "due_epoch": {
+    "youtube": 1798219800
+  },
+  "title": [
+    "Darts",
+    "Bounce outs"
+  ],
+  "search_phrase": "Darts bounce outs",
+  "hashtags": [
+    "Darts",
+    "Dartboard",
+    "SteelTipDarts"
+  ],
+  "closing_question": "Which wire can steer it into the board, round or slim?",
+  "follow_cue": {
+    "start_s": 35.15,
+    "overlay_start_s": 35.15,
+    "spoken": "Follow for more darts puzzles you can see in slow motion.",
+    "on_screen": "Follow for more darts puzzles you can see in slow motion."
+  },
+  "youtube_short": {
+    "pair_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      17
+    ],
+    "title": "Why do darts bounce out?",
+    "description": "Watch a steel dart bounce off a round wire, then see how a sloping blade can steer the point into the fibres. Illustrative slow motion based on Harrows and Winmau equipment guides. AI-assisted animation and narration.\n\nWhat10Things original production artwork · Commissioned editorial illustrations · Project artwork · https://github.com/What10Things/what10things",
+    "hashtags": [
+      "Shorts",
+      "DidYouKnow",
+      "Darts"
+    ],
+    "cover": {
+      "headline_lines": [
+        "WHY DARTS",
+        "BOUNCE OUT"
+      ],
+      "label": "DARTS"
+    }
+  },
+  "trend": {
+    "query": "Darts bounce outs",
+    "url": "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+    "scope": "UK evergreen equipment question, 25 December 2026."
+  },
+  "sources": [
+    "https://www.harrowsdarts.com/blogs/guides/how-to-stop-darts-bouncing-out",
+    "https://winmau.com/products/winmau-blade-6-dartboard-z0152",
+    "https://winmau.com/pages/dartboard-setup-instructions"
+  ],
+  "visible_bank_ids": {
+    "tiktok": [
+      "commissioned-46fe0c0e8cab90ec6ec0275af9a918f50379717770107c4e842ec239878d4056"
+    ],
+    "youtube_short": [
+      "commissioned-46fe0c0e8cab90ec6ec0275af9a918f50379717770107c4e842ec239878d4056"
+    ]
+  },
+  "editing_trial": "Retain wire at contact through the first section reveal. Show the blocked path to fibres between seconds five and ten.",
+  "source_evidence": [
+    {
+      "id": "F1",
+      "claim": "Round-wire impacts, staples versus thin flush blade, point condition, worn patches, approach angle.",
+      "sources": [
+        "S1"
+      ],
+      "script_cues": [
+        1,
+        5,
+        11,
+        15,
+        17,
+        19,
+        21
+      ]
+    },
+    {
+      "id": "F2",
+      "claim": "Thin angled wire tending to divert a dart into the scoring area, density control, sisal. Profile number omitted.",
+      "sources": [
+        "S2"
+      ],
+      "script_cues": [
+        7,
+        9,
+        13,
+        23,
+        25,
+        27,
+        33
+      ]
+    },
+    {
+      "id": "F3",
+      "claim": "Premium Kenyan sisal, usage, board rotation, wear.",
+      "sources": [
+        "S3"
+      ],
+      "script_cues": [
+        35
+      ]
+    }
+  ]
+}

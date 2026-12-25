@@ -1,0 +1,25 @@
+{
+  "title": "Section at contact",
+  "view": "Head on profile",
+  "kind": "scene",
+  "width": 720,
+  "height": 1280,
+  "category": "commissioned-art",
+  "family": "Director-approved artwork",
+  "tags": [
+    "dartboard steel dart point round divider bevel sisal",
+    "Head on profile",
+    "Compare contact of a steel dart with round wire and the sloping blade between fibre beds.",
+    "steel point",
+    "round wire",
+    "sloped blade",
+    "sisal"
+  ],
+  "source": "What10Things original production artwork",
+  "license": "Project artwork",
+  "source_url": "https://github.com/What10Things/what10things",
+  "id": "commissioned-46fe0c0e8cab90ec6ec0275af9a918f50379717770107c4e842ec239878d4056",
+  "sha256": "46fe0c0e8cab90ec6ec0275af9a918f50379717770107c4e842ec239878d4056",
+  "origin": "director-commission",
+  "path": "commissioned/commissioned-46fe0c0e8cab90ec6ec0275af9a918f50379717770107c4e842ec239878d4056/art.svg"
+}
